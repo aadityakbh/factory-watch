@@ -75,6 +75,21 @@
       },
       "red_used": 17
     },
+    "ten_drills": {
+      "game_seconds": 844.78,
+      "elapsed_seconds": 1027.565,
+      "made": {
+        "iron-plate": 2106,
+        "copper-plate": 383,
+        "coal": 909,
+        "lab": 3,
+        "burner-mining-drill": 26,
+        "electric-mining-drill": 10,
+        "assembling-machine-1": 4,
+        "automation-science-pack": 60
+      },
+      "red_used": 51
+    },
     "id": "2026-12-21_21-00-34_PST-6dbbc8ef",
     "baseline": "208617e37927094d1dec7f86ec541afdb990ae01e93b23535da7ea47115c6505",
     "role": "challenger",
@@ -502,6 +517,21 @@
         "automation-science-pack": 10
       },
       "red_used": 6
+    },
+    "ten_drills": {
+      "game_seconds": 881.45,
+      "elapsed_seconds": 1054.5,
+      "made": {
+        "iron-plate": 2148,
+        "copper-plate": 853,
+        "coal": 1914,
+        "lab": 3,
+        "burner-mining-drill": 38,
+        "electric-mining-drill": 10,
+        "assembling-machine-1": 9,
+        "automation-science-pack": 75
+      },
+      "red_used": 63
     },
     "id": "2026-12-21_20-58-34_PST-cb2f7bf3",
     "baseline": "208617e37927094d1dec7f86ec541afdb990ae01e93b23535da7ea47115c6505",
@@ -1122,6 +1152,21 @@
         "automation-science-pack": 19
       },
       "red_used": 11
+    },
+    "ten_drills": {
+      "game_seconds": 769.67,
+      "elapsed_seconds": 920.516,
+      "made": {
+        "iron-plate": 2031,
+        "copper-plate": 730,
+        "coal": 1633,
+        "lab": 3,
+        "burner-mining-drill": 40,
+        "electric-mining-drill": 10,
+        "assembling-machine-1": 8,
+        "automation-science-pack": 62
+      },
+      "red_used": 49
     },
     "id": "2026-12-21_21-21-06_PST-1e4b5be7",
     "baseline": "208617e37927094d1dec7f86ec541afdb990ae01e93b23535da7ea47115c6505",

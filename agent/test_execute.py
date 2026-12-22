@@ -12,6 +12,8 @@ class Fixture:
         self.orders=[]
         self.stock={}
         self.coal=8
+    def observe_placement(self,entities):
+        return dict(ok=True,data=dict(results=[dict(ok=True,can_place=True) for _ in entities]))
     def observe_research(self):
         return {'data':{'completed':[{'name':'automation'}]}}
     def observe_player(self):
@@ -140,3 +142,10 @@ class Program(unittest.TestCase):
                           status='completed',results=[dict(ok=True,inserted=3,removed=3)])) as act:
             self.assertEqual(ex.first_red(self.c,self.at[520])['check_job'],'one')
             self.assertEqual(act.call_count,1)
+    def test_no_hidden_build(self):
+        row=next(x for x in map(json.loads,(BASE/'agent/zaspar_opening.jsonl').read_text().splitlines()) if x['step']==434)
+        denied=dict(ok=True,data=dict(results=[dict(ok=False,error='not_visible') for _ in row['payload']['entities']]))
+        with patch.object(self.c,'observe_placement',return_value=denied):
+            self.assertEqual(ex.run(self.c,[row],record='zaspar')[0],2230)
+        self.assertEqual([a for _,a,p in self.c.orders],['move'])
+        self.assertEqual(self.c.orders[0][2],{'targets':[{'x':-58,'y':-79}]})

@@ -36,17 +36,21 @@ def opening(folder):
         or roster.get('reference')!='jehor' or roster.get('baseline_sha256')!=run['hashes']['baseline_save']):
         raise ValueError('Require a matching practice roster and baseline')
     start=stamp(run['practice_started_at'])
+    ten_drills=None
     samples=[]
     later=[]
     all_rows=[]
     for row in lines(folder/'telemetry.jsonl'):
         elapsed=max(row['practice_wall_seconds'],stamp(row['observed_at'])-start)
-        if row['game_ticks']>43200:break
+        if row['game_ticks']>43200 and ten_drills:break
+        if row['game_ticks']>60000:break
         if row['speed']!=1 or row['paused'] or row['cheat_mode']:
             raise ValueError('Unexpected game settings in sample')
         if row['game_ticks']<=21600:samples.append((row,elapsed))
         if row['game_ticks']<=36000:later.append((row,elapsed))
-        all_rows.append((row,elapsed))
+        if row['game_ticks']<=43200:all_rows.append((row,elapsed))
+        if ten_drills is None and row['production'].get('electric-mining-drill',0)>=10:
+            ten_drills=(row,elapsed)
     last,wall=samples[-1]
     if last['game_ticks']<21420:raise ValueError('No sample within three seconds of six minutes')
     real,real_time=next((r,v) for r,v in reversed(samples) if v<=360)
@@ -79,6 +83,7 @@ def opening(folder):
     if all_rows[-1][0]['game_ticks']>=43020:
         ten['game_twelve']=report(all_rows[-1])
         ten['wall_twelve']=report(next(t for t in reversed(all_rows) if t[1]<=720))
+    if ten_drills:ten['ten_drills']=report(ten_drills)
     return dict(**ten,id=folder.name,baseline=roster['baseline_sha256'],role=roster['role'],
                 game_seconds=round(last['game_ticks']/60,3),at_wall_seconds=round(wall,3),
                 game_six=totals(last),real_seconds=round(real_time,3),wall_six=totals(real),

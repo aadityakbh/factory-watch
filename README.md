@@ -87,10 +87,12 @@ Use the final complete observation at or before each cutoff. Elapsed time includ
 
 Run `python3 evidence/opening.py` to read [the matched receipts](evidence/opening.json). Supply one or more local run directories to rebuild the checks. Regeneration requires the original practice roster, player plan, job receipts, timing and telemetry. The included extract summarizes the observed events. It cannot independently authenticate the game saves.
 
+At 12 game minutes the new challenger had made 2 electric drills against JeHor’s 23. Its tenth drill appeared at 920.5 elapsed seconds, compared with 1,027.6 seconds in the prior challenger and 1,054.5 seconds in the source agent. These are first observations at a sampling interval of about two seconds. Drill production is a useful checkpoint. It says nothing by itself about whether the machines are powered or when a rocket will launch.
+
 ### How practice adapts
 
 - The reference agent uses the public order and resolves uncertain inputs from visible observations. The challenger also uses orders compiled offline from earlier practice jobs. Only these known starting worlds may use the plans.
-- The JeHor plan starts after the first iron pair. It skips ghost markers and uses the later ordinary boiler placement. The Zaspar plan starts after the second drill and targets 16 iron pairs plus a ten-drill coal loop. Misplaced buildings, incomplete receipts and shortages require recovery by the agent playing the same game.
+- The JeHor plan starts after the first iron pair. It skips ghost markers and uses the later ordinary boiler placement. The Zaspar plan starts after the second drill and targets 16 iron pairs plus a ten-drill coal loop. In attempt 27891ceb the engine rejected the first eight coal placements as outside visibility. The autonomous player walked to the patch, then placed all ten. The next policy moves there first and checks placement before requesting the batch. This automatic change has only been tested offline. Misplaced buildings, incomplete receipts and shortages require recovery by the agent playing the same game.
 - The current source includes later changes to cap furnace orders by inventory and demand, preserve coal, feed an available first batch of at least four red packs, and collect from both corrected smelters. The table describes the earlier measured attempt, which had to fix a stone shortage during play. Results from that attempt do not validate the later changes.
 - Both source guides retain uncertainty. There are 3,938 unresolved JeHor actions and 15,250 unresolved Zaspar actions. A human engine replay, an agent following the plan and a fresh autonomous race are separate results.
 

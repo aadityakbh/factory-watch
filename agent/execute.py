@@ -154,6 +154,22 @@ def first_red(c,order):
         if delivered==10:return None
     raise ValueError('Unexpected red pack balance')
 
+def approach_coal(c,row):
+    """Walk beside the planned loop while queued drills finish, then check visibility."""
+    entities=row['payload']['entities']
+    entrance=entities[0]['anchor']
+    outside=max(e['anchor']['x'] for e in entities)+4
+    move={'targets':[dict(x=outside,y=entrance['y']-2)]}
+    done=route.act(c,[],'move',move,'Walk beside the planned coal loop before placing miners',
+                   attempt=434)
+    if not route.confirmed(done,move):return 'Find a walkable approach to the coal patch'
+    view=c.observe_placement(entities)
+    checks=view.get('data',{}).get('results',[])
+    if (view.get('ok') is not True or view.get('truncated') or len(checks)!=len(entities)
+            or any(e.get('ok') is not True or e.get('can_place') is not True for e in checks)):
+        return 'Inspect the visible patch before building the first coal loop'
+    return None
+
 def run(c,rows=None,*,opening_count=0,record="jehor"):
     if record not in ('jehor','zaspar'):raise ValueError('practice only')
     jehor=record=='jehor'
@@ -195,6 +211,9 @@ def run(c,rows=None,*,opening_count=0,record="jehor"):
             route.log(dict(stage='unissued',inputs=[659,662],why='Keep drill sites open'))
         if jehor and k==514:
             route.log(dict(stage='unissued',inputs=[5246,5251],why='Use the normal boiler placement'))
+        if not jehor and k==434:
+            issue=approach_coal(c,row)
+            if issue:return index(row),issue
         if a=='build':
             gap=await_stock(c,Counter(e['name'] for e in p['entities']))
             if gap:return index(row),{'step':k,'missing':gap}
