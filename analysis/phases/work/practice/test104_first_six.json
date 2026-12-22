@@ -1,0 +1,114 @@
+{
+  "run": "2026-12-21_20-44-49_PST-765bfecf",
+  "record_eligible": false,
+  "scope": "Test 104 first six game minutes only. Reference is Zaspar. Independent player with coaching. Truncated to earlier telemetry sample. Site overlap does not indicate policy.",
+  "baseline_sha256": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+  "checkpoints": [
+    {
+      "minute": 2,
+      "game_ticks": 7141,
+      "burners": 2,
+      "drills": 0,
+      "iron": 18,
+      "copper": 0,
+      "used": {
+        "automation": 0,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 4,
+      "game_ticks": 14384,
+      "burners": 7,
+      "drills": 0,
+      "iron": 134,
+      "copper": 23,
+      "used": {
+        "automation": 0,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 6,
+      "game_ticks": 21564,
+      "burners": 9,
+      "drills": 0,
+      "iron": 254,
+      "copper": 53,
+      "used": {
+        "automation": 3,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    }
+  ],
+  "at_or_before_6_game_minutes": {
+    "requested": {
+      "mine": 9,
+      "craft": 17,
+      "move": 6,
+      "build": 20,
+      "insert": 32,
+      "extract": 40,
+      "research": 1
+    },
+    "successful_slots": {
+      "mine": 9,
+      "craft": 17,
+      "move": 6,
+      "build": 20,
+      "insert": 32,
+      "extract": 40,
+      "research": 1
+    },
+    "placements": {
+      "burner-mining-drill": 8,
+      "stone-furnace": 5,
+      "wooden-chest": 1,
+      "offshore-pump": 1,
+      "pipe": 1,
+      "boiler": 1,
+      "steam-engine": 1,
+      "small-electric-pole": 1,
+      "lab": 1
+    },
+    "directions_differ": 0,
+    "withdrawals": {
+      "furnace_iron-plate": 197,
+      "furnace_copper-plate": 35
+    },
+    "mined": {
+      "salvage_firearm-magazine": 8,
+      "salvage_iron-plate": 5,
+      "other_coal": 92,
+      "other_stone": 71,
+      "other_wood": 12
+    },
+    "salvaged_iron": 5,
+    "first_unconfirmed_slot": null
+  },
+  "reference_overlap": {
+    "expected_sites": 77,
+    "matched_sites": 0,
+    "present_sites": 0,
+    "expected_drills": 52,
+    "matched_drills": 0,
+    "initial_facing": 0,
+    "final_facing": 0,
+    "expected_pairs": 24,
+    "connected_pairs": 0,
+    "coal_links": 0,
+    "stone_links": 0,
+    "fuel_items": 0,
+    "plate_items": 0,
+    "connected_plate_items": 0
+  }
+}

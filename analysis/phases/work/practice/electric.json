@@ -1,0 +1,202 @@
+{
+  "attempt": "2026-12-21_20-58-34_PST-cb2f7bf3",
+  "samples": [
+    {
+      "observed_at": "2026-12-22T05:14:16.310Z",
+      "game_ticks": 46356,
+      "production": {
+        "iron-chest": 4,
+        "transport-belt": 92,
+        "inserter": 28,
+        "small-electric-pole": 50,
+        "pipe": 104,
+        "boiler": 2,
+        "steam-engine": 4,
+        "burner-mining-drill": 38,
+        "offshore-pump": 1,
+        "stone-furnace": 89,
+        "assembling-machine-1": 8,
+        "lab": 3,
+        "coal": 1537,
+        "stone": 296,
+        "iron-ore": 1738,
+        "copper-ore": 709,
+        "iron-plate": 1714,
+        "copper-plate": 703,
+        "iron-gear-wheel": 488,
+        "copper-cable": 436,
+        "electronic-circuit": 116,
+        "automation-science-pack": 46,
+        "science": 38
+      }
+    },
+    {
+      "observed_at": "2026-12-22T05:15:18.298Z",
+      "game_ticks": 49923,
+      "production": {
+        "iron-chest": 4,
+        "transport-belt": 92,
+        "inserter": 38,
+        "small-electric-pole": 50,
+        "pipe": 104,
+        "boiler": 2,
+        "steam-engine": 4,
+        "burner-mining-drill": 38,
+        "electric-mining-drill": 5,
+        "offshore-pump": 1,
+        "stone-furnace": 89,
+        "assembling-machine-1": 8,
+        "lab": 3,
+        "coal": 1745,
+        "stone": 355,
+        "iron-ore": 1917,
+        "copper-ore": 794,
+        "iron-plate": 1901,
+        "copper-plate": 789,
+        "iron-gear-wheel": 552,
+        "copper-cable": 476,
+        "electronic-circuit": 142,
+        "automation-science-pack": 64,
+        "science": 50
+      }
+    },
+    {
+      "observed_at": "2026-12-22T05:15:24.296Z",
+      "game_ticks": 50273,
+      "production": {
+        "iron-chest": 4,
+        "transport-belt": 92,
+        "inserter": 38,
+        "small-electric-pole": 50,
+        "pipe": 104,
+        "boiler": 2,
+        "steam-engine": 4,
+        "burner-mining-drill": 38,
+        "electric-mining-drill": 7,
+        "offshore-pump": 1,
+        "stone-furnace": 89,
+        "assembling-machine-1": 8,
+        "lab": 3,
+        "coal": 1766,
+        "stone": 363,
+        "iron-ore": 1938,
+        "copper-ore": 803,
+        "iron-plate": 1919,
+        "copper-plate": 798,
+        "iron-gear-wheel": 560,
+        "copper-cable": 476,
+        "electronic-circuit": 142,
+        "automation-science-pack": 64,
+        "science": 51
+      }
+    },
+    {
+      "observed_at": "2026-12-22T05:16:26.329Z",
+      "game_ticks": 53945,
+      "production": {
+        "iron-chest": 4,
+        "transport-belt": 92,
+        "inserter": 38,
+        "small-electric-pole": 50,
+        "pipe": 104,
+        "boiler": 2,
+        "steam-engine": 4,
+        "burner-mining-drill": 38,
+        "electric-mining-drill": 14,
+        "offshore-pump": 1,
+        "stone-furnace": 89,
+        "assembling-machine-1": 9,
+        "lab": 3,
+        "coal": 1971,
+        "stone": 423,
+        "iron-ore": 2334,
+        "copper-ore": 879,
+        "iron-plate": 2257,
+        "copper-plate": 874,
+        "iron-gear-wheel": 614,
+        "copper-cable": 476,
+        "electronic-circuit": 142,
+        "automation-science-pack": 76,
+        "science": 64
+      }
+    }
+  ],
+  "submitted": "2026-12-22T05:15:21.103Z",
+  "finished": "2026-12-22T05:15:22.662Z",
+  "job": "5abd9876-1218-4662-b4a2-07fdc324be9e",
+  "count_new_drills": 7,
+  "confirmed_centers": [
+    {
+      "x": -10.5,
+      "y": 19.5
+    },
+    {
+      "x": -10.5,
+      "y": 16.5
+    },
+    {
+      "x": -10.5,
+      "y": 13.5
+    },
+    {
+      "x": -10.5,
+      "y": 10.5
+    },
+    {
+      "x": -10.5,
+      "y": 7.5
+    },
+    {
+      "x": -7.5,
+      "y": 19.5
+    },
+    {
+      "x": -7.5,
+      "y": 16.5
+    }
+  ],
+  "jobs": {
+    "electric-mining-drill": 7,
+    "inserter": 12,
+    "small-electric-pole": 5
+  },
+  "mine_jobs": 0,
+  "before_builds": {
+    "transport-belt": 26,
+    "inserter": 12,
+    "small-electric-pole": 5,
+    "stone-furnace": 13
+  },
+  "before_removed": [
+    "small-electric-pole"
+  ],
+  "intervals": {
+    "before": {
+      "start": 46356,
+      "end": 49923,
+      "seconds": 59.45,
+      "iron-ore": {
+        "increase": 179,
+        "per_minute": 180.656
+      },
+      "iron-plate": {
+        "increase": 187,
+        "per_minute": 188.73
+      }
+    },
+    "after": {
+      "start": 50273,
+      "end": 53945,
+      "seconds": 61.2,
+      "iron-ore": {
+        "increase": 396,
+        "per_minute": 388.235
+      },
+      "iron-plate": {
+        "increase": 338,
+        "per_minute": 331.373
+      }
+    },
+    "scope": "Whole-factory counts. Simultaneous inserter and power changes preclude assigning the difference to drills alone."
+  }
+}

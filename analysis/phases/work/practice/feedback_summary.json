@@ -1,0 +1,130 @@
+{
+  "106": {
+    "role": "reference",
+    "times": [
+      {
+        "craft": 397,
+        "build": 418,
+        "craft_receipt": "2026-12-22T04:58:30.376Z",
+        "placement_receipt": "2026-12-22T04:58:51.377Z",
+        "seconds": 21.001,
+        "errors": [
+          "missing_item"
+        ],
+        "actual_center": {
+          "x": 29,
+          "y": -72
+        },
+        "direction": 12
+      },
+      {
+        "craft": 623,
+        "build": 673,
+        "craft_receipt": "2026-12-22T04:59:29.639Z",
+        "placement_receipt": "2026-12-22T04:59:34.324Z",
+        "seconds": 4.685,
+        "errors": [
+          "missing_item"
+        ],
+        "actual_center": {
+          "x": 29,
+          "y": -70
+        },
+        "direction": 12
+      }
+    ],
+    "rock_yields": [
+      {
+        "input_no": 138,
+        "tile": {
+          "x": -37,
+          "y": -20
+        },
+        "coal": 44,
+        "stone": 33
+      },
+      {
+        "input_no": 561,
+        "tile": {
+          "x": -13,
+          "y": -141
+        },
+        "coal": 27,
+        "stone": 39
+      },
+      {
+        "input_no": 569,
+        "tile": {
+          "x": -25,
+          "y": -124
+        },
+        "coal": 34,
+        "stone": 48
+      }
+    ],
+    "total_stone": 120,
+    "total_coal": 105
+  },
+  "103": {
+    "role": "challenger",
+    "times": [
+      {
+        "craft": 397,
+        "build": 418,
+        "craft_receipt": "2026-12-22T05:01:05.944Z",
+        "placement_receipt": "2026-12-22T05:01:08.661Z",
+        "seconds": 2.717,
+        "errors": [],
+        "actual_center": {
+          "x": 29,
+          "y": -72
+        },
+        "direction": 12
+      },
+      {
+        "craft": 623,
+        "build": 673,
+        "craft_receipt": "2026-12-22T05:01:43.736Z",
+        "placement_receipt": "2026-12-22T05:01:48.922Z",
+        "seconds": 5.186,
+        "errors": [],
+        "actual_center": {
+          "x": 29,
+          "y": -70
+        },
+        "direction": 12
+      }
+    ],
+    "rock_yields": [
+      {
+        "input_no": 138,
+        "tile": {
+          "x": -37,
+          "y": -20
+        },
+        "coal": 39,
+        "stone": 37
+      },
+      {
+        "input_no": 561,
+        "tile": {
+          "x": -13,
+          "y": -141
+        },
+        "coal": 38,
+        "stone": 25
+      },
+      {
+        "input_no": 569,
+        "tile": {
+          "x": -25,
+          "y": -124
+        },
+        "coal": 25,
+        "stone": 34
+      }
+    ],
+    "total_stone": 96,
+    "total_coal": 102
+  }
+}

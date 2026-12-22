@@ -1,0 +1,234 @@
+{
+  "run": "2026-12-21_20-32-47_PST-e54ceab1",
+  "baseline_sha256": "e4eb89b05698a65bd491db3ac011269dcb8282213d6962ad4c2c0bc9942c1588",
+  "reference": null,
+  "role": null,
+  "matched_practice": false,
+  "runner_hashes": {
+    "harness": "be0d9e981cfac495e269eadb0ad6a43a0dcabd60497e9051e1dcb81fb03102de",
+    "instructions": "40e82a1957dd39851f97f8b4e299ad67a5163c9a4d3b5ba16be4f614f7743925",
+    "control_mod": "f53a1c4039a37822ee097a1fd31f72f367920057f86577a9f99462a9cfb10224",
+    "benchmark": "8cc51e2223902cbe2cbea3994c3318713393bc7faf97123eb8251fc3752db12c"
+  },
+  "sources": {
+    "run.json": "a4ebb01988d1cffaadf19896b942087209786340b58bf61674ece13928fe111a",
+    "telemetry.jsonl": "7e950cdc6e5b61681bc7e7c89be78ae18245b28edecf110b959cbe055542beb8",
+    "jobs.jsonl": "3172004a090de0d9f3aef30026ca80659bc2bd8ad1913e4f7f0b6e14403e3d09"
+  },
+  "outcome": {
+    "state": "failed",
+    "reason": "Agent exited before the objective was verified",
+    "verified_victory": false,
+    "record_eligible": false,
+    "practice_target_seconds": null,
+    "practice_before_target": null,
+    "last_game_seconds": 433.1166666666667,
+    "last_sample_active_wall_seconds": 501.76396725,
+    "run_elapsed_seconds": 501.76865316600004,
+    "sample_warnings": {},
+    "evidence": "no verified victory before observation stopped"
+  },
+  "jobs": {
+    "submitted": 151,
+    "finished": 151,
+    "duplicates": {},
+    "unmatched_submissions": 0,
+    "issues": []
+  },
+  "actions": {
+    "requested": {
+      "extract": 46,
+      "mine": 7,
+      "craft": 23,
+      "move": 34,
+      "build": 19,
+      "insert": 48,
+      "research": 2
+    },
+    "successful_slots": {
+      "extract": 46,
+      "mine": 6,
+      "craft": 23,
+      "move": 34,
+      "build": 19,
+      "insert": 48,
+      "research": 2
+    },
+    "placements": {
+      "burner-mining-drill": 7,
+      "stone-furnace": 5,
+      "wooden-chest": 2,
+      "offshore-pump": 1,
+      "boiler": 1,
+      "steam-engine": 1,
+      "small-electric-pole": 1,
+      "lab": 1
+    },
+    "directions_differ": 0,
+    "withdrawals": {
+      "salvage_iron-plate": 4,
+      "furnace_iron-plate": 214,
+      "furnace_copper-plate": 87
+    },
+    "mined": {
+      "other_coal": 41,
+      "other_stone": 62,
+      "other_wood": 16
+    },
+    "salvaged_iron": 4,
+    "first_unconfirmed_slot": {
+      "line": 132,
+      "slot": 0,
+      "action": "mine",
+      "request": {
+        "x": -47,
+        "y": -23
+      },
+      "error": "no_entity"
+    }
+  },
+  "checkpoints": [
+    {
+      "minute": 2,
+      "game_ticks": 7156,
+      "burners": 3,
+      "drills": 0,
+      "iron": 37,
+      "copper": 0,
+      "used": {
+        "automation": 0,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 4,
+      "game_ticks": 14332,
+      "burners": 6,
+      "drills": 0,
+      "iron": 111,
+      "copper": 25,
+      "used": {
+        "automation": 0,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 6,
+      "game_ticks": 21576,
+      "burners": 6,
+      "drills": 0,
+      "iron": 195,
+      "copper": 85,
+      "used": {
+        "automation": 5,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    }
+  ],
+  "first_six": {
+    "actions": {
+      "requested": {
+        "extract": 39,
+        "mine": 7,
+        "craft": 21,
+        "move": 24,
+        "build": 19,
+        "insert": 37,
+        "research": 2
+      },
+      "successful_slots": {
+        "extract": 39,
+        "mine": 6,
+        "craft": 21,
+        "move": 24,
+        "build": 19,
+        "insert": 37,
+        "research": 2
+      },
+      "placements": {
+        "burner-mining-drill": 7,
+        "stone-furnace": 5,
+        "wooden-chest": 2,
+        "offshore-pump": 1,
+        "boiler": 1,
+        "steam-engine": 1,
+        "small-electric-pole": 1,
+        "lab": 1
+      },
+      "directions_differ": 0,
+      "withdrawals": {
+        "salvage_iron-plate": 4,
+        "furnace_iron-plate": 149,
+        "furnace_copper-plate": 43
+      },
+      "mined": {
+        "other_coal": 41,
+        "other_stone": 62,
+        "other_wood": 16
+      },
+      "salvaged_iron": 4,
+      "first_unconfirmed_slot": {
+        "line": 132,
+        "slot": 0,
+        "action": "mine",
+        "request": {
+          "x": -47,
+          "y": -23
+        },
+        "error": "no_entity"
+      }
+    },
+    "scope": "Finished before a strictly later telemetry sample still below minute 6, conservative completion cutoff."
+  },
+  "reference_checks": {
+    "jehor": {
+      "scope": "negative control only, different or unverified start",
+      "counts": {
+        "expected_sites": 59,
+        "matched_sites": 0,
+        "present_sites": 0,
+        "expected_drills": 38,
+        "matched_drills": 0,
+        "initial_facing": 0,
+        "final_facing": 0,
+        "expected_pairs": 20,
+        "connected_pairs": 0,
+        "coal_links": 0,
+        "stone_links": 0,
+        "fuel_items": 0,
+        "plate_items": 0,
+        "connected_plate_items": 0
+      }
+    },
+    "zaspar": {
+      "scope": "negative control only, different or unverified start",
+      "counts": {
+        "expected_sites": 77,
+        "matched_sites": 0,
+        "present_sites": 0,
+        "expected_drills": 52,
+        "matched_drills": 0,
+        "initial_facing": 0,
+        "final_facing": 0,
+        "expected_pairs": 24,
+        "connected_pairs": 0,
+        "coal_links": 0,
+        "stone_links": 0,
+        "fuel_items": 0,
+        "plate_items": 0,
+        "connected_plate_items": 0
+      }
+    }
+  },
+  "strategy_evidence": "no identified reference execution",
+  "interpretation": "An overlapping site alone does not identify the policy. The practice result is never an official record. Retain early exits in the assigned count."
+}

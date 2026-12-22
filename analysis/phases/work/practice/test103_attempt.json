@@ -1,0 +1,4775 @@
+{
+  "run": "2026-12-21_20-59-31_PST-dabf3fb8",
+  "baseline_sha256": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+  "reference": "zaspar",
+  "role": "challenger",
+  "matched_practice": true,
+  "runner_hashes": {
+    "harness": "b5ae71bb3e6d109474342f6c27331db877feeeee9b9b07b2626eaee60a423685",
+    "instructions": "a40a26351b6a1be70a0de62fb7c4d679c73952025dee4236099d02d9b24f5f77",
+    "control_mod": "f53a1c4039a37822ee097a1fd31f72f367920057f86577a9f99462a9cfb10224",
+    "benchmark": "72b5fb0a325ef69545e6b3513398c2cb8cad56c17583820a828938bad5cd363f"
+  },
+  "sources": {
+    "run.json": "bd337a73d0501115574458ea042e690497ddde31960ab841f66113478f959c83",
+    "jobs.jsonl": "908e01fd4ce51f82bd9281ff65be1db7677fa2a6f101dea742382324f31f485f",
+    "telemetry.jsonl": "9291a06af01a2211c256cc2ec927e97ab24a9c5f467aed1f68d2753628beec29"
+  },
+  "outcome": {
+    "state": "failed",
+    "reason": "Agent exited before the objective was verified",
+    "verified_victory": false,
+    "record_eligible": false,
+    "practice_target_seconds": 7141,
+    "practice_before_target": false,
+    "last_game_seconds": 280.68333333333334,
+    "last_sample_active_wall_seconds": 310.751579375,
+    "run_elapsed_seconds": 310.753521416,
+    "sample_warnings": {},
+    "evidence": "no verified victory before observation stopped"
+  },
+  "jobs": {
+    "submitted": 183,
+    "finished": 183,
+    "duplicates": {},
+    "unmatched_submissions": 0,
+    "issues": []
+  },
+  "actions": {
+    "requested": {
+      "extract": 47,
+      "craft": 20,
+      "mine": 9,
+      "build": 40,
+      "insert": 85,
+      "move": 3
+    },
+    "successful_slots": {
+      "extract": 35,
+      "craft": 20,
+      "mine": 9,
+      "build": 38,
+      "insert": 85,
+      "move": 3
+    },
+    "placements": {
+      "burner-mining-drill": 21,
+      "stone-furnace": 17
+    },
+    "directions_differ": 17,
+    "withdrawals": {
+      "salvage_firearm-magazine": 8,
+      "salvage_iron-plate": 8,
+      "furnace_iron-plate": 209
+    },
+    "mined": {
+      "other_coal": 220,
+      "other_stone": 275,
+      "other_iron-ore": 1
+    },
+    "salvaged_iron": 8,
+    "first_unconfirmed_slot": {
+      "line": 4,
+      "slot": 0,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -15,
+          "y": -4
+        },
+        "item": "iron-plate",
+        "count": "all"
+      },
+      "error": "source_empty"
+    }
+  },
+  "checkpoints": [
+    {
+      "minute": 2,
+      "game_ticks": 7192,
+      "burners": 2,
+      "drills": 0,
+      "iron": 52,
+      "copper": 0,
+      "used": {
+        "automation": 0,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 4,
+      "game_ticks": 14395,
+      "burners": 16,
+      "drills": 0,
+      "iron": 214,
+      "copper": 0,
+      "used": {
+        "automation": 0,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    }
+  ],
+  "first_six": {
+    "actions": {
+      "requested": {
+        "extract": 47,
+        "craft": 20,
+        "mine": 9,
+        "build": 40,
+        "insert": 85,
+        "move": 3
+      },
+      "successful_slots": {
+        "extract": 35,
+        "craft": 20,
+        "mine": 9,
+        "build": 38,
+        "insert": 85,
+        "move": 3
+      },
+      "placements": {
+        "burner-mining-drill": 21,
+        "stone-furnace": 17
+      },
+      "directions_differ": 17,
+      "withdrawals": {
+        "salvage_firearm-magazine": 8,
+        "salvage_iron-plate": 8,
+        "furnace_iron-plate": 209
+      },
+      "mined": {
+        "other_coal": 220,
+        "other_stone": 275,
+        "other_iron-ore": 1
+      },
+      "salvaged_iron": 8,
+      "first_unconfirmed_slot": {
+        "line": 4,
+        "slot": 0,
+        "action": "extract",
+        "request": {
+          "entity": {
+            "x": -15,
+            "y": -4
+          },
+          "item": "iron-plate",
+          "count": "all"
+        },
+        "error": "source_empty"
+      }
+    },
+    "scope": "Finished before a strictly later telemetry sample still below minute 6, conservative completion cutoff."
+  },
+  "reference_checks": {
+    "zaspar": {
+      "name": "zaspar",
+      "version": "2.0.77",
+      "scope": {
+        "reference_ticks": [
+          0,
+          21600
+        ],
+        "clock": "opening_tick",
+        "jobs_reviewed": 160,
+        "ignored": {
+          "unconfirmed_result": 14
+        }
+      },
+      "counts": {
+        "expected_sites": 77,
+        "matched_sites": 14,
+        "present_sites": 14,
+        "expected_drills": 52,
+        "matched_drills": 7,
+        "initial_facing": 7,
+        "final_facing": 7,
+        "expected_pairs": 24,
+        "connected_pairs": 7,
+        "coal_links": 0,
+        "stone_links": 0,
+        "fuel_items": 124,
+        "plate_items": 188,
+        "connected_plate_items": 188
+      },
+      "order": {
+        "first_site_ranks": [
+          1,
+          2,
+          4,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "matching_prefix": 2,
+        "comparable": 91,
+        "in_order": 90,
+        "inversions": 1
+      },
+      "turns": [
+        {
+          "x": -63,
+          "y": -84,
+          "initial": 4,
+          "final": 0,
+          "expected": true,
+          "initial_match": false,
+          "final_match": false,
+          "observed": false,
+          "via": null,
+          "changes": []
+        }
+      ],
+      "sites": [
+        {
+          "rank": 1,
+          "x": 29,
+          "y": -74,
+          "name": "burner-mining-drill",
+          "role": "iron",
+          "target": [
+            27,
+            -74
+          ],
+          "requests": [
+            [
+              1383,
+              12,
+              36290
+            ]
+          ],
+          "initial": 12,
+          "final": 12,
+          "first": {
+            "job_id": "a2cde148-d7ea-405a-89c9-6b06812e3955",
+            "job_index": 9,
+            "result_index": 0,
+            "at": "2026-12-22T05:00:56.640Z",
+            "opening_tick": 1534
+          },
+          "first_direction": 12,
+          "latest": {
+            "job_id": "a2cde148-d7ea-405a-89c9-6b06812e3955",
+            "job_index": 9,
+            "result_index": 0,
+            "at": "2026-12-22T05:00:56.640Z",
+            "opening_tick": 1534
+          },
+          "direction": 12,
+          "changes": [
+            {
+              "job_id": "a2cde148-d7ea-405a-89c9-6b06812e3955",
+              "job_index": 9,
+              "result_index": 0,
+              "at": "2026-12-22T05:00:56.640Z",
+              "opening_tick": 1534,
+              "action": "build",
+              "direction": 12
+            }
+          ],
+          "removed": null,
+          "builds": 1,
+          "present": true,
+          "fuel": {
+            "coal": 15
+          },
+          "plates": 0,
+          "initial_match": true,
+          "final_match": true,
+          "linked": true
+        },
+        {
+          "rank": 2,
+          "x": 27,
+          "y": -74,
+          "name": "stone-furnace",
+          "role": "iron",
+          "target": null,
+          "requests": [
+            [
+              1452,
+              12,
+              36577
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": {
+            "job_id": "7904dd23-4f92-40d8-9f93-9a881df185bf",
+            "job_index": 11,
+            "result_index": 0,
+            "at": "2026-12-22T05:00:57.561Z",
+            "opening_tick": 1615
+          },
+          "first_direction": null,
+          "latest": {
+            "job_id": "7904dd23-4f92-40d8-9f93-9a881df185bf",
+            "job_index": 11,
+            "result_index": 0,
+            "at": "2026-12-22T05:00:57.561Z",
+            "opening_tick": 1615
+          },
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 1,
+          "present": true,
+          "fuel": {
+            "coal": 9
+          },
+          "plates": 52
+        },
+        {
+          "rank": 3,
+          "x": 29,
+          "y": -72,
+          "name": "burner-mining-drill",
+          "role": "iron",
+          "target": [
+            27,
+            -72
+          ],
+          "requests": [
+            [
+              1753,
+              12,
+              38062
+            ],
+            [
+              2008,
+              12,
+              38700
+            ]
+          ],
+          "initial": 12,
+          "final": 12,
+          "first": {
+            "job_id": "101d39e9-1165-4d00-8bb2-41bceab99d2a",
+            "job_index": 28,
+            "result_index": 0,
+            "at": "2026-12-22T05:01:08.661Z",
+            "opening_tick": 2148
+          },
+          "first_direction": 12,
+          "latest": {
+            "job_id": "101d39e9-1165-4d00-8bb2-41bceab99d2a",
+            "job_index": 28,
+            "result_index": 0,
+            "at": "2026-12-22T05:01:08.661Z",
+            "opening_tick": 2148
+          },
+          "direction": 12,
+          "changes": [
+            {
+              "job_id": "101d39e9-1165-4d00-8bb2-41bceab99d2a",
+              "job_index": 28,
+              "result_index": 0,
+              "at": "2026-12-22T05:01:08.661Z",
+              "opening_tick": 2148,
+              "action": "build",
+              "direction": 12
+            }
+          ],
+          "removed": null,
+          "builds": 1,
+          "present": true,
+          "fuel": {
+            "coal": 14
+          },
+          "plates": 0,
+          "initial_match": true,
+          "final_match": true,
+          "linked": true
+        },
+        {
+          "rank": 4,
+          "x": 27,
+          "y": -72,
+          "name": "stone-furnace",
+          "role": "iron",
+          "target": null,
+          "requests": [
+            [
+              1917,
+              12,
+              38494
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": {
+            "job_id": "a0746d7b-74e4-4a3c-8b74-d180be6a7806",
+            "job_index": 27,
+            "result_index": 0,
+            "at": "2026-12-22T05:01:06.485Z",
+            "opening_tick": 2031
+          },
+          "first_direction": null,
+          "latest": {
+            "job_id": "a0746d7b-74e4-4a3c-8b74-d180be6a7806",
+            "job_index": 27,
+            "result_index": 0,
+            "at": "2026-12-22T05:01:06.485Z",
+            "opening_tick": 2031
+          },
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 1,
+          "present": true,
+          "fuel": {
+            "coal": 10
+          },
+          "plates": 49
+        },
+        {
+          "rank": 5,
+          "x": 29,
+          "y": -70,
+          "name": "burner-mining-drill",
+          "role": "iron",
+          "target": [
+            27,
+            -70
+          ],
+          "requests": [
+            [
+              4277,
+              12,
+              44617
+            ]
+          ],
+          "initial": 12,
+          "final": 12,
+          "first": {
+            "job_id": "0254d2c2-d705-4f59-8425-5315d68014e6",
+            "job_index": 54,
+            "result_index": 0,
+            "at": "2026-12-22T05:01:48.922Z",
+            "opening_tick": 4435
+          },
+          "first_direction": 12,
+          "latest": {
+            "job_id": "0254d2c2-d705-4f59-8425-5315d68014e6",
+            "job_index": 54,
+            "result_index": 0,
+            "at": "2026-12-22T05:01:48.922Z",
+            "opening_tick": 4435
+          },
+          "direction": 12,
+          "changes": [
+            {
+              "job_id": "0254d2c2-d705-4f59-8425-5315d68014e6",
+              "job_index": 54,
+              "result_index": 0,
+              "at": "2026-12-22T05:01:48.922Z",
+              "opening_tick": 4435,
+              "action": "build",
+              "direction": 12
+            }
+          ],
+          "removed": null,
+          "builds": 1,
+          "present": true,
+          "fuel": {
+            "coal": 8
+          },
+          "plates": 0,
+          "initial_match": true,
+          "final_match": true,
+          "linked": true
+        },
+        {
+          "rank": 6,
+          "x": 27,
+          "y": -70,
+          "name": "stone-furnace",
+          "role": "iron",
+          "target": null,
+          "requests": [
+            [
+              4296,
+              12,
+              44684
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": {
+            "job_id": "3cfcf36f-7ffa-4e18-bc02-1ebd189511ed",
+            "job_index": 55,
+            "result_index": 0,
+            "at": "2026-12-22T05:01:49.286Z",
+            "opening_tick": 4548
+          },
+          "first_direction": null,
+          "latest": {
+            "job_id": "3cfcf36f-7ffa-4e18-bc02-1ebd189511ed",
+            "job_index": 55,
+            "result_index": 0,
+            "at": "2026-12-22T05:01:49.286Z",
+            "opening_tick": 4548
+          },
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 1,
+          "present": true,
+          "fuel": {
+            "coal": 4
+          },
+          "plates": 39
+        },
+        {
+          "rank": 7,
+          "x": 29,
+          "y": -68,
+          "name": "burner-mining-drill",
+          "role": "iron",
+          "target": [
+            27,
+            -68
+          ],
+          "requests": [
+            [
+              9156,
+              12,
+              56006
+            ]
+          ],
+          "initial": 12,
+          "final": 12,
+          "first": {
+            "job_id": "dab3cf3c-5a4d-4b6f-bc9c-73e5b8fd6606",
+            "job_index": 108,
+            "result_index": 0,
+            "at": "2026-12-22T05:03:45.259Z",
+            "opening_tick": 10832
+          },
+          "first_direction": 12,
+          "latest": {
+            "job_id": "dab3cf3c-5a4d-4b6f-bc9c-73e5b8fd6606",
+            "job_index": 108,
+            "result_index": 0,
+            "at": "2026-12-22T05:03:45.259Z",
+            "opening_tick": 10832
+          },
+          "direction": 12,
+          "changes": [
+            {
+              "job_id": "dab3cf3c-5a4d-4b6f-bc9c-73e5b8fd6606",
+              "job_index": 108,
+              "result_index": 0,
+              "at": "2026-12-22T05:03:45.259Z",
+              "opening_tick": 10832,
+              "action": "build",
+              "direction": 12
+            }
+          ],
+          "removed": null,
+          "builds": 1,
+          "present": true,
+          "fuel": {
+            "coal": 8
+          },
+          "plates": 0,
+          "initial_match": true,
+          "final_match": true,
+          "linked": true
+        },
+        {
+          "rank": 8,
+          "x": 29,
+          "y": -66,
+          "name": "burner-mining-drill",
+          "role": "iron",
+          "target": [
+            27,
+            -66
+          ],
+          "requests": [
+            [
+              9159,
+              12,
+              56059
+            ]
+          ],
+          "initial": 12,
+          "final": 12,
+          "first": {
+            "job_id": "652d8f0c-1a87-45a4-8a07-5a1281cd45d2",
+            "job_index": 109,
+            "result_index": 0,
+            "at": "2026-12-22T05:03:45.437Z",
+            "opening_tick": 10832
+          },
+          "first_direction": 12,
+          "latest": {
+            "job_id": "652d8f0c-1a87-45a4-8a07-5a1281cd45d2",
+            "job_index": 109,
+            "result_index": 0,
+            "at": "2026-12-22T05:03:45.437Z",
+            "opening_tick": 10832
+          },
+          "direction": 12,
+          "changes": [
+            {
+              "job_id": "652d8f0c-1a87-45a4-8a07-5a1281cd45d2",
+              "job_index": 109,
+              "result_index": 0,
+              "at": "2026-12-22T05:03:45.437Z",
+              "opening_tick": 10832,
+              "action": "build",
+              "direction": 12
+            }
+          ],
+          "removed": null,
+          "builds": 1,
+          "present": true,
+          "fuel": {
+            "coal": 8
+          },
+          "plates": 0,
+          "initial_match": true,
+          "final_match": true,
+          "linked": true
+        },
+        {
+          "rank": 9,
+          "x": 29,
+          "y": -64,
+          "name": "burner-mining-drill",
+          "role": "iron",
+          "target": [
+            27,
+            -64
+          ],
+          "requests": [
+            [
+              9163,
+              12,
+              56112
+            ]
+          ],
+          "initial": 12,
+          "final": 12,
+          "first": {
+            "job_id": "a483339a-f48b-4f8b-b4f1-8f4b04a918d7",
+            "job_index": 110,
+            "result_index": 0,
+            "at": "2026-12-22T05:03:45.505Z",
+            "opening_tick": 10832
+          },
+          "first_direction": 12,
+          "latest": {
+            "job_id": "a483339a-f48b-4f8b-b4f1-8f4b04a918d7",
+            "job_index": 110,
+            "result_index": 0,
+            "at": "2026-12-22T05:03:45.505Z",
+            "opening_tick": 10832
+          },
+          "direction": 12,
+          "changes": [
+            {
+              "job_id": "a483339a-f48b-4f8b-b4f1-8f4b04a918d7",
+              "job_index": 110,
+              "result_index": 0,
+              "at": "2026-12-22T05:03:45.505Z",
+              "opening_tick": 10832,
+              "action": "build",
+              "direction": 12
+            }
+          ],
+          "removed": null,
+          "builds": 1,
+          "present": true,
+          "fuel": {
+            "coal": 8
+          },
+          "plates": 0,
+          "initial_match": true,
+          "final_match": true,
+          "linked": true
+        },
+        {
+          "rank": 10,
+          "x": 29,
+          "y": -62,
+          "name": "burner-mining-drill",
+          "role": "iron",
+          "target": [
+            27,
+            -62
+          ],
+          "requests": [
+            [
+              9166,
+              12,
+              56165
+            ]
+          ],
+          "initial": 12,
+          "final": 12,
+          "first": {
+            "job_id": "7ed23bc8-ad07-4b2e-8972-cddd882d4273",
+            "job_index": 111,
+            "result_index": 0,
+            "at": "2026-12-22T05:03:45.554Z",
+            "opening_tick": 10832
+          },
+          "first_direction": 12,
+          "latest": {
+            "job_id": "7ed23bc8-ad07-4b2e-8972-cddd882d4273",
+            "job_index": 111,
+            "result_index": 0,
+            "at": "2026-12-22T05:03:45.554Z",
+            "opening_tick": 10832
+          },
+          "direction": 12,
+          "changes": [
+            {
+              "job_id": "7ed23bc8-ad07-4b2e-8972-cddd882d4273",
+              "job_index": 111,
+              "result_index": 0,
+              "at": "2026-12-22T05:03:45.554Z",
+              "opening_tick": 10832,
+              "action": "build",
+              "direction": 12
+            }
+          ],
+          "removed": null,
+          "builds": 1,
+          "present": true,
+          "fuel": {
+            "coal": 8
+          },
+          "plates": 0,
+          "initial_match": true,
+          "final_match": true,
+          "linked": true
+        },
+        {
+          "rank": 11,
+          "x": 27,
+          "y": -68,
+          "name": "stone-furnace",
+          "role": "iron",
+          "target": null,
+          "requests": [
+            [
+              9212,
+              12,
+              56365
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": {
+            "job_id": "7f584eaf-309a-42cf-ae0f-a7a211def004",
+            "job_index": 112,
+            "result_index": 0,
+            "at": "2026-12-22T05:03:45.621Z",
+            "opening_tick": 10832
+          },
+          "first_direction": null,
+          "latest": {
+            "job_id": "7f584eaf-309a-42cf-ae0f-a7a211def004",
+            "job_index": 112,
+            "result_index": 0,
+            "at": "2026-12-22T05:03:45.621Z",
+            "opening_tick": 10832
+          },
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 1,
+          "present": true,
+          "fuel": {
+            "coal": 8
+          },
+          "plates": 12
+        },
+        {
+          "rank": 12,
+          "x": 27,
+          "y": -66,
+          "name": "stone-furnace",
+          "role": "iron",
+          "target": null,
+          "requests": [
+            [
+              9217,
+              12,
+              56434
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": {
+            "job_id": "436ef613-2af8-4b8e-a151-8f136c8158ef",
+            "job_index": 113,
+            "result_index": 0,
+            "at": "2026-12-22T05:03:45.904Z",
+            "opening_tick": 10832
+          },
+          "first_direction": null,
+          "latest": {
+            "job_id": "436ef613-2af8-4b8e-a151-8f136c8158ef",
+            "job_index": 113,
+            "result_index": 0,
+            "at": "2026-12-22T05:03:45.904Z",
+            "opening_tick": 10832
+          },
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 1,
+          "present": true,
+          "fuel": {
+            "coal": 8
+          },
+          "plates": 12
+        },
+        {
+          "rank": 13,
+          "x": 27,
+          "y": -64,
+          "name": "stone-furnace",
+          "role": "iron",
+          "target": null,
+          "requests": [
+            [
+              9220,
+              12,
+              56487
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": {
+            "job_id": "811e1d36-50e8-4c60-8b54-4db59d226094",
+            "job_index": 114,
+            "result_index": 0,
+            "at": "2026-12-22T05:03:46.188Z",
+            "opening_tick": 10832
+          },
+          "first_direction": null,
+          "latest": {
+            "job_id": "811e1d36-50e8-4c60-8b54-4db59d226094",
+            "job_index": 114,
+            "result_index": 0,
+            "at": "2026-12-22T05:03:46.188Z",
+            "opening_tick": 10832
+          },
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 1,
+          "present": true,
+          "fuel": {
+            "coal": 8
+          },
+          "plates": 12
+        },
+        {
+          "rank": 14,
+          "x": 27,
+          "y": -62,
+          "name": "stone-furnace",
+          "role": "iron",
+          "target": null,
+          "requests": [
+            [
+              9223,
+              12,
+              56540
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": {
+            "job_id": "956a690e-40e4-4ff6-ab99-3bbb3630d0ea",
+            "job_index": 115,
+            "result_index": 0,
+            "at": "2026-12-22T05:03:46.256Z",
+            "opening_tick": 10832
+          },
+          "first_direction": null,
+          "latest": {
+            "job_id": "956a690e-40e4-4ff6-ab99-3bbb3630d0ea",
+            "job_index": 115,
+            "result_index": 0,
+            "at": "2026-12-22T05:03:46.256Z",
+            "opening_tick": 10832
+          },
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 1,
+          "present": true,
+          "fuel": {
+            "coal": 8
+          },
+          "plates": 12
+        },
+        {
+          "rank": 15,
+          "x": 29,
+          "y": -60,
+          "name": "burner-mining-drill",
+          "role": "iron",
+          "target": [
+            27,
+            -60
+          ],
+          "requests": [
+            [
+              9302,
+              12,
+              57367
+            ]
+          ],
+          "initial": 12,
+          "final": 12,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 16,
+          "x": 27,
+          "y": -60,
+          "name": "stone-furnace",
+          "role": "iron",
+          "target": null,
+          "requests": [
+            [
+              9326,
+              12,
+              57443
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 17,
+          "x": 31,
+          "y": -74,
+          "name": "burner-mining-drill",
+          "role": "iron",
+          "target": [
+            33,
+            -74
+          ],
+          "requests": [
+            [
+              9690,
+              4,
+              60738
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 18,
+          "x": 33,
+          "y": -74,
+          "name": "stone-furnace",
+          "role": "iron",
+          "target": null,
+          "requests": [
+            [
+              9769,
+              4,
+              61003
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 19,
+          "x": 33,
+          "y": -72,
+          "name": "stone-furnace",
+          "role": "iron",
+          "target": null,
+          "requests": [
+            [
+              9775,
+              4,
+              61073
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 20,
+          "x": 33,
+          "y": -70,
+          "name": "stone-furnace",
+          "role": "iron",
+          "target": null,
+          "requests": [
+            [
+              9778,
+              4,
+              61126
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 21,
+          "x": 33,
+          "y": -68,
+          "name": "stone-furnace",
+          "role": "iron",
+          "target": null,
+          "requests": [
+            [
+              9781,
+              4,
+              61201
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 22,
+          "x": 33,
+          "y": -66,
+          "name": "stone-furnace",
+          "role": "iron",
+          "target": null,
+          "requests": [
+            [
+              9786,
+              4,
+              61254
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 23,
+          "x": 33,
+          "y": -64,
+          "name": "stone-furnace",
+          "role": "iron",
+          "target": null,
+          "requests": [
+            [
+              9790,
+              4,
+              61307
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 24,
+          "x": 33,
+          "y": -62,
+          "name": "stone-furnace",
+          "role": "iron",
+          "target": null,
+          "requests": [
+            [
+              9795,
+              4,
+              61360
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 25,
+          "x": 33,
+          "y": -60,
+          "name": "stone-furnace",
+          "role": "iron",
+          "target": null,
+          "requests": [
+            [
+              9801,
+              4,
+              61413
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 26,
+          "x": 31,
+          "y": -72,
+          "name": "burner-mining-drill",
+          "role": "iron",
+          "target": [
+            33,
+            -72
+          ],
+          "requests": [
+            [
+              10005,
+              4,
+              63003
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 27,
+          "x": 31,
+          "y": -70,
+          "name": "burner-mining-drill",
+          "role": "iron",
+          "target": [
+            33,
+            -70
+          ],
+          "requests": [
+            [
+              10090,
+              4,
+              63315
+            ],
+            [
+              10234,
+              4,
+              63547
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 28,
+          "x": 31,
+          "y": -68,
+          "name": "burner-mining-drill",
+          "role": "iron",
+          "target": [
+            33,
+            -68
+          ],
+          "requests": [
+            [
+              10447,
+              4,
+              64305
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 29,
+          "x": 31,
+          "y": -66,
+          "name": "burner-mining-drill",
+          "role": "iron",
+          "target": [
+            33,
+            -66
+          ],
+          "requests": [
+            [
+              10663,
+              4,
+              65188
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 30,
+          "x": 31,
+          "y": -64,
+          "name": "burner-mining-drill",
+          "role": "iron",
+          "target": [
+            33,
+            -64
+          ],
+          "requests": [
+            [
+              10881,
+              4,
+              66091
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 31,
+          "x": 31,
+          "y": -62,
+          "name": "burner-mining-drill",
+          "role": "iron",
+          "target": [
+            33,
+            -62
+          ],
+          "requests": [
+            [
+              11092,
+              4,
+              67087
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 32,
+          "x": 31,
+          "y": -60,
+          "name": "burner-mining-drill",
+          "role": "iron",
+          "target": [
+            33,
+            -60
+          ],
+          "requests": [
+            [
+              11311,
+              4,
+              68078
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 33,
+          "x": -61,
+          "y": -76,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -63,
+            -76
+          ],
+          "requests": [
+            [
+              13221,
+              12,
+              73997
+            ]
+          ],
+          "initial": 12,
+          "final": 12,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 34,
+          "x": -63,
+          "y": -76,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -63,
+            -78
+          ],
+          "requests": [
+            [
+              13241,
+              0,
+              74051
+            ]
+          ],
+          "initial": 0,
+          "final": 0,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 35,
+          "x": -63,
+          "y": -78,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -63,
+            -80
+          ],
+          "requests": [
+            [
+              13250,
+              0,
+              74121
+            ]
+          ],
+          "initial": 0,
+          "final": 0,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 36,
+          "x": -63,
+          "y": -80,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -63,
+            -82
+          ],
+          "requests": [
+            [
+              13261,
+              0,
+              74196
+            ]
+          ],
+          "initial": 0,
+          "final": 0,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 37,
+          "x": -63,
+          "y": -82,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -63,
+            -84
+          ],
+          "requests": [
+            [
+              13271,
+              0,
+              74249
+            ]
+          ],
+          "initial": 0,
+          "final": 0,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 38,
+          "x": -63,
+          "y": -84,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -63,
+            -86
+          ],
+          "requests": [
+            [
+              13309,
+              4,
+              74333
+            ],
+            [
+              15915,
+              0,
+              83229
+            ]
+          ],
+          "initial": 4,
+          "final": 0,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 39,
+          "x": -61,
+          "y": -84,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -61,
+            -82
+          ],
+          "requests": [
+            [
+              13331,
+              8,
+              74420
+            ]
+          ],
+          "initial": 8,
+          "final": 8,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 40,
+          "x": -61,
+          "y": -82,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -61,
+            -80
+          ],
+          "requests": [
+            [
+              13336,
+              8,
+              74479
+            ]
+          ],
+          "initial": 8,
+          "final": 8,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 41,
+          "x": -61,
+          "y": -80,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -61,
+            -78
+          ],
+          "requests": [
+            [
+              13338,
+              8,
+              74521
+            ]
+          ],
+          "initial": 8,
+          "final": 8,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 42,
+          "x": -61,
+          "y": -78,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -61,
+            -76
+          ],
+          "requests": [
+            [
+              13445,
+              8,
+              75106
+            ]
+          ],
+          "initial": 8,
+          "final": 8,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 43,
+          "x": -63,
+          "y": -86,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -61,
+            -86
+          ],
+          "requests": [
+            [
+              15937,
+              4,
+              83341
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 44,
+          "x": -61,
+          "y": -86,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -61,
+            -84
+          ],
+          "requests": [
+            [
+              15956,
+              8,
+              83406
+            ]
+          ],
+          "initial": 8,
+          "final": 8,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 45,
+          "x": -65,
+          "y": -76,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -67,
+            -76
+          ],
+          "requests": [
+            [
+              15998,
+              12,
+              83631
+            ]
+          ],
+          "initial": 12,
+          "final": 12,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 46,
+          "x": -67,
+          "y": -76,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -67,
+            -78
+          ],
+          "requests": [
+            [
+              16028,
+              0,
+              83743
+            ]
+          ],
+          "initial": 0,
+          "final": 0,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 47,
+          "x": -67,
+          "y": -78,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -67,
+            -80
+          ],
+          "requests": [
+            [
+              16034,
+              0,
+              83813
+            ]
+          ],
+          "initial": 0,
+          "final": 0,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 48,
+          "x": -67,
+          "y": -80,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -67,
+            -82
+          ],
+          "requests": [
+            [
+              16037,
+              0,
+              83866
+            ]
+          ],
+          "initial": 0,
+          "final": 0,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 49,
+          "x": -67,
+          "y": -82,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -67,
+            -84
+          ],
+          "requests": [
+            [
+              16040,
+              0,
+              83919
+            ]
+          ],
+          "initial": 0,
+          "final": 0,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 50,
+          "x": -67,
+          "y": -84,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -67,
+            -86
+          ],
+          "requests": [
+            [
+              16047,
+              0,
+              83972
+            ]
+          ],
+          "initial": 0,
+          "final": 0,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 51,
+          "x": -67,
+          "y": -86,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -65,
+            -86
+          ],
+          "requests": [
+            [
+              16079,
+              4,
+              84056
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 52,
+          "x": -65,
+          "y": -86,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -65,
+            -84
+          ],
+          "requests": [
+            [
+              16202,
+              8,
+              84767
+            ]
+          ],
+          "initial": 8,
+          "final": 8,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 53,
+          "x": -65,
+          "y": -84,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -65,
+            -82
+          ],
+          "requests": [
+            [
+              16206,
+              8,
+              84826
+            ]
+          ],
+          "initial": 8,
+          "final": 8,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 54,
+          "x": -65,
+          "y": -82,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -65,
+            -80
+          ],
+          "requests": [
+            [
+              16208,
+              8,
+              84879
+            ]
+          ],
+          "initial": 8,
+          "final": 8,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 55,
+          "x": -65,
+          "y": -80,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -65,
+            -78
+          ],
+          "requests": [
+            [
+              16284,
+              8,
+              85311
+            ],
+            [
+              16412,
+              8,
+              85623
+            ]
+          ],
+          "initial": 8,
+          "final": 8,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 56,
+          "x": -65,
+          "y": -78,
+          "name": "burner-mining-drill",
+          "role": "coal",
+          "target": [
+            -65,
+            -76
+          ],
+          "requests": [
+            [
+              16583,
+              8,
+              86368
+            ]
+          ],
+          "initial": 8,
+          "final": 8,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 57,
+          "x": 0,
+          "y": -61,
+          "name": "burner-mining-drill",
+          "role": "copper",
+          "target": [
+            2,
+            -61
+          ],
+          "requests": [
+            [
+              18644,
+              4,
+              95525
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 58,
+          "x": 0,
+          "y": -63,
+          "name": "burner-mining-drill",
+          "role": "copper",
+          "target": [
+            2,
+            -63
+          ],
+          "requests": [
+            [
+              18654,
+              4,
+              95595
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 59,
+          "x": 0,
+          "y": -65,
+          "name": "burner-mining-drill",
+          "role": "copper",
+          "target": [
+            2,
+            -65
+          ],
+          "requests": [
+            [
+              18661,
+              4,
+              95670
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 60,
+          "x": 0,
+          "y": -67,
+          "name": "burner-mining-drill",
+          "role": "copper",
+          "target": [
+            2,
+            -67
+          ],
+          "requests": [
+            [
+              18669,
+              4,
+              95723
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 61,
+          "x": 0,
+          "y": -69,
+          "name": "burner-mining-drill",
+          "role": "copper",
+          "target": [
+            2,
+            -69
+          ],
+          "requests": [
+            [
+              18678,
+              4,
+              95776
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 62,
+          "x": 0,
+          "y": -71,
+          "name": "burner-mining-drill",
+          "role": "copper",
+          "target": [
+            2,
+            -71
+          ],
+          "requests": [
+            [
+              18687,
+              4,
+              95829
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 63,
+          "x": 0,
+          "y": -73,
+          "name": "burner-mining-drill",
+          "role": "copper",
+          "target": [
+            2,
+            -73
+          ],
+          "requests": [
+            [
+              18697,
+              4,
+              95882
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 64,
+          "x": 0,
+          "y": -75,
+          "name": "burner-mining-drill",
+          "role": "copper",
+          "target": [
+            2,
+            -75
+          ],
+          "requests": [
+            [
+              18705,
+              4,
+              95935
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 65,
+          "x": 2,
+          "y": -75,
+          "name": "stone-furnace",
+          "role": "copper",
+          "target": null,
+          "requests": [
+            [
+              18810,
+              4,
+              96263
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 66,
+          "x": 2,
+          "y": -73,
+          "name": "stone-furnace",
+          "role": "copper",
+          "target": null,
+          "requests": [
+            [
+              18816,
+              4,
+              96333
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 67,
+          "x": 2,
+          "y": -71,
+          "name": "stone-furnace",
+          "role": "copper",
+          "target": null,
+          "requests": [
+            [
+              18819,
+              4,
+              96386
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 68,
+          "x": 2,
+          "y": -69,
+          "name": "stone-furnace",
+          "role": "copper",
+          "target": null,
+          "requests": [
+            [
+              18823,
+              4,
+              96439
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 69,
+          "x": 2,
+          "y": -67,
+          "name": "stone-furnace",
+          "role": "copper",
+          "target": null,
+          "requests": [
+            [
+              18945,
+              4,
+              97187
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 70,
+          "x": 2,
+          "y": -65,
+          "name": "stone-furnace",
+          "role": "copper",
+          "target": null,
+          "requests": [
+            [
+              18948,
+              4,
+              97257
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 71,
+          "x": 2,
+          "y": -63,
+          "name": "stone-furnace",
+          "role": "copper",
+          "target": null,
+          "requests": [
+            [
+              18950,
+              4,
+              97310
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 72,
+          "x": 2,
+          "y": -61,
+          "name": "stone-furnace",
+          "role": "copper",
+          "target": null,
+          "requests": [
+            [
+              18952,
+              4,
+              97363
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        },
+        {
+          "rank": 73,
+          "x": 0,
+          "y": -95,
+          "name": "burner-mining-drill",
+          "role": "stone",
+          "target": [
+            -0.5,
+            -96.5
+          ],
+          "requests": [
+            [
+              20897,
+              0,
+              110081
+            ]
+          ],
+          "initial": 0,
+          "final": 0,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 74,
+          "x": -2,
+          "y": -96,
+          "name": "burner-mining-drill",
+          "role": "stone",
+          "target": [
+            -0.5,
+            -96.5
+          ],
+          "requests": [
+            [
+              20920,
+              4,
+              110171
+            ]
+          ],
+          "initial": 4,
+          "final": 4,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 75,
+          "x": -1,
+          "y": -98,
+          "name": "burner-mining-drill",
+          "role": "stone",
+          "target": [
+            -0.5,
+            -96.5
+          ],
+          "requests": [
+            [
+              20941,
+              8,
+              110294
+            ]
+          ],
+          "initial": 8,
+          "final": 8,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 76,
+          "x": 1,
+          "y": -97,
+          "name": "burner-mining-drill",
+          "role": "stone",
+          "target": [
+            -0.5,
+            -96.5
+          ],
+          "requests": [
+            [
+              20963,
+              12,
+              110384
+            ]
+          ],
+          "initial": 12,
+          "final": 12,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0,
+          "initial_match": false,
+          "final_match": false,
+          "linked": false
+        },
+        {
+          "rank": 77,
+          "x": -0.5,
+          "y": -96.5,
+          "name": "wooden-chest",
+          "role": "stone",
+          "target": null,
+          "requests": [
+            [
+              21023,
+              0,
+              110630
+            ]
+          ],
+          "initial": null,
+          "final": null,
+          "first": null,
+          "first_direction": null,
+          "latest": null,
+          "direction": null,
+          "changes": [],
+          "removed": null,
+          "builds": 0,
+          "present": false,
+          "fuel": {},
+          "plates": 0
+        }
+      ],
+      "pairs": [
+        {
+          "role": "iron",
+          "drill": [
+            29,
+            -74
+          ],
+          "furnace": [
+            27,
+            -74
+          ],
+          "connected": true,
+          "expected_furnace_first": false,
+          "furnace_first": false,
+          "order_matches": true,
+          "drill_fuel": {
+            "coal": 15
+          },
+          "furnace_fuel": {
+            "coal": 9
+          },
+          "plates": 52
+        },
+        {
+          "role": "iron",
+          "drill": [
+            29,
+            -72
+          ],
+          "furnace": [
+            27,
+            -72
+          ],
+          "connected": true,
+          "expected_furnace_first": false,
+          "furnace_first": true,
+          "order_matches": false,
+          "drill_fuel": {
+            "coal": 14
+          },
+          "furnace_fuel": {
+            "coal": 10
+          },
+          "plates": 49
+        },
+        {
+          "role": "iron",
+          "drill": [
+            29,
+            -70
+          ],
+          "furnace": [
+            27,
+            -70
+          ],
+          "connected": true,
+          "expected_furnace_first": false,
+          "furnace_first": false,
+          "order_matches": true,
+          "drill_fuel": {
+            "coal": 8
+          },
+          "furnace_fuel": {
+            "coal": 4
+          },
+          "plates": 39
+        },
+        {
+          "role": "iron",
+          "drill": [
+            29,
+            -68
+          ],
+          "furnace": [
+            27,
+            -68
+          ],
+          "connected": true,
+          "expected_furnace_first": false,
+          "furnace_first": false,
+          "order_matches": true,
+          "drill_fuel": {
+            "coal": 8
+          },
+          "furnace_fuel": {
+            "coal": 8
+          },
+          "plates": 12
+        },
+        {
+          "role": "iron",
+          "drill": [
+            29,
+            -66
+          ],
+          "furnace": [
+            27,
+            -66
+          ],
+          "connected": true,
+          "expected_furnace_first": false,
+          "furnace_first": false,
+          "order_matches": true,
+          "drill_fuel": {
+            "coal": 8
+          },
+          "furnace_fuel": {
+            "coal": 8
+          },
+          "plates": 12
+        },
+        {
+          "role": "iron",
+          "drill": [
+            29,
+            -64
+          ],
+          "furnace": [
+            27,
+            -64
+          ],
+          "connected": true,
+          "expected_furnace_first": false,
+          "furnace_first": false,
+          "order_matches": true,
+          "drill_fuel": {
+            "coal": 8
+          },
+          "furnace_fuel": {
+            "coal": 8
+          },
+          "plates": 12
+        },
+        {
+          "role": "iron",
+          "drill": [
+            29,
+            -62
+          ],
+          "furnace": [
+            27,
+            -62
+          ],
+          "connected": true,
+          "expected_furnace_first": false,
+          "furnace_first": false,
+          "order_matches": true,
+          "drill_fuel": {
+            "coal": 8
+          },
+          "furnace_fuel": {
+            "coal": 8
+          },
+          "plates": 12
+        },
+        {
+          "role": "iron",
+          "drill": [
+            29,
+            -60
+          ],
+          "furnace": [
+            27,
+            -60
+          ],
+          "connected": false,
+          "expected_furnace_first": false,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        },
+        {
+          "role": "iron",
+          "drill": [
+            31,
+            -74
+          ],
+          "furnace": [
+            33,
+            -74
+          ],
+          "connected": false,
+          "expected_furnace_first": false,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        },
+        {
+          "role": "iron",
+          "drill": [
+            31,
+            -72
+          ],
+          "furnace": [
+            33,
+            -72
+          ],
+          "connected": false,
+          "expected_furnace_first": true,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        },
+        {
+          "role": "iron",
+          "drill": [
+            31,
+            -70
+          ],
+          "furnace": [
+            33,
+            -70
+          ],
+          "connected": false,
+          "expected_furnace_first": true,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        },
+        {
+          "role": "iron",
+          "drill": [
+            31,
+            -68
+          ],
+          "furnace": [
+            33,
+            -68
+          ],
+          "connected": false,
+          "expected_furnace_first": true,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        },
+        {
+          "role": "iron",
+          "drill": [
+            31,
+            -66
+          ],
+          "furnace": [
+            33,
+            -66
+          ],
+          "connected": false,
+          "expected_furnace_first": true,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        },
+        {
+          "role": "iron",
+          "drill": [
+            31,
+            -64
+          ],
+          "furnace": [
+            33,
+            -64
+          ],
+          "connected": false,
+          "expected_furnace_first": true,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        },
+        {
+          "role": "iron",
+          "drill": [
+            31,
+            -62
+          ],
+          "furnace": [
+            33,
+            -62
+          ],
+          "connected": false,
+          "expected_furnace_first": true,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        },
+        {
+          "role": "iron",
+          "drill": [
+            31,
+            -60
+          ],
+          "furnace": [
+            33,
+            -60
+          ],
+          "connected": false,
+          "expected_furnace_first": true,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        },
+        {
+          "role": "copper",
+          "drill": [
+            0,
+            -61
+          ],
+          "furnace": [
+            2,
+            -61
+          ],
+          "connected": false,
+          "expected_furnace_first": false,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        },
+        {
+          "role": "copper",
+          "drill": [
+            0,
+            -63
+          ],
+          "furnace": [
+            2,
+            -63
+          ],
+          "connected": false,
+          "expected_furnace_first": false,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        },
+        {
+          "role": "copper",
+          "drill": [
+            0,
+            -65
+          ],
+          "furnace": [
+            2,
+            -65
+          ],
+          "connected": false,
+          "expected_furnace_first": false,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        },
+        {
+          "role": "copper",
+          "drill": [
+            0,
+            -67
+          ],
+          "furnace": [
+            2,
+            -67
+          ],
+          "connected": false,
+          "expected_furnace_first": false,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        },
+        {
+          "role": "copper",
+          "drill": [
+            0,
+            -69
+          ],
+          "furnace": [
+            2,
+            -69
+          ],
+          "connected": false,
+          "expected_furnace_first": false,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        },
+        {
+          "role": "copper",
+          "drill": [
+            0,
+            -71
+          ],
+          "furnace": [
+            2,
+            -71
+          ],
+          "connected": false,
+          "expected_furnace_first": false,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        },
+        {
+          "role": "copper",
+          "drill": [
+            0,
+            -73
+          ],
+          "furnace": [
+            2,
+            -73
+          ],
+          "connected": false,
+          "expected_furnace_first": false,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        },
+        {
+          "role": "copper",
+          "drill": [
+            0,
+            -75
+          ],
+          "furnace": [
+            2,
+            -75
+          ],
+          "connected": false,
+          "expected_furnace_first": false,
+          "furnace_first": null,
+          "order_matches": null,
+          "drill_fuel": {},
+          "furnace_fuel": {},
+          "plates": 0
+        }
+      ],
+      "transfers": [
+        {
+          "job_id": "3cd3735f-c9cb-4a95-8589-82a86b947470",
+          "job_index": 10,
+          "result_index": 0,
+          "at": "2026-12-22T05:00:57.120Z",
+          "opening_tick": 1615,
+          "action": "insert",
+          "item": "coal",
+          "count": 5,
+          "x": 29,
+          "y": -74,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": false
+        },
+        {
+          "job_id": "e951b016-42e7-4488-b034-7f68156ca0cd",
+          "job_index": 12,
+          "result_index": 0,
+          "at": "2026-12-22T05:00:57.805Z",
+          "opening_tick": 1615,
+          "action": "insert",
+          "item": "coal",
+          "count": 4,
+          "x": 27,
+          "y": -74,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "b12127e9-e734-41d8-84e6-26e81829609e",
+          "job_index": 25,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:05.723Z",
+          "opening_tick": 2031,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 1,
+          "x": 27,
+          "y": -74,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "d3881e66-2a0f-427e-b420-ae8db160b175",
+          "job_index": 29,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:08.836Z",
+          "opening_tick": 2148,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -72,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "28889467-87c8-4fc1-a3aa-92c7a47aa98b",
+          "job_index": 30,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:08.886Z",
+          "opening_tick": 2148,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -72,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "3504d703-2aaa-474e-9649-15a4658fef4a",
+          "job_index": 31,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:08.953Z",
+          "opening_tick": 2148,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -74,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "e344889a-391d-44ab-b32c-c1053e37449e",
+          "job_index": 32,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:09.022Z",
+          "opening_tick": 2266,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -74,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "d0e20a08-a04e-46d5-adae-abf5ae911267",
+          "job_index": 33,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:09.095Z",
+          "opening_tick": 2266,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -72,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "0f32becf-db7e-4968-86b1-8246bd9eb8ed",
+          "job_index": 34,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:09.186Z",
+          "opening_tick": 2266,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -72,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "baa912d1-2c6f-4f37-a5b4-85a70f42d226",
+          "job_index": 35,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:09.323Z",
+          "opening_tick": 2266,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -74,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "a2a47104-ec1f-4b4a-b992-54d5d8f3ac12",
+          "job_index": 36,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:09.369Z",
+          "opening_tick": 2266,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -74,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "31f45c1b-9106-4bdf-ad01-0fd14de29c4e",
+          "job_index": 37,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:09.420Z",
+          "opening_tick": 2266,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -72,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "dc1a1183-3a92-4b9e-9b7a-cd0f6ff3c273",
+          "job_index": 38,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:09.486Z",
+          "opening_tick": 2266,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -72,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "a598a08f-95a8-4f22-8132-b3017e9e49c7",
+          "job_index": 39,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:09.536Z",
+          "opening_tick": 2266,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -74,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "cd9bd1e3-52fb-4106-a954-f42b6166a7aa",
+          "job_index": 40,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:09.587Z",
+          "opening_tick": 2266,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -74,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "43b377ad-6c3c-4996-ae0f-8753a6c9c631",
+          "job_index": 41,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:09.636Z",
+          "opening_tick": 2266,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -72,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "c2118dff-6c77-4e71-8557-09d021323455",
+          "job_index": 42,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:09.705Z",
+          "opening_tick": 2266,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -72,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "1d3e387f-3b9e-4aa6-a128-aade787e8d35",
+          "job_index": 43,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:09.753Z",
+          "opening_tick": 2266,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -74,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "1a6eaca3-2efd-42d8-93b8-233b69551e37",
+          "job_index": 44,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:09.820Z",
+          "opening_tick": 2266,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -74,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "87e7fabb-ba70-42e4-b8f7-8ccfe96893cc",
+          "job_index": 45,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:09.891Z",
+          "opening_tick": 2266,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -72,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "cecdadbf-c93a-4f50-87ec-3217821d6077",
+          "job_index": 46,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:09.953Z",
+          "opening_tick": 2266,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -72,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "1923b459-4164-4b29-81e2-7045ebfd6dfc",
+          "job_index": 51,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:43.103Z",
+          "opening_tick": 4196,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 8,
+          "x": 27,
+          "y": -74,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "398d915b-4c3a-4b25-951e-622efa9db55e",
+          "job_index": 52,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:43.469Z",
+          "opening_tick": 4196,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 7,
+          "x": 27,
+          "y": -72,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "823d9039-c19c-4573-923e-b1a26df7460f",
+          "job_index": 56,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:49.553Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -70,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "e4476731-5f16-47d3-bb59-ebf1ed21bac5",
+          "job_index": 57,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:49.603Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -70,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "44cc5739-b1e6-492d-8850-a960ae850304",
+          "job_index": 58,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:49.669Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -72,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "08dec980-46cb-4f4f-9818-320791a87e6a",
+          "job_index": 59,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:49.729Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -72,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "62197666-3d19-4952-9caf-2d5afc2cf1f5",
+          "job_index": 60,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:49.873Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -70,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "28726f1a-29e1-4011-a9f8-1dc05da77f0c",
+          "job_index": 61,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:49.965Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -70,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "2eaffd20-aeea-4a0e-98a5-cd315b4b9eb4",
+          "job_index": 62,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:50.103Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -72,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "d0786e42-e997-4907-9ccb-35a429f74a40",
+          "job_index": 63,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:50.153Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -74,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "3e9c4af7-d8c6-4e98-8985-9e97ac87308c",
+          "job_index": 64,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:50.230Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -74,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "04b49ed6-4d7c-4a57-90e5-e8fc6e5bf8dd",
+          "job_index": 65,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:50.274Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -72,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "1ad9e811-44a5-412d-89a8-15479e6aeac9",
+          "job_index": 66,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:50.521Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -70,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "4db91a52-b7c8-4c0e-8192-e4839a230389",
+          "job_index": 67,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:50.572Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -70,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "cb722819-dd3c-49cd-a0c0-173651d5270d",
+          "job_index": 68,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:50.636Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -74,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "b0ea47e5-e36f-4726-9e11-3a6ca2c26edb",
+          "job_index": 69,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:50.753Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -72,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "faf348e3-a36b-41bb-b4a2-d9bfb00e6504",
+          "job_index": 70,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:50.836Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -70,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "0bf4e0cb-88b8-4cdd-8eef-df46e801e2cc",
+          "job_index": 71,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:50.922Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -74,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "6fff4a8d-ff2d-41db-8d7c-bacc8de7394a",
+          "job_index": 72,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:50.978Z",
+          "opening_tick": 4548,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -72,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "ddd0ac16-78ee-4f62-a886-90dfaba6e277",
+          "job_index": 73,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:51.054Z",
+          "opening_tick": 4662,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -70,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "2cceb0b6-c694-46ee-9044-c699ae8d4e16",
+          "job_index": 74,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:51.136Z",
+          "opening_tick": 4662,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -72,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "24f1ebd1-70d1-4093-9aca-54bc97767de3",
+          "job_index": 75,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:51.193Z",
+          "opening_tick": 4662,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -74,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "32ab0b12-27f5-4410-979a-cecc0c8e1427",
+          "job_index": 76,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:51.270Z",
+          "opening_tick": 4662,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -72,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "bb759006-2a13-4b7f-aa93-320ce42de0a8",
+          "job_index": 77,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:51.385Z",
+          "opening_tick": 4662,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -70,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "bd664aae-9873-4077-b0d6-d6af042a5750",
+          "job_index": 78,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:51.523Z",
+          "opening_tick": 4662,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -72,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "c167df93-4ec6-4d7f-bfdd-88f60a9986e6",
+          "job_index": 79,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:51.572Z",
+          "opening_tick": 4662,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -74,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "00d9482f-569a-47b0-a781-b3c88fd2d568",
+          "job_index": 80,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:51.690Z",
+          "opening_tick": 4662,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -72,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "c1ccf9e1-156f-49fd-89b5-eab7b5ec8938",
+          "job_index": 81,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:51.841Z",
+          "opening_tick": 4662,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -72,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "df9fb705-4649-46c2-8f89-16be156a7401",
+          "job_index": 82,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:51.909Z",
+          "opening_tick": 4662,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -70,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "4b3e2f77-ac8b-4c14-a2e8-2805a447287f",
+          "job_index": 83,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:51.954Z",
+          "opening_tick": 4662,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -70,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "4ec700b9-c332-46bd-ac96-fc3ea0b86233",
+          "job_index": 84,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:52.021Z",
+          "opening_tick": 4662,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -72,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "8420f495-41f7-4e31-bce1-e604137a005e",
+          "job_index": 85,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:52.083Z",
+          "opening_tick": 4662,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -74,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "17990e8b-15ed-4699-bc7b-c145b7e52f88",
+          "job_index": 86,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:52.153Z",
+          "opening_tick": 4662,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 29,
+          "y": -72,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "c26578dd-d963-48be-995d-5aa88d123036",
+          "job_index": 87,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:52.204Z",
+          "opening_tick": 4662,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -72,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "c342db42-e6cb-486d-b387-109a434fd5de",
+          "job_index": 88,
+          "result_index": 0,
+          "at": "2026-12-22T05:01:52.271Z",
+          "opening_tick": 4662,
+          "action": "insert",
+          "item": "coal",
+          "count": 1,
+          "x": 27,
+          "y": -70,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "c1981aba-4d6e-4dc1-984c-67bf4e412e00",
+          "job_index": 97,
+          "result_index": 0,
+          "at": "2026-12-22T05:03:21.011Z",
+          "opening_tick": 9464,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 23,
+          "x": 27,
+          "y": -74,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "dea76aa7-cd19-4a11-b5e8-ee1e6b06149b",
+          "job_index": 98,
+          "result_index": 0,
+          "at": "2026-12-22T05:03:21.641Z",
+          "opening_tick": 9583,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 22,
+          "x": 27,
+          "y": -72,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "6c93f5a2-e9c1-4426-8b13-556ce3ed30f7",
+          "job_index": 99,
+          "result_index": 0,
+          "at": "2026-12-22T05:03:22.156Z",
+          "opening_tick": 9583,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 20,
+          "x": 27,
+          "y": -70,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "985dd406-cec1-446b-8b21-92d52dc607d0",
+          "job_index": 116,
+          "result_index": 0,
+          "at": "2026-12-22T05:03:53.437Z",
+          "opening_tick": 11253,
+          "action": "insert",
+          "item": "coal",
+          "count": 8,
+          "x": 27,
+          "y": -68,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "b13b9cf7-6050-412d-aa60-f6e4601529fe",
+          "job_index": 117,
+          "result_index": 0,
+          "at": "2026-12-22T05:03:53.571Z",
+          "opening_tick": 11253,
+          "action": "insert",
+          "item": "coal",
+          "count": 8,
+          "x": 29,
+          "y": -68,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "149fd4d7-f09f-453d-9a13-881ef656aca3",
+          "job_index": 118,
+          "result_index": 0,
+          "at": "2026-12-22T05:03:53.639Z",
+          "opening_tick": 11253,
+          "action": "insert",
+          "item": "coal",
+          "count": 8,
+          "x": 27,
+          "y": -66,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "5fc24517-2278-41be-a6ee-4c774511841e",
+          "job_index": 119,
+          "result_index": 0,
+          "at": "2026-12-22T05:03:53.704Z",
+          "opening_tick": 11253,
+          "action": "insert",
+          "item": "coal",
+          "count": 8,
+          "x": 29,
+          "y": -66,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "bd4fc47c-f3be-47c0-aa72-93401491f4a8",
+          "job_index": 120,
+          "result_index": 0,
+          "at": "2026-12-22T05:03:53.759Z",
+          "opening_tick": 11253,
+          "action": "insert",
+          "item": "coal",
+          "count": 8,
+          "x": 27,
+          "y": -64,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "572e7902-6664-4a9f-b717-687c81227b9a",
+          "job_index": 121,
+          "result_index": 0,
+          "at": "2026-12-22T05:03:53.821Z",
+          "opening_tick": 11253,
+          "action": "insert",
+          "item": "coal",
+          "count": 8,
+          "x": 29,
+          "y": -64,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "eb20c8bd-0232-4c38-a5bd-e3f7904df36a",
+          "job_index": 122,
+          "result_index": 0,
+          "at": "2026-12-22T05:03:53.888Z",
+          "opening_tick": 11253,
+          "action": "insert",
+          "item": "coal",
+          "count": 8,
+          "x": 27,
+          "y": -62,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "96026577-12f5-4f65-bbcb-86cd71dca961",
+          "job_index": 123,
+          "result_index": 0,
+          "at": "2026-12-22T05:03:53.956Z",
+          "opening_tick": 11253,
+          "action": "insert",
+          "item": "coal",
+          "count": 8,
+          "x": 29,
+          "y": -62,
+          "entity": "burner-mining-drill",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "171b93ec-4228-48d7-823b-204f6c8ea9da",
+          "job_index": 124,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:08.297Z",
+          "opening_tick": 12008,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 10,
+          "x": 27,
+          "y": -74,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "1b6550cf-d96e-4189-97ca-2620b421b927",
+          "job_index": 125,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:08.488Z",
+          "opening_tick": 12008,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 11,
+          "x": 27,
+          "y": -72,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "cc8f32c6-7026-4a38-b6b9-ca675f114156",
+          "job_index": 126,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:08.572Z",
+          "opening_tick": 12008,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 10,
+          "x": 27,
+          "y": -70,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "bd2d03f7-9a4e-4790-b406-c115a17d2fc5",
+          "job_index": 127,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:08.622Z",
+          "opening_tick": 12008,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 2,
+          "x": 27,
+          "y": -68,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "3752523a-694e-4a38-ba48-40e598308414",
+          "job_index": 128,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:08.671Z",
+          "opening_tick": 12008,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 2,
+          "x": 27,
+          "y": -66,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "2cb5dd08-9e90-4850-8c74-ae970cea6cd2",
+          "job_index": 129,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:08.739Z",
+          "opening_tick": 12008,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 2,
+          "x": 27,
+          "y": -64,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "720e4be7-5cb5-415c-9363-522dd322fc73",
+          "job_index": 130,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:08.787Z",
+          "opening_tick": 12008,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 2,
+          "x": 27,
+          "y": -62,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "38a94eda-e663-4dd8-8e28-b322c934ed7b",
+          "job_index": 139,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:19.523Z",
+          "opening_tick": 12687,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 3,
+          "x": 27,
+          "y": -74,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "0578cf74-c532-452f-8585-4d5d54a728d2",
+          "job_index": 140,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:19.588Z",
+          "opening_tick": 12687,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 2,
+          "x": 27,
+          "y": -72,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "c917c3ad-b1e5-496a-8903-be251959de91",
+          "job_index": 141,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:19.637Z",
+          "opening_tick": 12687,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 3,
+          "x": 27,
+          "y": -70,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "03a3d373-361d-4a5d-8702-4d4a6c0c82fc",
+          "job_index": 142,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:19.707Z",
+          "opening_tick": 12687,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 3,
+          "x": 27,
+          "y": -68,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "000f35b3-df14-448f-affb-826e268c715e",
+          "job_index": 143,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:19.778Z",
+          "opening_tick": 12687,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 3,
+          "x": 27,
+          "y": -66,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "a67cc0cd-06c4-4bd5-a6d4-19af55d13bc6",
+          "job_index": 144,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:19.832Z",
+          "opening_tick": 12687,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 3,
+          "x": 27,
+          "y": -64,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "c7efe89c-de97-4a89-8b9b-4032ddc3008c",
+          "job_index": 145,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:19.891Z",
+          "opening_tick": 12687,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 3,
+          "x": 27,
+          "y": -62,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "95a5cf73-f15f-4f4f-a139-039faadc0c81",
+          "job_index": 158,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:50.467Z",
+          "opening_tick": 14280,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 7,
+          "x": 27,
+          "y": -74,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "f16a7674-a5a3-4e9f-aae0-1f2ddc4bf631",
+          "job_index": 159,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:50.740Z",
+          "opening_tick": 14280,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 7,
+          "x": 27,
+          "y": -72,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "c44bdaab-17cb-4a81-8fa4-84b62778a654",
+          "job_index": 160,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:50.824Z",
+          "opening_tick": 14280,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 6,
+          "x": 27,
+          "y": -70,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "d8938797-83e9-4b61-8da6-c937608aefad",
+          "job_index": 161,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:50.888Z",
+          "opening_tick": 14280,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 7,
+          "x": 27,
+          "y": -68,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "dfe79d96-955c-4f8f-b96c-287753197bc7",
+          "job_index": 162,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:50.954Z",
+          "opening_tick": 14280,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 7,
+          "x": 27,
+          "y": -66,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "bccb442b-e30a-47a1-8ecd-b81e1f6c1cd2",
+          "job_index": 163,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:51.005Z",
+          "opening_tick": 14280,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 7,
+          "x": 27,
+          "y": -64,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        },
+        {
+          "job_id": "c101c270-d208-4de0-bca9-633745aa928d",
+          "job_index": 164,
+          "result_index": 0,
+          "at": "2026-12-22T05:04:51.074Z",
+          "opening_tick": 14280,
+          "action": "extract",
+          "item": "iron-plate",
+          "count": 7,
+          "x": 27,
+          "y": -62,
+          "entity": "stone-furnace",
+          "role": "iron",
+          "linked_at_transfer": true
+        }
+      ],
+      "notes": [
+        "The reference records build requests. Rank excludes repeats and ignores unrelated jobs.",
+        "Presence and links describe the last known successful receipts. Destruction and production are unobserved.",
+        "Only drill facing affects the link. Fuel and plate counts are historical transfers, including before removals.",
+        "Raw job timestamps are wall time. Without opening_tick the caller must restrict jobs to the first six game minutes."
+      ]
+    }
+  },
+  "strategy_evidence": "reference site receipts available",
+  "interpretation": "An overlapping site alone does not identify the policy. The practice result is never an official record. Retain early exits in the assigned count.",
+  "next_review": "Inspect the receipt for reference site 3, the first missing or reordered site. Check the stock actually available then.",
+  "route_receipts": {
+    "guide_inputs": 2215,
+    "guide_inputs_outside_route": [
+      1019,
+      1100,
+      5217,
+      5528,
+      5529,
+      5530,
+      5531,
+      5532,
+      5927,
+      5928,
+      6392,
+      6402,
+      6431,
+      6437,
+      6471,
+      6478,
+      6912,
+      6926,
+      7808,
+      7816,
+      7824,
+      7833
+    ],
+    "linked_or_unissued": 127,
+    "distinct_confirmed_inputs": 105,
+    "unissued_rows": 9,
+    "jobs_without_verified_actor_link": 0,
+    "actor_submissions_without_finish": 0,
+    "build_slots_at_recorded_site": 14,
+    "build_slots_at_recorded_site_and_direction": 7,
+    "first_unaccounted_input": 1019,
+    "handoffs": [
+      {
+        "line": 204,
+        "next_input": 1019
+      }
+    ],
+    "issues": [],
+    "row_types": {
+      "guide": 99,
+      "unissued": 9,
+      "grouped quantity": 3,
+      "variable quantity": 7,
+      "recovery": 95
+    },
+    "errors": {
+      "source_empty": 12,
+      "direction mismatch": 7,
+      "unverified item": 24,
+      "missing_item": 2,
+      "unverified action": 3
+    },
+    "manifest_sha256": "d12c41a1b9a2bd6842dddb69b00a03935649552a71dda8da3f95c920ab7b81c8",
+    "files": {
+      "route.py": "12284b8b35c07f75fa1de2b40839650dbff2bdd2430c27a7fe384cb942722d7d",
+      "route.jsonl": "e6fb49630a050ead46941dbab47b45c6f3ba952600139fab6682aaf1ef85b6b1",
+      "links.jsonl": "0ec1cc471c6e00511a9a4a40a53d41a46ce3950cba952838a181768103f3bbdb",
+      "opening.jsonl": "9a326d191bbd5769273a4b1ba86ea9c1c7dd057942f61ff986031beea44dac91"
+    },
+    "registered_role": "challenger",
+    "scope": "Actor links cross-checked with engine jobs. Guide confirmations require a matching plan, payload, quantity and result. Grouped inputs share a receipt. Variable quantities are compatible, not verified maxima. A craft receipt proves queueing only. Source directions are compared even for furnaces."
+  }
+}

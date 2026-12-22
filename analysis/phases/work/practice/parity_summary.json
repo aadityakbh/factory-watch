@@ -1,0 +1,52 @@
+{
+  "105": {
+    "reference": "jehor",
+    "attempt": "2026-12-21_20-58-34_PST-cb2f7bf3",
+    "last_complete_minute": 20,
+    "request_locations_match_through_minute": 1,
+    "first_request_set_difference": {
+      "minute": 2,
+      "first_missing_request": null,
+      "boundary_uncertain": false,
+      "extra_sites": 2
+    },
+    "first_measured_production_difference": {
+      "minute": 2,
+      "items": [
+        "iron-plate",
+        "stone-furnace"
+      ]
+    },
+    "exact_parity_through_minute": null,
+    "source_version": "2.0.28",
+    "practice_version": "2.1.28",
+    "map_sha256": "208617e37927094d1dec7f86ec541afdb990ae01e93b23535da7ea47115c6505",
+    "route_sha256": "bc154b2b1ba3e9dd077336ec5655dbda2933b076a8a479b8138b2b3cf6ba2a7d",
+    "scope": "State estimated from build and mine receipts, compared to decoded human requests. No exact human building snapshots or causal attribution."
+  },
+  "106": {
+    "reference": "zaspar",
+    "attempt": "2026-12-21_20-57-06_PST-f0c52c04",
+    "last_complete_minute": 21,
+    "request_locations_match_through_minute": 2,
+    "first_request_set_difference": {
+      "minute": 3,
+      "first_missing_request": 1164,
+      "boundary_uncertain": true,
+      "extra_sites": 0
+    },
+    "first_measured_production_difference": {
+      "minute": 2,
+      "items": [
+        "iron-plate",
+        "stone-furnace"
+      ]
+    },
+    "exact_parity_through_minute": null,
+    "source_version": "2.0.77",
+    "practice_version": "2.1.28",
+    "map_sha256": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+    "route_sha256": "e6fb49630a050ead46941dbab47b45c6f3ba952600139fab6682aaf1ef85b6b1",
+    "scope": "State estimated from build and mine receipts, compared to decoded human requests. No exact human building snapshots or causal attribution."
+  }
+}

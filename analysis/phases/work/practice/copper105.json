@@ -1,0 +1,2243 @@
+{
+ "run": "2026-12-21_20-58-34_PST-cb2f7bf3",
+ "scope": "Selected telemetry over the copper transition. Net production minus consumption is not an inventory reading.",
+ "duration_seconds_at_962": 324.45,
+ "samples": [
+  {
+   "tick": 61446,
+   "observed_at": "2026-12-22T05:18:36.479Z",
+   "production": {
+    "copper-ore": 975,
+    "copper-plate": 961,
+    "iron-plate": 3283,
+    "electronic-circuit": 152,
+    "electric-mining-drill": 19,
+    "coal": 2427
+   },
+   "copper_consumed": 374
+  },
+  {
+   "tick": 61562,
+   "observed_at": "2026-12-22T05:18:38.498Z",
+   "production": {
+    "copper-ore": 976,
+    "copper-plate": 962,
+    "iron-plate": 3293,
+    "electronic-circuit": 155,
+    "electric-mining-drill": 19,
+    "coal": 2435
+   },
+   "copper_consumed": 375
+  },
+  {
+   "tick": 61677,
+   "observed_at": "2026-12-22T05:18:40.479Z",
+   "production": {
+    "copper-ore": 976,
+    "copper-plate": 962,
+    "iron-plate": 3318,
+    "electronic-circuit": 159,
+    "electric-mining-drill": 19,
+    "coal": 2439
+   },
+   "copper_consumed": 376
+  },
+  {
+   "tick": 61796,
+   "observed_at": "2026-12-22T05:18:42.486Z",
+   "production": {
+    "copper-ore": 977,
+    "copper-plate": 962,
+    "iron-plate": 3338,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 19,
+    "coal": 2450
+   },
+   "copper_consumed": 376
+  },
+  {
+   "tick": 61916,
+   "observed_at": "2026-12-22T05:18:44.479Z",
+   "production": {
+    "copper-ore": 977,
+    "copper-plate": 962,
+    "iron-plate": 3352,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 20,
+    "coal": 2453
+   },
+   "copper_consumed": 378
+  },
+  {
+   "tick": 62035,
+   "observed_at": "2026-12-22T05:18:46.481Z",
+   "production": {
+    "copper-ore": 978,
+    "copper-plate": 962,
+    "iron-plate": 3375,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 21,
+    "coal": 2468
+   },
+   "copper_consumed": 378
+  },
+  {
+   "tick": 62149,
+   "observed_at": "2026-12-22T05:18:48.490Z",
+   "production": {
+    "copper-ore": 978,
+    "copper-plate": 962,
+    "iron-plate": 3387,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2473
+   },
+   "copper_consumed": 378
+  },
+  {
+   "tick": 62265,
+   "observed_at": "2026-12-22T05:18:50.630Z",
+   "production": {
+    "copper-ore": 979,
+    "copper-plate": 962,
+    "iron-plate": 3408,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2489
+   },
+   "copper_consumed": 379
+  },
+  {
+   "tick": 62379,
+   "observed_at": "2026-12-22T05:18:52.505Z",
+   "production": {
+    "copper-ore": 979,
+    "copper-plate": 962,
+    "iron-plate": 3432,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2496
+   },
+   "copper_consumed": 379
+  },
+  {
+   "tick": 62498,
+   "observed_at": "2026-12-22T05:18:54.500Z",
+   "production": {
+    "copper-ore": 979,
+    "copper-plate": 962,
+    "iron-plate": 3442,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2515
+   },
+   "copper_consumed": 381
+  },
+  {
+   "tick": 62612,
+   "observed_at": "2026-12-22T05:18:56.525Z",
+   "production": {
+    "copper-ore": 980,
+    "copper-plate": 962,
+    "iron-plate": 3465,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2521
+   },
+   "copper_consumed": 381
+  },
+  {
+   "tick": 62729,
+   "observed_at": "2026-12-22T05:18:58.499Z",
+   "production": {
+    "copper-ore": 980,
+    "copper-plate": 962,
+    "iron-plate": 3475,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2538
+   },
+   "copper_consumed": 381
+  },
+  {
+   "tick": 62843,
+   "observed_at": "2026-12-22T05:19:00.640Z",
+   "production": {
+    "copper-ore": 981,
+    "copper-plate": 962,
+    "iron-plate": 3497,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2547
+   },
+   "copper_consumed": 382
+  },
+  {
+   "tick": 62954,
+   "observed_at": "2026-12-22T05:19:02.497Z",
+   "production": {
+    "copper-ore": 981,
+    "copper-plate": 962,
+    "iron-plate": 3514,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2563
+   },
+   "copper_consumed": 382
+  },
+  {
+   "tick": 63074,
+   "observed_at": "2026-12-22T05:19:04.495Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3528,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2574
+   },
+   "copper_consumed": 384
+  },
+  {
+   "tick": 63185,
+   "observed_at": "2026-12-22T05:19:06.501Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3548,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2590
+   },
+   "copper_consumed": 384
+  },
+  {
+   "tick": 63295,
+   "observed_at": "2026-12-22T05:19:08.496Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3558,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2601
+   },
+   "copper_consumed": 384
+  },
+  {
+   "tick": 63415,
+   "observed_at": "2026-12-22T05:19:10.494Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3578,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2617
+   },
+   "copper_consumed": 385
+  },
+  {
+   "tick": 63534,
+   "observed_at": "2026-12-22T05:19:12.495Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3600,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2628
+   },
+   "copper_consumed": 385
+  },
+  {
+   "tick": 63654,
+   "observed_at": "2026-12-22T05:19:14.495Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3609,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2644
+   },
+   "copper_consumed": 387
+  },
+  {
+   "tick": 63772,
+   "observed_at": "2026-12-22T05:19:16.495Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3632,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2655
+   },
+   "copper_consumed": 387
+  },
+  {
+   "tick": 63884,
+   "observed_at": "2026-12-22T05:19:18.498Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3641,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2669
+   },
+   "copper_consumed": 387
+  },
+  {
+   "tick": 64000,
+   "observed_at": "2026-12-22T05:19:20.499Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3661,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2682
+   },
+   "copper_consumed": 388
+  },
+  {
+   "tick": 64120,
+   "observed_at": "2026-12-22T05:19:22.497Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3682,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2695
+   },
+   "copper_consumed": 388
+  },
+  {
+   "tick": 64240,
+   "observed_at": "2026-12-22T05:19:24.495Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3693,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2708
+   },
+   "copper_consumed": 390
+  },
+  {
+   "tick": 64360,
+   "observed_at": "2026-12-22T05:19:26.494Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3714,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2721
+   },
+   "copper_consumed": 390
+  },
+  {
+   "tick": 64478,
+   "observed_at": "2026-12-22T05:19:28.496Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3733,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2735
+   },
+   "copper_consumed": 390
+  },
+  {
+   "tick": 64598,
+   "observed_at": "2026-12-22T05:19:30.497Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3744,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2746
+   },
+   "copper_consumed": 391
+  },
+  {
+   "tick": 64719,
+   "observed_at": "2026-12-22T05:19:32.511Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3766,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2758
+   },
+   "copper_consumed": 391
+  },
+  {
+   "tick": 64836,
+   "observed_at": "2026-12-22T05:19:34.512Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3776,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2766
+   },
+   "copper_consumed": 393
+  },
+  {
+   "tick": 64948,
+   "observed_at": "2026-12-22T05:19:36.649Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3795,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2779
+   },
+   "copper_consumed": 394
+  },
+  {
+   "tick": 65058,
+   "observed_at": "2026-12-22T05:19:38.511Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3814,
+    "electronic-circuit": 161,
+    "electric-mining-drill": 22,
+    "coal": 2786
+   },
+   "copper_consumed": 398
+  },
+  {
+   "tick": 65178,
+   "observed_at": "2026-12-22T05:19:40.511Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3825,
+    "electronic-circuit": 163,
+    "electric-mining-drill": 22,
+    "coal": 2794
+   },
+   "copper_consumed": 401
+  },
+  {
+   "tick": 65297,
+   "observed_at": "2026-12-22T05:19:42.511Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3847,
+    "electronic-circuit": 166,
+    "electric-mining-drill": 22,
+    "coal": 2801
+   },
+   "copper_consumed": 401
+  },
+  {
+   "tick": 65411,
+   "observed_at": "2026-12-22T05:19:44.513Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3855,
+    "electronic-circuit": 166,
+    "electric-mining-drill": 22,
+    "coal": 2809
+   },
+   "copper_consumed": 401
+  },
+  {
+   "tick": 65518,
+   "observed_at": "2026-12-22T05:19:46.549Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3876,
+    "electronic-circuit": 166,
+    "electric-mining-drill": 22,
+    "coal": 2815
+   },
+   "copper_consumed": 403
+  },
+  {
+   "tick": 65612,
+   "observed_at": "2026-12-22T05:19:48.514Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3883,
+    "electronic-circuit": 166,
+    "electric-mining-drill": 22,
+    "coal": 2828
+   },
+   "copper_consumed": 404
+  },
+  {
+   "tick": 65711,
+   "observed_at": "2026-12-22T05:19:50.550Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3902,
+    "electronic-circuit": 166,
+    "electric-mining-drill": 22,
+    "coal": 2830
+   },
+   "copper_consumed": 407
+  },
+  {
+   "tick": 65826,
+   "observed_at": "2026-12-22T05:19:52.520Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3920,
+    "electronic-circuit": 166,
+    "electric-mining-drill": 22,
+    "coal": 2840
+   },
+   "copper_consumed": 412
+  },
+  {
+   "tick": 65946,
+   "observed_at": "2026-12-22T05:19:54.512Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3931,
+    "electronic-circuit": 170,
+    "electric-mining-drill": 22,
+    "coal": 2845
+   },
+   "copper_consumed": 412
+  },
+  {
+   "tick": 66065,
+   "observed_at": "2026-12-22T05:19:56.517Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3952,
+    "electronic-circuit": 171,
+    "electric-mining-drill": 22,
+    "coal": 2856
+   },
+   "copper_consumed": 414
+  },
+  {
+   "tick": 66154,
+   "observed_at": "2026-12-22T05:19:58.515Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3958,
+    "electronic-circuit": 171,
+    "electric-mining-drill": 22,
+    "coal": 2863
+   },
+   "copper_consumed": 414
+  },
+  {
+   "tick": 66270,
+   "observed_at": "2026-12-22T05:20:00.718Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3980,
+    "electronic-circuit": 171,
+    "electric-mining-drill": 22,
+    "coal": 2874
+   },
+   "copper_consumed": 414
+  },
+  {
+   "tick": 66368,
+   "observed_at": "2026-12-22T05:20:02.534Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 3987,
+    "electronic-circuit": 171,
+    "electric-mining-drill": 22,
+    "coal": 2882
+   },
+   "copper_consumed": 417
+  },
+  {
+   "tick": 66486,
+   "observed_at": "2026-12-22T05:20:04.531Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4010,
+    "electronic-circuit": 171,
+    "electric-mining-drill": 22,
+    "coal": 2889
+   },
+   "copper_consumed": 421
+  },
+  {
+   "tick": 66594,
+   "observed_at": "2026-12-22T05:20:06.535Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4026,
+    "electronic-circuit": 174,
+    "electric-mining-drill": 22,
+    "coal": 2897
+   },
+   "copper_consumed": 422
+  },
+  {
+   "tick": 66711,
+   "observed_at": "2026-12-22T05:20:08.564Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4037,
+    "electronic-circuit": 176,
+    "electric-mining-drill": 22,
+    "coal": 2900
+   },
+   "copper_consumed": 424
+  },
+  {
+   "tick": 66831,
+   "observed_at": "2026-12-22T05:20:10.530Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4058,
+    "electronic-circuit": 176,
+    "electric-mining-drill": 22,
+    "coal": 2918
+   },
+   "copper_consumed": 424
+  },
+  {
+   "tick": 66951,
+   "observed_at": "2026-12-22T05:20:12.528Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4068,
+    "electronic-circuit": 176,
+    "electric-mining-drill": 22,
+    "coal": 2920
+   },
+   "copper_consumed": 424
+  },
+  {
+   "tick": 67071,
+   "observed_at": "2026-12-22T05:20:14.531Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4088,
+    "electronic-circuit": 176,
+    "electric-mining-drill": 22,
+    "coal": 2933
+   },
+   "copper_consumed": 428
+  },
+  {
+   "tick": 67187,
+   "observed_at": "2026-12-22T05:20:16.534Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4106,
+    "electronic-circuit": 176,
+    "electric-mining-drill": 22,
+    "coal": 2935
+   },
+   "copper_consumed": 432
+  },
+  {
+   "tick": 67298,
+   "observed_at": "2026-12-22T05:20:18.533Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4117,
+    "electronic-circuit": 178,
+    "electric-mining-drill": 22,
+    "coal": 2947
+   },
+   "copper_consumed": 435
+  },
+  {
+   "tick": 67417,
+   "observed_at": "2026-12-22T05:20:20.533Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4137,
+    "electronic-circuit": 181,
+    "electric-mining-drill": 22,
+    "coal": 2950
+   },
+   "copper_consumed": 435
+  },
+  {
+   "tick": 67537,
+   "observed_at": "2026-12-22T05:20:22.528Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4148,
+    "electronic-circuit": 181,
+    "electric-mining-drill": 22,
+    "coal": 2967
+   },
+   "copper_consumed": 435
+  },
+  {
+   "tick": 67656,
+   "observed_at": "2026-12-22T05:20:24.529Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4167,
+    "electronic-circuit": 181,
+    "electric-mining-drill": 22,
+    "coal": 2970
+   },
+   "copper_consumed": 436
+  },
+  {
+   "tick": 67776,
+   "observed_at": "2026-12-22T05:20:26.528Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4186,
+    "electronic-circuit": 181,
+    "electric-mining-drill": 22,
+    "coal": 2982
+   },
+   "copper_consumed": 439
+  },
+  {
+   "tick": 67896,
+   "observed_at": "2026-12-22T05:20:28.528Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4197,
+    "electronic-circuit": 181,
+    "electric-mining-drill": 22,
+    "coal": 2985
+   },
+   "copper_consumed": 445
+  },
+  {
+   "tick": 68014,
+   "observed_at": "2026-12-22T05:20:30.529Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4216,
+    "electronic-circuit": 184,
+    "electric-mining-drill": 22,
+    "coal": 2996
+   },
+   "copper_consumed": 445
+  },
+  {
+   "tick": 68134,
+   "observed_at": "2026-12-22T05:20:32.528Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4232,
+    "electronic-circuit": 186,
+    "electric-mining-drill": 22,
+    "coal": 3001
+   },
+   "copper_consumed": 445
+  },
+  {
+   "tick": 68250,
+   "observed_at": "2026-12-22T05:20:34.546Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4243,
+    "electronic-circuit": 186,
+    "electric-mining-drill": 22,
+    "coal": 3016
+   },
+   "copper_consumed": 447
+  },
+  {
+   "tick": 68363,
+   "observed_at": "2026-12-22T05:20:36.545Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4261,
+    "electronic-circuit": 186,
+    "electric-mining-drill": 22,
+    "coal": 3019
+   },
+   "copper_consumed": 451
+  },
+  {
+   "tick": 68483,
+   "observed_at": "2026-12-22T05:20:38.557Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4270,
+    "electronic-circuit": 186,
+    "electric-mining-drill": 22,
+    "coal": 3029
+   },
+   "copper_consumed": 456
+  },
+  {
+   "tick": 68603,
+   "observed_at": "2026-12-22T05:20:40.545Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4290,
+    "electronic-circuit": 190,
+    "electric-mining-drill": 22,
+    "coal": 3033
+   },
+   "copper_consumed": 456
+  },
+  {
+   "tick": 68722,
+   "observed_at": "2026-12-22T05:20:42.545Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4306,
+    "electronic-circuit": 191,
+    "electric-mining-drill": 22,
+    "coal": 3043
+   },
+   "copper_consumed": 456
+  },
+  {
+   "tick": 68842,
+   "observed_at": "2026-12-22T05:20:44.611Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4317,
+    "electronic-circuit": 191,
+    "electric-mining-drill": 22,
+    "coal": 3049
+   },
+   "copper_consumed": 459
+  },
+  {
+   "tick": 68959,
+   "observed_at": "2026-12-22T05:20:46.544Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4336,
+    "electronic-circuit": 191,
+    "electric-mining-drill": 22,
+    "coal": 3063
+   },
+   "copper_consumed": 463
+  },
+  {
+   "tick": 69072,
+   "observed_at": "2026-12-22T05:20:48.548Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4346,
+    "electronic-circuit": 193,
+    "electric-mining-drill": 22,
+    "coal": 3065
+   },
+   "copper_consumed": 466
+  },
+  {
+   "tick": 69180,
+   "observed_at": "2026-12-22T05:20:50.545Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4362,
+    "electronic-circuit": 196,
+    "electric-mining-drill": 22,
+    "coal": 3072
+   },
+   "copper_consumed": 466
+  },
+  {
+   "tick": 69300,
+   "observed_at": "2026-12-22T05:20:52.545Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4380,
+    "electronic-circuit": 196,
+    "electric-mining-drill": 22,
+    "coal": 3077
+   },
+   "copper_consumed": 466
+  },
+  {
+   "tick": 69418,
+   "observed_at": "2026-12-22T05:20:54.550Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4389,
+    "electronic-circuit": 196,
+    "electric-mining-drill": 22,
+    "coal": 3079
+   },
+   "copper_consumed": 471
+  },
+  {
+   "tick": 69528,
+   "observed_at": "2026-12-22T05:20:56.557Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4408,
+    "electronic-circuit": 196,
+    "electric-mining-drill": 22,
+    "coal": 3084
+   },
+   "copper_consumed": 474
+  },
+  {
+   "tick": 69641,
+   "observed_at": "2026-12-22T05:20:58.682Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4418,
+    "electronic-circuit": 199,
+    "electric-mining-drill": 22,
+    "coal": 3087
+   },
+   "copper_consumed": 477
+  },
+  {
+   "tick": 69745,
+   "observed_at": "2026-12-22T05:21:00.628Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4436,
+    "electronic-circuit": 201,
+    "electric-mining-drill": 22,
+    "coal": 3088
+   },
+   "copper_consumed": 477
+  },
+  {
+   "tick": 69859,
+   "observed_at": "2026-12-22T05:21:02.560Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4452,
+    "electronic-circuit": 201,
+    "electric-mining-drill": 22,
+    "coal": 3089
+   },
+   "copper_consumed": 477
+  },
+  {
+   "tick": 69979,
+   "observed_at": "2026-12-22T05:21:04.566Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4464,
+    "electronic-circuit": 201,
+    "electric-mining-drill": 22,
+    "coal": 3090
+   },
+   "copper_consumed": 479
+  },
+  {
+   "tick": 70098,
+   "observed_at": "2026-12-22T05:21:06.560Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4484,
+    "electronic-circuit": 201,
+    "electric-mining-drill": 22,
+    "coal": 3092
+   },
+   "copper_consumed": 483
+  },
+  {
+   "tick": 70218,
+   "observed_at": "2026-12-22T05:21:08.561Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4494,
+    "electronic-circuit": 202,
+    "electric-mining-drill": 22,
+    "coal": 3098
+   },
+   "copper_consumed": 485
+  },
+  {
+   "tick": 70338,
+   "observed_at": "2026-12-22T05:21:10.562Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4513,
+    "electronic-circuit": 206,
+    "electric-mining-drill": 22,
+    "coal": 3099
+   },
+   "copper_consumed": 487
+  },
+  {
+   "tick": 70458,
+   "observed_at": "2026-12-22T05:21:12.587Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4531,
+    "electronic-circuit": 206,
+    "electric-mining-drill": 22,
+    "coal": 3100
+   },
+   "copper_consumed": 487
+  },
+  {
+   "tick": 70560,
+   "observed_at": "2026-12-22T05:21:14.631Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4541,
+    "electronic-circuit": 206,
+    "electric-mining-drill": 22,
+    "coal": 3101
+   },
+   "copper_consumed": 487
+  },
+  {
+   "tick": 70673,
+   "observed_at": "2026-12-22T05:21:16.622Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4559,
+    "electronic-circuit": 206,
+    "electric-mining-drill": 22,
+    "coal": 3102
+   },
+   "copper_consumed": 489
+  },
+  {
+   "tick": 70755,
+   "observed_at": "2026-12-22T05:21:18.605Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4566,
+    "electronic-circuit": 206,
+    "electric-mining-drill": 22,
+    "coal": 3103
+   },
+   "copper_consumed": 492
+  },
+  {
+   "tick": 70837,
+   "observed_at": "2026-12-22T05:21:20.638Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4580,
+    "electronic-circuit": 206,
+    "electric-mining-drill": 22,
+    "coal": 3109
+   },
+   "copper_consumed": 496
+  },
+  {
+   "tick": 70956,
+   "observed_at": "2026-12-22T05:21:22.613Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4591,
+    "electronic-circuit": 208,
+    "electric-mining-drill": 22,
+    "coal": 3110
+   },
+   "copper_consumed": 498
+  },
+  {
+   "tick": 71074,
+   "observed_at": "2026-12-22T05:21:24.611Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4611,
+    "electronic-circuit": 211,
+    "electric-mining-drill": 22,
+    "coal": 3111
+   },
+   "copper_consumed": 498
+  },
+  {
+   "tick": 71191,
+   "observed_at": "2026-12-22T05:21:26.612Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4621,
+    "electronic-circuit": 211,
+    "electric-mining-drill": 22,
+    "coal": 3112
+   },
+   "copper_consumed": 499
+  },
+  {
+   "tick": 71304,
+   "observed_at": "2026-12-22T05:21:28.626Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4639,
+    "electronic-circuit": 211,
+    "electric-mining-drill": 22,
+    "coal": 3113
+   },
+   "copper_consumed": 499
+  },
+  {
+   "tick": 71423,
+   "observed_at": "2026-12-22T05:21:30.611Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4657,
+    "electronic-circuit": 211,
+    "electric-mining-drill": 22,
+    "coal": 3116
+   },
+   "copper_consumed": 502
+  },
+  {
+   "tick": 71543,
+   "observed_at": "2026-12-22T05:21:32.612Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4668,
+    "electronic-circuit": 211,
+    "electric-mining-drill": 22,
+    "coal": 3121
+   },
+   "copper_consumed": 508
+  },
+  {
+   "tick": 71658,
+   "observed_at": "2026-12-22T05:21:34.618Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4688,
+    "electronic-circuit": 215,
+    "electric-mining-drill": 22,
+    "coal": 3122
+   },
+   "copper_consumed": 508
+  },
+  {
+   "tick": 71762,
+   "observed_at": "2026-12-22T05:21:36.639Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4696,
+    "electronic-circuit": 216,
+    "electric-mining-drill": 22,
+    "coal": 3123
+   },
+   "copper_consumed": 508
+  },
+  {
+   "tick": 71882,
+   "observed_at": "2026-12-22T05:21:38.615Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4714,
+    "electronic-circuit": 216,
+    "electric-mining-drill": 22,
+    "coal": 3124
+   },
+   "copper_consumed": 509
+  },
+  {
+   "tick": 72002,
+   "observed_at": "2026-12-22T05:21:40.614Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4731,
+    "electronic-circuit": 216,
+    "electric-mining-drill": 22,
+    "coal": 3125
+   },
+   "copper_consumed": 509
+  },
+  {
+   "tick": 72113,
+   "observed_at": "2026-12-22T05:21:42.619Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4741,
+    "electronic-circuit": 216,
+    "electric-mining-drill": 22,
+    "coal": 3129
+   },
+   "copper_consumed": 515
+  },
+  {
+   "tick": 72233,
+   "observed_at": "2026-12-22T05:21:44.617Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4761,
+    "electronic-circuit": 216,
+    "electric-mining-drill": 22,
+    "coal": 3133
+   },
+   "copper_consumed": 518
+  },
+  {
+   "tick": 72351,
+   "observed_at": "2026-12-22T05:21:46.612Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4776,
+    "electronic-circuit": 219,
+    "electric-mining-drill": 22,
+    "coal": 3134
+   },
+   "copper_consumed": 519
+  },
+  {
+   "tick": 72466,
+   "observed_at": "2026-12-22T05:21:48.628Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4788,
+    "electronic-circuit": 221,
+    "electric-mining-drill": 22,
+    "coal": 3135
+   },
+   "copper_consumed": 520
+  },
+  {
+   "tick": 72580,
+   "observed_at": "2026-12-22T05:21:50.640Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4805,
+    "electronic-circuit": 221,
+    "electric-mining-drill": 22,
+    "coal": 3136
+   },
+   "copper_consumed": 520
+  },
+  {
+   "tick": 72697,
+   "observed_at": "2026-12-22T05:21:52.628Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4815,
+    "electronic-circuit": 221,
+    "electric-mining-drill": 22,
+    "coal": 3138
+   },
+   "copper_consumed": 522
+  },
+  {
+   "tick": 72817,
+   "observed_at": "2026-12-22T05:21:54.627Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4834,
+    "electronic-circuit": 221,
+    "electric-mining-drill": 22,
+    "coal": 3144
+   },
+   "copper_consumed": 522
+  },
+  {
+   "tick": 72934,
+   "observed_at": "2026-12-22T05:21:56.654Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4850,
+    "electronic-circuit": 221,
+    "electric-mining-drill": 22,
+    "coal": 3145
+   },
+   "copper_consumed": 522
+  },
+  {
+   "tick": 73036,
+   "observed_at": "2026-12-22T05:21:58.633Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4860,
+    "electronic-circuit": 221,
+    "electric-mining-drill": 22,
+    "coal": 3145
+   },
+   "copper_consumed": 523
+  },
+  {
+   "tick": 73146,
+   "observed_at": "2026-12-22T05:22:00.642Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4878,
+    "electronic-circuit": 221,
+    "electric-mining-drill": 22,
+    "coal": 3146
+   },
+   "copper_consumed": 523
+  },
+  {
+   "tick": 73266,
+   "observed_at": "2026-12-22T05:22:02.665Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4888,
+    "electronic-circuit": 221,
+    "electric-mining-drill": 22,
+    "coal": 3147
+   },
+   "copper_consumed": 528
+  },
+  {
+   "tick": 73386,
+   "observed_at": "2026-12-22T05:22:04.628Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4908,
+    "electronic-circuit": 224,
+    "electric-mining-drill": 22,
+    "coal": 3150
+   },
+   "copper_consumed": 529
+  },
+  {
+   "tick": 73502,
+   "observed_at": "2026-12-22T05:22:06.628Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4923,
+    "electronic-circuit": 224,
+    "electric-mining-drill": 22,
+    "coal": 3155
+   },
+   "copper_consumed": 529
+  },
+  {
+   "tick": 73619,
+   "observed_at": "2026-12-22T05:22:08.637Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4935,
+    "electronic-circuit": 224,
+    "electric-mining-drill": 22,
+    "coal": 3156
+   },
+   "copper_consumed": 531
+  },
+  {
+   "tick": 73739,
+   "observed_at": "2026-12-22T05:22:10.628Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4952,
+    "electronic-circuit": 224,
+    "electric-mining-drill": 22,
+    "coal": 3157
+   },
+   "copper_consumed": 535
+  },
+  {
+   "tick": 73859,
+   "observed_at": "2026-12-22T05:22:12.628Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4962,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3158
+   },
+   "copper_consumed": 537
+  },
+  {
+   "tick": 73979,
+   "observed_at": "2026-12-22T05:22:14.626Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4981,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3160
+   },
+   "copper_consumed": 537
+  },
+  {
+   "tick": 74099,
+   "observed_at": "2026-12-22T05:22:16.627Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 4998,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3166
+   },
+   "copper_consumed": 537
+  },
+  {
+   "tick": 74219,
+   "observed_at": "2026-12-22T05:22:18.628Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5008,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3167
+   },
+   "copper_consumed": 540
+  },
+  {
+   "tick": 74338,
+   "observed_at": "2026-12-22T05:22:20.630Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5029,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3168
+   },
+   "copper_consumed": 543
+  },
+  {
+   "tick": 74458,
+   "observed_at": "2026-12-22T05:22:22.627Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5038,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3169
+   },
+   "copper_consumed": 545
+  },
+  {
+   "tick": 74578,
+   "observed_at": "2026-12-22T05:22:24.627Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5057,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3170
+   },
+   "copper_consumed": 548
+  },
+  {
+   "tick": 74699,
+   "observed_at": "2026-12-22T05:22:26.645Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5074,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3176
+   },
+   "copper_consumed": 550
+  },
+  {
+   "tick": 74810,
+   "observed_at": "2026-12-22T05:22:28.656Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5084,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3176
+   },
+   "copper_consumed": 551
+  },
+  {
+   "tick": 74929,
+   "observed_at": "2026-12-22T05:22:30.645Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5102,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3176
+   },
+   "copper_consumed": 551
+  },
+  {
+   "tick": 75048,
+   "observed_at": "2026-12-22T05:22:32.644Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5118,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3176
+   },
+   "copper_consumed": 553
+  },
+  {
+   "tick": 75165,
+   "observed_at": "2026-12-22T05:22:34.645Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5130,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3176
+   },
+   "copper_consumed": 553
+  },
+  {
+   "tick": 75283,
+   "observed_at": "2026-12-22T05:22:36.649Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5149,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3179
+   },
+   "copper_consumed": 553
+  },
+  {
+   "tick": 75403,
+   "observed_at": "2026-12-22T05:22:38.651Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5158,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3182
+   },
+   "copper_consumed": 554
+  },
+  {
+   "tick": 75523,
+   "observed_at": "2026-12-22T05:22:40.644Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5177,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3182
+   },
+   "copper_consumed": 554
+  },
+  {
+   "tick": 75643,
+   "observed_at": "2026-12-22T05:22:42.643Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5194,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3182
+   },
+   "copper_consumed": 558
+  },
+  {
+   "tick": 75764,
+   "observed_at": "2026-12-22T05:22:44.682Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5205,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3182
+   },
+   "copper_consumed": 562
+  },
+  {
+   "tick": 75883,
+   "observed_at": "2026-12-22T05:22:46.644Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5224,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3185
+   },
+   "copper_consumed": 566
+  },
+  {
+   "tick": 76004,
+   "observed_at": "2026-12-22T05:22:48.663Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5239,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3190
+   },
+   "copper_consumed": 571
+  },
+  {
+   "tick": 76121,
+   "observed_at": "2026-12-22T05:22:50.664Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5250,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3191
+   },
+   "copper_consumed": 575
+  },
+  {
+   "tick": 76241,
+   "observed_at": "2026-12-22T05:22:52.661Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5269,
+    "electronic-circuit": 227,
+    "electric-mining-drill": 22,
+    "coal": 3192
+   },
+   "copper_consumed": 581
+  },
+  {
+   "tick": 76360,
+   "observed_at": "2026-12-22T05:22:54.660Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5278,
+    "electronic-circuit": 231,
+    "electric-mining-drill": 22,
+    "coal": 3193
+   },
+   "copper_consumed": 581
+  },
+  {
+   "tick": 76479,
+   "observed_at": "2026-12-22T05:22:56.721Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5296,
+    "electronic-circuit": 234,
+    "electric-mining-drill": 22,
+    "coal": 3196
+   },
+   "copper_consumed": 581
+  },
+  {
+   "tick": 76591,
+   "observed_at": "2026-12-22T05:22:58.662Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5310,
+    "electronic-circuit": 238,
+    "electric-mining-drill": 22,
+    "coal": 3201
+   },
+   "copper_consumed": 582
+  },
+  {
+   "tick": 76708,
+   "observed_at": "2026-12-22T05:23:00.668Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5322,
+    "electronic-circuit": 242,
+    "electric-mining-drill": 22,
+    "coal": 3202
+   },
+   "copper_consumed": 582
+  },
+  {
+   "tick": 76827,
+   "observed_at": "2026-12-22T05:23:02.661Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5339,
+    "electronic-circuit": 242,
+    "electric-mining-drill": 23,
+    "coal": 3203
+   },
+   "copper_consumed": 584
+  },
+  {
+   "tick": 76947,
+   "observed_at": "2026-12-22T05:23:04.661Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5349,
+    "electronic-circuit": 242,
+    "electric-mining-drill": 24,
+    "coal": 3204
+   },
+   "copper_consumed": 584
+  },
+  {
+   "tick": 77063,
+   "observed_at": "2026-12-22T05:23:06.677Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5365,
+    "electronic-circuit": 242,
+    "electric-mining-drill": 25,
+    "coal": 3205
+   },
+   "copper_consumed": 584
+  },
+  {
+   "tick": 77183,
+   "observed_at": "2026-12-22T05:23:08.671Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5381,
+    "electronic-circuit": 242,
+    "electric-mining-drill": 26,
+    "coal": 3210
+   },
+   "copper_consumed": 585
+  },
+  {
+   "tick": 77303,
+   "observed_at": "2026-12-22T05:23:10.662Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5391,
+    "electronic-circuit": 242,
+    "electric-mining-drill": 26,
+    "coal": 3210
+   },
+   "copper_consumed": 585
+  },
+  {
+   "tick": 77422,
+   "observed_at": "2026-12-22T05:23:12.677Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5409,
+    "electronic-circuit": 242,
+    "electric-mining-drill": 27,
+    "coal": 3212
+   },
+   "copper_consumed": 585
+  },
+  {
+   "tick": 77541,
+   "observed_at": "2026-12-22T05:23:14.679Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5423,
+    "electronic-circuit": 242,
+    "electric-mining-drill": 27,
+    "coal": 3214
+   },
+   "copper_consumed": 589
+  },
+  {
+   "tick": 77661,
+   "observed_at": "2026-12-22T05:23:16.678Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5435,
+    "electronic-circuit": 243,
+    "electric-mining-drill": 27,
+    "coal": 3214
+   },
+   "copper_consumed": 592
+  },
+  {
+   "tick": 77780,
+   "observed_at": "2026-12-22T05:23:18.678Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5452,
+    "electronic-circuit": 245,
+    "electric-mining-drill": 27,
+    "coal": 3217
+   },
+   "copper_consumed": 593
+  },
+  {
+   "tick": 77900,
+   "observed_at": "2026-12-22T05:23:20.680Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5461,
+    "electronic-circuit": 245,
+    "electric-mining-drill": 28,
+    "coal": 3220
+   },
+   "copper_consumed": 593
+  },
+  {
+   "tick": 78019,
+   "observed_at": "2026-12-22T05:23:22.678Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5478,
+    "electronic-circuit": 245,
+    "electric-mining-drill": 28,
+    "coal": 3220
+   },
+   "copper_consumed": 594
+  },
+  {
+   "tick": 78139,
+   "observed_at": "2026-12-22T05:23:24.676Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5494,
+    "electronic-circuit": 246,
+    "electric-mining-drill": 28,
+    "coal": 3220
+   },
+   "copper_consumed": 599
+  },
+  {
+   "tick": 78259,
+   "observed_at": "2026-12-22T05:23:26.678Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5504,
+    "electronic-circuit": 248,
+    "electric-mining-drill": 28,
+    "coal": 3221
+   },
+   "copper_consumed": 599
+  },
+  {
+   "tick": 78376,
+   "observed_at": "2026-12-22T05:23:28.685Z",
+   "production": {
+    "copper-ore": 982,
+    "copper-plate": 962,
+    "iron-plate": 5522,
+    "electronic-circuit": 248,
+    "electric-mining-drill": 29,
+    "coal": 3223
+   },
+   "copper_consumed": 600
+  },
+  {
+   "tick": 78496,
+   "observed_at": "2026-12-22T05:23:30.676Z",
+   "production": {
+    "copper-ore": 986,
+    "copper-plate": 962,
+    "iron-plate": 5536,
+    "electronic-circuit": 248,
+    "electric-mining-drill": 29,
+    "coal": 3229
+   },
+   "copper_consumed": 600
+  },
+  {
+   "tick": 78616,
+   "observed_at": "2026-12-22T05:23:32.678Z",
+   "production": {
+    "copper-ore": 991,
+    "copper-plate": 962,
+    "iron-plate": 5547,
+    "electronic-circuit": 248,
+    "electric-mining-drill": 29,
+    "coal": 3230
+   },
+   "copper_consumed": 604
+  },
+  {
+   "tick": 78722,
+   "observed_at": "2026-12-22T05:23:34.678Z",
+   "production": {
+    "copper-ore": 992,
+    "copper-plate": 962,
+    "iron-plate": 5562,
+    "electronic-circuit": 248,
+    "electric-mining-drill": 29,
+    "coal": 3233
+   },
+   "copper_consumed": 609
+  },
+  {
+   "tick": 78833,
+   "observed_at": "2026-12-22T05:23:36.678Z",
+   "production": {
+    "copper-ore": 997,
+    "copper-plate": 962,
+    "iron-plate": 5572,
+    "electronic-circuit": 251,
+    "electric-mining-drill": 29,
+    "coal": 3236
+   },
+   "copper_consumed": 612
+  },
+  {
+   "tick": 78953,
+   "observed_at": "2026-12-22T05:23:38.676Z",
+   "production": {
+    "copper-ore": 1002,
+    "copper-plate": 962,
+    "iron-plate": 5590,
+    "electronic-circuit": 253,
+    "electric-mining-drill": 29,
+    "coal": 3241
+   },
+   "copper_consumed": 614
+  },
+  {
+   "tick": 79067,
+   "observed_at": "2026-12-22T05:23:40.681Z",
+   "production": {
+    "copper-ore": 1007,
+    "copper-plate": 962,
+    "iron-plate": 5603,
+    "electronic-circuit": 253,
+    "electric-mining-drill": 29,
+    "coal": 3248
+   },
+   "copper_consumed": 617
+  },
+  {
+   "tick": 79186,
+   "observed_at": "2026-12-22T05:23:42.677Z",
+   "production": {
+    "copper-ore": 1012,
+    "copper-plate": 962,
+    "iron-plate": 5615,
+    "electronic-circuit": 253,
+    "electric-mining-drill": 29,
+    "coal": 3251
+   },
+   "copper_consumed": 619
+  },
+  {
+   "tick": 79295,
+   "observed_at": "2026-12-22T05:23:44.739Z",
+   "production": {
+    "copper-ore": 1017,
+    "copper-plate": 962,
+    "iron-plate": 5630,
+    "electronic-circuit": 253,
+    "electric-mining-drill": 29,
+    "coal": 3254
+   },
+   "copper_consumed": 626
+  },
+  {
+   "tick": 79414,
+   "observed_at": "2026-12-22T05:23:46.694Z",
+   "production": {
+    "copper-ore": 1022,
+    "copper-plate": 962,
+    "iron-plate": 5640,
+    "electronic-circuit": 253,
+    "electric-mining-drill": 29,
+    "coal": 3259
+   },
+   "copper_consumed": 632
+  },
+  {
+   "tick": 79531,
+   "observed_at": "2026-12-22T05:23:48.704Z",
+   "production": {
+    "copper-ore": 1027,
+    "copper-plate": 962,
+    "iron-plate": 5658,
+    "electronic-circuit": 257,
+    "electric-mining-drill": 29,
+    "coal": 3266
+   },
+   "copper_consumed": 634
+  },
+  {
+   "tick": 79649,
+   "observed_at": "2026-12-22T05:23:50.700Z",
+   "production": {
+    "copper-ore": 1031,
+    "copper-plate": 962,
+    "iron-plate": 5672,
+    "electronic-circuit": 258,
+    "electric-mining-drill": 29,
+    "coal": 3269
+   },
+   "copper_consumed": 637
+  },
+  {
+   "tick": 79763,
+   "observed_at": "2026-12-22T05:23:52.720Z",
+   "production": {
+    "copper-ore": 1036,
+    "copper-plate": 962,
+    "iron-plate": 5683,
+    "electronic-circuit": 258,
+    "electric-mining-drill": 29,
+    "coal": 3272
+   },
+   "copper_consumed": 639
+  },
+  {
+   "tick": 79875,
+   "observed_at": "2026-12-22T05:23:54.693Z",
+   "production": {
+    "copper-ore": 1041,
+    "copper-plate": 962,
+    "iron-plate": 5698,
+    "electronic-circuit": 258,
+    "electric-mining-drill": 29,
+    "coal": 3275
+   },
+   "copper_consumed": 643
+  },
+  {
+   "tick": 79981,
+   "observed_at": "2026-12-22T05:23:56.706Z",
+   "production": {
+    "copper-ore": 1046,
+    "copper-plate": 962,
+    "iron-plate": 5706,
+    "electronic-circuit": 258,
+    "electric-mining-drill": 29,
+    "coal": 3282
+   },
+   "copper_consumed": 647
+  },
+  {
+   "tick": 80087,
+   "observed_at": "2026-12-22T05:23:58.712Z",
+   "production": {
+    "copper-ore": 1051,
+    "copper-plate": 962,
+    "iron-plate": 5723,
+    "electronic-circuit": 258,
+    "electric-mining-drill": 29,
+    "coal": 3284
+   },
+   "copper_consumed": 652
+  },
+  {
+   "tick": 80196,
+   "observed_at": "2026-12-22T05:24:00.755Z",
+   "production": {
+    "copper-ore": 1056,
+    "copper-plate": 962,
+    "iron-plate": 5732,
+    "electronic-circuit": 260,
+    "electric-mining-drill": 29,
+    "coal": 3287
+   },
+   "copper_consumed": 657
+  },
+  {
+   "tick": 80314,
+   "observed_at": "2026-12-22T05:24:02.722Z",
+   "production": {
+    "copper-ore": 1061,
+    "copper-plate": 962,
+    "iron-plate": 5748,
+    "electronic-circuit": 263,
+    "electric-mining-drill": 29,
+    "coal": 3290
+   },
+   "copper_consumed": 659
+  },
+  {
+   "tick": 80434,
+   "observed_at": "2026-12-22T05:24:04.717Z",
+   "production": {
+    "copper-ore": 1066,
+    "copper-plate": 962,
+    "iron-plate": 5762,
+    "electronic-circuit": 263,
+    "electric-mining-drill": 29,
+    "coal": 3299
+   },
+   "copper_consumed": 663
+  },
+  {
+   "tick": 80551,
+   "observed_at": "2026-12-22T05:24:06.719Z",
+   "production": {
+    "copper-ore": 1071,
+    "copper-plate": 962,
+    "iron-plate": 5772,
+    "electronic-circuit": 263,
+    "electric-mining-drill": 29,
+    "coal": 3302
+   },
+   "copper_consumed": 665
+  },
+  {
+   "tick": 80669,
+   "observed_at": "2026-12-22T05:24:08.715Z",
+   "production": {
+    "copper-ore": 1076,
+    "copper-plate": 962,
+    "iron-plate": 5789,
+    "electronic-circuit": 263,
+    "electric-mining-drill": 29,
+    "coal": 3305
+   },
+   "copper_consumed": 669
+  },
+  {
+   "tick": 80789,
+   "observed_at": "2026-12-22T05:24:10.710Z",
+   "production": {
+    "copper-ore": 1081,
+    "copper-plate": 962,
+    "iron-plate": 5798,
+    "electronic-circuit": 263,
+    "electric-mining-drill": 29,
+    "coal": 3308
+   },
+   "copper_consumed": 676
+  },
+  {
+   "tick": 80909,
+   "observed_at": "2026-12-22T05:24:12.710Z",
+   "production": {
+    "copper-ore": 1086,
+    "copper-plate": 962,
+    "iron-plate": 5814,
+    "electronic-circuit": 266,
+    "electric-mining-drill": 29,
+    "coal": 3313
+   },
+   "copper_consumed": 679
+  },
+  {
+   "tick": 81029,
+   "observed_at": "2026-12-22T05:24:14.714Z",
+   "production": {
+    "copper-ore": 1091,
+    "copper-plate": 962,
+    "iron-plate": 5830,
+    "electronic-circuit": 268,
+    "electric-mining-drill": 29,
+    "coal": 3320
+   },
+   "copper_consumed": 683
+  },
+  {
+   "tick": 81149,
+   "observed_at": "2026-12-22T05:24:16.713Z",
+   "production": {
+    "copper-ore": 1096,
+    "copper-plate": 966,
+    "iron-plate": 5839,
+    "electronic-circuit": 268,
+    "electric-mining-drill": 29,
+    "coal": 3323
+   },
+   "copper_consumed": 686
+  },
+  {
+   "tick": 81261,
+   "observed_at": "2026-12-22T05:24:18.712Z",
+   "production": {
+    "copper-ore": 1101,
+    "copper-plate": 969,
+    "iron-plate": 5855,
+    "electronic-circuit": 268,
+    "electric-mining-drill": 29,
+    "coal": 3326
+   },
+   "copper_consumed": 691
+  }
+ ]
+}

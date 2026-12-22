@@ -1,0 +1,180 @@
+{
+  "attempt": "2026-12-21_21-00-34_PST-6dbbc8ef",
+  "job": "a13bc67d-1ec3-46fb-87be-d5c443e77fb7",
+  "order_utc": "2026-12-22T05:10:11.545Z",
+  "transfers": {
+    "extract_iron-plate": 613,
+    "insert_coal": 289,
+    "extract_coal": 240,
+    "extract_copper-plate": 84,
+    "insert_automation-science-pack": 9
+  },
+  "copper": [
+    [
+      "2026-12-22T05:06:41.100Z",
+      4
+    ],
+    [
+      "2026-12-22T05:06:41.482Z",
+      3
+    ],
+    [
+      "2026-12-22T05:06:50.948Z",
+      3
+    ],
+    [
+      "2026-12-22T05:06:50.998Z",
+      3
+    ],
+    [
+      "2026-12-22T05:07:41.362Z",
+      11
+    ],
+    [
+      "2026-12-22T05:07:41.832Z",
+      11
+    ],
+    [
+      "2026-12-22T05:08:10.628Z",
+      5
+    ],
+    [
+      "2026-12-22T05:08:11.194Z",
+      5
+    ],
+    [
+      "2026-12-22T05:10:03.859Z",
+      20
+    ],
+    [
+      "2026-12-22T05:10:03.994Z",
+      19
+    ]
+  ],
+  "batch": [
+    {
+      "tick": 25900,
+      "utc": "2026-12-22T05:10:10.579Z",
+      "used": {
+        "iron-plate": 341,
+        "copper-plate": 35,
+        "iron-gear-wheel": 89
+      },
+      "made": {
+        "iron-plate": 898,
+        "copper-plate": 86,
+        "iron-gear-wheel": 120
+      }
+    },
+    {
+      "tick": 25990,
+      "utc": "2026-12-22T05:10:12.716Z",
+      "used": {
+        "iron-plate": 347,
+        "copper-plate": 35,
+        "iron-gear-wheel": 89
+      },
+      "made": {
+        "iron-plate": 898,
+        "copper-plate": 87,
+        "iron-gear-wheel": 123
+      }
+    },
+    {
+      "tick": 26078,
+      "utc": "2026-12-22T05:10:14.714Z",
+      "used": {
+        "iron-plate": 351,
+        "copper-plate": 35,
+        "iron-gear-wheel": 89
+      },
+      "made": {
+        "iron-plate": 900,
+        "copper-plate": 88,
+        "iron-gear-wheel": 125
+      }
+    },
+    {
+      "tick": 26155,
+      "utc": "2026-12-22T05:10:16.790Z",
+      "used": {
+        "iron-plate": 357,
+        "copper-plate": 35,
+        "iron-gear-wheel": 89
+      },
+      "made": {
+        "iron-plate": 900,
+        "copper-plate": 88,
+        "iron-gear-wheel": 128
+      }
+    },
+    {
+      "tick": 26208,
+      "utc": "2026-12-22T05:10:19.207Z",
+      "used": {
+        "iron-plate": 361,
+        "copper-plate": 35,
+        "iron-gear-wheel": 89
+      },
+      "made": {
+        "iron-plate": 900,
+        "copper-plate": 88,
+        "iron-gear-wheel": 130
+      }
+    }
+  ],
+  "labs": [
+    [
+      22405,
+      1
+    ],
+    [
+      23531,
+      4
+    ],
+    [
+      24486,
+      2
+    ],
+    [
+      24903,
+      2
+    ],
+    [
+      26333,
+      1
+    ],
+    [
+      28944,
+      6
+    ],
+    [
+      29724,
+      4
+    ],
+    [
+      32414,
+      7
+    ],
+    [
+      33344,
+      4
+    ],
+    [
+      40088,
+      10
+    ]
+  ],
+  "derived": {
+    "estimated_copper": 49,
+    "net_gears": [
+      31,
+      34,
+      36,
+      39,
+      41
+    ],
+    "confirmed_red_delivered_before_order_target": 31,
+    "scope": "Aggregate reconstruction. Missing a direct inventory snapshot. The alternate sequence was not run."
+  }
+}

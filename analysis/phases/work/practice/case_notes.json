@@ -1,0 +1,1001 @@
+[
+  {
+    "run": "2026-12-21_20-58-34_PST-cb2f7bf3",
+    "reference": "jehor",
+    "minutes": {
+      "2": {
+        "observed_at": "2026-12-22T05:01:27.972Z",
+        "game_ticks": 7133,
+        "burner-mining-drill": 4,
+        "iron-plate": 45,
+        "iron-ore": 48,
+        "copper-plate": 0,
+        "coal": 0,
+        "electric-mining-drill": 0
+      },
+      "4": {
+        "observed_at": "2026-12-22T05:03:38.402Z",
+        "game_ticks": 14326,
+        "burner-mining-drill": 13,
+        "iron-plate": 213,
+        "iron-ore": 218,
+        "copper-plate": 0,
+        "coal": 0,
+        "electric-mining-drill": 0
+      },
+      "6": {
+        "observed_at": "2026-12-22T05:05:54.510Z",
+        "game_ticks": 21579,
+        "burner-mining-drill": 38,
+        "iron-plate": 545,
+        "iron-ore": 555,
+        "copper-plate": 85,
+        "coal": 86,
+        "electric-mining-drill": 0
+      },
+      "8": {
+        "observed_at": "2026-12-22T05:08:14.904Z",
+        "game_ticks": 28779,
+        "burner-mining-drill": 38,
+        "iron-plate": 877,
+        "iron-ore": 915,
+        "copper-plate": 265,
+        "coal": 506,
+        "electric-mining-drill": 0
+      }
+    },
+    "events": [
+      {
+        "input_no": 659,
+        "job": "348f3f8b-49b5-4fa8-982d-62bb55164b04",
+        "action": "build",
+        "at": "2026-12-22T05:01:07.138Z",
+        "slot": 4,
+        "requested": {
+          "name": "stone-furnace",
+          "anchor": {
+            "x": -23,
+            "y": 44
+          },
+          "direction": 12
+        },
+        "duration_seconds": 3.198,
+        "ok": true,
+        "error": null,
+        "center": {
+          "x": -22,
+          "y": 45
+        }
+      },
+      {
+        "input_no": 662,
+        "job": "348f3f8b-49b5-4fa8-982d-62bb55164b04",
+        "action": "build",
+        "at": "2026-12-22T05:01:07.138Z",
+        "slot": 5,
+        "requested": {
+          "name": "stone-furnace",
+          "anchor": {
+            "x": -21,
+            "y": 44
+          },
+          "direction": 12
+        },
+        "duration_seconds": 3.198,
+        "ok": true,
+        "error": null,
+        "center": {
+          "x": -20,
+          "y": 45
+        }
+      },
+      {
+        "input_no": 1429,
+        "job": "61bcc4af-8540-459f-a4ab-9c3588db0a6d",
+        "action": "build",
+        "at": "2026-12-22T05:02:33.709Z",
+        "slot": 2,
+        "requested": {
+          "name": "burner-mining-drill",
+          "anchor": {
+            "x": -23,
+            "y": 44
+          },
+          "direction": 12
+        },
+        "duration_seconds": 6.895,
+        "ok": false,
+        "error": "cannot_build",
+        "center": null
+      },
+      {
+        "input_no": 2116,
+        "job": "8f631f5a-f9bd-4fd2-8e94-84453ff336ec",
+        "action": "build",
+        "at": "2026-12-22T05:03:46.260Z",
+        "slot": 1,
+        "requested": {
+          "name": "burner-mining-drill",
+          "anchor": {
+            "x": -21,
+            "y": 44
+          },
+          "direction": 4
+        },
+        "duration_seconds": 2.085,
+        "ok": false,
+        "error": "cannot_build",
+        "center": null
+      },
+      {
+        "input_no": 3990,
+        "job": "df02834e-69f9-4e49-b2d9-f4a676a914c1",
+        "action": "build",
+        "at": "2026-12-22T05:05:59.559Z",
+        "slot": 0,
+        "requested": {
+          "name": "iron-chest",
+          "anchor": {
+            "x": 17,
+            "y": 6
+          },
+          "direction": 12
+        },
+        "duration_seconds": 0.05,
+        "ok": true,
+        "error": null,
+        "center": {
+          "x": 17.5,
+          "y": 6.5
+        }
+      }
+    ],
+    "scope": "Selected receipts from a practice observation. No outcome assigned."
+  },
+  {
+    "run": "2026-12-21_20-57-06_PST-f0c52c04",
+    "reference": "zaspar",
+    "minutes": {
+      "2": {
+        "observed_at": "2026-12-22T04:59:59.376Z",
+        "game_ticks": 7167,
+        "burner-mining-drill": 2,
+        "iron-plate": 41,
+        "iron-ore": 45,
+        "copper-plate": 0,
+        "coal": 0,
+        "electric-mining-drill": 0
+      },
+      "4": {
+        "observed_at": "2026-12-22T05:02:09.644Z",
+        "game_ticks": 14287,
+        "burner-mining-drill": 20,
+        "iron-plate": 241,
+        "iron-ore": 258,
+        "copper-plate": 0,
+        "coal": 0,
+        "electric-mining-drill": 0
+      },
+      "6": {
+        "observed_at": "2026-12-22T05:04:23.421Z",
+        "game_ticks": 21540,
+        "burner-mining-drill": 33,
+        "iron-plate": 620,
+        "iron-ore": 715,
+        "copper-plate": 0,
+        "coal": 78,
+        "electric-mining-drill": 0
+      },
+      "8": {
+        "observed_at": "2026-12-22T05:06:34.612Z",
+        "game_ticks": 28798,
+        "burner-mining-drill": 52,
+        "iron-plate": 738,
+        "iron-ore": 847,
+        "copper-plate": 0,
+        "coal": 560,
+        "electric-mining-drill": 0
+      },
+      "10": {
+        "observed_at": "2026-12-22T05:09:18.976Z",
+        "game_ticks": 35951,
+        "burner-mining-drill": 60,
+        "iron-plate": 991,
+        "iron-ore": 1059,
+        "copper-plate": 120,
+        "coal": 1280,
+        "electric-mining-drill": 0
+      }
+    },
+    "events": [
+      {
+        "input_no": 1979,
+        "job": "ae97c49a-3f14-44b4-ab07-739b89398583",
+        "action": "mine",
+        "at": "2026-12-22T05:01:54.241Z",
+        "slot": 0,
+        "requested": {
+          "targets": [
+            {
+              "x": 23,
+              "y": -69
+            }
+          ]
+        },
+        "duration_seconds": 0.046,
+        "ok": false,
+        "error": "no_entity",
+        "center": null
+      },
+      {
+        "input_no": 2045,
+        "job": "b2ac13f2-a8c0-4f3b-90e6-e2510cdf6467",
+        "action": "mine",
+        "at": "2026-12-22T05:03:10.260Z",
+        "slot": 0,
+        "requested": {
+          "targets": [
+            {
+              "x": 24,
+              "y": -78
+            }
+          ]
+        },
+        "duration_seconds": 54.78,
+        "ok": false,
+        "error": "cancelled",
+        "center": null
+      },
+      {
+        "input_no": 2110,
+        "job": "aecc2625-2c77-4b4a-95a8-4989f2b8b34f",
+        "action": "mine",
+        "at": "2026-12-22T05:03:22.143Z",
+        "slot": 0,
+        "requested": {
+          "targets": [
+            {
+              "x": 16,
+              "y": -59
+            }
+          ]
+        },
+        "duration_seconds": 0.011,
+        "ok": false,
+        "error": "no_entity",
+        "center": null
+      },
+      {
+        "input_no": 2230,
+        "job": "67d921f5-5b8e-4dfd-8190-f432d7187b66",
+        "action": "build",
+        "at": "2026-12-22T05:03:39.180Z",
+        "slot": 0,
+        "requested": {
+          "name": "burner-mining-drill",
+          "anchor": {
+            "x": -62,
+            "y": -77
+          },
+          "direction": 12
+        },
+        "duration_seconds": 11.381,
+        "ok": true,
+        "error": null,
+        "center": {
+          "x": -61,
+          "y": -76
+        }
+      }
+    ],
+    "scope": "Selected receipts from a practice observation. No outcome assigned.",
+    "iron_and_coal": [
+      {
+        "observed_at": "2026-12-22T05:05:48.343Z",
+        "game_ticks": 26068,
+        "burner-mining-drill": 50,
+        "iron-plate": 717,
+        "iron-ore": 814,
+        "copper-plate": 0,
+        "coal": 302,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:05:50.456Z",
+        "game_ticks": 26193,
+        "burner-mining-drill": 50,
+        "iron-plate": 718,
+        "iron-ore": 815,
+        "copper-plate": 0,
+        "coal": 313,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:05:52.444Z",
+        "game_ticks": 26312,
+        "burner-mining-drill": 51,
+        "iron-plate": 719,
+        "iron-ore": 815,
+        "copper-plate": 0,
+        "coal": 325,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:05:54.442Z",
+        "game_ticks": 26432,
+        "burner-mining-drill": 51,
+        "iron-plate": 719,
+        "iron-ore": 816,
+        "copper-plate": 0,
+        "coal": 334,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:05:56.514Z",
+        "game_ticks": 26555,
+        "burner-mining-drill": 51,
+        "iron-plate": 719,
+        "iron-ore": 816,
+        "copper-plate": 0,
+        "coal": 347,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:05:58.510Z",
+        "game_ticks": 26674,
+        "burner-mining-drill": 51,
+        "iron-plate": 719,
+        "iron-ore": 816,
+        "copper-plate": 0,
+        "coal": 358,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:06:00.515Z",
+        "game_ticks": 26792,
+        "burner-mining-drill": 51,
+        "iron-plate": 719,
+        "iron-ore": 816,
+        "copper-plate": 0,
+        "coal": 369,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:06:02.510Z",
+        "game_ticks": 26912,
+        "burner-mining-drill": 51,
+        "iron-plate": 719,
+        "iron-ore": 816,
+        "copper-plate": 0,
+        "coal": 378,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:06:04.528Z",
+        "game_ticks": 27033,
+        "burner-mining-drill": 51,
+        "iron-plate": 719,
+        "iron-ore": 816,
+        "copper-plate": 0,
+        "coal": 390,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:06:06.526Z",
+        "game_ticks": 27148,
+        "burner-mining-drill": 51,
+        "iron-plate": 719,
+        "iron-ore": 816,
+        "copper-plate": 0,
+        "coal": 398,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:06:08.525Z",
+        "game_ticks": 27268,
+        "burner-mining-drill": 51,
+        "iron-plate": 719,
+        "iron-ore": 816,
+        "copper-plate": 0,
+        "coal": 411,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:06:10.530Z",
+        "game_ticks": 27388,
+        "burner-mining-drill": 51,
+        "iron-plate": 719,
+        "iron-ore": 816,
+        "copper-plate": 0,
+        "coal": 421,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:06:12.544Z",
+        "game_ticks": 27508,
+        "burner-mining-drill": 51,
+        "iron-plate": 719,
+        "iron-ore": 816,
+        "copper-plate": 0,
+        "coal": 434,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:06:14.543Z",
+        "game_ticks": 27628,
+        "burner-mining-drill": 51,
+        "iron-plate": 719,
+        "iron-ore": 816,
+        "copper-plate": 0,
+        "coal": 445,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:06:16.544Z",
+        "game_ticks": 27748,
+        "burner-mining-drill": 51,
+        "iron-plate": 719,
+        "iron-ore": 816,
+        "copper-plate": 0,
+        "coal": 458,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:06:18.543Z",
+        "game_ticks": 27859,
+        "burner-mining-drill": 51,
+        "iron-plate": 719,
+        "iron-ore": 816,
+        "copper-plate": 0,
+        "coal": 467,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:06:20.542Z",
+        "game_ticks": 27977,
+        "burner-mining-drill": 51,
+        "iron-plate": 719,
+        "iron-ore": 816,
+        "copper-plate": 0,
+        "coal": 482,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:06:22.543Z",
+        "game_ticks": 28097,
+        "burner-mining-drill": 51,
+        "iron-plate": 719,
+        "iron-ore": 816,
+        "copper-plate": 0,
+        "coal": 491,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:06:24.542Z",
+        "game_ticks": 28217,
+        "burner-mining-drill": 51,
+        "iron-plate": 720,
+        "iron-ore": 816,
+        "copper-plate": 0,
+        "coal": 506,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:06:26.543Z",
+        "game_ticks": 28337,
+        "burner-mining-drill": 51,
+        "iron-plate": 722,
+        "iron-ore": 820,
+        "copper-plate": 0,
+        "coal": 515,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:06:28.542Z",
+        "game_ticks": 28457,
+        "burner-mining-drill": 51,
+        "iron-plate": 723,
+        "iron-ore": 826,
+        "copper-plate": 0,
+        "coal": 530,
+        "electric-mining-drill": 0
+      },
+      {
+        "observed_at": "2026-12-22T05:06:30.625Z",
+        "game_ticks": 28576,
+        "burner-mining-drill": 51,
+        "iron-plate": 730,
+        "iron-ore": 834,
+        "copper-plate": 0,
+        "coal": 539,
+        "electric-mining-drill": 0
+      }
+    ],
+    "refill": [
+      {
+        "at": "2026-12-22T05:06:23.326Z",
+        "id": "db8abfd5-25d1-422a-9721-df0398ba9fc3",
+        "qty": 1,
+        "entity": "stone-furnace",
+        "tile": {
+          "x": 26,
+          "y": -60
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:23.625Z",
+        "id": "4e1e6cdc-58e7-4dc8-a81e-d50d0352e077",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 28,
+          "y": -60
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:24.125Z",
+        "id": "c88b4312-effd-4920-bf12-a4755b328502",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 30,
+          "y": -60
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:24.758Z",
+        "id": "dbee44ab-fb68-497d-b9fb-df482a58828d",
+        "qty": 1,
+        "entity": "stone-furnace",
+        "tile": {
+          "x": 32,
+          "y": -60
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:24.941Z",
+        "id": "434b2efb-09ef-4360-b1ce-2202de61d589",
+        "qty": 1,
+        "entity": "stone-furnace",
+        "tile": {
+          "x": 27,
+          "y": -60
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:24.992Z",
+        "id": "188acd2e-5f55-4e28-91d1-1a54edd4558a",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 28,
+          "y": -61
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:25.042Z",
+        "id": "8b4cc43d-61e3-4a18-9c58-9b0a8fa953ed",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 30,
+          "y": -62
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:25.325Z",
+        "id": "92b7bb85-27a1-4efb-a173-289d799a29dc",
+        "qty": 1,
+        "entity": "stone-furnace",
+        "tile": {
+          "x": 33,
+          "y": -62
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:25.375Z",
+        "id": "5450ed15-3a9b-4ac5-b13c-344b0ddbba17",
+        "qty": 1,
+        "entity": "stone-furnace",
+        "tile": {
+          "x": 33,
+          "y": -61
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:25.425Z",
+        "id": "69b82153-8091-4dd1-b892-881af7c401b9",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 31,
+          "y": -61
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:25.491Z",
+        "id": "206d330f-ebe2-496b-bb82-fd5659f6d1fa",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 29,
+          "y": -61
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:25.542Z",
+        "id": "e97d4857-8dd7-4976-bc04-55c3e5decbdc",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 28,
+          "y": -62
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:25.591Z",
+        "id": "36508c94-f970-4ff0-9b98-1f7b40b40a15",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 28,
+          "y": -63
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:25.658Z",
+        "id": "0a4d7f60-1c35-4955-a05f-bd76ba2ebf4e",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 28,
+          "y": -65
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:25.842Z",
+        "id": "95981986-88de-4c5f-b028-d47f173771b1",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 29,
+          "y": -66
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:26.108Z",
+        "id": "e67e85f7-5054-4ec0-a2c4-589ff16e3a2a",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 30,
+          "y": -67
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:26.741Z",
+        "id": "e4cc69b5-61c1-44b7-8cff-9f477b828b00",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 31,
+          "y": -68
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:26.908Z",
+        "id": "933c6f82-8cb8-4207-9ee0-436fe55d98c8",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 30,
+          "y": -67
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:26.958Z",
+        "id": "538f4484-5d5a-4e6c-a4cb-6faec4aae549",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 29,
+          "y": -66
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:27.008Z",
+        "id": "38336cc1-16ff-4c3d-a0f4-12d65efefd92",
+        "qty": 1,
+        "entity": "stone-furnace",
+        "tile": {
+          "x": 27,
+          "y": -66
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:27.075Z",
+        "id": "b0f6b4b0-ba0c-4b3a-b8cf-2fc337e47e72",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 28,
+          "y": -69
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:27.492Z",
+        "id": "cfc404b4-13c4-4daa-9f6d-5fbe92d462d1",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 29,
+          "y": -70
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:28.125Z",
+        "id": "41b87887-aead-4bd6-8d6e-c0d3fb699585",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 30,
+          "y": -72
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:28.408Z",
+        "id": "8b2b7152-a989-4518-abee-b92bfdd42407",
+        "qty": 1,
+        "entity": "stone-furnace",
+        "tile": {
+          "x": 32,
+          "y": -73
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:28.692Z",
+        "id": "ba3bc801-8596-4b41-abbb-ebdfb63d864d",
+        "qty": 1,
+        "entity": "stone-furnace",
+        "tile": {
+          "x": 33,
+          "y": -71
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:28.741Z",
+        "id": "55210c67-8a34-4416-aca1-a899b086326f",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 31,
+          "y": -70
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:28.809Z",
+        "id": "d460e41c-eeb7-47bd-8c90-2f066d56e4b1",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 29,
+          "y": -71
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:28.877Z",
+        "id": "15c21672-d543-44a7-bca3-15040d57f5a3",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 28,
+          "y": -72
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:28.925Z",
+        "id": "3126a16e-0c4b-4948-afe9-8148f64c9b0d",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 28,
+          "y": -74
+        }
+      },
+      {
+        "at": "2026-12-22T05:06:28.992Z",
+        "id": "8aa857d6-830e-4f8b-b3f0-11da5323eecc",
+        "qty": 1,
+        "entity": "burner-mining-drill",
+        "tile": {
+          "x": 30,
+          "y": -75
+        }
+      }
+    ],
+    "east_iron_at_six": [
+      {
+        "role": "iron",
+        "drill": [
+          31,
+          -74
+        ],
+        "furnace": [
+          33,
+          -74
+        ],
+        "connected": true,
+        "expected_furnace_first": false,
+        "furnace_first": false,
+        "order_matches": true,
+        "drill_fuel": {
+          "coal": 7
+        },
+        "furnace_fuel": {
+          "coal": 3
+        },
+        "plates": 41
+      },
+      {
+        "role": "iron",
+        "drill": [
+          31,
+          -72
+        ],
+        "furnace": [
+          33,
+          -72
+        ],
+        "connected": true,
+        "expected_furnace_first": true,
+        "furnace_first": true,
+        "order_matches": true,
+        "drill_fuel": {
+          "coal": 7
+        },
+        "furnace_fuel": {
+          "coal": 3
+        },
+        "plates": 37
+      },
+      {
+        "role": "iron",
+        "drill": [
+          31,
+          -70
+        ],
+        "furnace": [
+          33,
+          -70
+        ],
+        "connected": true,
+        "expected_furnace_first": true,
+        "furnace_first": true,
+        "order_matches": true,
+        "drill_fuel": {
+          "coal": 9
+        },
+        "furnace_fuel": {
+          "coal": 3
+        },
+        "plates": 37
+      },
+      {
+        "role": "iron",
+        "drill": [
+          31,
+          -68
+        ],
+        "furnace": [
+          33,
+          -68
+        ],
+        "connected": true,
+        "expected_furnace_first": true,
+        "furnace_first": true,
+        "order_matches": true,
+        "drill_fuel": {
+          "coal": 7
+        },
+        "furnace_fuel": {
+          "coal": 3
+        },
+        "plates": 35
+      },
+      {
+        "role": "iron",
+        "drill": [
+          31,
+          -66
+        ],
+        "furnace": [
+          33,
+          -66
+        ],
+        "connected": true,
+        "expected_furnace_first": true,
+        "furnace_first": true,
+        "order_matches": true,
+        "drill_fuel": {
+          "coal": 7
+        },
+        "furnace_fuel": {
+          "coal": 3
+        },
+        "plates": 35
+      },
+      {
+        "role": "iron",
+        "drill": [
+          31,
+          -64
+        ],
+        "furnace": [
+          33,
+          -64
+        ],
+        "connected": true,
+        "expected_furnace_first": true,
+        "furnace_first": true,
+        "order_matches": true,
+        "drill_fuel": {
+          "coal": 7
+        },
+        "furnace_fuel": {
+          "coal": 3
+        },
+        "plates": 35
+      },
+      {
+        "role": "iron",
+        "drill": [
+          31,
+          -62
+        ],
+        "furnace": [
+          33,
+          -62
+        ],
+        "connected": true,
+        "expected_furnace_first": true,
+        "furnace_first": true,
+        "order_matches": true,
+        "drill_fuel": {
+          "coal": 7
+        },
+        "furnace_fuel": {
+          "coal": 3
+        },
+        "plates": 35
+      },
+      {
+        "role": "iron",
+        "drill": [
+          31,
+          -60
+        ],
+        "furnace": [
+          33,
+          -60
+        ],
+        "connected": true,
+        "expected_furnace_first": true,
+        "furnace_first": true,
+        "order_matches": true,
+        "drill_fuel": {
+          "coal": 7
+        },
+        "furnace_fuel": {
+          "coal": 3
+        },
+        "plates": 20
+      }
+    ],
+    "progress_check": {
+      "actor_time_utc_seconds": 1797916172.049727,
+      "input_no": 4047,
+      "record_tick": 20298,
+      "last_guide_input": 8257
+    }
+  }
+]

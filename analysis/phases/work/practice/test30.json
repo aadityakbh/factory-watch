@@ -1,0 +1,470 @@
+{
+  "run": "2026-12-21_18-11-59_PST-252fb49e",
+  "baseline_sha256": "cafa814db02e89931a2fb1dfeb820859da4a39c336e9a44bc4abfa8ce9f7173b",
+  "reference": null,
+  "role": null,
+  "matched_practice": false,
+  "runner_hashes": {
+    "harness": "be0d9e981cfac495e269eadb0ad6a43a0dcabd60497e9051e1dcb81fb03102de",
+    "instructions": "40e82a1957dd39851f97f8b4e299ad67a5163c9a4d3b5ba16be4f614f7743925",
+    "control_mod": "f53a1c4039a37822ee097a1fd31f72f367920057f86577a9f99462a9cfb10224",
+    "benchmark": "61dbcd271de1420e4ce85f3cc12db677a4e2637221a860ac212f67aa43b635fa"
+  },
+  "sources": {
+    "run.json": "70e9f2083205db5289f087d6d74dc1f2566b4154931db3943de4c1ff1a82f0ae",
+    "telemetry.jsonl": "7b65c6e01805463741671b27b5d7b79b4ceeb62def1095e935a356164c88856c",
+    "jobs.jsonl": "c1de2de35f6c0488aaf710fa284f50a42c7a4333fe9f9e2f87020179ec069028"
+  },
+  "outcome": {
+    "state": "stopped",
+    "reason": "Stopped by operator",
+    "verified_victory": false,
+    "record_eligible": false,
+    "practice_target_seconds": null,
+    "practice_before_target": null,
+    "last_game_seconds": 6378.45,
+    "last_sample_active_wall_seconds": 7082.913307209,
+    "run_elapsed_seconds": 7084.126575042,
+    "sample_warnings": {},
+    "evidence": "no verified victory before observation stopped"
+  },
+  "jobs": {
+    "submitted": 4441,
+    "finished": 4441,
+    "duplicates": {},
+    "unmatched_submissions": 0,
+    "issues": []
+  },
+  "actions": {
+    "requested": {
+      "extract": 1585,
+      "craft": 290,
+      "mine": 71,
+      "move": 509,
+      "build": 766,
+      "insert": 1855,
+      "research": 19,
+      "set-recipe": 51
+    },
+    "successful_slots": {
+      "extract": 1583,
+      "craft": 287,
+      "mine": 68,
+      "move": 501,
+      "build": 760,
+      "insert": 1851,
+      "research": 19,
+      "set-recipe": 51
+    },
+    "placements": {
+      "burner-mining-drill": 18,
+      "stone-furnace": 55,
+      "offshore-pump": 5,
+      "boiler": 5,
+      "steam-engine": 10,
+      "small-electric-pole": 189,
+      "lab": 14,
+      "assembling-machine-1": 47,
+      "inserter": 86,
+      "transport-belt": 128,
+      "iron-chest": 22,
+      "electric-mining-drill": 34,
+      "wooden-chest": 9,
+      "pipe": 46,
+      "gun-turret": 8,
+      "pumpjack": 1,
+      "pipe-to-ground": 68,
+      "oil-refinery": 1,
+      "chemical-plant": 2,
+      "storage-tank": 2,
+      "steel-furnace": 10
+    },
+    "directions_differ": 0,
+    "withdrawals": {
+      "salvage_iron-plate": 8,
+      "furnace_iron-plate": 14485,
+      "furnace_copper-plate": 6730,
+      "furnace_steel-plate": 419,
+      "furnace_stone-brick": 244,
+      "furnace_iron-ore": 2882
+    },
+    "mined": {
+      "other_coal": 1098,
+      "other_stone": 244,
+      "other_iron-ore": 407,
+      "other_wood": 195,
+      "other_small-electric-pole": 63,
+      "other_wooden-chest": 6,
+      "other_transport-belt": 48,
+      "other_inserter": 42,
+      "other_pipe-to-ground": 290,
+      "other_stone-furnace": 62,
+      "other_iron-plate": 900,
+      "other_copper-plate": 536,
+      "other_steel-plate": 1080,
+      "other_iron-gear-wheel": 241,
+      "other_electronic-circuit": 76,
+      "other_engine-unit": 100,
+      "other_automation-science-pack": 52,
+      "other_pistol": 15,
+      "other_firearm-magazine": 153,
+      "other_pipe": 49,
+      "other_logistic-science-pack": 27,
+      "other_boiler": 2,
+      "other_steam-engine": 4,
+      "other_offshore-pump": 2,
+      "other_gun-turret": 1,
+      "other_copper-ore": 330
+    },
+    "salvaged_iron": 8,
+    "first_unconfirmed_slot": {
+      "line": 148,
+      "slot": 0,
+      "action": "craft",
+      "request": {
+        "item": "steam-engine",
+        "count": 1
+      },
+      "error": "Insufficient ingredients"
+    }
+  },
+  "checkpoints": [
+    {
+      "minute": 2,
+      "game_ticks": 7089,
+      "burners": 2,
+      "drills": 0,
+      "iron": 19,
+      "copper": 0,
+      "used": {
+        "automation": 0,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 4,
+      "game_ticks": 14330,
+      "burners": 9,
+      "drills": 0,
+      "iron": 146,
+      "copper": 33,
+      "used": {
+        "automation": 0,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 6,
+      "game_ticks": 21484,
+      "burners": 9,
+      "drills": 0,
+      "iron": 326,
+      "copper": 92,
+      "used": {
+        "automation": 5,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 8,
+      "game_ticks": 28797,
+      "burners": 13,
+      "drills": 0,
+      "iron": 506,
+      "copper": 146,
+      "used": {
+        "automation": 17,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 10,
+      "game_ticks": 35967,
+      "burners": 13,
+      "drills": 0,
+      "iron": 686,
+      "copper": 201,
+      "used": {
+        "automation": 29,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 12,
+      "game_ticks": 43104,
+      "burners": 13,
+      "drills": 6,
+      "iron": 916,
+      "copper": 261,
+      "used": {
+        "automation": 39,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 14,
+      "game_ticks": 50395,
+      "burners": 13,
+      "drills": 6,
+      "iron": 1236,
+      "copper": 381,
+      "used": {
+        "automation": 49,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 16,
+      "game_ticks": 57592,
+      "burners": 13,
+      "drills": 9,
+      "iron": 1551,
+      "copper": 456,
+      "used": {
+        "automation": 83,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 18,
+      "game_ticks": 64782,
+      "burners": 13,
+      "drills": 13,
+      "iron": 2009,
+      "copper": 548,
+      "used": {
+        "automation": 141,
+        "logistic": 0,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 20,
+      "game_ticks": 71917,
+      "burners": 13,
+      "drills": 13,
+      "iron": 2483,
+      "copper": 686,
+      "used": {
+        "automation": 186,
+        "logistic": 6,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 30,
+      "game_ticks": 107969,
+      "burners": 13,
+      "drills": 13,
+      "iron": 4659,
+      "copper": 1166,
+      "used": {
+        "automation": 290,
+        "logistic": 111,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 40,
+      "game_ticks": 143967,
+      "burners": 13,
+      "drills": 17,
+      "iron": 7012,
+      "copper": 1800,
+      "used": {
+        "automation": 414,
+        "logistic": 234,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 50,
+      "game_ticks": 179983,
+      "burners": 13,
+      "drills": 20,
+      "iron": 7375,
+      "copper": 1889,
+      "used": {
+        "automation": 482,
+        "logistic": 293,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 60,
+      "game_ticks": 215924,
+      "burners": 13,
+      "drills": 26,
+      "iron": 8199,
+      "copper": 2201,
+      "used": {
+        "automation": 496,
+        "logistic": 307,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 90,
+      "game_ticks": 323955,
+      "burners": 17,
+      "drills": 34,
+      "iron": 15721,
+      "copper": 5329,
+      "used": {
+        "automation": 1042,
+        "logistic": 853,
+        "chemical": 0,
+        "production": 0,
+        "utility": 0
+      }
+    },
+    {
+      "minute": 102,
+      "game_ticks": 367150,
+      "burners": 17,
+      "drills": 34,
+      "iron": 19012,
+      "copper": 6679,
+      "used": {
+        "automation": 1243,
+        "logistic": 1054,
+        "chemical": 80,
+        "production": 0,
+        "utility": 0
+      }
+    }
+  ],
+  "first_six": {
+    "actions": {
+      "requested": {
+        "extract": 49,
+        "craft": 24,
+        "mine": 11,
+        "move": 18,
+        "build": 24,
+        "insert": 47,
+        "research": 1
+      },
+      "successful_slots": {
+        "extract": 49,
+        "craft": 23,
+        "mine": 11,
+        "move": 17,
+        "build": 24,
+        "insert": 47,
+        "research": 1
+      },
+      "placements": {
+        "burner-mining-drill": 10,
+        "stone-furnace": 9,
+        "offshore-pump": 1,
+        "boiler": 1,
+        "steam-engine": 1,
+        "small-electric-pole": 1,
+        "lab": 1
+      },
+      "directions_differ": 0,
+      "withdrawals": {
+        "salvage_iron-plate": 8,
+        "furnace_iron-plate": 212,
+        "furnace_copper-plate": 45
+      },
+      "mined": {
+        "other_coal": 141,
+        "other_stone": 149,
+        "other_iron-ore": 4,
+        "other_wood": 12
+      },
+      "salvaged_iron": 8,
+      "first_unconfirmed_slot": {
+        "line": 148,
+        "slot": 0,
+        "action": "craft",
+        "request": {
+          "item": "steam-engine",
+          "count": 1
+        },
+        "error": "Insufficient ingredients"
+      }
+    },
+    "scope": "Finished before a strictly later telemetry sample still below minute 6, conservative completion cutoff."
+  },
+  "reference_checks": {
+    "jehor": {
+      "scope": "negative control only, different or unverified start",
+      "counts": {
+        "expected_sites": 59,
+        "matched_sites": 0,
+        "present_sites": 0,
+        "expected_drills": 38,
+        "matched_drills": 0,
+        "initial_facing": 0,
+        "final_facing": 0,
+        "expected_pairs": 20,
+        "connected_pairs": 0,
+        "coal_links": 0,
+        "stone_links": 0,
+        "fuel_items": 0,
+        "plate_items": 0,
+        "connected_plate_items": 0
+      }
+    },
+    "zaspar": {
+      "scope": "negative control only, different or unverified start",
+      "counts": {
+        "expected_sites": 77,
+        "matched_sites": 0,
+        "present_sites": 0,
+        "expected_drills": 52,
+        "matched_drills": 0,
+        "initial_facing": 0,
+        "final_facing": 0,
+        "expected_pairs": 24,
+        "connected_pairs": 0,
+        "coal_links": 0,
+        "stone_links": 0,
+        "fuel_items": 0,
+        "plate_items": 0,
+        "connected_plate_items": 0
+      }
+    }
+  },
+  "strategy_evidence": "no identified reference execution",
+  "interpretation": "An overlapping site alone does not identify the policy. The practice result is never an official record. Retain early exits in the assigned count."
+}

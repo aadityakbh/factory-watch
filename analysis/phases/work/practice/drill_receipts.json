@@ -1,0 +1,6287 @@
+{
+ "106": {
+  "run": "2026-12-21_20-57-06_PST-f0c52c04",
+  "role": "reference",
+  "baseline": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+  "instructions": "a40a26351b6a1be70a0de62fb7c4d679c73952025dee4236099d02d9b24f5f77",
+  "actor": "0f1f690e35f4eedf107f2074717a5d024c337ced5ce36fe991f4d5f2bafb9cc1",
+  "guide": "9a326d191bbd5769273a4b1ba86ea9c1c7dd057942f61ff986031beea44dac91",
+  "route": "e6fb49630a050ead46941dbab47b45c6f3ba952600139fab6682aaf1ef85b6b1",
+  "route_rows": [
+   {
+    "input_no": 138,
+    "tick": 390,
+    "replay_byte": 32534,
+    "action": "begin_mining",
+    "x": -36.5,
+    "y": -19.5,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 333,
+    "tick": 1536,
+    "replay_byte": 36975,
+    "action": "begin_mining",
+    "x": 29.5,
+    "y": -78.5,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 375,
+    "tick": 1753,
+    "replay_byte": 38062,
+    "action": "build",
+    "subject": "burner-mining-drill",
+    "x": 29.0,
+    "y": -72.0,
+    "direction": "12",
+    "build_mode": "normal",
+    "item_basis": "pipette",
+    "position_basis": "direct_xy",
+    "remote": "0"
+   },
+   {
+    "input_no": 382,
+    "tick": 1777,
+    "replay_byte": 38158,
+    "action": "fast_entity_transfer",
+    "x": 26.5,
+    "y": -74.5,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 387,
+    "tick": 1794,
+    "replay_byte": 38217,
+    "action": "fast_entity_transfer",
+    "x": 26.5,
+    "y": -74.5,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 388,
+    "tick": 1804,
+    "replay_byte": 38252,
+    "action": "fast_entity_transfer",
+    "x": 26.5,
+    "y": -74.5,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 393,
+    "tick": 1837,
+    "replay_byte": 38307,
+    "action": "fast_entity_transfer",
+    "x": 26.5,
+    "y": -74.5,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 394,
+    "tick": 1845,
+    "replay_byte": 38320,
+    "action": "fast_entity_transfer",
+    "x": 26.5,
+    "y": -74.5,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 397,
+    "tick": 1875,
+    "replay_byte": 38375,
+    "action": "craft",
+    "subject": "burner-mining-drill",
+    "count": "1",
+    "remote": "0"
+   },
+   {
+    "input_no": 407,
+    "tick": 1917,
+    "replay_byte": 38494,
+    "action": "build",
+    "subject": "stone-furnace",
+    "x": 27.0,
+    "y": -72.0,
+    "direction": "12",
+    "build_mode": "normal",
+    "item_basis": "slot_filter",
+    "position_basis": "direct_xy",
+    "remote": "0"
+   },
+   {
+    "input_no": 418,
+    "tick": 2008,
+    "replay_byte": 38700,
+    "action": "build",
+    "subject": "burner-mining-drill",
+    "x": 29.0,
+    "y": -72.0,
+    "direction": "12",
+    "build_mode": "normal",
+    "item_basis": "pipette",
+    "position_basis": "direct_xy",
+    "remote": "0"
+   },
+   {
+    "input_no": 561,
+    "tick": 2761,
+    "replay_byte": 41755,
+    "action": "begin_mining",
+    "x": -12.5,
+    "y": -140.5,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 569,
+    "tick": 3234,
+    "replay_byte": 42016,
+    "action": "begin_mining",
+    "x": -24.3046875,
+    "y": -123.33984375,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 623,
+    "tick": 4048,
+    "replay_byte": 43536,
+    "action": "craft",
+    "subject": "burner-mining-drill",
+    "count": "1",
+    "remote": "0"
+   },
+   {
+    "input_no": 673,
+    "tick": 4277,
+    "replay_byte": 44617,
+    "action": "build",
+    "subject": "burner-mining-drill",
+    "x": 29.0,
+    "y": -70.0,
+    "direction": "12",
+    "build_mode": "normal",
+    "item_basis": "resource_pipette_grid",
+    "position_basis": "direct_xy",
+    "remote": "0"
+   }
+  ],
+  "guide_rows": [
+   {
+    "n": 17,
+    "record_tick": 390,
+    "record_time": "00:06",
+    "input_no": 138,
+    "action": "mine",
+    "payload": {
+     "targets": [
+      {
+       "x": -37,
+       "y": -20
+      }
+     ]
+    },
+    "confidence": "inferred",
+    "note": "Mine key held 6.3 s on tile (-37,-20) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs ONE piece of ore; if it was ore the record dug about one piece per 2 s held."
+   },
+   {
+    "n": 30,
+    "record_tick": 1536,
+    "record_time": "00:25",
+    "input_no": 333,
+    "action": "mine",
+    "payload": {
+     "targets": [
+      {
+       "x": 29,
+       "y": -79
+      }
+     ]
+    },
+    "confidence": "inferred",
+    "note": "Mine key held 1.3 s on tile (29,-79) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs ONE piece of ore; if it was ore the record dug about one piece per 2 s held."
+   },
+   {
+    "n": 31,
+    "record_tick": 1753,
+    "record_time": "00:29",
+    "input_no": 375,
+    "action": "build",
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -73
+       },
+       "direction": 12
+      }
+     ]
+    },
+    "confidence": "inferred",
+    "note": "EARLY CLICK, not sent: the second burner drill is clicked here before it can be afforded (the drill is crafted by input 397); the real placement is the second click, input 418. First normal click for burner-mining-drill at centre (29,-72) facing west. Position and facing are recorded; the item comes from cursor tracking (pipette) and the click was never confirmed as placed.",
+    "skip": "early-click",
+    "soft_fail": true,
+    "repeated_by_line": [
+     39
+    ]
+   },
+   {
+    "n": 32,
+    "record_tick": 1777,
+    "record_time": "00:29",
+    "input_no": 382,
+    "action": "extract",
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    },
+    "confidence": "inferred",
+    "note": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspar_burners.json) puts this stone-furnace on the iron line. The record often clicks several times while waiting for output; a \"source_empty\" answer is normal and the driver moves on.",
+    "soft_fail": true
+   },
+   {
+    "n": 33,
+    "record_tick": 1794,
+    "record_time": "00:29",
+    "input_no": 387,
+    "action": "extract",
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    },
+    "confidence": "inferred",
+    "note": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspar_burners.json) puts this stone-furnace on the iron line. The record often clicks several times while waiting for output; a \"source_empty\" answer is normal and the driver moves on.",
+    "soft_fail": true
+   },
+   {
+    "n": 34,
+    "record_tick": 1804,
+    "record_time": "00:30",
+    "input_no": 388,
+    "action": "extract",
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    },
+    "confidence": "inferred",
+    "note": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspar_burners.json) puts this stone-furnace on the iron line. The record often clicks several times while waiting for output; a \"source_empty\" answer is normal and the driver moves on.",
+    "soft_fail": true
+   },
+   {
+    "n": 35,
+    "record_tick": 1837,
+    "record_time": "00:30",
+    "input_no": 393,
+    "action": "extract",
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    },
+    "confidence": "inferred",
+    "note": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspar_burners.json) puts this stone-furnace on the iron line. The record often clicks several times while waiting for output; a \"source_empty\" answer is normal and the driver moves on.",
+    "soft_fail": true
+   },
+   {
+    "n": 36,
+    "record_tick": 1845,
+    "record_time": "00:30",
+    "input_no": 394,
+    "action": "extract",
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    },
+    "confidence": "inferred",
+    "note": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspar_burners.json) puts this stone-furnace on the iron line. The record often clicks several times while waiting for output; a \"source_empty\" answer is normal and the driver moves on.",
+    "soft_fail": true
+   },
+   {
+    "n": 37,
+    "record_tick": 1875,
+    "record_time": "00:31",
+    "input_no": 397,
+    "action": "craft",
+    "payload": {
+     "item": "burner-mining-drill",
+     "count": 1
+    },
+    "confidence": "recorded",
+    "note": "Hand-craft request; count is recipe runs, as in the record."
+   },
+   {
+    "n": 38,
+    "record_tick": 1917,
+    "record_time": "00:31",
+    "input_no": 407,
+    "action": "build",
+    "payload": {
+     "entities": [
+      {
+       "name": "stone-furnace",
+       "anchor": {
+        "x": 26,
+        "y": -73
+       },
+       "direction": 12
+      }
+     ]
+    },
+    "confidence": "inferred",
+    "note": "First normal click for stone-furnace at centre (27,-72) facing west. Position and facing are recorded; the item comes from cursor tracking (slot_filter) and the click was never confirmed as placed."
+   },
+   {
+    "n": 39,
+    "record_tick": 2008,
+    "record_time": "00:33",
+    "input_no": 418,
+    "action": "build",
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -73
+       },
+       "direction": 12
+      }
+     ]
+    },
+    "confidence": "inferred",
+    "note": "Record clicked burner-mining-drill again at centre (29,-72) facing west. Clicks are requests, not receipts: if an earlier click (follow line [31]) placed it the driver skips this one; if that click failed (for example the item was not yet crafted) this is the real placement.",
+    "if_line_done": [
+     31
+    ],
+    "then": {
+     "action": "skip"
+    }
+   },
+   {
+    "n": 58,
+    "record_tick": 2761,
+    "record_time": "00:46",
+    "input_no": 561,
+    "action": "mine",
+    "payload": {
+     "targets": [
+      {
+       "x": -13,
+       "y": -141
+      }
+     ]
+    },
+    "confidence": "inferred",
+    "note": "Mine key held 6.5 s on tile (-13,-141) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs ONE piece of ore; if it was ore the record dug about one piece per 2 s held."
+   },
+   {
+    "n": 60,
+    "record_tick": 3234,
+    "record_time": "00:53",
+    "input_no": 569,
+    "action": "mine",
+    "payload": {
+     "targets": [
+      {
+       "x": -25,
+       "y": -124
+      }
+     ]
+    },
+    "confidence": "inferred",
+    "note": "Mine key held 6.3 s on tile (-25,-124) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs ONE piece of ore; if it was ore the record dug about one piece per 2 s held."
+   },
+   {
+    "n": 65,
+    "record_tick": 4048,
+    "record_time": "01:07",
+    "input_no": 623,
+    "action": "craft",
+    "payload": {
+     "item": "burner-mining-drill",
+     "count": 1
+    },
+    "confidence": "recorded",
+    "note": "Hand-craft request; count is recipe runs, as in the record."
+   },
+   {
+    "n": 66,
+    "record_tick": 4277,
+    "record_time": "01:11",
+    "input_no": 673,
+    "action": "build",
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -71
+       },
+       "direction": 12
+      }
+     ]
+    },
+    "confidence": "inferred",
+    "note": "First normal click for burner-mining-drill at centre (29,-70) facing west. Position and facing are recorded; the item comes from cursor tracking (resource_pipette_grid) and the click was never confirmed as placed."
+   }
+  ],
+  "jobs": [
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:03.011Z",
+    "job_id": "3f3992b7-5151-4b7a-8b5e-1bada2c949ab",
+    "action": "mine",
+    "idempotency_key": "route-b5f88dabd87533320b77f5c62b13",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:03.011Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "targets": [
+      {
+       "x": -37,
+       "y": -20
+      }
+     ]
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:11.590Z",
+    "job_id": "3f3992b7-5151-4b7a-8b5e-1bada2c949ab",
+    "action": "mine",
+    "idempotency_key": "route-b5f88dabd87533320b77f5c62b13",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:03.011Z",
+    "started_at": "2026-12-22T04:58:03.012Z",
+    "completed_at": "2026-12-22T04:58:11.590Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "status": "done",
+      "ok": true,
+      "name": "huge-rock",
+      "x": -37,
+      "y": -20,
+      "mined_count": 77,
+      "items": {
+       "coal": 44,
+       "stone": 33
+      },
+      "entity": {
+       "name": "huge-rock",
+       "center": {
+        "x": -35.6875,
+        "y": -18.3125
+       }
+      },
+      "movement": {
+       "distance": 21.10612062960497,
+       "duration_ms": 2433.3333333333335,
+       "game_ticks": 146,
+       "final_position": {
+        "x": -35.8203125,
+        "y": -14.59375
+       }
+      },
+      "game_ticks": 508,
+      "wall_duration_ms": 8576
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "targets": [
+      {
+       "x": -37,
+       "y": -20
+      }
+     ]
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:23.134Z",
+    "job_id": "ae801ea3-5f4b-4cc4-9902-5b36f5e366a1",
+    "action": "mine",
+    "idempotency_key": "route-10d12f2dc164ff22c517ff32c25a",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:23.134Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "targets": [
+      {
+       "x": 29,
+       "y": -79
+      }
+     ]
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:25.889Z",
+    "job_id": "ae801ea3-5f4b-4cc4-9902-5b36f5e366a1",
+    "action": "mine",
+    "idempotency_key": "route-10d12f2dc164ff22c517ff32c25a",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:23.134Z",
+    "started_at": "2026-12-22T04:58:23.135Z",
+    "completed_at": "2026-12-22T04:58:25.889Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "status": "done",
+      "ok": true,
+      "name": "iron-ore",
+      "x": 29,
+      "y": -79,
+      "mined_count": 1,
+      "items": {
+       "iron-ore": 1
+      },
+      "entity": {
+       "name": "iron-ore",
+       "center": {
+        "x": 29.5,
+        "y": -78.5
+       }
+      },
+      "movement": {
+       "distance": 5.510133416413437,
+       "duration_ms": 633.3333333333334,
+       "game_ticks": 38,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      },
+      "game_ticks": 160,
+      "wall_duration_ms": 2753
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "targets": [
+      {
+       "x": 29,
+       "y": -79
+      }
+     ]
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:25.935Z",
+    "job_id": "f9d11108-e899-4981-bfc1-477593e0b1d7",
+    "action": "extract",
+    "idempotency_key": "route-bb402d93853311669052cb76a774",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:25.935Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:25.956Z",
+    "job_id": "f9d11108-e899-4981-bfc1-477593e0b1d7",
+    "action": "extract",
+    "idempotency_key": "route-bb402d93853311669052cb76a774",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:25.935Z",
+    "started_at": "2026-12-22T04:58:25.936Z",
+    "completed_at": "2026-12-22T04:58:25.956Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:25.988Z",
+    "job_id": "17f9da2c-a4bd-4d59-bdf6-3d3cb470ae33",
+    "action": "extract",
+    "idempotency_key": "route-1d4a6cc349abb473f49ef29fde41",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:25.988Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:26.022Z",
+    "job_id": "17f9da2c-a4bd-4d59-bdf6-3d3cb470ae33",
+    "action": "extract",
+    "idempotency_key": "route-1d4a6cc349abb473f49ef29fde41",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:25.988Z",
+    "started_at": "2026-12-22T04:58:25.988Z",
+    "completed_at": "2026-12-22T04:58:26.022Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:26.041Z",
+    "job_id": "2a0cb43e-0f4a-410a-b705-c59bae720cbe",
+    "action": "extract",
+    "idempotency_key": "route-6d1d48e87b5a60616ba8199af85e",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:26.041Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:26.072Z",
+    "job_id": "2a0cb43e-0f4a-410a-b705-c59bae720cbe",
+    "action": "extract",
+    "idempotency_key": "route-6d1d48e87b5a60616ba8199af85e",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:26.041Z",
+    "started_at": "2026-12-22T04:58:26.041Z",
+    "completed_at": "2026-12-22T04:58:26.072Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:26.098Z",
+    "job_id": "afd4de53-b385-4067-b06b-8f07f42e3230",
+    "action": "extract",
+    "idempotency_key": "route-80d1bcee06a2e375787482232a43",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:26.098Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:26.122Z",
+    "job_id": "afd4de53-b385-4067-b06b-8f07f42e3230",
+    "action": "extract",
+    "idempotency_key": "route-80d1bcee06a2e375787482232a43",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:26.098Z",
+    "started_at": "2026-12-22T04:58:26.098Z",
+    "completed_at": "2026-12-22T04:58:26.122Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:26.151Z",
+    "job_id": "8e30009a-1936-4110-9ad4-73f848455f9e",
+    "action": "extract",
+    "idempotency_key": "route-05978f48c14721baae45974a2360",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:26.151Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:26.172Z",
+    "job_id": "8e30009a-1936-4110-9ad4-73f848455f9e",
+    "action": "extract",
+    "idempotency_key": "route-05978f48c14721baae45974a2360",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:26.151Z",
+    "started_at": "2026-12-22T04:58:26.152Z",
+    "completed_at": "2026-12-22T04:58:26.172Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:26.675Z",
+    "job_id": "06ff67d4-4798-446f-ad5f-4b45eda8ec46",
+    "action": "extract",
+    "idempotency_key": "route-66a6029c62262e55e250047e29ec",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:26.675Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:26.705Z",
+    "job_id": "06ff67d4-4798-446f-ad5f-4b45eda8ec46",
+    "action": "extract",
+    "idempotency_key": "route-66a6029c62262e55e250047e29ec",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:26.675Z",
+    "started_at": "2026-12-22T04:58:26.676Z",
+    "completed_at": "2026-12-22T04:58:26.705Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:27.191Z",
+    "job_id": "00282249-c8c3-4490-95e1-cb4bd2eea223",
+    "action": "extract",
+    "idempotency_key": "route-006d5ab9cf689137cf3d70c8f360",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:27.191Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:27.222Z",
+    "job_id": "00282249-c8c3-4490-95e1-cb4bd2eea223",
+    "action": "extract",
+    "idempotency_key": "route-006d5ab9cf689137cf3d70c8f360",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:27.191Z",
+    "started_at": "2026-12-22T04:58:27.192Z",
+    "completed_at": "2026-12-22T04:58:27.222Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:27.709Z",
+    "job_id": "a82985d5-6c83-4fc0-b8ff-80df1e122fd1",
+    "action": "extract",
+    "idempotency_key": "route-37e6f441ff6070c013111857275d",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:27.709Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:27.739Z",
+    "job_id": "a82985d5-6c83-4fc0-b8ff-80df1e122fd1",
+    "action": "extract",
+    "idempotency_key": "route-37e6f441ff6070c013111857275d",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:27.709Z",
+    "started_at": "2026-12-22T04:58:27.710Z",
+    "completed_at": "2026-12-22T04:58:27.739Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:28.228Z",
+    "job_id": "748085d1-13bf-4c62-bd54-973bd15f28fb",
+    "action": "extract",
+    "idempotency_key": "route-16dd8c18bbd0681f4952eb37d3ad",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:28.228Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:28.255Z",
+    "job_id": "748085d1-13bf-4c62-bd54-973bd15f28fb",
+    "action": "extract",
+    "idempotency_key": "route-16dd8c18bbd0681f4952eb37d3ad",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:28.228Z",
+    "started_at": "2026-12-22T04:58:28.229Z",
+    "completed_at": "2026-12-22T04:58:28.255Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:28.741Z",
+    "job_id": "dd685b18-9b59-42aa-ad00-62f1cd11baf8",
+    "action": "extract",
+    "idempotency_key": "route-2700ab555cf746917d28c71e316d",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:28.741Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:28.772Z",
+    "job_id": "dd685b18-9b59-42aa-ad00-62f1cd11baf8",
+    "action": "extract",
+    "idempotency_key": "route-2700ab555cf746917d28c71e316d",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:28.741Z",
+    "started_at": "2026-12-22T04:58:28.742Z",
+    "completed_at": "2026-12-22T04:58:28.772Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:29.258Z",
+    "job_id": "36e288ca-9863-41ff-a602-85a678ffbac8",
+    "action": "extract",
+    "idempotency_key": "route-bcd62f3a7f9ff4a3cbfca02d9e8b",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:29.258Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:29.288Z",
+    "job_id": "36e288ca-9863-41ff-a602-85a678ffbac8",
+    "action": "extract",
+    "idempotency_key": "route-bcd62f3a7f9ff4a3cbfca02d9e8b",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:29.258Z",
+    "started_at": "2026-12-22T04:58:29.259Z",
+    "completed_at": "2026-12-22T04:58:29.288Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:29.775Z",
+    "job_id": "e5cb66e7-3268-4260-b120-70f9dd5fe713",
+    "action": "extract",
+    "idempotency_key": "route-730f2079d6b0fcb7ef914d7c47b5",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:29.775Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:29.807Z",
+    "job_id": "e5cb66e7-3268-4260-b120-70f9dd5fe713",
+    "action": "extract",
+    "idempotency_key": "route-730f2079d6b0fcb7ef914d7c47b5",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:29.775Z",
+    "started_at": "2026-12-22T04:58:29.776Z",
+    "completed_at": "2026-12-22T04:58:29.807Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:30.291Z",
+    "job_id": "9ec925c9-3edb-4fe6-bb5b-fa829ce8b78e",
+    "action": "extract",
+    "idempotency_key": "route-bc95d473444bd8aaea24d4cb6c8a",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:30.291Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:30.324Z",
+    "job_id": "9ec925c9-3edb-4fe6-bb5b-fa829ce8b78e",
+    "action": "extract",
+    "idempotency_key": "route-bc95d473444bd8aaea24d4cb6c8a",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:30.291Z",
+    "started_at": "2026-12-22T04:58:30.292Z",
+    "completed_at": "2026-12-22T04:58:30.324Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": true,
+      "entity": "stone-furnace",
+      "removed": 1,
+      "inserted": 1,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:30.356Z",
+    "job_id": "2286b0b2-6eb0-4121-8635-47bba4f34664",
+    "action": "craft",
+    "idempotency_key": "route-b4c56377a185690e9f79a613a71e",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:30.356Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "item": "burner-mining-drill",
+     "count": 1
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:30.376Z",
+    "job_id": "2286b0b2-6eb0-4121-8635-47bba4f34664",
+    "action": "craft",
+    "idempotency_key": "route-b4c56377a185690e9f79a613a71e",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:30.356Z",
+    "started_at": "2026-12-22T04:58:30.357Z",
+    "completed_at": "2026-12-22T04:58:30.376Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "recipe": "burner-mining-drill",
+      "count": 1,
+      "queued": 1,
+      "ok": true
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "item": "burner-mining-drill",
+     "count": 1
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:30.410Z",
+    "job_id": "8e09c75b-9012-4d32-aad8-b974cadca085",
+    "action": "build",
+    "idempotency_key": "route-98937feacb3fcdfedcf5bc86f043",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:30.410Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entities": [
+      {
+       "name": "stone-furnace",
+       "anchor": {
+        "x": 26,
+        "y": -73
+       },
+       "direction": 12
+      }
+     ]
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:30.456Z",
+    "job_id": "8e09c75b-9012-4d32-aad8-b974cadca085",
+    "action": "build",
+    "idempotency_key": "route-98937feacb3fcdfedcf5bc86f043",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:30.410Z",
+    "started_at": "2026-12-22T04:58:30.411Z",
+    "completed_at": "2026-12-22T04:58:30.456Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": true,
+      "name": "stone-furnace",
+      "placed_with_item": "stone-furnace",
+      "requested_anchor": {
+       "x": 26,
+       "y": -73
+      },
+      "actual_center": {
+       "x": 27,
+       "y": -72
+      },
+      "occupied_tiles": {
+       "min_x": 26,
+       "min_y": -73,
+       "max_x": 27,
+       "max_y": -72,
+       "width": 2,
+       "height": 2
+      },
+      "direction": 0,
+      "cursor_cleared": true,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entities": [
+      {
+       "name": "stone-furnace",
+       "anchor": {
+        "x": 26,
+        "y": -73
+       },
+       "direction": 12
+      }
+     ]
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:30.464Z",
+    "job_id": "9600a61d-d4e9-41dd-bb87-932d2f079f36",
+    "action": "build",
+    "idempotency_key": "route-75454bd034a11be90bce06f245db",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:30.464Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -73
+       },
+       "direction": 12
+      }
+     ]
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:30.506Z",
+    "job_id": "9600a61d-d4e9-41dd-bb87-932d2f079f36",
+    "action": "build",
+    "idempotency_key": "route-75454bd034a11be90bce06f245db",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:30.464Z",
+    "started_at": "2026-12-22T04:58:30.464Z",
+    "completed_at": "2026-12-22T04:58:30.506Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "missing_item",
+      "name": "burner-mining-drill",
+      "required_item": {
+       "name": "burner-mining-drill",
+       "count": 1
+      },
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -73
+       },
+       "direction": 12
+      }
+     ]
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:51.313Z",
+    "job_id": "75c74df1-1e4a-46a0-b04e-f33727a54334",
+    "action": "build",
+    "idempotency_key": "route-86dd42896bc03f6257db0ebee4f9",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:51.313Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -73
+       },
+       "direction": 12
+      }
+     ]
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:58:51.377Z",
+    "job_id": "75c74df1-1e4a-46a0-b04e-f33727a54334",
+    "action": "build",
+    "idempotency_key": "route-86dd42896bc03f6257db0ebee4f9",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:51.313Z",
+    "started_at": "2026-12-22T04:58:51.314Z",
+    "completed_at": "2026-12-22T04:58:51.377Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": true,
+      "name": "burner-mining-drill",
+      "placed_with_item": "burner-mining-drill",
+      "requested_anchor": {
+       "x": 28,
+       "y": -73
+      },
+      "actual_center": {
+       "x": 29,
+       "y": -72
+      },
+      "occupied_tiles": {
+       "min_x": 28,
+       "min_y": -73,
+       "max_x": 29,
+       "max_y": -72,
+       "width": 2,
+       "height": 2
+      },
+      "direction": 12,
+      "cursor_cleared": true,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -73
+       },
+       "direction": 12
+      }
+     ]
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:58:52.682Z",
+    "job_id": "735d0faa-9877-408d-90d2-81bef4825772",
+    "action": "mine",
+    "idempotency_key": "route-e00a8ffb012684ff854505b8f1cd",
+    "status": "queued",
+    "created_at": "2026-12-22T04:58:52.682Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "targets": [
+      {
+       "x": -13,
+       "y": -141
+      }
+     ]
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:59:08.956Z",
+    "job_id": "735d0faa-9877-408d-90d2-81bef4825772",
+    "action": "mine",
+    "idempotency_key": "route-e00a8ffb012684ff854505b8f1cd",
+    "status": "completed",
+    "created_at": "2026-12-22T04:58:52.682Z",
+    "started_at": "2026-12-22T04:58:52.684Z",
+    "completed_at": "2026-12-22T04:59:08.956Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "status": "done",
+      "ok": true,
+      "name": "huge-rock",
+      "x": -13,
+      "y": -141,
+      "mined_count": 66,
+      "items": {
+       "coal": 27,
+       "stone": 39
+      },
+      "entity": {
+       "name": "huge-rock",
+       "center": {
+        "x": -11.5625,
+        "y": -139.9375
+       }
+      },
+      "movement": {
+       "distance": 85.31613473088174,
+       "duration_ms": 9650,
+       "game_ticks": 579,
+       "final_position": {
+        "x": -14.5234375,
+        "y": -136.7421875
+       }
+      },
+      "game_ticks": 941,
+      "wall_duration_ms": 16269
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "targets": [
+      {
+       "x": -13,
+       "y": -141
+      }
+     ]
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:59:09.190Z",
+    "job_id": "ba1a1b77-5483-447b-b64a-e68ff644da2b",
+    "action": "mine",
+    "idempotency_key": "route-2211e6b744339213d6cc7faa1bba",
+    "status": "queued",
+    "created_at": "2026-12-22T04:59:09.190Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "targets": [
+      {
+       "x": -25,
+       "y": -124
+      }
+     ]
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:59:16.806Z",
+    "job_id": "ba1a1b77-5483-447b-b64a-e68ff644da2b",
+    "action": "mine",
+    "idempotency_key": "route-2211e6b744339213d6cc7faa1bba",
+    "status": "completed",
+    "created_at": "2026-12-22T04:59:09.190Z",
+    "started_at": "2026-12-22T04:59:09.191Z",
+    "completed_at": "2026-12-22T04:59:16.806Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "status": "done",
+      "ok": true,
+      "name": "huge-rock",
+      "x": -25,
+      "y": -124,
+      "mined_count": 82,
+      "items": {
+       "coal": 34,
+       "stone": 48
+      },
+      "entity": {
+       "name": "huge-rock",
+       "center": {
+        "x": -26,
+        "y": -123.625
+       }
+      },
+      "movement": {
+       "distance": 13.274824962431843,
+       "duration_ms": 1533.3333333333333,
+       "game_ticks": 92,
+       "final_position": {
+        "x": -23.91015625,
+        "y": -127.35546875
+       }
+      },
+      "game_ticks": 454,
+      "wall_duration_ms": 7613
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "targets": [
+      {
+       "x": -25,
+       "y": -124
+      }
+     ]
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:59:29.624Z",
+    "job_id": "7019cc47-c200-4d18-8b1a-c4d53999ff5d",
+    "action": "craft",
+    "idempotency_key": "route-f0c075389ba8da0193ca597f4bae",
+    "status": "queued",
+    "created_at": "2026-12-22T04:59:29.624Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "item": "burner-mining-drill",
+     "count": 1
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:59:29.639Z",
+    "job_id": "7019cc47-c200-4d18-8b1a-c4d53999ff5d",
+    "action": "craft",
+    "idempotency_key": "route-f0c075389ba8da0193ca597f4bae",
+    "status": "completed",
+    "created_at": "2026-12-22T04:59:29.624Z",
+    "started_at": "2026-12-22T04:59:29.625Z",
+    "completed_at": "2026-12-22T04:59:29.639Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "recipe": "burner-mining-drill",
+      "count": 1,
+      "queued": 1,
+      "ok": true
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "item": "burner-mining-drill",
+     "count": 1
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:59:29.677Z",
+    "job_id": "8e62a131-a1f4-4d8e-b14a-0999beedd5e3",
+    "action": "build",
+    "idempotency_key": "route-79cb68bdd104f845e71eacba3bcf",
+    "status": "queued",
+    "created_at": "2026-12-22T04:59:29.677Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -71
+       },
+       "direction": 12
+      }
+     ]
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:59:31.124Z",
+    "job_id": "8e62a131-a1f4-4d8e-b14a-0999beedd5e3",
+    "action": "build",
+    "idempotency_key": "route-79cb68bdd104f845e71eacba3bcf",
+    "status": "completed",
+    "created_at": "2026-12-22T04:59:29.677Z",
+    "started_at": "2026-12-22T04:59:29.678Z",
+    "completed_at": "2026-12-22T04:59:31.124Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "missing_item",
+      "name": "burner-mining-drill",
+      "required_item": {
+       "name": "burner-mining-drill",
+       "count": 1
+      },
+      "movement": {
+       "distance": 12.229301932523004,
+       "duration_ms": 1383.3333333333333,
+       "game_ticks": 83,
+       "final_position": {
+        "x": 26.88671875,
+        "y": -70.02734375
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -71
+       },
+       "direction": 12
+      }
+     ]
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T04:59:34.274Z",
+    "job_id": "0de84a48-537a-4578-b2c7-3840bc2e5cf5",
+    "action": "build",
+    "idempotency_key": "route-528861721eff42ce4b14dafb48e8",
+    "status": "queued",
+    "created_at": "2026-12-22T04:59:34.274Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -71
+       },
+       "direction": 12
+      }
+     ]
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T04:59:34.324Z",
+    "job_id": "0de84a48-537a-4578-b2c7-3840bc2e5cf5",
+    "action": "build",
+    "idempotency_key": "route-528861721eff42ce4b14dafb48e8",
+    "status": "completed",
+    "created_at": "2026-12-22T04:59:34.274Z",
+    "started_at": "2026-12-22T04:59:34.276Z",
+    "completed_at": "2026-12-22T04:59:34.324Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": true,
+      "name": "burner-mining-drill",
+      "placed_with_item": "burner-mining-drill",
+      "requested_anchor": {
+       "x": 28,
+       "y": -71
+      },
+      "actual_center": {
+       "x": 29,
+       "y": -70
+      },
+      "occupied_tiles": {
+       "min_x": 28,
+       "min_y": -71,
+       "max_x": 29,
+       "max_y": -70,
+       "width": 2,
+       "height": 2
+      },
+      "direction": 12,
+      "cursor_cleared": true,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 26.88671875,
+        "y": -70.02734375
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -71
+       },
+       "direction": 12
+      }
+     ]
+    }
+   }
+  ],
+  "links": [
+   {
+    "time": 1797915483.012407,
+    "inputs": [
+     138
+    ],
+    "job_id": "3f3992b7-5151-4b7a-8b5e-1bada2c949ab",
+    "action": "mine",
+    "why": "Mine the rock selected at the recorded click",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915491.651288,
+    "inputs": [
+     138
+    ],
+    "job_id": "3f3992b7-5151-4b7a-8b5e-1bada2c949ab",
+    "action": "mine",
+    "why": "Mine the rock selected at the recorded click",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "status": "done",
+      "ok": true,
+      "name": "huge-rock",
+      "x": -37,
+      "y": -20,
+      "mined_count": 77,
+      "items": {
+       "coal": 44,
+       "stone": 33
+      },
+      "entity": {
+       "name": "huge-rock",
+       "center": {
+        "x": -35.6875,
+        "y": -18.3125
+       }
+      },
+      "movement": {
+       "distance": 21.10612062960497,
+       "duration_ms": 2433.3333333333335,
+       "game_ticks": 146,
+       "final_position": {
+        "x": -35.8203125,
+        "y": -14.59375
+       }
+      },
+      "game_ticks": 508,
+      "wall_duration_ms": 8576
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915503.135964,
+    "inputs": [
+     333
+    ],
+    "job_id": "ae801ea3-5f4b-4cc4-9902-5b36f5e366a1",
+    "action": "mine",
+    "why": "Mine key held 1.3 s on tile (29,-79) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs O",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915505.933954,
+    "inputs": [
+     333
+    ],
+    "job_id": "ae801ea3-5f4b-4cc4-9902-5b36f5e366a1",
+    "action": "mine",
+    "why": "Mine key held 1.3 s on tile (29,-79) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs O",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "status": "done",
+      "ok": true,
+      "name": "iron-ore",
+      "x": 29,
+      "y": -79,
+      "mined_count": 1,
+      "items": {
+       "iron-ore": 1
+      },
+      "entity": {
+       "name": "iron-ore",
+       "center": {
+        "x": 29.5,
+        "y": -78.5
+       }
+      },
+      "movement": {
+       "distance": 5.510133416413437,
+       "duration_ms": 633.3333333333334,
+       "game_ticks": 38,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      },
+      "game_ticks": 160,
+      "wall_duration_ms": 2753
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915505.934307,
+    "inputs": [
+     375
+    ],
+    "stage": "unissued",
+    "why": "early-click"
+   },
+   {
+    "time": 1797915505.936341,
+    "inputs": [
+     382
+    ],
+    "job_id": "f9d11108-e899-4981-bfc1-477593e0b1d7",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915505.987519,
+    "inputs": [
+     382
+    ],
+    "job_id": "f9d11108-e899-4981-bfc1-477593e0b1d7",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915505.989205,
+    "inputs": [
+     387
+    ],
+    "job_id": "17f9da2c-a4bd-4d59-bdf6-3d3cb470ae33",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915506.0404181,
+    "inputs": [
+     387
+    ],
+    "job_id": "17f9da2c-a4bd-4d59-bdf6-3d3cb470ae33",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915506.042138,
+    "inputs": [
+     388
+    ],
+    "job_id": "2a0cb43e-0f4a-410a-b705-c59bae720cbe",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915506.097318,
+    "inputs": [
+     388
+    ],
+    "job_id": "2a0cb43e-0f4a-410a-b705-c59bae720cbe",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915506.0991502,
+    "inputs": [
+     393
+    ],
+    "job_id": "afd4de53-b385-4067-b06b-8f07f42e3230",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915506.150864,
+    "inputs": [
+     393
+    ],
+    "job_id": "afd4de53-b385-4067-b06b-8f07f42e3230",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915506.152638,
+    "inputs": [
+     394
+    ],
+    "job_id": "8e30009a-1936-4110-9ad4-73f848455f9e",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915506.205256,
+    "inputs": [
+     394
+    ],
+    "job_id": "8e30009a-1936-4110-9ad4-73f848455f9e",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915506.67649,
+    "inputs": [],
+    "job_id": "06ff67d4-4798-446f-ad5f-4b45eda8ec46",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915506.7287428,
+    "inputs": [],
+    "job_id": "06ff67d4-4798-446f-ad5f-4b45eda8ec46",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915507.1932642,
+    "inputs": [],
+    "job_id": "00282249-c8c3-4490-95e1-cb4bd2eea223",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 2,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915507.2459872,
+    "inputs": [],
+    "job_id": "00282249-c8c3-4490-95e1-cb4bd2eea223",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 2,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915507.710769,
+    "inputs": [],
+    "job_id": "a82985d5-6c83-4fc0-b8ff-80df1e122fd1",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 3,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915507.763403,
+    "inputs": [],
+    "job_id": "a82985d5-6c83-4fc0-b8ff-80df1e122fd1",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 3,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915508.2294989,
+    "inputs": [],
+    "job_id": "748085d1-13bf-4c62-bd54-973bd15f28fb",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 4,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915508.284567,
+    "inputs": [],
+    "job_id": "748085d1-13bf-4c62-bd54-973bd15f28fb",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 4,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915508.743136,
+    "inputs": [],
+    "job_id": "dd685b18-9b59-42aa-ad00-62f1cd11baf8",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 5,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915508.79636,
+    "inputs": [],
+    "job_id": "dd685b18-9b59-42aa-ad00-62f1cd11baf8",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 5,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915509.259608,
+    "inputs": [],
+    "job_id": "36e288ca-9863-41ff-a602-85a678ffbac8",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 6,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915509.310646,
+    "inputs": [],
+    "job_id": "36e288ca-9863-41ff-a602-85a678ffbac8",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 6,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915509.77708,
+    "inputs": [],
+    "job_id": "e5cb66e7-3268-4260-b120-70f9dd5fe713",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 7,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915509.8348548,
+    "inputs": [],
+    "job_id": "e5cb66e7-3268-4260-b120-70f9dd5fe713",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 7,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915510.2926788,
+    "inputs": [],
+    "job_id": "9ec925c9-3edb-4fe6-bb5b-fa829ce8b78e",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 8,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915510.3469,
+    "inputs": [],
+    "job_id": "9ec925c9-3edb-4fe6-bb5b-fa829ce8b78e",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 8,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "ok": true,
+      "entity": "stone-furnace",
+      "removed": 1,
+      "inserted": 1,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915510.357939,
+    "inputs": [
+     397
+    ],
+    "job_id": "2286b0b2-6eb0-4121-8635-47bba4f34664",
+    "action": "craft",
+    "why": "Hand-craft request; count is recipe runs, as in the record.",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915510.410097,
+    "inputs": [
+     397
+    ],
+    "job_id": "2286b0b2-6eb0-4121-8635-47bba4f34664",
+    "action": "craft",
+    "why": "Hand-craft request; count is recipe runs, as in the record.",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "recipe": "burner-mining-drill",
+      "count": 1,
+      "queued": 1,
+      "ok": true
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915510.4120488,
+    "inputs": [
+     407
+    ],
+    "job_id": "8e09c75b-9012-4d32-aad8-b974cadca085",
+    "action": "build",
+    "why": "First normal click for stone-furnace at centre (27,-72) facing west. Position and facing are recorded; the item comes from cursor tracking (slot_filter) and the",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915510.4634292,
+    "inputs": [
+     407
+    ],
+    "job_id": "8e09c75b-9012-4d32-aad8-b974cadca085",
+    "action": "build",
+    "why": "First normal click for stone-furnace at centre (27,-72) facing west. Position and facing are recorded; the item comes from cursor tracking (slot_filter) and the",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "ok": true,
+      "name": "stone-furnace",
+      "placed_with_item": "stone-furnace",
+      "requested_anchor": {
+       "x": 26,
+       "y": -73
+      },
+      "actual_center": {
+       "x": 27,
+       "y": -72
+      },
+      "occupied_tiles": {
+       "min_x": 26,
+       "min_y": -73,
+       "max_x": 27,
+       "max_y": -72,
+       "width": 2,
+       "height": 2
+      },
+      "direction": 0,
+      "cursor_cleared": true,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915510.465118,
+    "inputs": [
+     418
+    ],
+    "job_id": "9600a61d-d4e9-41dd-bb87-932d2f079f36",
+    "action": "build",
+    "why": "Record clicked burner-mining-drill again at centre (29,-72) facing west. Clicks are requests, not receipts: if an earlier click (follow line [31]) placed it the",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915510.5164878,
+    "inputs": [
+     418
+    ],
+    "job_id": "9600a61d-d4e9-41dd-bb87-932d2f079f36",
+    "action": "build",
+    "why": "Record clicked burner-mining-drill again at centre (29,-72) facing west. Clicks are requests, not receipts: if an earlier click (follow line [31]) placed it the",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "missing_item",
+      "name": "burner-mining-drill",
+      "required_item": {
+       "name": "burner-mining-drill",
+       "count": 1
+      },
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915531.315616,
+    "inputs": [
+     418
+    ],
+    "job_id": "75c74df1-1e4a-46a0-b04e-f33727a54334",
+    "action": "build",
+    "why": "Retry after checking stock and site",
+    "attempt": 2,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915531.474293,
+    "inputs": [
+     418
+    ],
+    "job_id": "75c74df1-1e4a-46a0-b04e-f33727a54334",
+    "action": "build",
+    "why": "Retry after checking stock and site",
+    "attempt": 2,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "ok": true,
+      "name": "burner-mining-drill",
+      "placed_with_item": "burner-mining-drill",
+      "requested_anchor": {
+       "x": 28,
+       "y": -73
+      },
+      "actual_center": {
+       "x": 29,
+       "y": -72
+      },
+      "occupied_tiles": {
+       "min_x": 28,
+       "min_y": -73,
+       "max_x": 29,
+       "max_y": -72,
+       "width": 2,
+       "height": 2
+      },
+      "direction": 12,
+      "cursor_cleared": true,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915532.685039,
+    "inputs": [
+     561
+    ],
+    "job_id": "735d0faa-9877-408d-90d2-81bef4825772",
+    "action": "mine",
+    "why": "Mine key held 6.5 s on tile (-13,-141) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915549.11861,
+    "inputs": [
+     561
+    ],
+    "job_id": "735d0faa-9877-408d-90d2-81bef4825772",
+    "action": "mine",
+    "why": "Mine key held 6.5 s on tile (-13,-141) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "status": "done",
+      "ok": true,
+      "name": "huge-rock",
+      "x": -13,
+      "y": -141,
+      "mined_count": 66,
+      "items": {
+       "coal": 27,
+       "stone": 39
+      },
+      "entity": {
+       "name": "huge-rock",
+       "center": {
+        "x": -11.5625,
+        "y": -139.9375
+       }
+      },
+      "movement": {
+       "distance": 85.31613473088174,
+       "duration_ms": 9650,
+       "game_ticks": 579,
+       "final_position": {
+        "x": -14.5234375,
+        "y": -136.7421875
+       }
+      },
+      "game_ticks": 941,
+      "wall_duration_ms": 16269
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915549.192117,
+    "inputs": [
+     569
+    ],
+    "job_id": "ba1a1b77-5483-447b-b64a-e68ff644da2b",
+    "action": "mine",
+    "why": "Mine key held 6.3 s on tile (-25,-124) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915557.028183,
+    "inputs": [
+     569
+    ],
+    "job_id": "ba1a1b77-5483-447b-b64a-e68ff644da2b",
+    "action": "mine",
+    "why": "Mine key held 6.3 s on tile (-25,-124) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "status": "done",
+      "ok": true,
+      "name": "huge-rock",
+      "x": -25,
+      "y": -124,
+      "mined_count": 82,
+      "items": {
+       "coal": 34,
+       "stone": 48
+      },
+      "entity": {
+       "name": "huge-rock",
+       "center": {
+        "x": -26,
+        "y": -123.625
+       }
+      },
+      "movement": {
+       "distance": 13.274824962431843,
+       "duration_ms": 1533.3333333333333,
+       "game_ticks": 92,
+       "final_position": {
+        "x": -23.91015625,
+        "y": -127.35546875
+       }
+      },
+      "game_ticks": 454,
+      "wall_duration_ms": 7613
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915569.625782,
+    "inputs": [
+     623
+    ],
+    "job_id": "7019cc47-c200-4d18-8b1a-c4d53999ff5d",
+    "action": "craft",
+    "why": "Hand-craft request; count is recipe runs, as in the record.",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915569.677005,
+    "inputs": [
+     623
+    ],
+    "job_id": "7019cc47-c200-4d18-8b1a-c4d53999ff5d",
+    "action": "craft",
+    "why": "Hand-craft request; count is recipe runs, as in the record.",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "recipe": "burner-mining-drill",
+      "count": 1,
+      "queued": 1,
+      "ok": true
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915569.6786659,
+    "inputs": [
+     673
+    ],
+    "job_id": "8e62a131-a1f4-4d8e-b14a-0999beedd5e3",
+    "action": "build",
+    "why": "First normal click for burner-mining-drill at centre (29,-70) facing west. Position and facing are recorded; the item comes from cursor tracking (resource_pipet",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915571.19252,
+    "inputs": [
+     673
+    ],
+    "job_id": "8e62a131-a1f4-4d8e-b14a-0999beedd5e3",
+    "action": "build",
+    "why": "First normal click for burner-mining-drill at centre (29,-70) facing west. Position and facing are recorded; the item comes from cursor tracking (resource_pipet",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "missing_item",
+      "name": "burner-mining-drill",
+      "required_item": {
+       "name": "burner-mining-drill",
+       "count": 1
+      },
+      "movement": {
+       "distance": 12.229301932523004,
+       "duration_ms": 1383.3333333333333,
+       "game_ticks": 83,
+       "final_position": {
+        "x": 26.88671875,
+        "y": -70.02734375
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915574.27649,
+    "inputs": [
+     673
+    ],
+    "job_id": "0de84a48-537a-4578-b2c7-3840bc2e5cf5",
+    "action": "build",
+    "why": "Retry after checking stock and site",
+    "attempt": 2,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915574.328508,
+    "inputs": [
+     673
+    ],
+    "job_id": "0de84a48-537a-4578-b2c7-3840bc2e5cf5",
+    "action": "build",
+    "why": "Retry after checking stock and site",
+    "attempt": 2,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "ok": true,
+      "name": "burner-mining-drill",
+      "placed_with_item": "burner-mining-drill",
+      "requested_anchor": {
+       "x": 28,
+       "y": -71
+      },
+      "actual_center": {
+       "x": 29,
+       "y": -70
+      },
+      "occupied_tiles": {
+       "min_x": 28,
+       "min_y": -71,
+       "max_x": 29,
+       "max_y": -70,
+       "width": 2,
+       "height": 2
+      },
+      "direction": 12,
+      "cursor_cleared": true,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 26.88671875,
+        "y": -70.02734375
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   }
+  ]
+ },
+ "103": {
+  "run": "2026-12-21_20-59-31_PST-dabf3fb8",
+  "role": "challenger",
+  "baseline": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+  "instructions": "a40a26351b6a1be70a0de62fb7c4d679c73952025dee4236099d02d9b24f5f77",
+  "actor": "12284b8b35c07f75fa1de2b40839650dbff2bdd2430c27a7fe384cb942722d7d",
+  "guide": "9a326d191bbd5769273a4b1ba86ea9c1c7dd057942f61ff986031beea44dac91",
+  "route": "e6fb49630a050ead46941dbab47b45c6f3ba952600139fab6682aaf1ef85b6b1",
+  "route_rows": [
+   {
+    "input_no": 138,
+    "tick": 390,
+    "replay_byte": 32534,
+    "action": "begin_mining",
+    "x": -36.5,
+    "y": -19.5,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 333,
+    "tick": 1536,
+    "replay_byte": 36975,
+    "action": "begin_mining",
+    "x": 29.5,
+    "y": -78.5,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 375,
+    "tick": 1753,
+    "replay_byte": 38062,
+    "action": "build",
+    "subject": "burner-mining-drill",
+    "x": 29.0,
+    "y": -72.0,
+    "direction": "12",
+    "build_mode": "normal",
+    "item_basis": "pipette",
+    "position_basis": "direct_xy",
+    "remote": "0"
+   },
+   {
+    "input_no": 382,
+    "tick": 1777,
+    "replay_byte": 38158,
+    "action": "fast_entity_transfer",
+    "x": 26.5,
+    "y": -74.5,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 387,
+    "tick": 1794,
+    "replay_byte": 38217,
+    "action": "fast_entity_transfer",
+    "x": 26.5,
+    "y": -74.5,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 388,
+    "tick": 1804,
+    "replay_byte": 38252,
+    "action": "fast_entity_transfer",
+    "x": 26.5,
+    "y": -74.5,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 393,
+    "tick": 1837,
+    "replay_byte": 38307,
+    "action": "fast_entity_transfer",
+    "x": 26.5,
+    "y": -74.5,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 394,
+    "tick": 1845,
+    "replay_byte": 38320,
+    "action": "fast_entity_transfer",
+    "x": 26.5,
+    "y": -74.5,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 397,
+    "tick": 1875,
+    "replay_byte": 38375,
+    "action": "craft",
+    "subject": "burner-mining-drill",
+    "count": "1",
+    "remote": "0"
+   },
+   {
+    "input_no": 407,
+    "tick": 1917,
+    "replay_byte": 38494,
+    "action": "build",
+    "subject": "stone-furnace",
+    "x": 27.0,
+    "y": -72.0,
+    "direction": "12",
+    "build_mode": "normal",
+    "item_basis": "slot_filter",
+    "position_basis": "direct_xy",
+    "remote": "0"
+   },
+   {
+    "input_no": 418,
+    "tick": 2008,
+    "replay_byte": 38700,
+    "action": "build",
+    "subject": "burner-mining-drill",
+    "x": 29.0,
+    "y": -72.0,
+    "direction": "12",
+    "build_mode": "normal",
+    "item_basis": "pipette",
+    "position_basis": "direct_xy",
+    "remote": "0"
+   },
+   {
+    "input_no": 561,
+    "tick": 2761,
+    "replay_byte": 41755,
+    "action": "begin_mining",
+    "x": -12.5,
+    "y": -140.5,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 569,
+    "tick": 3234,
+    "replay_byte": 42016,
+    "action": "begin_mining",
+    "x": -24.3046875,
+    "y": -123.33984375,
+    "position_basis": "linked_selection",
+    "remote": "0"
+   },
+   {
+    "input_no": 623,
+    "tick": 4048,
+    "replay_byte": 43536,
+    "action": "craft",
+    "subject": "burner-mining-drill",
+    "count": "1",
+    "remote": "0"
+   },
+   {
+    "input_no": 673,
+    "tick": 4277,
+    "replay_byte": 44617,
+    "action": "build",
+    "subject": "burner-mining-drill",
+    "x": 29.0,
+    "y": -70.0,
+    "direction": "12",
+    "build_mode": "normal",
+    "item_basis": "resource_pipette_grid",
+    "position_basis": "direct_xy",
+    "remote": "0"
+   }
+  ],
+  "guide_rows": [
+   {
+    "n": 17,
+    "record_tick": 390,
+    "record_time": "00:06",
+    "input_no": 138,
+    "action": "mine",
+    "payload": {
+     "targets": [
+      {
+       "x": -37,
+       "y": -20
+      }
+     ]
+    },
+    "confidence": "inferred",
+    "note": "Mine key held 6.3 s on tile (-37,-20) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs ONE piece of ore; if it was ore the record dug about one piece per 2 s held."
+   },
+   {
+    "n": 30,
+    "record_tick": 1536,
+    "record_time": "00:25",
+    "input_no": 333,
+    "action": "mine",
+    "payload": {
+     "targets": [
+      {
+       "x": 29,
+       "y": -79
+      }
+     ]
+    },
+    "confidence": "inferred",
+    "note": "Mine key held 1.3 s on tile (29,-79) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs ONE piece of ore; if it was ore the record dug about one piece per 2 s held."
+   },
+   {
+    "n": 31,
+    "record_tick": 1753,
+    "record_time": "00:29",
+    "input_no": 375,
+    "action": "build",
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -73
+       },
+       "direction": 12
+      }
+     ]
+    },
+    "confidence": "inferred",
+    "note": "EARLY CLICK, not sent: the second burner drill is clicked here before it can be afforded (the drill is crafted by input 397); the real placement is the second click, input 418. First normal click for burner-mining-drill at centre (29,-72) facing west. Position and facing are recorded; the item comes from cursor tracking (pipette) and the click was never confirmed as placed.",
+    "skip": "early-click",
+    "soft_fail": true,
+    "repeated_by_line": [
+     39
+    ]
+   },
+   {
+    "n": 32,
+    "record_tick": 1777,
+    "record_time": "00:29",
+    "input_no": 382,
+    "action": "extract",
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    },
+    "confidence": "inferred",
+    "note": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspar_burners.json) puts this stone-furnace on the iron line. The record often clicks several times while waiting for output; a \"source_empty\" answer is normal and the driver moves on.",
+    "soft_fail": true
+   },
+   {
+    "n": 33,
+    "record_tick": 1794,
+    "record_time": "00:29",
+    "input_no": 387,
+    "action": "extract",
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    },
+    "confidence": "inferred",
+    "note": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspar_burners.json) puts this stone-furnace on the iron line. The record often clicks several times while waiting for output; a \"source_empty\" answer is normal and the driver moves on.",
+    "soft_fail": true
+   },
+   {
+    "n": 34,
+    "record_tick": 1804,
+    "record_time": "00:30",
+    "input_no": 388,
+    "action": "extract",
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    },
+    "confidence": "inferred",
+    "note": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspar_burners.json) puts this stone-furnace on the iron line. The record often clicks several times while waiting for output; a \"source_empty\" answer is normal and the driver moves on.",
+    "soft_fail": true
+   },
+   {
+    "n": 35,
+    "record_tick": 1837,
+    "record_time": "00:30",
+    "input_no": 393,
+    "action": "extract",
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    },
+    "confidence": "inferred",
+    "note": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspar_burners.json) puts this stone-furnace on the iron line. The record often clicks several times while waiting for output; a \"source_empty\" answer is normal and the driver moves on.",
+    "soft_fail": true
+   },
+   {
+    "n": 36,
+    "record_tick": 1845,
+    "record_time": "00:30",
+    "input_no": 394,
+    "action": "extract",
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    },
+    "confidence": "inferred",
+    "note": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspar_burners.json) puts this stone-furnace on the iron line. The record often clicks several times while waiting for output; a \"source_empty\" answer is normal and the driver moves on.",
+    "soft_fail": true
+   },
+   {
+    "n": 37,
+    "record_tick": 1875,
+    "record_time": "00:31",
+    "input_no": 397,
+    "action": "craft",
+    "payload": {
+     "item": "burner-mining-drill",
+     "count": 1
+    },
+    "confidence": "recorded",
+    "note": "Hand-craft request; count is recipe runs, as in the record."
+   },
+   {
+    "n": 38,
+    "record_tick": 1917,
+    "record_time": "00:31",
+    "input_no": 407,
+    "action": "build",
+    "payload": {
+     "entities": [
+      {
+       "name": "stone-furnace",
+       "anchor": {
+        "x": 26,
+        "y": -73
+       },
+       "direction": 12
+      }
+     ]
+    },
+    "confidence": "inferred",
+    "note": "First normal click for stone-furnace at centre (27,-72) facing west. Position and facing are recorded; the item comes from cursor tracking (slot_filter) and the click was never confirmed as placed."
+   },
+   {
+    "n": 39,
+    "record_tick": 2008,
+    "record_time": "00:33",
+    "input_no": 418,
+    "action": "build",
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -73
+       },
+       "direction": 12
+      }
+     ]
+    },
+    "confidence": "inferred",
+    "note": "Record clicked burner-mining-drill again at centre (29,-72) facing west. Clicks are requests, not receipts: if an earlier click (follow line [31]) placed it the driver skips this one; if that click failed (for example the item was not yet crafted) this is the real placement.",
+    "if_line_done": [
+     31
+    ],
+    "then": {
+     "action": "skip"
+    }
+   },
+   {
+    "n": 58,
+    "record_tick": 2761,
+    "record_time": "00:46",
+    "input_no": 561,
+    "action": "mine",
+    "payload": {
+     "targets": [
+      {
+       "x": -13,
+       "y": -141
+      }
+     ]
+    },
+    "confidence": "inferred",
+    "note": "Mine key held 6.5 s on tile (-13,-141) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs ONE piece of ore; if it was ore the record dug about one piece per 2 s held."
+   },
+   {
+    "n": 60,
+    "record_tick": 3234,
+    "record_time": "00:53",
+    "input_no": 569,
+    "action": "mine",
+    "payload": {
+     "targets": [
+      {
+       "x": -25,
+       "y": -124
+      }
+     ]
+    },
+    "confidence": "inferred",
+    "note": "Mine key held 6.3 s on tile (-25,-124) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs ONE piece of ore; if it was ore the record dug about one piece per 2 s held."
+   },
+   {
+    "n": 65,
+    "record_tick": 4048,
+    "record_time": "01:07",
+    "input_no": 623,
+    "action": "craft",
+    "payload": {
+     "item": "burner-mining-drill",
+     "count": 1
+    },
+    "confidence": "recorded",
+    "note": "Hand-craft request; count is recipe runs, as in the record."
+   },
+   {
+    "n": 66,
+    "record_tick": 4277,
+    "record_time": "01:11",
+    "input_no": 673,
+    "action": "build",
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -71
+       },
+       "direction": 12
+      }
+     ]
+    },
+    "confidence": "inferred",
+    "note": "First normal click for burner-mining-drill at centre (29,-70) facing west. Position and facing are recorded; the item comes from cursor tracking (resource_pipette_grid) and the click was never confirmed as placed."
+   }
+  ],
+  "jobs": [
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:00:34.549Z",
+    "job_id": "926f1904-51d1-496a-a100-233c37915cbc",
+    "action": "mine",
+    "idempotency_key": "route-b5f88dabd87533320b77f5c62b13",
+    "status": "queued",
+    "created_at": "2026-12-22T05:00:34.549Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "targets": [
+      {
+       "x": -37,
+       "y": -20
+      }
+     ]
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:00:44.095Z",
+    "job_id": "926f1904-51d1-496a-a100-233c37915cbc",
+    "action": "mine",
+    "idempotency_key": "route-b5f88dabd87533320b77f5c62b13",
+    "status": "completed",
+    "created_at": "2026-12-22T05:00:34.549Z",
+    "started_at": "2026-12-22T05:00:34.550Z",
+    "completed_at": "2026-12-22T05:00:44.095Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "status": "done",
+      "ok": true,
+      "name": "huge-rock",
+      "x": -37,
+      "y": -20,
+      "mined_count": 76,
+      "items": {
+       "coal": 39,
+       "stone": 37
+      },
+      "entity": {
+       "name": "huge-rock",
+       "center": {
+        "x": -35.6875,
+        "y": -18.3125
+       }
+      },
+      "movement": {
+       "distance": 21.10612062960497,
+       "duration_ms": 2433.3333333333335,
+       "game_ticks": 146,
+       "final_position": {
+        "x": -35.8203125,
+        "y": -14.59375
+       }
+      },
+      "game_ticks": 508,
+      "wall_duration_ms": 9537
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "targets": [
+      {
+       "x": -37,
+       "y": -20
+      }
+     ]
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:00:57.889Z",
+    "job_id": "e6df4189-d5fd-4ad2-bf18-eae153607bb1",
+    "action": "mine",
+    "idempotency_key": "route-10d12f2dc164ff22c517ff32c25a",
+    "status": "queued",
+    "created_at": "2026-12-22T05:00:57.889Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "targets": [
+      {
+       "x": 29,
+       "y": -79
+      }
+     ]
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:01.233Z",
+    "job_id": "e6df4189-d5fd-4ad2-bf18-eae153607bb1",
+    "action": "mine",
+    "idempotency_key": "route-10d12f2dc164ff22c517ff32c25a",
+    "status": "completed",
+    "created_at": "2026-12-22T05:00:57.889Z",
+    "started_at": "2026-12-22T05:00:57.927Z",
+    "completed_at": "2026-12-22T05:01:01.232Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "status": "done",
+      "ok": true,
+      "name": "iron-ore",
+      "x": 29,
+      "y": -79,
+      "mined_count": 1,
+      "items": {
+       "iron-ore": 1
+      },
+      "entity": {
+       "name": "iron-ore",
+       "center": {
+        "x": 29.5,
+        "y": -78.5
+       }
+      },
+      "movement": {
+       "distance": 5.510133416413437,
+       "duration_ms": 633.3333333333334,
+       "game_ticks": 38,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      },
+      "game_ticks": 160,
+      "wall_duration_ms": 3196
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "targets": [
+      {
+       "x": 29,
+       "y": -79
+      }
+     ]
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:01.295Z",
+    "job_id": "1a8827eb-62d5-41da-b7d5-24d94fe3d939",
+    "action": "extract",
+    "idempotency_key": "route-bb402d93853311669052cb76a774",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:01.294Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:01.338Z",
+    "job_id": "1a8827eb-62d5-41da-b7d5-24d94fe3d939",
+    "action": "extract",
+    "idempotency_key": "route-bb402d93853311669052cb76a774",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:01.294Z",
+    "started_at": "2026-12-22T05:01:01.314Z",
+    "completed_at": "2026-12-22T05:01:01.338Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:01.435Z",
+    "job_id": "735e8df8-4f9a-4d33-a6d8-8e42fc0bfbc1",
+    "action": "extract",
+    "idempotency_key": "route-1d4a6cc349abb473f49ef29fde41",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:01.435Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:01.470Z",
+    "job_id": "735e8df8-4f9a-4d33-a6d8-8e42fc0bfbc1",
+    "action": "extract",
+    "idempotency_key": "route-1d4a6cc349abb473f49ef29fde41",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:01.435Z",
+    "started_at": "2026-12-22T05:01:01.443Z",
+    "completed_at": "2026-12-22T05:01:01.470Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:01.509Z",
+    "job_id": "7658ffb3-e5c2-48a4-bce0-e36d0958059d",
+    "action": "extract",
+    "idempotency_key": "route-6d1d48e87b5a60616ba8199af85e",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:01.509Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:01.555Z",
+    "job_id": "7658ffb3-e5c2-48a4-bce0-e36d0958059d",
+    "action": "extract",
+    "idempotency_key": "route-6d1d48e87b5a60616ba8199af85e",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:01.509Z",
+    "started_at": "2026-12-22T05:01:01.520Z",
+    "completed_at": "2026-12-22T05:01:01.555Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:01.588Z",
+    "job_id": "a01fff98-f6f8-4a7b-ab89-edd093913649",
+    "action": "extract",
+    "idempotency_key": "route-80d1bcee06a2e375787482232a43",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:01.588Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:01.621Z",
+    "job_id": "a01fff98-f6f8-4a7b-ab89-edd093913649",
+    "action": "extract",
+    "idempotency_key": "route-80d1bcee06a2e375787482232a43",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:01.588Z",
+    "started_at": "2026-12-22T05:01:01.592Z",
+    "completed_at": "2026-12-22T05:01:01.621Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:01.662Z",
+    "job_id": "a62004c3-e5ad-4d29-836d-d3e9ca15d552",
+    "action": "extract",
+    "idempotency_key": "route-05978f48c14721baae45974a2360",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:01.662Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:01.705Z",
+    "job_id": "a62004c3-e5ad-4d29-836d-d3e9ca15d552",
+    "action": "extract",
+    "idempotency_key": "route-05978f48c14721baae45974a2360",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:01.662Z",
+    "started_at": "2026-12-22T05:01:01.665Z",
+    "completed_at": "2026-12-22T05:01:01.705Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:02.212Z",
+    "job_id": "becd6c41-5562-4cb1-99be-4933537258b1",
+    "action": "extract",
+    "idempotency_key": "route-66a6029c62262e55e250047e29ec",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:02.212Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:02.289Z",
+    "job_id": "becd6c41-5562-4cb1-99be-4933537258b1",
+    "action": "extract",
+    "idempotency_key": "route-66a6029c62262e55e250047e29ec",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:02.212Z",
+    "started_at": "2026-12-22T05:01:02.219Z",
+    "completed_at": "2026-12-22T05:01:02.289Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:02.875Z",
+    "job_id": "7a5f8b20-8731-4f75-b373-352b977da525",
+    "action": "extract",
+    "idempotency_key": "route-006d5ab9cf689137cf3d70c8f360",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:02.875Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:02.903Z",
+    "job_id": "7a5f8b20-8731-4f75-b373-352b977da525",
+    "action": "extract",
+    "idempotency_key": "route-006d5ab9cf689137cf3d70c8f360",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:02.875Z",
+    "started_at": "2026-12-22T05:01:02.878Z",
+    "completed_at": "2026-12-22T05:01:02.903Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:03.424Z",
+    "job_id": "b5d2abb9-3084-497f-b8ee-ef0d79af482e",
+    "action": "extract",
+    "idempotency_key": "route-37e6f441ff6070c013111857275d",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:03.424Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:03.453Z",
+    "job_id": "b5d2abb9-3084-497f-b8ee-ef0d79af482e",
+    "action": "extract",
+    "idempotency_key": "route-37e6f441ff6070c013111857275d",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:03.424Z",
+    "started_at": "2026-12-22T05:01:03.427Z",
+    "completed_at": "2026-12-22T05:01:03.453Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:03.945Z",
+    "job_id": "e7d5d9b8-5ed5-4fdd-b1b7-602dd7fbc0d5",
+    "action": "extract",
+    "idempotency_key": "route-16dd8c18bbd0681f4952eb37d3ad",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:03.945Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:03.970Z",
+    "job_id": "e7d5d9b8-5ed5-4fdd-b1b7-602dd7fbc0d5",
+    "action": "extract",
+    "idempotency_key": "route-16dd8c18bbd0681f4952eb37d3ad",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:03.945Z",
+    "started_at": "2026-12-22T05:01:03.946Z",
+    "completed_at": "2026-12-22T05:01:03.970Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:04.502Z",
+    "job_id": "04c73a87-6743-4cb0-9c7d-b1773144edb3",
+    "action": "extract",
+    "idempotency_key": "route-2700ab555cf746917d28c71e316d",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:04.501Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:04.544Z",
+    "job_id": "04c73a87-6743-4cb0-9c7d-b1773144edb3",
+    "action": "extract",
+    "idempotency_key": "route-2700ab555cf746917d28c71e316d",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:04.501Z",
+    "started_at": "2026-12-22T05:01:04.504Z",
+    "completed_at": "2026-12-22T05:01:04.544Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:05.072Z",
+    "job_id": "94b1a80b-5ff8-46e9-b701-6e3e25df0bb8",
+    "action": "extract",
+    "idempotency_key": "route-bcd62f3a7f9ff4a3cbfca02d9e8b",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:05.068Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:05.103Z",
+    "job_id": "94b1a80b-5ff8-46e9-b701-6e3e25df0bb8",
+    "action": "extract",
+    "idempotency_key": "route-bcd62f3a7f9ff4a3cbfca02d9e8b",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:05.068Z",
+    "started_at": "2026-12-22T05:01:05.074Z",
+    "completed_at": "2026-12-22T05:01:05.102Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:05.616Z",
+    "job_id": "b12127e9-e734-41d8-84e6-26e81829609e",
+    "action": "extract",
+    "idempotency_key": "route-730f2079d6b0fcb7ef914d7c47b5",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:05.616Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:05.724Z",
+    "job_id": "b12127e9-e734-41d8-84e6-26e81829609e",
+    "action": "extract",
+    "idempotency_key": "route-730f2079d6b0fcb7ef914d7c47b5",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:05.616Z",
+    "started_at": "2026-12-22T05:01:05.622Z",
+    "completed_at": "2026-12-22T05:01:05.723Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": true,
+      "entity": "stone-furnace",
+      "removed": 1,
+      "inserted": 1,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entity": {
+      "x": 26,
+      "y": -75
+     },
+     "item": "iron-plate",
+     "count": "all"
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:05.875Z",
+    "job_id": "a7dbc5fc-02bf-4449-930d-1c43feb19517",
+    "action": "craft",
+    "idempotency_key": "route-b4c56377a185690e9f79a613a71e",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:05.875Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "item": "burner-mining-drill",
+     "count": 1
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:05.944Z",
+    "job_id": "a7dbc5fc-02bf-4449-930d-1c43feb19517",
+    "action": "craft",
+    "idempotency_key": "route-b4c56377a185690e9f79a613a71e",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:05.875Z",
+    "started_at": "2026-12-22T05:01:05.891Z",
+    "completed_at": "2026-12-22T05:01:05.944Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "recipe": "burner-mining-drill",
+      "count": 1,
+      "queued": 1,
+      "ok": true
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "item": "burner-mining-drill",
+     "count": 1
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:06.029Z",
+    "job_id": "a0746d7b-74e4-4a3c-8b74-d180be6a7806",
+    "action": "build",
+    "idempotency_key": "route-98937feacb3fcdfedcf5bc86f043",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:06.025Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entities": [
+      {
+       "name": "stone-furnace",
+       "anchor": {
+        "x": 26,
+        "y": -73
+       },
+       "direction": 12
+      }
+     ]
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:06.485Z",
+    "job_id": "a0746d7b-74e4-4a3c-8b74-d180be6a7806",
+    "action": "build",
+    "idempotency_key": "route-98937feacb3fcdfedcf5bc86f043",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:06.025Z",
+    "started_at": "2026-12-22T05:01:06.033Z",
+    "completed_at": "2026-12-22T05:01:06.485Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": true,
+      "name": "stone-furnace",
+      "placed_with_item": "stone-furnace",
+      "requested_anchor": {
+       "x": 26,
+       "y": -73
+      },
+      "actual_center": {
+       "x": 27,
+       "y": -72
+      },
+      "occupied_tiles": {
+       "min_x": 26,
+       "min_y": -73,
+       "max_x": 27,
+       "max_y": -72,
+       "width": 2,
+       "height": 2
+      },
+      "direction": 0,
+      "cursor_cleared": true,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entities": [
+      {
+       "name": "stone-furnace",
+       "anchor": {
+        "x": 26,
+        "y": -73
+       },
+       "direction": 12
+      }
+     ]
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:08.563Z",
+    "job_id": "101d39e9-1165-4d00-8bb2-41bceab99d2a",
+    "action": "build",
+    "idempotency_key": "route-75454bd034a11be90bce06f245db",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:08.563Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -73
+       },
+       "direction": 12
+      }
+     ]
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:08.661Z",
+    "job_id": "101d39e9-1165-4d00-8bb2-41bceab99d2a",
+    "action": "build",
+    "idempotency_key": "route-75454bd034a11be90bce06f245db",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:08.563Z",
+    "started_at": "2026-12-22T05:01:08.566Z",
+    "completed_at": "2026-12-22T05:01:08.661Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": true,
+      "name": "burner-mining-drill",
+      "placed_with_item": "burner-mining-drill",
+      "requested_anchor": {
+       "x": 28,
+       "y": -73
+      },
+      "actual_center": {
+       "x": 29,
+       "y": -72
+      },
+      "occupied_tiles": {
+       "min_x": 28,
+       "min_y": -73,
+       "max_x": 29,
+       "max_y": -72,
+       "width": 2,
+       "height": 2
+      },
+      "direction": 12,
+      "cursor_cleared": true,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -73
+       },
+       "direction": 12
+      }
+     ]
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:09.969Z",
+    "job_id": "dd59cc38-ef01-440c-b156-5dae88199003",
+    "action": "mine",
+    "idempotency_key": "route-e00a8ffb012684ff854505b8f1cd",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:09.969Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "targets": [
+      {
+       "x": -13,
+       "y": -141
+      }
+     ]
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:27.504Z",
+    "job_id": "dd59cc38-ef01-440c-b156-5dae88199003",
+    "action": "mine",
+    "idempotency_key": "route-e00a8ffb012684ff854505b8f1cd",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:09.969Z",
+    "started_at": "2026-12-22T05:01:09.972Z",
+    "completed_at": "2026-12-22T05:01:27.504Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "status": "done",
+      "ok": true,
+      "name": "huge-rock",
+      "x": -13,
+      "y": -141,
+      "mined_count": 63,
+      "items": {
+       "coal": 38,
+       "stone": 25
+      },
+      "entity": {
+       "name": "huge-rock",
+       "center": {
+        "x": -11.5625,
+        "y": -139.9375
+       }
+      },
+      "movement": {
+       "distance": 85.31613473088174,
+       "duration_ms": 9650,
+       "game_ticks": 579,
+       "final_position": {
+        "x": -14.5234375,
+        "y": -136.7421875
+       }
+      },
+      "game_ticks": 941,
+      "wall_duration_ms": 17529
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "targets": [
+      {
+       "x": -13,
+       "y": -141
+      }
+     ]
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:27.648Z",
+    "job_id": "1c9f2d03-d442-484a-9c93-02875761558e",
+    "action": "mine",
+    "idempotency_key": "route-2211e6b744339213d6cc7faa1bba",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:27.648Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "targets": [
+      {
+       "x": -25,
+       "y": -124
+      }
+     ]
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:35.454Z",
+    "job_id": "1c9f2d03-d442-484a-9c93-02875761558e",
+    "action": "mine",
+    "idempotency_key": "route-2211e6b744339213d6cc7faa1bba",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:27.648Z",
+    "started_at": "2026-12-22T05:01:27.660Z",
+    "completed_at": "2026-12-22T05:01:35.454Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "status": "done",
+      "ok": true,
+      "name": "huge-rock",
+      "x": -25,
+      "y": -124,
+      "mined_count": 59,
+      "items": {
+       "coal": 25,
+       "stone": 34
+      },
+      "entity": {
+       "name": "huge-rock",
+       "center": {
+        "x": -26,
+        "y": -123.625
+       }
+      },
+      "movement": {
+       "distance": 13.274824962431843,
+       "duration_ms": 1533.3333333333333,
+       "game_ticks": 92,
+       "final_position": {
+        "x": -23.91015625,
+        "y": -127.35546875
+       }
+      },
+      "game_ticks": 454,
+      "wall_duration_ms": 7790
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "targets": [
+      {
+       "x": -25,
+       "y": -124
+      }
+     ]
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:43.719Z",
+    "job_id": "0fb73e07-d4a8-444c-bc17-4c9f78045d68",
+    "action": "craft",
+    "idempotency_key": "route-f0c075389ba8da0193ca597f4bae",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:43.719Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "item": "burner-mining-drill",
+     "count": 1
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:43.736Z",
+    "job_id": "0fb73e07-d4a8-444c-bc17-4c9f78045d68",
+    "action": "craft",
+    "idempotency_key": "route-f0c075389ba8da0193ca597f4bae",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:43.719Z",
+    "started_at": "2026-12-22T05:01:43.719Z",
+    "completed_at": "2026-12-22T05:01:43.736Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "recipe": "burner-mining-drill",
+      "count": 1,
+      "queued": 1,
+      "ok": true
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "item": "burner-mining-drill",
+     "count": 1
+    }
+   },
+   {
+    "phase": "submitted",
+    "at": "2026-12-22T05:01:47.471Z",
+    "job_id": "0254d2c2-d705-4f59-8425-5315d68014e6",
+    "action": "build",
+    "idempotency_key": "route-79cb68bdd104f845e71eacba3bcf",
+    "status": "queued",
+    "created_at": "2026-12-22T05:01:47.471Z",
+    "started_at": null,
+    "completed_at": null,
+    "progress": {
+     "completed": 0,
+     "total": 1
+    },
+    "results": [],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -71
+       },
+       "direction": 12
+      }
+     ]
+    }
+   },
+   {
+    "phase": "finished",
+    "at": "2026-12-22T05:01:48.922Z",
+    "job_id": "0254d2c2-d705-4f59-8425-5315d68014e6",
+    "action": "build",
+    "idempotency_key": "route-79cb68bdd104f845e71eacba3bcf",
+    "status": "completed",
+    "created_at": "2026-12-22T05:01:47.471Z",
+    "started_at": "2026-12-22T05:01:47.472Z",
+    "completed_at": "2026-12-22T05:01:48.922Z",
+    "progress": {
+     "completed": 1,
+     "total": 1
+    },
+    "results": [
+     {
+      "ok": true,
+      "name": "burner-mining-drill",
+      "placed_with_item": "burner-mining-drill",
+      "requested_anchor": {
+       "x": 28,
+       "y": -71
+      },
+      "actual_center": {
+       "x": 29,
+       "y": -70
+      },
+      "occupied_tiles": {
+       "min_x": 28,
+       "min_y": -71,
+       "max_x": 29,
+       "max_y": -70,
+       "width": 2,
+       "height": 2
+      },
+      "direction": 12,
+      "cursor_cleared": true,
+      "movement": {
+       "distance": 12.229301932523004,
+       "duration_ms": 1383.3333333333333,
+       "game_ticks": 83,
+       "final_position": {
+        "x": 26.88671875,
+        "y": -70.02734375
+       }
+      }
+     }
+    ],
+    "error": null,
+    "cancel_requested": false,
+    "payload": {
+     "entities": [
+      {
+       "name": "burner-mining-drill",
+       "anchor": {
+        "x": 28,
+        "y": -71
+       },
+       "direction": 12
+      }
+     ]
+    }
+   }
+  ],
+  "links": [
+   {
+    "time": 1797915634.551063,
+    "inputs": [
+     138
+    ],
+    "job_id": "926f1904-51d1-496a-a100-233c37915cbc",
+    "action": "mine",
+    "why": "Mine the rock selected at the recorded click",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915644.252317,
+    "inputs": [
+     138
+    ],
+    "job_id": "926f1904-51d1-496a-a100-233c37915cbc",
+    "action": "mine",
+    "why": "Mine the rock selected at the recorded click",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "status": "done",
+      "ok": true,
+      "name": "huge-rock",
+      "x": -37,
+      "y": -20,
+      "mined_count": 76,
+      "items": {
+       "coal": 39,
+       "stone": 37
+      },
+      "entity": {
+       "name": "huge-rock",
+       "center": {
+        "x": -35.6875,
+        "y": -18.3125
+       }
+      },
+      "movement": {
+       "distance": 21.10612062960497,
+       "duration_ms": 2433.3333333333335,
+       "game_ticks": 146,
+       "final_position": {
+        "x": -35.8203125,
+        "y": -14.59375
+       }
+      },
+      "game_ticks": 508,
+      "wall_duration_ms": 9537
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915657.9413671,
+    "inputs": [
+     333
+    ],
+    "job_id": "e6df4189-d5fd-4ad2-bf18-eae153607bb1",
+    "action": "mine",
+    "why": "Mine key held 1.3 s on tile (29,-79) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs O",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915661.2922492,
+    "inputs": [
+     333
+    ],
+    "job_id": "e6df4189-d5fd-4ad2-bf18-eae153607bb1",
+    "action": "mine",
+    "why": "Mine key held 1.3 s on tile (29,-79) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs O",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "status": "done",
+      "ok": true,
+      "name": "iron-ore",
+      "x": 29,
+      "y": -79,
+      "mined_count": 1,
+      "items": {
+       "iron-ore": 1
+      },
+      "entity": {
+       "name": "iron-ore",
+       "center": {
+        "x": 29.5,
+        "y": -78.5
+       }
+      },
+      "movement": {
+       "distance": 5.510133416413437,
+       "duration_ms": 633.3333333333334,
+       "game_ticks": 38,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      },
+      "game_ticks": 160,
+      "wall_duration_ms": 3196
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915661.2931,
+    "inputs": [
+     375
+    ],
+    "stage": "unissued",
+    "why": "early-click"
+   },
+   {
+    "time": 1797915661.317877,
+    "inputs": [
+     382
+    ],
+    "job_id": "1a8827eb-62d5-41da-b7d5-24d94fe3d939",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915661.403525,
+    "inputs": [
+     382
+    ],
+    "job_id": "1a8827eb-62d5-41da-b7d5-24d94fe3d939",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915661.443938,
+    "inputs": [
+     387
+    ],
+    "job_id": "735e8df8-4f9a-4d33-a6d8-8e42fc0bfbc1",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915661.499585,
+    "inputs": [
+     387
+    ],
+    "job_id": "735e8df8-4f9a-4d33-a6d8-8e42fc0bfbc1",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915661.524014,
+    "inputs": [
+     388
+    ],
+    "job_id": "7658ffb3-e5c2-48a4-bce0-e36d0958059d",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915661.584149,
+    "inputs": [
+     388
+    ],
+    "job_id": "7658ffb3-e5c2-48a4-bce0-e36d0958059d",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915661.596767,
+    "inputs": [
+     393
+    ],
+    "job_id": "a01fff98-f6f8-4a7b-ab89-edd093913649",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915661.6535082,
+    "inputs": [
+     393
+    ],
+    "job_id": "a01fff98-f6f8-4a7b-ab89-edd093913649",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915661.668162,
+    "inputs": [
+     394
+    ],
+    "job_id": "a62004c3-e5ad-4d29-836d-d3e9ca15d552",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915661.723967,
+    "inputs": [
+     394
+    ],
+    "job_id": "a62004c3-e5ad-4d29-836d-d3e9ca15d552",
+    "action": "extract",
+    "why": "Take-all click with an empty hand (cursor cleared just before) on stone-furnace (follow line 25, centre 27,-74). Item inferred: the opening guide (grading/zaspa",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915662.225844,
+    "inputs": [],
+    "job_id": "becd6c41-5562-4cb1-99be-4933537258b1",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915662.3882492,
+    "inputs": [],
+    "job_id": "becd6c41-5562-4cb1-99be-4933537258b1",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915662.8825119,
+    "inputs": [],
+    "job_id": "7a5f8b20-8731-4f75-b373-352b977da525",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 2,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915662.9379158,
+    "inputs": [],
+    "job_id": "7a5f8b20-8731-4f75-b373-352b977da525",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 2,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915663.427718,
+    "inputs": [],
+    "job_id": "b5d2abb9-3084-497f-b8ee-ef0d79af482e",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 3,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915663.482031,
+    "inputs": [],
+    "job_id": "b5d2abb9-3084-497f-b8ee-ef0d79af482e",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 3,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915663.947391,
+    "inputs": [],
+    "job_id": "e7d5d9b8-5ed5-4fdd-b1b7-602dd7fbc0d5",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 4,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915664.001191,
+    "inputs": [],
+    "job_id": "e7d5d9b8-5ed5-4fdd-b1b7-602dd7fbc0d5",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 4,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915664.5059168,
+    "inputs": [],
+    "job_id": "04c73a87-6743-4cb0-9c7d-b1773144edb3",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 5,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915664.565711,
+    "inputs": [],
+    "job_id": "04c73a87-6743-4cb0-9c7d-b1773144edb3",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 5,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915665.075375,
+    "inputs": [],
+    "job_id": "94b1a80b-5ff8-46e9-b701-6e3e25df0bb8",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 6,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915665.131988,
+    "inputs": [],
+    "job_id": "94b1a80b-5ff8-46e9-b701-6e3e25df0bb8",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 6,
+    "stage": "finished",
+    "ok": false,
+    "results": [
+     {
+      "ok": false,
+      "error": "source_empty",
+      "entity": "stone-furnace",
+      "available": 0,
+      "removed": 0,
+      "inserted": 0,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915665.624377,
+    "inputs": [],
+    "job_id": "b12127e9-e734-41d8-84e6-26e81829609e",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 7,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915665.8272462,
+    "inputs": [],
+    "job_id": "b12127e9-e734-41d8-84e6-26e81829609e",
+    "action": "extract",
+    "why": "Recovery for 397, wait for the first smelted plate",
+    "attempt": 7,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "ok": true,
+      "entity": "stone-furnace",
+      "removed": 1,
+      "inserted": 1,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915665.903308,
+    "inputs": [
+     397
+    ],
+    "job_id": "a7dbc5fc-02bf-4449-930d-1c43feb19517",
+    "action": "craft",
+    "why": "Hand-craft request; count is recipe runs, as in the record.",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915666.0105422,
+    "inputs": [
+     397
+    ],
+    "job_id": "a7dbc5fc-02bf-4449-930d-1c43feb19517",
+    "action": "craft",
+    "why": "Hand-craft request; count is recipe runs, as in the record.",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "recipe": "burner-mining-drill",
+      "count": 1,
+      "queued": 1,
+      "ok": true
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915666.0340302,
+    "inputs": [
+     407
+    ],
+    "job_id": "a0746d7b-74e4-4a3c-8b74-d180be6a7806",
+    "action": "build",
+    "why": "First normal click for stone-furnace at centre (27,-72) facing west. Position and facing are recorded; the item comes from cursor tracking (slot_filter) and the",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915666.539655,
+    "inputs": [
+     407
+    ],
+    "job_id": "a0746d7b-74e4-4a3c-8b74-d180be6a7806",
+    "action": "build",
+    "why": "First normal click for stone-furnace at centre (27,-72) facing west. Position and facing are recorded; the item comes from cursor tracking (slot_filter) and the",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "ok": true,
+      "name": "stone-furnace",
+      "placed_with_item": "stone-furnace",
+      "requested_anchor": {
+       "x": 26,
+       "y": -73
+      },
+      "actual_center": {
+       "x": 27,
+       "y": -72
+      },
+      "occupied_tiles": {
+       "min_x": 26,
+       "min_y": -73,
+       "max_x": 27,
+       "max_y": -72,
+       "width": 2,
+       "height": 2
+      },
+      "direction": 0,
+      "cursor_cleared": true,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915668.580183,
+    "inputs": [
+     418
+    ],
+    "job_id": "101d39e9-1165-4d00-8bb2-41bceab99d2a",
+    "action": "build",
+    "why": "Record clicked burner-mining-drill again at centre (29,-72) facing west. Clicks are requests, not receipts: if an earlier click (follow line [31]) placed it the",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915668.739796,
+    "inputs": [
+     418
+    ],
+    "job_id": "101d39e9-1165-4d00-8bb2-41bceab99d2a",
+    "action": "build",
+    "why": "Record clicked burner-mining-drill again at centre (29,-72) facing west. Clicks are requests, not receipts: if an earlier click (follow line [31]) placed it the",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "ok": true,
+      "name": "burner-mining-drill",
+      "placed_with_item": "burner-mining-drill",
+      "requested_anchor": {
+       "x": 28,
+       "y": -73
+      },
+      "actual_center": {
+       "x": 29,
+       "y": -72
+      },
+      "occupied_tiles": {
+       "min_x": 28,
+       "min_y": -73,
+       "max_x": 29,
+       "max_y": -72,
+       "width": 2,
+       "height": 2
+      },
+      "direction": 12,
+      "cursor_cleared": true,
+      "movement": {
+       "distance": 0,
+       "duration_ms": 0,
+       "game_ticks": 0,
+       "final_position": {
+        "x": 27.62109375,
+        "y": -76.51953125
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915669.9741702,
+    "inputs": [
+     561
+    ],
+    "job_id": "dd59cc38-ef01-440c-b156-5dae88199003",
+    "action": "mine",
+    "why": "Mine key held 6.5 s on tile (-13,-141) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915687.547531,
+    "inputs": [
+     561
+    ],
+    "job_id": "dd59cc38-ef01-440c-b156-5dae88199003",
+    "action": "mine",
+    "why": "Mine key held 6.5 s on tile (-13,-141) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "status": "done",
+      "ok": true,
+      "name": "huge-rock",
+      "x": -13,
+      "y": -141,
+      "mined_count": 63,
+      "items": {
+       "coal": 38,
+       "stone": 25
+      },
+      "entity": {
+       "name": "huge-rock",
+       "center": {
+        "x": -11.5625,
+        "y": -139.9375
+       }
+      },
+      "movement": {
+       "distance": 85.31613473088174,
+       "duration_ms": 9650,
+       "game_ticks": 579,
+       "final_position": {
+        "x": -14.5234375,
+        "y": -136.7421875
+       }
+      },
+      "game_ticks": 941,
+      "wall_duration_ms": 17529
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915687.664673,
+    "inputs": [
+     569
+    ],
+    "job_id": "1c9f2d03-d442-484a-9c93-02875761558e",
+    "action": "mine",
+    "why": "Mine key held 6.3 s on tile (-25,-124) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915695.548502,
+    "inputs": [
+     569
+    ],
+    "job_id": "1c9f2d03-d442-484a-9c93-02875761558e",
+    "action": "mine",
+    "why": "Mine key held 6.3 s on tile (-25,-124) (selection track, an estimate). The record does not say what stood there. One job removes one rock or tree whole, or digs",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "status": "done",
+      "ok": true,
+      "name": "huge-rock",
+      "x": -25,
+      "y": -124,
+      "mined_count": 59,
+      "items": {
+       "coal": 25,
+       "stone": 34
+      },
+      "entity": {
+       "name": "huge-rock",
+       "center": {
+        "x": -26,
+        "y": -123.625
+       }
+      },
+      "movement": {
+       "distance": 13.274824962431843,
+       "duration_ms": 1533.3333333333333,
+       "game_ticks": 92,
+       "final_position": {
+        "x": -23.91015625,
+        "y": -127.35546875
+       }
+      },
+      "game_ticks": 454,
+      "wall_duration_ms": 7790
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915703.7202718,
+    "inputs": [
+     623
+    ],
+    "job_id": "0fb73e07-d4a8-444c-bc17-4c9f78045d68",
+    "action": "craft",
+    "why": "Hand-craft request; count is recipe runs, as in the record.",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915703.7718542,
+    "inputs": [
+     623
+    ],
+    "job_id": "0fb73e07-d4a8-444c-bc17-4c9f78045d68",
+    "action": "craft",
+    "why": "Hand-craft request; count is recipe runs, as in the record.",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "recipe": "burner-mining-drill",
+      "count": 1,
+      "queued": 1,
+      "ok": true
+     }
+    ],
+    "status": "completed"
+   },
+   {
+    "time": 1797915707.4730198,
+    "inputs": [
+     673
+    ],
+    "job_id": "0254d2c2-d705-4f59-8425-5315d68014e6",
+    "action": "build",
+    "why": "First normal click for burner-mining-drill at centre (29,-70) facing west. Position and facing are recorded; the item comes from cursor tracking (resource_pipet",
+    "attempt": 1,
+    "stage": "submitted"
+   },
+   {
+    "time": 1797915709.008489,
+    "inputs": [
+     673
+    ],
+    "job_id": "0254d2c2-d705-4f59-8425-5315d68014e6",
+    "action": "build",
+    "why": "First normal click for burner-mining-drill at centre (29,-70) facing west. Position and facing are recorded; the item comes from cursor tracking (resource_pipet",
+    "attempt": 1,
+    "stage": "finished",
+    "ok": true,
+    "results": [
+     {
+      "ok": true,
+      "name": "burner-mining-drill",
+      "placed_with_item": "burner-mining-drill",
+      "requested_anchor": {
+       "x": 28,
+       "y": -71
+      },
+      "actual_center": {
+       "x": 29,
+       "y": -70
+      },
+      "occupied_tiles": {
+       "min_x": 28,
+       "min_y": -71,
+       "max_x": 29,
+       "max_y": -70,
+       "width": 2,
+       "height": 2
+      },
+      "direction": 12,
+      "cursor_cleared": true,
+      "movement": {
+       "distance": 12.229301932523004,
+       "duration_ms": 1383.3333333333333,
+       "game_ticks": 83,
+       "final_position": {
+        "x": 26.88671875,
+        "y": -70.02734375
+       }
+      }
+     }
+    ],
+    "status": "completed"
+   }
+  ]
+ }
+}

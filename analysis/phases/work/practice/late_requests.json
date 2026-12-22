@@ -1,0 +1,228 @@
+{
+ "actions": [
+  {
+   "player": "JeHor",
+   "input_no": "53537",
+   "tick": "187441",
+   "game_time": "00:52:04.016",
+   "action": "start_research",
+   "subject": "electric-energy-accumulators"
+  },
+  {
+   "player": "JeHor",
+   "input_no": "74253",
+   "tick": "290727",
+   "game_time": "01:20:45.450",
+   "action": "setup_assembling_machine",
+   "subject": "rail"
+  },
+  {
+   "player": "JeHor",
+   "input_no": "74488",
+   "tick": "292285",
+   "game_time": "01:21:11.416",
+   "action": "setup_assembling_machine",
+   "subject": "production-science-pack"
+  },
+  {
+   "player": "JeHor",
+   "input_no": "74518",
+   "tick": "292603",
+   "game_time": "01:21:16.716",
+   "action": "setup_assembling_machine",
+   "subject": "utility-science-pack"
+  },
+  {
+   "player": "JeHor",
+   "input_no": "74747",
+   "tick": "294156",
+   "game_time": "01:21:42.600",
+   "action": "start_research",
+   "subject": "effect-transmission"
+  },
+  {
+   "player": "JeHor",
+   "input_no": "74748",
+   "tick": "294193",
+   "game_time": "01:21:43.216",
+   "action": "start_research",
+   "subject": "productivity-module-3"
+  },
+  {
+   "player": "JeHor",
+   "input_no": "74749",
+   "tick": "294211",
+   "game_time": "01:21:43.516",
+   "action": "start_research",
+   "subject": "speed-module-3"
+  },
+  {
+   "player": "JeHor",
+   "input_no": "74750",
+   "tick": "294239",
+   "game_time": "01:21:43.983",
+   "action": "start_research",
+   "subject": "rocket-silo"
+  },
+  {
+   "player": "JeHor",
+   "input_no": "76460",
+   "tick": "303125",
+   "game_time": "01:24:12.083",
+   "action": "setup_assembling_machine",
+   "subject": "iron-stick"
+  },
+  {
+   "player": "JeHor",
+   "input_no": "78542",
+   "tick": "314602",
+   "game_time": "01:27:23.366",
+   "action": "setup_assembling_machine",
+   "subject": "beacon"
+  },
+  {
+   "player": "Zaspar",
+   "input_no": "110844",
+   "tick": "380771",
+   "game_time": "01:45:46.183",
+   "action": "deconstruct",
+   "x": "-15.50390625",
+   "y": "-344.71875",
+   "area_x0": "-15.50390625",
+   "area_y0": "-344.71875",
+   "area_x1": "6.80859375",
+   "area_y1": "-343.53125"
+  },
+  {
+   "player": "Zaspar",
+   "input_no": "117712",
+   "tick": "409097",
+   "game_time": "01:53:38.283",
+   "action": "build",
+   "subject": "small-electric-pole",
+   "x": "-0.5",
+   "y": "-344.5",
+   "build_mode": "ghost"
+  }
+ ],
+ "technology": {
+  "effect-transmission": {
+   "prerequisites": [
+    "processing-unit",
+    "production-science-pack"
+   ],
+   "count": 75,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1,
+    "production-science-pack": 1
+   }
+  },
+  "productivity-module-3": {
+   "prerequisites": [
+    "productivity-module-2",
+    "production-science-pack"
+   ],
+   "count": 300,
+   "time": 60,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1,
+    "production-science-pack": 1
+   }
+  },
+  "speed-module-3": {
+   "prerequisites": [
+    "speed-module-2",
+    "production-science-pack"
+   ],
+   "count": 300,
+   "time": 60,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1,
+    "production-science-pack": 1
+   }
+  },
+  "rocket-silo": {
+   "prerequisites": [
+    "concrete",
+    "rocket-fuel",
+    "electric-energy-accumulators",
+    "solar-energy",
+    "utility-science-pack",
+    "speed-module-3",
+    "productivity-module-3",
+    "radar"
+   ],
+   "count": 1000,
+   "time": 60,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1,
+    "production-science-pack": 1,
+    "utility-science-pack": 1
+   }
+  }
+ },
+ "recipes": {
+  "iron-stick": {
+   "inputs": {
+    "iron-plate": 1
+   },
+   "count": 2,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": "railway",
+   "recipe": "iron-stick",
+   "outputs": {
+    "iron-stick": 2
+   },
+   "unlockAny": [
+    "railway",
+    "electric-energy-distribution-1",
+    "concrete",
+    "circuit-network"
+   ]
+  },
+  "rail": {
+   "inputs": {
+    "stone": 1,
+    "iron-stick": 1,
+    "steel-plate": 1
+   },
+   "count": 2,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": "railway",
+   "recipe": "rail",
+   "outputs": {
+    "rail": 2
+   }
+  },
+  "production-science-pack": {
+   "inputs": {
+    "electric-furnace": 1,
+    "productivity-module": 1,
+    "rail": 30
+   },
+   "count": 3,
+   "time": 21,
+   "category": "crafting",
+   "tech": "production-science-pack",
+   "recipe": "production-science-pack",
+   "outputs": {
+    "production-science-pack": 3
+   }
+  }
+ },
+ "archives": {
+  "JeHor": "ff034f44b18eaad8e5db0ca9085df0164604f7f67e7f1d5eef6745785bc40063",
+  "Zaspar": "0b99342464fa2377bc6b320fdebd76df041c79a95d3264d3e1f6fb8b2fea3197"
+ }
+}
