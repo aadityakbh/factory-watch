@@ -1735,5 +1735,534 @@
         "at": "2026-12-22T05:28:26.138Z"
       }
     ]
+  },
+  {
+    "id": "2026-12-21_21-50-18_PST-8e08490e",
+    "baseline": "208617e37927094d1dec7f86ec541afdb990ae01e93b23535da7ea47115c6505",
+    "role": "challenger",
+    "game_seconds": 358.617,
+    "at_wall_seconds": 486.124,
+    "game_six": {
+      "iron-plate": 635,
+      "copper-plate": 161,
+      "coal": 28,
+      "lab": 1,
+      "burner-mining-drill": 33,
+      "electric-mining-drill": 0,
+      "assembling-machine-1": 0,
+      "automation-science-pack": 1
+    },
+    "real_seconds": 359.355,
+    "wall_six": {
+      "iron-plate": 408,
+      "copper-plate": 11,
+      "coal": 0,
+      "lab": 0,
+      "burner-mining-drill": 25,
+      "electric-mining-drill": 0,
+      "assembling-machine-1": 0,
+      "automation-science-pack": 0
+    },
+    "matched": 54,
+    "required": 59,
+    "by_type": {
+      "stone-furnace": 20,
+      "burner-mining-drill": 34
+    },
+    "missing": [
+      3857,
+      3863,
+      3867,
+      3872,
+      3990
+    ],
+    "receipts": [
+      {
+        "input": 187,
+        "entity": "stone-furnace",
+        "x": -24,
+        "y": 29,
+        "direction": 0,
+        "job": "dd3434a6-4420-449c-a8e6-2f7dd989d29b",
+        "at": "2026-12-22T05:51:53.357Z"
+      },
+      {
+        "input": 195,
+        "entity": "burner-mining-drill",
+        "x": -22,
+        "y": 29,
+        "direction": 12,
+        "job": "0286c400-fcf2-4a2d-a1e4-a4659c180084",
+        "at": "2026-12-22T05:51:53.484Z"
+      },
+      {
+        "input": 258,
+        "entity": "stone-furnace",
+        "x": -24,
+        "y": 31,
+        "direction": 0,
+        "job": "4356291e-d331-4219-8cdd-58926912e045",
+        "at": "2026-12-22T05:51:58.981Z"
+      },
+      {
+        "input": 261,
+        "entity": "stone-furnace",
+        "x": -24,
+        "y": 33,
+        "direction": 0,
+        "job": "4356291e-d331-4219-8cdd-58926912e045",
+        "at": "2026-12-22T05:51:58.981Z"
+      },
+      {
+        "input": 264,
+        "entity": "stone-furnace",
+        "x": -24,
+        "y": 35,
+        "direction": 0,
+        "job": "4356291e-d331-4219-8cdd-58926912e045",
+        "at": "2026-12-22T05:51:58.981Z"
+      },
+      {
+        "input": 267,
+        "entity": "stone-furnace",
+        "x": -24,
+        "y": 37,
+        "direction": 0,
+        "job": "4356291e-d331-4219-8cdd-58926912e045",
+        "at": "2026-12-22T05:51:58.981Z"
+      },
+      {
+        "input": 317,
+        "entity": "burner-mining-drill",
+        "x": -22,
+        "y": 31,
+        "direction": 12,
+        "job": "db51af6b-6abc-45ce-b9f4-cd092184917c",
+        "at": "2026-12-22T05:52:03.280Z"
+      },
+      {
+        "input": 645,
+        "entity": "stone-furnace",
+        "x": -24,
+        "y": 39,
+        "direction": 0,
+        "job": "ac9c0ba9-ce89-4ea0-b044-ced1ea5b6567",
+        "at": "2026-12-22T05:52:48.230Z"
+      },
+      {
+        "input": 648,
+        "entity": "stone-furnace",
+        "x": -24,
+        "y": 41,
+        "direction": 0,
+        "job": "ac9c0ba9-ce89-4ea0-b044-ced1ea5b6567",
+        "at": "2026-12-22T05:52:48.230Z"
+      },
+      {
+        "input": 651,
+        "entity": "stone-furnace",
+        "x": -24,
+        "y": 43,
+        "direction": 0,
+        "job": "ac9c0ba9-ce89-4ea0-b044-ced1ea5b6567",
+        "at": "2026-12-22T05:52:48.230Z"
+      },
+      {
+        "input": 654,
+        "entity": "stone-furnace",
+        "x": -24,
+        "y": 45,
+        "direction": 0,
+        "job": "ac9c0ba9-ce89-4ea0-b044-ced1ea5b6567",
+        "at": "2026-12-22T05:52:48.230Z"
+      },
+      {
+        "input": 672,
+        "entity": "stone-furnace",
+        "x": -18,
+        "y": 45,
+        "direction": 0,
+        "job": "ac9c0ba9-ce89-4ea0-b044-ced1ea5b6567",
+        "at": "2026-12-22T05:52:48.230Z"
+      },
+      {
+        "input": 676,
+        "entity": "stone-furnace",
+        "x": -18,
+        "y": 43,
+        "direction": 0,
+        "job": "ac9c0ba9-ce89-4ea0-b044-ced1ea5b6567",
+        "at": "2026-12-22T05:52:48.230Z"
+      },
+      {
+        "input": 679,
+        "entity": "stone-furnace",
+        "x": -18,
+        "y": 41,
+        "direction": 0,
+        "job": "ac9c0ba9-ce89-4ea0-b044-ced1ea5b6567",
+        "at": "2026-12-22T05:52:48.230Z"
+      },
+      {
+        "input": 682,
+        "entity": "stone-furnace",
+        "x": -18,
+        "y": 39,
+        "direction": 0,
+        "job": "ac9c0ba9-ce89-4ea0-b044-ced1ea5b6567",
+        "at": "2026-12-22T05:52:48.230Z"
+      },
+      {
+        "input": 685,
+        "entity": "stone-furnace",
+        "x": -18,
+        "y": 37,
+        "direction": 0,
+        "job": "ac9c0ba9-ce89-4ea0-b044-ced1ea5b6567",
+        "at": "2026-12-22T05:52:48.230Z"
+      },
+      {
+        "input": 706,
+        "entity": "burner-mining-drill",
+        "x": -22,
+        "y": 33,
+        "direction": 12,
+        "job": "dca7fe34-3083-4df3-9dad-6c21ea156fc4",
+        "at": "2026-12-22T05:52:51.166Z"
+      },
+      {
+        "input": 756,
+        "entity": "burner-mining-drill",
+        "x": -22,
+        "y": 35,
+        "direction": 12,
+        "job": "a3cff455-5005-485e-9127-6306fe2cdf3c",
+        "at": "2026-12-22T05:52:53.250Z"
+      },
+      {
+        "input": 1224,
+        "entity": "burner-mining-drill",
+        "x": -22,
+        "y": 37,
+        "direction": 12,
+        "job": "bf47a9a4-2790-4028-aa3d-b406b0ba77d1",
+        "at": "2026-12-22T05:53:55.717Z"
+      },
+      {
+        "input": 1287,
+        "entity": "stone-furnace",
+        "x": -26,
+        "y": 29,
+        "direction": 0,
+        "job": "f0f2d0a8-f631-4c37-aa41-02534c0c411a",
+        "at": "2026-12-22T05:53:57.596Z"
+      },
+      {
+        "input": 1291,
+        "entity": "stone-furnace",
+        "x": -26,
+        "y": 31,
+        "direction": 0,
+        "job": "f0f2d0a8-f631-4c37-aa41-02534c0c411a",
+        "at": "2026-12-22T05:53:57.596Z"
+      },
+      {
+        "input": 1294,
+        "entity": "stone-furnace",
+        "x": -26,
+        "y": 33,
+        "direction": 0,
+        "job": "f0f2d0a8-f631-4c37-aa41-02534c0c411a",
+        "at": "2026-12-22T05:53:57.596Z"
+      },
+      {
+        "input": 1297,
+        "entity": "stone-furnace",
+        "x": -26,
+        "y": 35,
+        "direction": 0,
+        "job": "f0f2d0a8-f631-4c37-aa41-02534c0c411a",
+        "at": "2026-12-22T05:53:57.596Z"
+      },
+      {
+        "input": 1300,
+        "entity": "stone-furnace",
+        "x": -26,
+        "y": 37,
+        "direction": 0,
+        "job": "f0f2d0a8-f631-4c37-aa41-02534c0c411a",
+        "at": "2026-12-22T05:53:57.596Z"
+      },
+      {
+        "input": 1303,
+        "entity": "stone-furnace",
+        "x": -26,
+        "y": 39,
+        "direction": 0,
+        "job": "f0f2d0a8-f631-4c37-aa41-02534c0c411a",
+        "at": "2026-12-22T05:53:57.596Z"
+      },
+      {
+        "input": 1316,
+        "entity": "burner-mining-drill",
+        "x": -22,
+        "y": 39,
+        "direction": 12,
+        "job": "52d12f1d-0cfc-48f2-8ea3-2f65f0377825",
+        "at": "2026-12-22T05:53:59.477Z"
+      },
+      {
+        "input": 1424,
+        "entity": "burner-mining-drill",
+        "x": -22,
+        "y": 41,
+        "direction": 12,
+        "job": "c1a83b95-f33d-4105-be06-52ca86f73a10",
+        "at": "2026-12-22T05:54:11.194Z"
+      },
+      {
+        "input": 1427,
+        "entity": "burner-mining-drill",
+        "x": -22,
+        "y": 43,
+        "direction": 12,
+        "job": "c1a83b95-f33d-4105-be06-52ca86f73a10",
+        "at": "2026-12-22T05:54:11.194Z"
+      },
+      {
+        "input": 1429,
+        "entity": "burner-mining-drill",
+        "x": -22,
+        "y": 45,
+        "direction": 12,
+        "job": "c1a83b95-f33d-4105-be06-52ca86f73a10",
+        "at": "2026-12-22T05:54:11.194Z"
+      },
+      {
+        "input": 1870,
+        "entity": "burner-mining-drill",
+        "x": -20,
+        "y": 37,
+        "direction": 4,
+        "job": "789fa215-26d9-4908-801f-de4d32384b3b",
+        "at": "2026-12-22T05:54:59.760Z"
+      },
+      {
+        "input": 1873,
+        "entity": "burner-mining-drill",
+        "x": -20,
+        "y": 39,
+        "direction": 4,
+        "job": "789fa215-26d9-4908-801f-de4d32384b3b",
+        "at": "2026-12-22T05:54:59.760Z"
+      },
+      {
+        "input": 1876,
+        "entity": "burner-mining-drill",
+        "x": -20,
+        "y": 41,
+        "direction": 4,
+        "job": "789fa215-26d9-4908-801f-de4d32384b3b",
+        "at": "2026-12-22T05:54:59.760Z"
+      },
+      {
+        "input": 2113,
+        "entity": "burner-mining-drill",
+        "x": -20,
+        "y": 43,
+        "direction": 4,
+        "job": "ca87998e-2806-418f-92ef-9f836cca8615",
+        "at": "2026-12-22T05:55:13.594Z"
+      },
+      {
+        "input": 2116,
+        "entity": "burner-mining-drill",
+        "x": -20,
+        "y": 45,
+        "direction": 4,
+        "job": "ca87998e-2806-418f-92ef-9f836cca8615",
+        "at": "2026-12-22T05:55:13.594Z"
+      },
+      {
+        "input": 2172,
+        "entity": "burner-mining-drill",
+        "x": -28,
+        "y": 29,
+        "direction": 4,
+        "job": "ad564182-8a76-49fe-8db6-9403dbfa44d0",
+        "at": "2026-12-22T05:55:16.787Z"
+      },
+      {
+        "input": 2848,
+        "entity": "burner-mining-drill",
+        "x": -28,
+        "y": 31,
+        "direction": 4,
+        "job": "e422931a-188a-4164-a3a0-f38e718d2ed7",
+        "at": "2026-12-22T05:56:13.959Z"
+      },
+      {
+        "input": 2851,
+        "entity": "burner-mining-drill",
+        "x": -28,
+        "y": 33,
+        "direction": 4,
+        "job": "e422931a-188a-4164-a3a0-f38e718d2ed7",
+        "at": "2026-12-22T05:56:13.959Z"
+      },
+      {
+        "input": 2854,
+        "entity": "burner-mining-drill",
+        "x": -28,
+        "y": 35,
+        "direction": 4,
+        "job": "e422931a-188a-4164-a3a0-f38e718d2ed7",
+        "at": "2026-12-22T05:56:13.959Z"
+      },
+      {
+        "input": 2857,
+        "entity": "burner-mining-drill",
+        "x": -28,
+        "y": 37,
+        "direction": 4,
+        "job": "e422931a-188a-4164-a3a0-f38e718d2ed7",
+        "at": "2026-12-22T05:56:13.959Z"
+      },
+      {
+        "input": 2860,
+        "entity": "burner-mining-drill",
+        "x": -28,
+        "y": 39,
+        "direction": 4,
+        "job": "e422931a-188a-4164-a3a0-f38e718d2ed7",
+        "at": "2026-12-22T05:56:13.959Z"
+      },
+      {
+        "input": 3105,
+        "entity": "burner-mining-drill",
+        "x": -17,
+        "y": 14,
+        "direction": 12,
+        "job": "f1d6367d-656b-4feb-897c-194958810e45",
+        "at": "2026-12-22T05:57:45.250Z"
+      },
+      {
+        "input": 3109,
+        "entity": "burner-mining-drill",
+        "x": -19,
+        "y": 14,
+        "direction": 12,
+        "job": "f1d6367d-656b-4feb-897c-194958810e45",
+        "at": "2026-12-22T05:57:45.250Z"
+      },
+      {
+        "input": 3112,
+        "entity": "burner-mining-drill",
+        "x": -21,
+        "y": 14,
+        "direction": 12,
+        "job": "f1d6367d-656b-4feb-897c-194958810e45",
+        "at": "2026-12-22T05:57:45.250Z"
+      },
+      {
+        "input": 3114,
+        "entity": "burner-mining-drill",
+        "x": -23,
+        "y": 14,
+        "direction": 12,
+        "job": "f1d6367d-656b-4feb-897c-194958810e45",
+        "at": "2026-12-22T05:57:45.250Z"
+      },
+      {
+        "input": 3117,
+        "entity": "burner-mining-drill",
+        "x": -25,
+        "y": 14,
+        "direction": 12,
+        "job": "f1d6367d-656b-4feb-897c-194958810e45",
+        "at": "2026-12-22T05:57:45.250Z"
+      },
+      {
+        "input": 3125,
+        "entity": "burner-mining-drill",
+        "x": -27,
+        "y": 14,
+        "direction": 12,
+        "job": "f1d6367d-656b-4feb-897c-194958810e45",
+        "at": "2026-12-22T05:57:45.250Z"
+      },
+      {
+        "input": 3130,
+        "entity": "burner-mining-drill",
+        "x": -29,
+        "y": 14,
+        "direction": 0,
+        "job": "f1d6367d-656b-4feb-897c-194958810e45",
+        "at": "2026-12-22T05:57:45.250Z"
+      },
+      {
+        "input": 3137,
+        "entity": "burner-mining-drill",
+        "x": -29,
+        "y": 12,
+        "direction": 4,
+        "job": "f1d6367d-656b-4feb-897c-194958810e45",
+        "at": "2026-12-22T05:57:45.250Z"
+      },
+      {
+        "input": 3593,
+        "entity": "burner-mining-drill",
+        "x": -27,
+        "y": 12,
+        "direction": 4,
+        "job": "4018a8cf-3495-4c8e-a6b5-c500b2f933d3",
+        "at": "2026-12-22T05:57:46.279Z"
+      },
+      {
+        "input": 3596,
+        "entity": "burner-mining-drill",
+        "x": -25,
+        "y": 12,
+        "direction": 4,
+        "job": "4018a8cf-3495-4c8e-a6b5-c500b2f933d3",
+        "at": "2026-12-22T05:57:46.279Z"
+      },
+      {
+        "input": 3599,
+        "entity": "burner-mining-drill",
+        "x": -23,
+        "y": 12,
+        "direction": 4,
+        "job": "4018a8cf-3495-4c8e-a6b5-c500b2f933d3",
+        "at": "2026-12-22T05:57:46.279Z"
+      },
+      {
+        "input": 3602,
+        "entity": "burner-mining-drill",
+        "x": -21,
+        "y": 12,
+        "direction": 4,
+        "job": "4018a8cf-3495-4c8e-a6b5-c500b2f933d3",
+        "at": "2026-12-22T05:57:46.279Z"
+      },
+      {
+        "input": 3605,
+        "entity": "burner-mining-drill",
+        "x": -19,
+        "y": 12,
+        "direction": 4,
+        "job": "3e5fc56b-7ce5-44aa-95f3-9e4638bc3a7c",
+        "at": "2026-12-22T05:58:05.621Z"
+      },
+      {
+        "input": 3650,
+        "entity": "burner-mining-drill",
+        "x": -17,
+        "y": 12,
+        "direction": 8,
+        "job": "3e5fc56b-7ce5-44aa-95f3-9e4638bc3a7c",
+        "at": "2026-12-22T05:58:05.621Z"
+      }
+    ]
   }
 ]

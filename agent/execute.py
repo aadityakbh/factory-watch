@@ -170,7 +170,45 @@ def approach_coal(c,row):
         return 'Inspect the visible patch before building the first coal loop'
     return None
 
-def run(c,rows=None,*,opening_count=0,record="jehor"):
+def clear_copper_row(c,row):
+    """Keep the engineer out of the two-tile drill footprints at build time."""
+    sites=row['payload']['entities']
+    if [(s['name'],s['anchor']['x'],s['anchor']['y']) for s in sites] != [
+            (DRILL,-29,y) for y in range(30,40,2)]:
+        return 'Inspect changed copper row before building'
+    def position():
+        player=c.observe_player()['data']['player']
+        return player['x'],player['y']
+    x,y=position()
+    # The successful earlier approach stood at x=-29.78 outside this row.
+    # Include body clearance. Stay close enough to place the entire group.
+    if -33<=x<=-29.6 and 32<=y<=38:
+        return None
+    move={'targets':[dict(x=-31,y=36)]}
+    done=route.act(c,[],'move',move,'Leave the copper drill footprints clear before closing the row',
+                   attempt=210)
+    if not route.confirmed(done,move):
+        return 'Reach open ground west of the copper drills before placement'
+    x,y=position()
+    if not (-33<=x<=-29.6 and 32<=y<=38):
+        return 'Verify actual position west of the five new drills'
+    return None
+
+def expansion_order(rows):
+    # Keep ordinary logistics. Feed the first steel furnaces during green
+    # research. The first fast inserters aren't used until the parts extension.
+    techs=[i for i,r in enumerate(rows) if 393<=r['step']<=399]
+    if not techs:return rows
+    expected=['automation','electric-mining-drill','logistics','fast-inserter',
+              'logistic-science-pack','steel-processing','radar']
+    if [rows[i]['payload'].get('technology') for i in techs]!=expected:
+        raise ValueError('Verify changed research order')
+    ordered=list(rows)
+    for i,source in zip(techs,(0,1,2,5,4,3,6)):
+        ordered[i]=rows[techs[source]]
+    return ordered
+
+def run(c,rows=None,*,opening_count=0,record="jehor",expand=False):
     if record not in ('jehor','zaspar'):raise ValueError('practice only')
     jehor=record=='jehor'
     if rows is None:
@@ -179,8 +217,9 @@ def run(c,rows=None,*,opening_count=0,record="jehor"):
     limits=coal_policy(rows) if jehor else {}
     built=set()
     fuel_left=None
-    furnace_orders=furnace_budget(rows)-opening_count
-    for row in rows:
+    if expand and not jehor:raise ValueError('Expansion plan is bound to the JeHor practice start')
+    furnace_orders=furnace_budget(rows)-opening_count+(24 if expand else 0)
+    for row in (expansion_order(rows) if expand else rows):
         k=row['step']
         a,p,ids=row['action'],row['payload'],row['inputs']
         route.log(dict(stage='plan',inputs=ids,step=k,action=a))
@@ -217,6 +256,9 @@ def run(c,rows=None,*,opening_count=0,record="jehor"):
         if a=='build':
             gap=await_stock(c,Counter(e['name'] for e in p['entities']))
             if gap:return index(row),{'step':k,'missing':gap}
+            if jehor and k==210:
+                issue=clear_copper_row(c,row)
+                if issue:return index(row),issue
         if a=='craft':
             if jehor and k==695:
                 deadline=time.monotonic()+90
@@ -245,6 +287,9 @@ def run(c,rows=None,*,opening_count=0,record="jehor"):
                 continue
             p=dict(p,count=count)
         if jehor and k==520:
+            if expand:
+                from transition import Transition
+                return Transition(c,rows).run()
             issue=first_red(c,row)
             if issue:return None,dict(step=k,reason=issue)
             continue

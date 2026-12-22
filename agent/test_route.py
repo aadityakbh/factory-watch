@@ -88,6 +88,17 @@ class Check(unittest.TestCase):
         c.wait_for_job.side_effect=[TimeoutError() for i in range(4)]+[{'status':'completed'}]
         self.assertEqual(route.await_mining(c,{'job_id':'mine-2'})['status'],'completed')
         c.job_cancel.assert_not_called()
+    def test_visible_huge_rock_on_slow_game(self):
+        from unittest.mock import Mock
+        c=Mock()
+        c.job_status.return_value={'status':'running'}
+        c.observe_player.return_value={'data':{'player':{'x':-71,'y':60}}}
+        c.observe_entities.return_value=dict(ok=True,data=dict(results=[dict(ok=True,name='huge-rock')]))
+        c.wait_for_job.side_effect=[TimeoutError() for _ in range(5)]+[{'status':'completed'}]
+        rock=dict(x=-77,y=59)
+        self.assertEqual(route.await_mining(c,{'job_id':'mine-3'},rock)['status'],'completed')
+        c.observe_entities.assert_called_once_with([rock])
+        c.job_cancel.assert_not_called()
     def test_unsupported(self):
         with self.assertRaises(ValueError):route.act(Fake(),[32],'server-start',{},'invalid')
 if __name__=='__main__':unittest.main()

@@ -12,12 +12,13 @@ class Fixture:
         self.orders=[]
         self.stock={}
         self.coal=8
+        self.position={'x':-31,'y':36}
     def observe_placement(self,entities):
         return dict(ok=True,data=dict(results=[dict(ok=True,can_place=True) for _ in entities]))
     def observe_research(self):
         return {'data':{'completed':[{'name':'automation'}]}}
     def observe_player(self):
-        return {'data':{'player':{'crafting_queue':[]}},'bag':self.stock}
+        return {'data':{'player':{'crafting_queue':[],**self.position}},'bag':self.stock}
     def observe_entities(self,points):
         return dict(ok=True,data=dict(results=[dict(name=ex.DRILL,ok=True,inventories=[
             dict(items=[dict(name='coal',count=self.coal)])]) for pos in points]))
@@ -53,6 +54,46 @@ class Program(unittest.TestCase):
         for x in [-23,-21]:
             self.assertIn((ex.DRILL,x,44),placements)
             self.assertNotIn((ex.FURNACE,x,44),placements)
+    def test_steel_and_green_before_fast_inserters(self):
+        rows=ex.expansion_order(self.rows)
+        self.assertEqual([(r['inputs'][0],r['payload']['technology']) for r in rows
+                          if r['action']=='research' and 393<=r['step']<=399],
+                         list(zip([4471,4472,4473,4476,4475,4474,4477],[
+                         'automation','electric-mining-drill','logistics','steel-processing',
+                         'logistic-science-pack','fast-inserter','radar'])))
+        self.assertEqual([r for r in rows if r['action']!='research'],
+                         [r for r in self.rows if r['action']!='research'])
+        with self.assertRaises(ValueError):
+            ex.expansion_order([self.at[393]])
+    def test_coal_inputs_match_restored_drill(self):
+        for k in (90,151,278,358,430,555,652,793):
+            self.assertEqual(self.at[k]['payload']['entity'],dict(x=-23,y=44))
+        for k in (89,150,277,357,431,556,661,792):
+            self.assertEqual(self.at[k]['payload']['entity'],dict(x=-23,y=42))
+        totals={y:sum(r['payload']['count'] for r in self.rows
+                      if r['step']<520 and r['action']=='insert' and r['payload']['item']=='coal'
+                      and r['payload']['entity']==dict(x=-23,y=y)) for y in [42,44]}
+        self.assertEqual(totals,{42:16,44:15})
+    def test_copper_approach_from_trapped_position(self):
+        self.c.position={'x':-28.23046875,'y':38.01171875}
+        self.c.stock={ex.DRILL:5}
+        def move(*args,**kwargs):
+            r=self.c.act(*args,**kwargs)
+            if r['action']=='move':self.c.position={'x':-30.7,'y':36.1}
+            return r
+        with patch.object(ex.route,'act',move):
+            ex.run(self.c,[self.at[210]])
+        self.assertEqual([a for _,a,_ in self.c.orders],['move','build'])
+        self.assertEqual(self.c.orders[0][2],{'targets':[dict(x=-31,y=36)]})
+
+    def test_no_copper_build_if_move_misses(self):
+        self.c.position={'x':-28.23046875,'y':38.01171875}
+        self.c.stock={ex.DRILL:5}
+        no,why=ex.run(self.c,[self.at[210]])
+        self.assertEqual(no,2848)
+        self.assertIn('position',why)
+        self.assertEqual([a for _,a,_ in self.c.orders],['move'])
+
     def test_all_funded(self):
         self.c.stock={ex.IRON:2000,ex.COPPER:2000,'stone':500}
         for row in self.rows:

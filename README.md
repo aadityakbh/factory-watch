@@ -30,6 +30,10 @@ Launch a rocket. Drills dig up ore. Furnaces turn it into metal plates. Assemble
 
 There is no linear percentage from plates or research to a win. Compare output at the same **game minute**. Compare a finish against **real elapsed time** including startup and agent thinking. Pausing or speeding up the viewer never changes the game clock.
 
+## Try the opening offline
+
+Run `python3 -B training/opening.py` to compare science refills with drill orders across recorded inventory balances, then stress the plan with travel and transfer delays. [How the test works and what changed](training/README.md). Only the scheduling rule is used by the next JeHor challenger. Live game speed and player movement stay unchanged.
+
 ## Prepare a record offline
 
 Use Python 3.10 or newer. Obtain the unmodified original ZIP from the [two source links](records/README.md). Keep it outside the checkout. Supply one ZIP per command. These commands only prepare the inputs.
@@ -54,6 +58,8 @@ The live adapter currently requires macOS, a licensed graphical Factorio 2.1.28 
 
 ```sh
 export PRACTICE_CLI="$(command -v codex)"
+# Optional when the CLI default is unavailable. Use a model your account supports.
+# export PRACTICE_MODEL="your-supported-model"
 python3 lab.py zaspar "/path/to/Zaspar.zip" --play
 ```
 
@@ -81,19 +87,34 @@ Run 101 used a fixed sequence of ordinary actions learned from Run 105, then ada
 |---|---:|---:|---:|
 | Prior challenger 6dbbc8ef | 32 of 59 | 666 / 51 | 358 / 4 |
 | Source agent cb2f7bf3 | 56 of 59 | 545 / 85 | 338 / 6 |
-| New challenger 1e4b5be7 | 59 of 59 | 656 / 121 | 359 / 9 |
+| Full opening 1e4b5be7 | 59 of 59 | 656 / 121 | 359 / 9 |
+| Blocked copper row 8e08490e | 54 of 59 | 635 / 161 | 408 / 11 |
 
-Use the final complete observation at or before each cutoff. Elapsed time includes startup, slow simulation and planning. JeHor’s recovered production by six game minutes was 777 iron and 175 copper. The new challenger still trailed by 121 iron and 54 copper. Rock drops and machine load varied. These observations do not isolate the effect of a single change.
+Use the final complete observation at or before each cutoff. Elapsed time includes startup, slow simulation and planning. JeHor’s recovered production by six game minutes was 777 iron and 175 copper. The 59-site attempt still trailed by 121 iron and 54 copper. Rock drops and machine load varied. These observations do not isolate the effect of a single change.
 
 Run `python3 evidence/opening.py` to read [the matched receipts](evidence/opening.json). Supply one or more local run directories to rebuild the checks. Regeneration requires the original practice roster, player plan, job receipts, timing and telemetry. The included extract summarizes the observed events. It cannot independently authenticate the game saves.
 
-At 12 game minutes the new challenger had made 2 electric drills against JeHor’s 23. Its tenth drill appeared at 920.5 elapsed seconds, compared with 1,027.6 seconds in the prior challenger and 1,054.5 seconds in the source agent. These are first observations at a sampling interval of about two seconds. Drill production is a useful checkpoint. It says nothing by itself about whether the machines are powered or when a rocket will launch.
+At 12 game minutes attempt 1e4b5be7 had made 2 electric drills against JeHor’s 23. Its tenth drill appeared at 920.5 elapsed seconds, compared with 1,027.6 seconds in the prior challenger and 1,054.5 seconds in the source agent. These are first observations at a sampling interval of about two seconds. Drill production is a useful checkpoint. It says nothing by itself about whether the machines are powered or when a rocket will launch.
+
+In 8e08490e a drill went down where the engineer was standing. Pickup 3029 failed. The agent mined the drill to get out and completed Automation in 495.2 game seconds, or 658.8 elapsed seconds. The earlier full opening reached it at 541.5 game seconds, or 657.6 elapsed. The faster research split vanished on the real clock. The operator retired 8e08490e at about 11 elapsed minutes. It never ran the intended lab experiment. The next version checks its position outside the planned copper row before building.
+
+### The next experiment
+
+On JeHor practice with `--challenge`, [the transition controller](agent/transition.py) tries to feed two labs while building three science assemblers. It checks for electric mining research, orders drills from visible inventory and attempts a line with 15 drills and 24 furnaces. The controller hands back to the same autonomous player on an unexpected receipt. The next trial also corrects ten misplaced fuel drops at two neighboring iron drills, puts steel and green research ahead of fast inserters, and adds direct red pack delivery to three labs after the mining unlock. These changes are bundled, so a measured improvement would apply to the whole opening. Compare actual iron output and consumed science alongside time to ten working drills. The [expansion plan](agent/scale_jehor.jsonl) includes 11 groups compiled from successful player actions. Placing all groups would still require current materials, clearance, power and fuel.
+
+[Green science](agent/redgreen.py) and [engine supply](agent/engine_budget.py) are planning helpers. Each uses proposed inputs or available inventory. A first batch of 75 blue science packs needs 38 crafts yielding 76 packs, with 76 engines, 114 advanced circuits and 38 sulfur. Start engines while researching oil products if steel is available. Keep enough components to supply existing labs. Check the resulting pack consumption in telemetry.
+
+### Verify a terminal run
+
+Run `python3 -B evidence/finish.py "/path/to/terminal/runDir"` on a private practice run or its archived folder. The verifier checks registration, map and release hashes, starting player settings, job receipts, sampled victory, the launch event, milestone ledger, elapsed time and both final save copies. Exit codes are 0 for a corroborated practice finish, 1 for a recorded DNF and 2 for missing or inconsistent evidence.
+
+Local logs cannot independently prove sole agent control or detect changes between observations. Keep the original data for a separate replay audit. All practice results are ineligible for a fresh-map time.
 
 ### How practice adapts
 
 - The reference agent uses the public order and resolves uncertain inputs from visible observations. The challenger also uses orders compiled offline from earlier practice jobs. Only these known starting worlds may use the plans.
 - The JeHor plan starts after the first iron pair. It skips ghost markers and uses the later ordinary boiler placement. The Zaspar plan starts after the second drill and targets 16 iron pairs plus a ten-drill coal loop. In attempt 27891ceb the engine rejected the first eight coal placements as outside visibility. The autonomous player walked to the patch, then placed all ten. The next policy moves there first and checks placement before requesting the batch. This automatic change has only been tested offline. Misplaced buildings, incomplete receipts and shortages require recovery by the agent playing the same game.
-- The current source includes later changes to cap furnace orders by inventory and demand, preserve coal, feed an available first batch of at least four red packs, and collect from both corrected smelters. The table describes the earlier measured attempt, which had to fix a stone shortage during play. Results from that attempt do not validate the later changes.
+- The current source includes later changes to cap furnace orders by inventory and demand, preserve coal, feed an available first batch of at least four red packs, and collect from both corrected smelters. The 59-site attempt had to fix a stone shortage during play. Its results do not validate the later changes.
 - Both source guides retain uncertainty. There are 3,938 unresolved JeHor actions and 15,250 unresolved Zaspar actions. A human engine replay, an agent following the plan and a fresh autonomous race are separate results.
 
 ## Check the code offline
@@ -104,6 +125,8 @@ python3 -B practice/test_prepare.py "/path/to/JeHor.zip" "/path/to/Zaspar.zip"
 JEHOR_ZIP="/path/to/JeHor.zip" ZASPAR_ZIP="/path/to/Zaspar.zip" python3 -B records/test_export.py
 # After preparing both original ZIPs with lab.py
 python3 -B -m unittest discover -s agent
+python3 -B -m unittest discover -s evidence
+python3 -B -m unittest discover -s training
 python3 -B evidence/compare.py
 python3 -B evidence/opening.py
 python3 -B records/test_guide.py

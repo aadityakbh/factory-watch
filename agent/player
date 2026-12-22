@@ -27,6 +27,8 @@ files['fuel.py']=root/'fuel.py'
 files['guide.jsonl']=root.parent/'generated'/('guide_'+record+'.jsonl')
 if role=='challenger':
     files.update({name:root/name for name in ['execute.py',record+'_opening.jsonl']})
+if role=='challenger' and record=='jehor':
+    files.update({name:root/name for name in ('transition.py','sustain.py','scale_jehor.jsonl','engine_budget.py','redgreen.py','allocation.py')})
 expected=json.loads(os.environ['PRACTICE_DIGESTS'])
 require(set(files)==set(expected))
 for name,src in files.items():
@@ -42,7 +44,7 @@ try:
     nxt,reason=route.opening(client,record)
     if record=='jehor' and role=='challenger' and nxt==237:
         import execute
-        nxt,reason=execute.run(client,opening_count=execute.first_furnaces())
+        nxt,reason=execute.run(client,opening_count=execute.first_furnaces(),expand=True)
     if record=='zaspar' and nxt==333:
         if role=='challenger':
             import execute

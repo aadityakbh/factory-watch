@@ -63,11 +63,12 @@ def confirmed(job,payload):
         return sum(r.get('queued',0) for r in job['results']) == payload['count']
     return True
 
-def await_mining(client, job):
+def await_mining(client, job, target=None):
     """A single inferred mine can miss the rock or get stuck behind new machines."""
     previous=None
     unchanged=0
     current=job
+    checks=2
     while True:
         try:
             return client.wait_for_job(job['job_id'],initial=current,timeout=6.0)
@@ -82,12 +83,22 @@ def await_mining(client, job):
             position=(obs['x'],obs['y'])
             unchanged=unchanged+1 if previous==position else 0
             previous=position
-            if unchanged>=2:
-                # Three equal observations across at least 12 seconds. Cancel only
-                # our current single-target job. Always wait for a terminal receipt.
+            if unchanged==2 and target:
+                # Mining a huge rock took 362 game ticks after walking in two
+                # prior runs. At 15 UPS that is over 24 wall seconds in place.
+                tile={k:target[k] for k in ('x','y')}
+                seen=client.observe_entities([tile])
+                rows=seen.get('data',{}).get('results',[])
+                if (seen.get('ok') and not seen.get('truncated') and len(rows)==1
+                        and rows[0].get('ok') and rows[0].get('name')=='huge-rock'):
+                    checks=6
+                    log(dict(stage='mining-grace',job_id=job['job_id'],
+                             why='Still mining a visible huge rock. Allow for slow game updates.'))
+            if unchanged>=checks:
+                # Cancel only our current single-target job. Always wait for a terminal receipt.
                 client.job_cancel(job['job_id'])
                 log({'stage':'cancel-request','job_id':job['job_id'],
-                     'why':'Single mine still pending, unchanged position across two six-second checks'})
+                     'why':f'Single mine pending at the same position across {checks} six-second checks'})
                 return client.wait_for_job(job['job_id'])
 
 
@@ -111,7 +122,7 @@ def act(client, ids, action, payload, why, *, attempt=1):
     entry={'inputs':ids,'job_id':job['job_id'],'action':action,'why':why,'attempt':attempt}
     log(dict(entry,stage='submitted'))
     if action=='mine' and len(payload.get('targets',[]))==1:
-        done=await_mining(client,job)
+        done=await_mining(client,job,payload['targets'][0])
     else:
         done=client.wait_for_job(job['job_id'],initial=job)
     log(dict(entry,stage='finished',ok=confirmed(done,payload),results=done.get('results',[]),status=done.get('status')))

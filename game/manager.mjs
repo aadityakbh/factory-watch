@@ -86,7 +86,7 @@ export async function start(key,options={}){
     requireOk((await request(...probe)).status===403,"Manager permission check failed");
   requireOk(digest(fs.readFileSync(actor))===actorHash,"Actor changed during start");
   const accepted=await request("/api/runs",true,{benchmark,max_seconds:spec.max_seconds,reasoning_effort:"low",
-    agent:"codex",recording:false,capture_video:false,terminal:false});
+    ...(options.model ? {model:options.model} : {}),agent:"codex",recording:false,capture_video:false,terminal:false});
   requireOk(accepted.status===202&&accepted.body.id&&accepted.body.benchmark?.id===benchmark,
     "Practice start refused. Check manager log before another attempt.");
   return {key,lane,id:accepted.body.id,state:accepted.body.state,port,managerPid:manager.pid,role,reference};

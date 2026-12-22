@@ -63,7 +63,7 @@
 {"step":87,"inputs":[1424,1427,1429],"action":"build","payload":{"entities":[{"name":"burner-mining-drill","anchor":{"x":-23,"y":40},"direction":12},{"name":"burner-mining-drill","anchor":{"x":-23,"y":42},"direction":12},{"name":"burner-mining-drill","anchor":{"x":-23,"y":44},"direction":12}]},"why":"Try the drill previously blocked by a planning marker"}
 {"step":88,"inputs":[1441,1449,1460,1463],"action":"insert","payload":{"entity":{"x":-23,"y":40},"item":"coal","count":4},"why":"Practice order, require current game receipt"}
 {"step":89,"inputs":[1443,1447,1451,1458,1465],"action":"insert","payload":{"entity":{"x":-23,"y":42},"item":"coal","count":5},"why":"Practice order, require current game receipt"}
-{"step":90,"inputs":[1445,1453,1456,1467,1470],"action":"insert","payload":{"entity":{"x":-23,"y":44},"item":"coal","count":5},"why":"Redirect the duplicate fuel drop to the newly installed ninth drill"}
+{"step":90,"inputs":[1445,1453,1456,1467,1470],"action":"insert","payload":{"entity":{"x":-23,"y":44},"item":"coal","count":5},"why":"Direct fuel to the restored drill at the recorded drop location"}
 {"step":91,"inputs":[1473,1477,1484,1488,1492,1500],"action":"insert","payload":{"entity":{"x":-25,"y":42},"item":"coal","count":6},"why":"Practice order, require current game receipt"}
 {"step":92,"inputs":[1475,1486,1494,1498],"action":"insert","payload":{"entity":{"x":-25,"y":40},"item":"coal","count":4},"why":"Practice order, require current game receipt"}
 {"step":93,"inputs":[1479,1482,1490],"action":"insert","payload":{"entity":{"x":-25,"y":44},"item":"coal","count":3},"why":"Practice order, require current game receipt"}
@@ -115,7 +115,7 @@
 {"step":148,"inputs":[2035],"action":"insert","payload":{"entity":{"x":-23,"y":38},"item":"coal","count":1},"why":"Practice order, require current game receipt"}
 {"step":149,"inputs":[2037],"action":"insert","payload":{"entity":{"x":-23,"y":40},"item":"coal","count":1},"why":"Practice order, require current game receipt"}
 {"step":150,"inputs":[2039],"action":"insert","payload":{"entity":{"x":-23,"y":42},"item":"coal","count":1},"why":"Practice order, require current game receipt"}
-{"step":151,"inputs":[2041],"action":"insert","payload":{"entity":{"x":-23,"y":42},"item":"coal","count":1},"why":"Practice order, require current game receipt"}
+{"step":151,"inputs":[2041],"action":"insert","payload":{"entity":{"x":-23,"y":44},"item":"coal","count":1},"why":"Direct fuel to the restored drill at the recorded drop location"}
 {"step":152,"inputs":[2076],"action":"extract","payload":{"entity":{"x":-25,"y":38},"item":"iron-plate","count":"all"},"why":"Practice order, require current game receipt"}
 {"step":153,"inputs":[2078],"action":"extract","payload":{"entity":{"x":-25,"y":36},"item":"iron-plate","count":"all"},"why":"Practice order, require current game receipt"}
 {"step":154,"inputs":[2080],"action":"extract","payload":{"entity":{"x":-25,"y":34},"item":"iron-plate","count":"all"},"why":"Practice order, require current game receipt"}
@@ -227,7 +227,7 @@
 {"step":275,"inputs":[3324,3334,3344,3355],"action":"insert","payload":{"entity":{"x":-23,"y":38},"item":"coal","count":4},"why":"Practice order, require current game receipt"}
 {"step":276,"inputs":[3326,3353,3377],"action":"insert","payload":{"entity":{"x":-23,"y":40},"item":"coal","count":3},"why":"Practice order, require current game receipt"}
 {"step":277,"inputs":[3328,3332,3346,3351,3379],"action":"insert","payload":{"entity":{"x":-23,"y":42},"item":"coal","count":5},"why":"Practice order, require current game receipt"}
-{"step":278,"inputs":[3330,3348,3381],"action":"insert","payload":{"entity":{"x":-23,"y":42},"item":"coal","count":3},"why":"Practice order, require current game receipt"}
+{"step":278,"inputs":[3330,3348,3381],"action":"insert","payload":{"entity":{"x":-23,"y":44},"item":"coal","count":3},"why":"Direct fuel to the restored drill at the recorded drop location"}
 {"step":279,"inputs":[3338,3342],"action":"insert","payload":{"entity":{"x":-23,"y":34},"item":"coal","count":2},"why":"Practice order, require current game receipt"}
 {"step":280,"inputs":[3357,3373],"action":"insert","payload":{"entity":{"x":-21,"y":36},"item":"coal","count":2},"why":"Practice order, require current game receipt"}
 {"step":281,"inputs":[3359,3371,3375],"action":"insert","payload":{"entity":{"x":-21,"y":38},"item":"coal","count":3},"why":"Practice order, require current game receipt"}
@@ -304,7 +304,7 @@
 {"step":355,"inputs":[4164,4204,4214,4220],"action":"insert","payload":{"entity":{"x":-21,"y":40},"item":"coal","count":4},"why":"Practice order, require current game receipt"}
 {"step":356,"inputs":[4178,4186],"action":"insert","payload":{"entity":{"x":-23,"y":40},"item":"coal","count":2},"why":"Practice order, require current game receipt"}
 {"step":357,"inputs":[4180,4184,4196],"action":"insert","payload":{"entity":{"x":-23,"y":42},"item":"coal","count":3},"why":"Practice order, require current game receipt"}
-{"step":358,"inputs":[4182,4198,4266],"action":"insert","payload":{"entity":{"x":-23,"y":42},"item":"coal","count":3},"why":"Practice order, require current game receipt"}
+{"step":358,"inputs":[4182,4198,4266],"action":"insert","payload":{"entity":{"x":-23,"y":44},"item":"coal","count":3},"why":"Direct fuel to the restored drill at the recorded drop location"}
 {"step":359,"inputs":[4202,4218,4233,4236,4264],"action":"insert","payload":{"entity":{"x":-21,"y":44},"item":"coal","count":5},"why":"Practice order, require current game receipt"}
 {"step":360,"inputs":[4210,4224,4227],"action":"insert","payload":{"entity":{"x":-21,"y":36},"item":"coal","count":3},"why":"Practice order, require current game receipt"}
 {"step":361,"inputs":[4216,4231,4238,4262],"action":"insert","payload":{"entity":{"x":-21,"y":42},"item":"coal","count":4},"why":"Practice order, require current game receipt"}
@@ -375,7 +375,7 @@
 {"step":427,"inputs":[4642],"action":"extract","payload":{"entity":{"x":-19,"y":38},"item":"iron-plate","count":"all"},"why":"Practice order, require current game receipt"}
 {"step":428,"inputs":[4644],"action":"extract","payload":{"entity":{"x":-19,"y":40},"item":"iron-plate","count":"all"},"why":"Practice order, require current game receipt"}
 {"step":429,"inputs":[4646],"action":"extract","payload":{"entity":{"x":-19,"y":42},"item":"iron-plate","count":"all"},"why":"Practice order, require current game receipt"}
-{"step":430,"inputs":[4666,4685,4688],"action":"insert","payload":{"entity":{"x":-23,"y":42},"item":"coal","count":3},"why":"Practice order, require current game receipt"}
+{"step":430,"inputs":[4666,4685,4688],"action":"insert","payload":{"entity":{"x":-23,"y":44},"item":"coal","count":3},"why":"Direct fuel to the restored drill at the recorded drop location"}
 {"step":431,"inputs":[4668,4691],"action":"insert","payload":{"entity":{"x":-23,"y":42},"item":"coal","count":2},"why":"Practice order, require current game receipt"}
 {"step":432,"inputs":[4670,4693],"action":"insert","payload":{"entity":{"x":-23,"y":40},"item":"coal","count":2},"why":"Practice order, require current game receipt"}
 {"step":433,"inputs":[4672,4677],"action":"insert","payload":{"entity":{"x":-21,"y":38},"item":"coal","count":2},"why":"Practice order, require current game receipt"}
@@ -487,7 +487,7 @@
 {"step":552,"inputs":[5642,5691,5694,5888],"action":"insert","payload":{"entity":{"x":-21,"y":36},"item":"coal","count":4},"why":"Practice order, require current game receipt"}
 {"step":553,"inputs":[5681],"action":"insert","payload":{"entity":{"x":-19,"y":44},"item":"coal","count":1},"why":"Practice order, require current game receipt"}
 {"step":554,"inputs":[5685,5698,5864,5898],"action":"insert","payload":{"entity":{"x":-21,"y":42},"item":"coal","count":4},"why":"Practice order, require current game receipt"}
-{"step":555,"inputs":[5700,5703,5722,5727,5861,5882,5902],"action":"insert","payload":{"entity":{"x":-23,"y":42},"item":"coal","count":7},"why":"Practice order, require current game receipt"}
+{"step":555,"inputs":[5700,5703,5722,5727,5861,5882,5902],"action":"insert","payload":{"entity":{"x":-23,"y":44},"item":"coal","count":7},"why":"Direct fuel to the restored drill at the recorded drop location"}
 {"step":556,"inputs":[5705,5719,5729,5839,5859,5880,5884,5904],"action":"insert","payload":{"entity":{"x":-23,"y":42},"item":"coal","count":8},"why":"Practice order, require current game receipt"}
 {"step":557,"inputs":[5709,5717,5731,5740,5748,5764,5843,5857,5878,5906],"action":"insert","payload":{"entity":{"x":-23,"y":38},"item":"coal","count":10},"why":"Practice order, require current game receipt"}
 {"step":558,"inputs":[5711,5715,5733,5738,5750,5762,5868,5876,5908],"action":"insert","payload":{"entity":{"x":-23,"y":36},"item":"coal","count":9},"why":"Practice order, require current game receipt"}
@@ -568,7 +568,7 @@
 {"step":649,"inputs":[6500,6569],"action":"insert","payload":{"entity":{"x":-25,"y":32},"item":"coal","count":2},"why":"Practice order, require current game receipt"}
 {"step":650,"inputs":[6502,6509,6571],"action":"insert","payload":{"entity":{"x":-25,"y":30},"item":"coal","count":3},"why":"Practice order, require current game receipt"}
 {"step":651,"inputs":[6507,6574],"action":"insert","payload":{"entity":{"x":-25,"y":28},"item":"coal","count":2},"why":"Practice order, require current game receipt"}
-{"step":652,"inputs":[6520,6561],"action":"insert","payload":{"entity":{"x":-23,"y":42},"item":"coal","count":2},"why":"Practice order, require current game receipt"}
+{"step":652,"inputs":[6520,6561],"action":"insert","payload":{"entity":{"x":-23,"y":44},"item":"coal","count":2},"why":"Direct fuel to the restored drill at the recorded drop location"}
 {"step":653,"inputs":[6522,6536,6555],"action":"insert","payload":{"entity":{"x":-21,"y":40},"item":"coal","count":3},"why":"Practice order, require current game receipt"}
 {"step":654,"inputs":[6526,6529],"action":"insert","payload":{"entity":{"x":-23,"y":28},"item":"coal","count":2},"why":"Practice order, require current game receipt"}
 {"step":655,"inputs":[6531],"action":"insert","payload":{"entity":{"x":-23,"y":30},"item":"coal","count":1},"why":"Practice order, require current game receipt"}
@@ -698,7 +698,7 @@
 {"step":790,"inputs":[7636,7648,7656,7666,7678,7682,7744,7797,7809,7841,7964],"action":"insert","payload":{"entity":{"x":-23,"y":38},"item":"coal","count":11},"why":"Practice order, require current game receipt"}
 {"step":791,"inputs":[7650,7654,7668,7676,7684,7738,7742,7811,7815,7962],"action":"insert","payload":{"entity":{"x":-23,"y":40},"item":"coal","count":10},"why":"Practice order, require current game receipt"}
 {"step":792,"inputs":[7652,7670,7674,7686,7722,7740,7813,7973],"action":"insert","payload":{"entity":{"x":-23,"y":42},"item":"coal","count":8},"why":"Practice order, require current game receipt"}
-{"step":793,"inputs":[7672,7688,7724,7960,7975],"action":"insert","payload":{"entity":{"x":-23,"y":42},"item":"coal","count":5},"why":"Practice order, require current game receipt"}
+{"step":793,"inputs":[7672,7688,7724,7960,7975],"action":"insert","payload":{"entity":{"x":-23,"y":44},"item":"coal","count":5},"why":"Direct fuel to the restored drill at the recorded drop location"}
 {"step":794,"inputs":[7690,7707,7726,7830,7978,7994],"action":"insert","payload":{"entity":{"x":-21,"y":44},"item":"coal","count":6},"why":"Practice order, require current game receipt"}
 {"step":795,"inputs":[7692,7705,7709,7728,7828,7833,7980,7992,7996],"action":"insert","payload":{"entity":{"x":-21,"y":42},"item":"coal","count":9},"why":"Practice order, require current game receipt"}
 {"step":796,"inputs":[7694,7703,7711,7720,7730,7826,7835,7990],"action":"insert","payload":{"entity":{"x":-21,"y":40},"item":"coal","count":8},"why":"Practice order, require current game receipt"}

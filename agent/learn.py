@@ -19,7 +19,8 @@ def compile_prefix(folder):
     plan=folder/'workspace'/'route.jsonl'
     if hashlib.sha256(plan.read_bytes()).hexdigest()!=ROUTE:
         raise ValueError('wrong practice plan')
-    marked={r['input_no'] for r in read(plan) if r['action']=='build' and r.get('build_mode')!='normal'}
+    prefix={r['input_no']:r for r in read(plan) if r['input_no']<=8150}
+    marked={i for i,r in prefix.items() if r['action']=='build' and r.get('build_mode')!='normal'}
     receipts={x['job_id']:x for x in read(folder/'workspace'/'links.jsonl') if x['stage']=='finished'}
     jobs=(j for j in read(folder/'jobs.jsonl') if j['phase']=='finished')
     compiled=[]
@@ -53,10 +54,18 @@ def compile_prefix(folder):
                 p={'entities':[e for i,e in keep]}
                 note='Leave both planned drill sites empty'
             if k in (87,158): note='Try the drill previously blocked by a planning marker'
-        if k==90:
-            if p['entity']!={'x':-23,'y':42}: raise ValueError('fuel row changed')
-            p=dict(p,entity={'x':-23,'y':44})
-            note='Redirect the duplicate fuel drop to the newly installed ninth drill'
+        if action=='insert' and p['item']=='coal' and p['entity']=={'x':-23,'y':42}:
+            # In the demonstration a planning marker blocked the next drill.
+            # Disambiguate both sites from the public drop coordinates.
+            drops=[prefix[i] for i in inputs]
+            if len(drops)!=p['count'] or not all(r['action']=='drop_item' and
+                    -23<=r['x']<-21 and 42<=r['y']<46 for r in drops):
+                raise ValueError('unresolved drill fuel target')
+            targets={42 if r['y']<44 else 44 for r in drops}
+            if len(targets)!=1:raise ValueError('split mixed fuel jobs before export')
+            if 44 in targets:
+                p=dict(p,entity={'x':-23,'y':44})
+                note='Direct fuel to the restored drill at the recorded drop location'
         if k in (510,520,694,773,774):note='Recovery from our earlier autonomous practice'
         if action=='craft' and compiled and compiled[-1]['action']=='craft' and compiled[-1]['payload']['item']==p['item']:
             compiled[-1]['inputs'].extend(inputs)
@@ -76,7 +85,7 @@ if __name__=='__main__':
     import sys
     result=compile_prefix(Path(sys.argv[1]))
     data=''.join(json.dumps(x,separators=(',',':'))+'\n' for x in result).encode()
-    if hashlib.sha256(data).hexdigest()!='03c4e879d93d741a37cd8887b4e3922aaa186854ccba8de844359b2ec69f1583':
+    if hashlib.sha256(data).hexdigest()!='84ef3fb93d79d335eaeea3c678c52e32ba61b54b419efa58bf852a02640d4891':
         raise ValueError('Demonstration changed. Review the modified plan before export.')
     Path(sys.argv[2]).write_bytes(data)
     print(len(result),hashlib.sha256(data).hexdigest())
