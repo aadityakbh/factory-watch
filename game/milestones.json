@@ -1,0 +1,53 @@
+[
+  {
+    "id": "first-plate",
+    "kind": "production",
+    "name": "iron-plate",
+    "count": 1
+  },
+  {
+    "id": "first-science",
+    "kind": "production",
+    "name": "automation-science-pack",
+    "count": 1
+  },
+  {
+    "id": "automation",
+    "kind": "research",
+    "name": "automation"
+  },
+  {
+    "id": "logistic-science",
+    "kind": "production",
+    "name": "logistic-science-pack",
+    "count": 1
+  },
+  {
+    "id": "chemical-science",
+    "kind": "production",
+    "name": "chemical-science-pack",
+    "count": 1
+  },
+  {
+    "id": "production-science",
+    "kind": "production",
+    "name": "production-science-pack",
+    "count": 1
+  },
+  {
+    "id": "utility-science",
+    "kind": "production",
+    "name": "utility-science-pack",
+    "count": 1
+  },
+  {
+    "id": "rocket-silo",
+    "kind": "research",
+    "name": "rocket-silo"
+  },
+  {
+    "id": "rocket-launched",
+    "kind": "rockets",
+    "count": 1
+  }
+]

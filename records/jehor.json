@@ -1,0 +1,491 @@
+{
+ "source": "https://www.speedrun.com/factorio/runs/y8ovjjwm",
+ "version": "2.0.28",
+ "archiveSha256": "ff034f44b18eaad8e5db0ca9085df0164604f7f67e7f1d5eef6745785bc40063",
+ "replaySha256": "274f11e323a378755e163c9e39fd42c2cb1fe54f1005530dcb9ee00d88420c46",
+ "inputs": 85450,
+ "checksums": 6160,
+ "launchTick": 368453,
+ "launchByte": 1591232,
+ "replayBytes": 1592292,
+ "layout": {
+  "1": [
+   "stop_walking",
+   0
+  ],
+  "2": [
+   "begin_mining",
+   0
+  ],
+  "3": [
+   "stop_mining",
+   0
+  ],
+  "5": [
+   "open_gui",
+   0
+  ],
+  "6": [
+   "open_character_gui",
+   0
+  ],
+  "10": [
+   "selected_entity_cleared",
+   0
+  ],
+  "11": [
+   "clear_cursor",
+   0
+  ],
+  "12": [
+   "reset_assembling_machine",
+   0
+  ],
+  "13": [
+   "open_production_gui",
+   0
+  ],
+  "17": [
+   "copy_entity_settings",
+   0
+  ],
+  "18": [
+   "paste_entity_settings",
+   0
+  ],
+  "19": [
+   "destroy_opened_item",
+   0
+  ],
+  "22": [
+   "toggle_show_entity_info",
+   0
+  ],
+  "23": [
+   "singleplayer_init",
+   0
+  ],
+  "25": [
+   "disconnect_all_players",
+   0
+  ],
+  "41": [
+   "game_created_from_scenario",
+   0
+  ],
+  "42": [
+   "activate_paste",
+   0
+  ],
+  "43": [
+   "undo",
+   0
+  ],
+  "50": [
+   "stop_drag_build",
+   0
+  ],
+  "54": [
+   "acknowledge_technology",
+   0
+  ],
+  "60": [
+   "close_gui",
+   1
+  ],
+  "64": [
+   "drop_item",
+   8
+  ],
+  "65": [
+   "build",
+   21
+  ],
+  "66": [
+   "start_walking",
+   16
+  ],
+  "69": [
+   "open_item",
+   16
+  ],
+  "74": [
+   "cursor_transfer",
+   16
+  ],
+  "75": [
+   "cursor_split",
+   15
+  ],
+  "76": [
+   "stack_transfer",
+   17
+  ],
+  "79": [
+   "inventory_transfer",
+   16
+  ],
+  "81": [
+   "craft",
+   6
+  ],
+  "83": [
+   "change_shooting_state",
+   9
+  ],
+  "84": [
+   "setup_assembling_machine",
+   3
+  ],
+  "85": [
+   "selected_entity_changed",
+   8
+  ],
+  "86": [
+   "pipette",
+   9
+  ],
+  "87": [
+   "stack_split",
+   17
+  ],
+  "88": [
+   "inventory_split",
+   17
+  ],
+  "89": [
+   "cancel_craft",
+   6
+  ],
+  "90": [
+   "set_filter",
+   9
+  ],
+  "93": [
+   "set_circuit_condition",
+   11
+  ],
+  "95": [
+   "start_research",
+   2
+  ],
+  "105": [
+   "change_active_item_group_for_crafting",
+   1
+  ],
+  "106": [
+   "change_active_item_group_for_filters",
+   1
+  ],
+  "119": [
+   "set_inventory_bar",
+   5
+  ],
+  "121": [
+   "zoom_around_point",
+   24
+  ],
+  "124": [
+   "deconstruct",
+   23
+  ],
+  "125": [
+   "upgrade",
+   23
+  ],
+  "126": [
+   "copy",
+   22
+  ],
+  "127": [
+   "alternative_copy",
+   22
+  ],
+  "128": [
+   "select_blueprint_entities",
+   22
+  ],
+  "129": [
+   "alt_select_blueprint_entities",
+   22
+  ],
+  "130": [
+   "setup_blueprint",
+   52
+  ],
+  "139": [
+   "upgrade_opened_blueprint_by_record",
+   54
+  ],
+  "141": [
+   "spawn_item",
+   2
+  ],
+  "142": [
+   "set_ghost_cursor",
+   3
+  ],
+  "143": [
+   "update_blueprint_shelf",
+   2625
+  ],
+  "145": [
+   "transfer_blueprint_immediately",
+   242
+  ],
+  "151": [
+   "player_join_game",
+   12
+  ],
+  "153": [
+   "cancel_deconstruct",
+   23
+  ],
+  "182": [
+   "custom_input",
+   19
+  ],
+  "187": [
+   "launch_rocket",
+   3
+  ],
+  "191": [
+   "cancel_research",
+   6
+  ],
+  "192": [
+   "move_research",
+   10
+  ],
+  "213": [
+   "select_item_filter",
+   6
+  ],
+  "215": [
+   "select_entity_filter_slot",
+   6
+  ],
+  "220": [
+   "display_resolution_changed",
+   16
+  ],
+  "221": [
+   "quick_bar_set_slot",
+   5
+  ],
+  "222": [
+   "quick_bar_pick_slot",
+   4
+  ],
+  "236": [
+   "remote_view_surface",
+   23
+  ],
+  "238": [
+   "close_remote_view",
+   1
+  ],
+  "240": [
+   "flush_opened_entity_specific_fluid",
+   2
+  ],
+  "241": [
+   "change_picking_state",
+   1
+  ],
+  "242": [
+   "selected_entity_changed_very_close",
+   1
+  ],
+  "243": [
+   "selected_entity_changed_very_close_precise",
+   2
+  ],
+  "244": [
+   "selected_entity_changed_relative",
+   4
+  ],
+  "250": [
+   "set_use_inserter_filters",
+   1
+  ],
+  "253": [
+   "switch_connect_to_logistic_network",
+   1
+  ],
+  "255": [
+   "fast_entity_transfer",
+   1
+  ],
+  "256": [
+   "rotate_entity",
+   1
+  ],
+  "257": [
+   "flip_entity",
+   1
+  ],
+  "258": [
+   "fast_entity_split",
+   1
+  ],
+  "279": [
+   "display_scale_changed",
+   8
+  ],
+  "280": [
+   "set_splitter_priority",
+   1
+  ],
+  "285": [
+   "render_mode_changed",
+   1
+  ],
+  "290": [
+   "clear_recipe_notification",
+   2
+  ],
+  "314": [
+   "update_player_settings",
+   11
+  ]
+ },
+ "exceptions": {
+  "2764": 1129,
+  "3903": 939,
+  "4852": 1098,
+  "5960": 268,
+  "6490": 350,
+  "6850": 251,
+  "7111": 238,
+  "7359": 245,
+  "7614": 407,
+  "8031": 3388,
+  "11429": 376,
+  "11815": 252,
+  "12329": 452,
+  "12791": 248,
+  "13049": 41639,
+  "466071": 17,
+  "587350": 17,
+  "587421": 17,
+  "617395": 17,
+  "709971": 17,
+  "768029": 17,
+  "772679": 17,
+  "776054": 17,
+  "776081": 17,
+  "782228": 17,
+  "782277": 17,
+  "782326": 17,
+  "784311": 17,
+  "837704": 17,
+  "839880": 17,
+  "839939": 17,
+  "910453": 17,
+  "1013991": 16,
+  "1014017": 15,
+  "1055201": 56,
+  "1058894": 17,
+  "1058943": 17,
+  "1059036": 17,
+  "1059063": 17,
+  "1074225": 17,
+  "1078151": 17,
+  "1082959": 17,
+  "1125833": 17,
+  "1125882": 17,
+  "1125909": 17,
+  "1129761": 17,
+  "1137311": 17,
+  "1137360": 17,
+  "1137453": 17,
+  "1146818": 17,
+  "1159664": 17,
+  "1159691": 17,
+  "1159740": 17,
+  "1192797": 56,
+  "1260551": 17,
+  "1260600": 17,
+  "1284272": 57,
+  "1309910": 17,
+  "1312460": 17,
+  "1312487": 17,
+  "1312536": 17,
+  "1327348": 64,
+  "1340309": 17,
+  "1349120": 17,
+  "1356742": 17,
+  "1357111": 17,
+  "1358609": 16,
+  "1358635": 15,
+  "1371152": 17,
+  "1371201": 17,
+  "1371228": 17,
+  "1371255": 17,
+  "1372226": 17,
+  "1390845": 56,
+  "1406846": 17,
+  "1407205": 17,
+  "1408028": 17,
+  "1412612": 17,
+  "1431162": 17,
+  "1448617": 17,
+  "1452045": 56,
+  "1470934": 17,
+  "1473964": 15,
+  "1475164": 17,
+  "1477666": 17,
+  "1477737": 17,
+  "1483398": 17,
+  "1500357": 17,
+  "1500553": 17,
+  "1500706": 17,
+  "1500870": 17,
+  "1504817": 17,
+  "1504844": 17,
+  "1504915": 17,
+  "1504964": 17,
+  "1505772": 17,
+  "1505865": 17,
+  "1506251": 17,
+  "1516104": 17,
+  "1518515": 5,
+  "1535110": 17,
+  "1535159": 17,
+  "1546861": 17,
+  "1547736": 17,
+  "1547881": 17,
+  "1547908": 17,
+  "1547935": 17,
+  "1547962": 17,
+  "1548011": 17,
+  "1548038": 17,
+  "1548065": 17,
+  "1548092": 17,
+  "1548141": 17,
+  "1548239": 17,
+  "1548310": 17,
+  "1554174": 15,
+  "1558000": 17,
+  "1558027": 17,
+  "1558076": 17,
+  "1584332": 17,
+  "1584799": 17,
+  "1584944": 17,
+  "1585406": 17,
+  "1588034": 15,
+  "1588059": 15
+ },
+ "phases": {
+  "First ten seconds": 0,
+  "Burner opening": 711,
+  "Power and first science": 10800,
+  "Belts and electric drills": 36004,
+  "Larger production lines": 72000,
+  "Steel and oil": 126000,
+  "Logistics and late science": 198001,
+  "Silo and rocket supply": 288003,
+  "Launch request and follow-up": 368453
+ }
+}

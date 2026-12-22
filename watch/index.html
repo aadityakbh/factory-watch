@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factory Watch</title>
+<link rel="stylesheet" href="/watch.css">
+<script src="/watch.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <strong class="brand"><svg aria-hidden="true" viewBox="0 0 36 36"><path d="M2 30V17l10-6v6l10-6v6h3V5h6l2 25z"/><path d="M7 24h4m4 0h4m4 0h4" stroke="#10181b" stroke-width="3"/></svg>Factory Watch</strong>
+    <span id="source">Connecting…</span>
+  </div>
+</header>
+<main>
+  <section class="top">
+    <div><small>Launch monitor</small><h1 id="title">Opening the run</h1>
+      <p id="summary">Waiting for the first production sample.</p>
+    </div>
+    <div class="clocks">
+      <div><small id="wall">Real time</small><b id="elapsed">––:––</b></div>
+      <div><small>Game time</small><b id="game">––:––</b></div>
+    </div>
+  </section>
+  <p id="notice" hidden role="status"></p>
+  <section id="player" hidden aria-label="Recorded sample playback">
+    <button id="play">Pause</button>
+    <input id="seek" type="range" min="0" step=".001" aria-label="Seconds since player start">
+    <select id="rate" aria-label="Replay speed">
+       <option value="1">1×</option><option value="5">5×</option>
+       <option value="12" selected>12×</option><option value="60">60×</option>
+    </select>
+    <button id="end">End</button>
+  </section>
+  <section class="grid">
+    <div class="stack">
+      <article>
+        <div class="bar"><h2>Production</h2><small>Made since start</small></div>
+        <p>Drills mine ore. Furnaces turn ore into plates. Assemblers use plates to make parts and science packs.</p>
+        <div class="bar iron"><span><b id="plates">–</b> iron plates</span><span id="gain"></span></div>
+        <svg class="chart" viewBox="0 0 600 128" preserveAspectRatio="none" role="img" aria-label="Cumulative iron plates over the visible game time, starting at zero on the vertical axis">
+          <defs><linearGradient id="fade" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stop-color="#6ee3b6" stop-opacity=".32"/>
+            <stop offset="1" stop-color="#6ee3b6" stop-opacity=".02"/>
+          </linearGradient></defs>
+          <path d="M0 6H600 M0 45H600 M0 84H600 M0 123H600" stroke="#2d3a42" fill="none"/>
+          <path id="area" fill="url(#fade)"/>
+          <path id="line" stroke="#6ee3b6" stroke-width="3" stroke-linejoin="round" fill="none"/>
+        </svg>
+        <div class="bar axis"><span id="from">–</span><span>Game time</span><span id="to">–</span></div>
+        <div id="materials"></div>
+        <p class="foot">Production counts include items later used up. A machine made may still be in a backpack.</p>
+      </article>
+      <article>
+        <div class="bar"><h2>Research</h2><small>Packs made / used</small></div>
+        <p>Labs consume packs to unlock technology. Advanced research needs several colors together.</p>
+        <div id="packs"></div>
+        <div class="finish"><span>Rocket silos made <b id="silos">–</b></span><span>Rocket parts made <b id="parts">–</b></span></div>
+        <p>Build a silo, supply parts and launch the rocket. A request to launch alone cannot prove a win.</p>
+      </article>
+    </div>
+    <article class="feed">
+      <div class="bar"><h2>Action receipts</h2><span id="count"></span></div>
+      <p>Newest first. Open a job to see its individual steps. Times are measured from player start.</p>
+      <div id="jobs"></div>
+      <p class="foot">OK means each reported step returned success. A queued craft may still be in progress. “Check” flags a job with missing or unsuccessful results.</p>
+    </article>
+  </section>
+  <footer>Read-only viewer <span>•</span> A replay speed change affects this chart and transcript only.</footer>
+</main>
+</body>
+</html>
