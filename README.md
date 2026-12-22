@@ -2,7 +2,7 @@
 
 Watch an agent build a Factorio factory, inspect the decisions behind each action, then try a change on a recorded starting map.
 
-**Current result**  •  Two human runs decoded. One human replay independently simulated through victory. Two practice agents have started playing the routes in Factorio. **No autonomous rocket launch has been verified.** No leaderboard result is claimed.
+**Current result**  •  Two human runs decoded. One human replay independently simulated through victory. Six practice agents have played on the two migrated maps. One agent has placed all 59 sites in JeHor’s initial mining setup. **No autonomous rocket launch has been verified.** No leaderboard result is claimed.
 
 ## See a run in one minute
 
@@ -73,7 +73,26 @@ Each isolated lane stores a single attempt. To repeat an experiment use a fresh 
 4. Inspect a real example with `python3 evidence/compare.py`. The second drill was ordered at Zaspar input 397. In run 106 the first placement at 418 failed because crafting was still in progress. In 103 the agent checked actual stock first. The manager recorded 21.001 s and 2.717 s from queue acceptance to placement, respectively. Different roles and machine load confound the comparison. The 18.284 s difference describes that interval alone.
 5. Verify a sampled win, launch tick, increased rocket count, original baseline and final checkpoint. A launch button press alone earns no win. The eventual personal test is faster than 6,161 elapsed seconds on fresh Default starts without the recorded plan. Repeat on new maps to test generalization.
 
-The two maps have different levels of support. Zaspar has a ten-minute list of 2,215 candidate instructions with gaps. JeHor has a compiled opening up to the second rock and a full filtered request list. Neither has a fully verified action-by-action reproduction. A human engine replay, an agent reproduction and a fresh autonomous race are separate results.
+### What the opening test established
+
+Run 101 used a fixed sequence of ordinary actions learned from Run 105, then adapted to the materials it collected. It placed the 38 burner drills, 20 furnaces and one iron chest at all 59 distinct targets in JeHor’s recorded opening. The receipt check also matches the 38 drill directions. It uses normal placement requests through input 3990 and successful build results by six game minutes. Repeated input locations count once. An entity could have stopped or been removed later. This check covers placement alone.
+
+| JeHor practice | Target sites matched | Iron / copper after 6 game minutes | Iron / copper after 6 elapsed minutes |
+|---|---:|---:|---:|
+| Prior challenger 6dbbc8ef | 32 of 59 | 666 / 51 | 358 / 4 |
+| Source agent cb2f7bf3 | 56 of 59 | 545 / 85 | 338 / 6 |
+| New challenger 1e4b5be7 | 59 of 59 | 656 / 121 | 359 / 9 |
+
+Use the final complete observation at or before each cutoff. Elapsed time includes startup, slow simulation and planning. JeHor’s recovered production by six game minutes was 777 iron and 175 copper. The new challenger still trailed by 121 iron and 54 copper. Rock drops and machine load varied. These observations do not isolate the effect of a single change.
+
+Run `python3 evidence/opening.py` to read [the matched receipts](evidence/opening.json). Supply one or more local run directories to rebuild the checks. Regeneration requires the original practice roster, player plan, job receipts, timing and telemetry. The included extract summarizes the observed events. It cannot independently authenticate the game saves.
+
+### How practice adapts
+
+- The reference agent uses the public order and resolves uncertain inputs from visible observations. The challenger also uses orders compiled offline from earlier practice jobs. Only these known starting worlds may use the plans.
+- The JeHor plan starts after the first iron pair. It skips ghost markers and uses the later ordinary boiler placement. The Zaspar plan starts after the second drill and targets 16 iron pairs plus a ten-drill coal loop. Misplaced buildings, incomplete receipts and shortages require recovery by the agent playing the same game.
+- The current source includes later changes to cap furnace orders by inventory and demand, preserve coal, feed an available first batch of at least four red packs, and collect from both corrected smelters. The table describes the earlier measured attempt, which had to fix a stone shortage during play. Results from that attempt do not validate the later changes.
+- Both source guides retain uncertainty. There are 3,938 unresolved JeHor actions and 15,250 unresolved Zaspar actions. A human engine replay, an agent following the plan and a fresh autonomous race are separate results.
 
 ## Check the code offline
 
@@ -84,6 +103,8 @@ JEHOR_ZIP="/path/to/JeHor.zip" ZASPAR_ZIP="/path/to/Zaspar.zip" python3 -B recor
 # After preparing both original ZIPs with lab.py
 python3 -B -m unittest discover -s agent
 python3 -B evidence/compare.py
+python3 -B evidence/opening.py
+python3 -B records/test_guide.py
 ```
 
 ## Provenance

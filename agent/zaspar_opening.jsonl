@@ -1,0 +1,162 @@
+{"step":31,"inputs":[423,426,435,444,453],"action":"insert","payload":{"entity":{"x":27,"y":-72},"item":"coal","count":5},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":33,"inputs":[428],"action":"insert","payload":{"entity":{"x":26,"y":-74},"item":"coal","count":1},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":34,"inputs":[431,439,449],"action":"insert","payload":{"entity":{"x":28,"y":-74},"item":"coal","count":3},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":35,"inputs":[433,441,451,461],"action":"insert","payload":{"entity":{"x":29,"y":-73},"item":"coal","count":4},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":49,"inputs":[561],"action":"mine","payload":{"targets":[{"x":-13,"y":-141}]},"why":"Check the rock at the selected tile and confirm actual yield"}
+{"step":50,"inputs":[566],"action":"craft","payload":{"item":"stone-furnace","count":8},"why":"Queue funded parts and verify the order before spending again"}
+{"step":51,"inputs":[569],"action":"mine","payload":{"targets":[{"x":-25,"y":-124}]},"why":"Check the rock at the selected tile and confirm actual yield"}
+{"step":52,"inputs":[577],"action":"craft","payload":{"item":"stone-furnace","count":10},"why":"Queue funded parts and verify the order before spending again"}
+{"step":53,"inputs":[617],"action":"extract","payload":{"entity":{"x":26,"y":-75},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":54,"inputs":[619],"action":"extract","payload":{"entity":{"x":26,"y":-73},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":55,"inputs":[623],"action":"craft","payload":{"item":"burner-mining-drill","count":1},"why":"Queue funded parts and verify the order before spending again"}
+{"step":57,"inputs":[673,678],"action":"build","payload":{"entities":[{"name":"burner-mining-drill","anchor":{"x":28,"y":-71},"direction":12},{"name":"stone-furnace","anchor":{"x":26,"y":-71},"direction":12}]},"why":"Install funded machines and verify every placement"}
+{"step":59,"inputs":[683,685,693,706,714,724,732,746],"action":"insert","payload":{"entity":{"x":28,"y":-70},"item":"coal","count":8},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":61,"inputs":[687,695,711,722],"action":"insert","payload":{"entity":{"x":29,"y":-72},"item":"coal","count":4},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":63,"inputs":[691,704,744,756],"action":"insert","payload":{"entity":{"x":26,"y":-71},"item":"coal","count":4},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":92,"inputs":[785],"action":"mine","payload":{"targets":[{"x":7,"y":-52}]},"why":"Check the rock at the selected tile and confirm actual yield"}
+{"step":93,"inputs":[794],"action":"craft","payload":{"item":"stone-furnace","count":7},"why":"Queue funded parts and verify the order before spending again"}
+{"step":94,"inputs":[851],"action":"mine","payload":{"targets":[{"x":-72,"y":-31}]},"why":"Check the rock at the selected tile and confirm actual yield"}
+{"step":95,"inputs":[872],"action":"craft","payload":{"item":"stone-furnace","count":9},"why":"Queue funded parts and verify the order before spending again"}
+{"step":96,"inputs":[890],"action":"mine","payload":{"targets":[{"x":-94,"y":-9}]},"why":"Check the rock at the selected tile and confirm actual yield"}
+{"step":97,"inputs":[899],"action":"craft","payload":{"item":"stone-furnace","count":9},"why":"Queue funded parts and verify the order before spending again"}
+{"step":98,"inputs":[973],"action":"mine","payload":{"targets":[{"x":15,"y":-102}]},"why":"Check the rock at the selected tile and confirm actual yield"}
+{"step":99,"inputs":[987],"action":"craft","payload":{"item":"stone-furnace","count":4},"why":"Queue funded parts and verify the order before spending again"}
+{"step":100,"inputs":[1036],"action":"extract","payload":{"entity":{"x":26,"y":-75},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":101,"inputs":[1038],"action":"extract","payload":{"entity":{"x":26,"y":-73},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":102,"inputs":[1040],"action":"extract","payload":{"entity":{"x":26,"y":-71},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":103,"inputs":[1044,1045,1047,1049,1052,1053,1054],"action":"craft","payload":{"item":"burner-mining-drill","count":7},"why":"Queue funded parts and verify the order before spending again"}
+{"step":110,"inputs":[1082],"action":"mine","payload":{"targets":[{"x":4,"y":-59}]},"why":"Check the rock at the selected tile and confirm actual yield"}
+{"step":111,"inputs":[1138,1141,1144,1147,1160,1164,1167,1170],"action":"build","payload":{"entities":[{"name":"burner-mining-drill","anchor":{"x":28,"y":-69},"direction":12},{"name":"burner-mining-drill","anchor":{"x":28,"y":-67},"direction":12},{"name":"burner-mining-drill","anchor":{"x":28,"y":-65},"direction":12},{"name":"burner-mining-drill","anchor":{"x":28,"y":-63},"direction":12},{"name":"stone-furnace","anchor":{"x":26,"y":-69},"direction":12},{"name":"stone-furnace","anchor":{"x":26,"y":-67},"direction":12},{"name":"stone-furnace","anchor":{"x":26,"y":-65},"direction":12},{"name":"stone-furnace","anchor":{"x":26,"y":-63},"direction":12}]},"why":"Install funded machines and verify every placement"}
+{"step":119,"inputs":[1176,1178,1196],"action":"insert","payload":{"entity":{"x":27,"y":-64},"item":"coal","count":3},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":121,"inputs":[1181,1214],"action":"insert","payload":{"entity":{"x":27,"y":-66},"item":"coal","count":2},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":122,"inputs":[1185,1202],"action":"insert","payload":{"entity":{"x":28,"y":-69},"item":"coal","count":2},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":123,"inputs":[1187,1204,1216],"action":"insert","payload":{"entity":{"x":29,"y":-67},"item":"coal","count":3},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":124,"inputs":[1190,1194,1206,1218],"action":"insert","payload":{"entity":{"x":29,"y":-64},"item":"coal","count":4},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":125,"inputs":[1192,1208],"action":"insert","payload":{"entity":{"x":29,"y":-63},"item":"coal","count":2},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":128,"inputs":[1198],"action":"insert","payload":{"entity":{"x":27,"y":-68},"item":"coal","count":1},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":134,"inputs":[1211],"action":"insert","payload":{"entity":{"x":26,"y":-62},"item":"coal","count":1},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":138,"inputs":[1223,1228],"action":"build","payload":{"entities":[{"name":"burner-mining-drill","anchor":{"x":28,"y":-61},"direction":12},{"name":"stone-furnace","anchor":{"x":26,"y":-61},"direction":12}]},"why":"Install funded machines and verify every placement"}
+{"step":140,"inputs":[1233,1237],"action":"insert","payload":{"entity":{"x":27,"y":-60},"item":"coal","count":2},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":141,"inputs":[1235,1239],"action":"insert","payload":{"entity":{"x":28,"y":-60},"item":"coal","count":2},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":144,"inputs":[1255],"action":"extract","payload":{"entity":{"x":26,"y":-71},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":145,"inputs":[1257],"action":"extract","payload":{"entity":{"x":26,"y":-73},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":146,"inputs":[1259],"action":"extract","payload":{"entity":{"x":26,"y":-75},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":147,"inputs":[1268],"action":"craft","payload":{"item":"burner-mining-drill","count":1},"why":"Queue funded parts and verify the order before spending again"}
+{"step":148,"inputs":[1270],"action":"craft","payload":{"item":"stone-furnace","count":4},"why":"Queue funded parts and verify the order before spending again"}
+{"step":157,"inputs":[1307,1343,1347],"action":"insert","payload":{"entity":{"x":29,"y":-61},"item":"coal","count":3},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":158,"inputs":[1310,1341,1350],"action":"insert","payload":{"entity":{"x":29,"y":-62},"item":"coal","count":3},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":159,"inputs":[1312],"action":"insert","payload":{"entity":{"x":29,"y":-64},"item":"coal","count":1},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":160,"inputs":[1314,1337],"action":"insert","payload":{"entity":{"x":29,"y":-66},"item":"coal","count":2},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":161,"inputs":[1316,1335,1356],"action":"insert","payload":{"entity":{"x":29,"y":-69},"item":"coal","count":3},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":202,"inputs":[1439],"action":"build","payload":{"entities":[{"name":"burner-mining-drill","anchor":{"x":30,"y":-75},"direction":4}]},"why":"Install funded machines and verify every placement"}
+{"step":203,"inputs":[1444,1445,1446,1447,1448],"action":"insert","payload":{"entity":{"x":31,"y":-74},"item":"coal","count":5},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":210,"inputs":[1453,1457,1460,1463,1466,1469,1472,1475],"action":"build","payload":{"entities":[{"name":"stone-furnace","anchor":{"x":32,"y":-75},"direction":4},{"name":"stone-furnace","anchor":{"x":32,"y":-73},"direction":4},{"name":"stone-furnace","anchor":{"x":32,"y":-71},"direction":4},{"name":"stone-furnace","anchor":{"x":32,"y":-69},"direction":4},{"name":"stone-furnace","anchor":{"x":32,"y":-67},"direction":4},{"name":"stone-furnace","anchor":{"x":32,"y":-65},"direction":4},{"name":"stone-furnace","anchor":{"x":32,"y":-63},"direction":4},{"name":"stone-furnace","anchor":{"x":32,"y":-61},"direction":4}]},"why":"Install funded machines and verify every placement"}
+{"step":218,"inputs":[1481,1517,1526],"action":"insert","payload":{"entity":{"x":32,"y":-60},"item":"coal","count":3},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":219,"inputs":[1484,1515,1528],"action":"insert","payload":{"entity":{"x":32,"y":-62},"item":"coal","count":3},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":220,"inputs":[1486,1513,1530],"action":"insert","payload":{"entity":{"x":33,"y":-64},"item":"coal","count":3},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":221,"inputs":[1488,1511,1532],"action":"insert","payload":{"entity":{"x":32,"y":-66},"item":"coal","count":3},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":222,"inputs":[1490,1509,1534],"action":"insert","payload":{"entity":{"x":32,"y":-68},"item":"coal","count":3},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":223,"inputs":[1492,1507,1536],"action":"insert","payload":{"entity":{"x":32,"y":-70},"item":"coal","count":3},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":224,"inputs":[1494,1504,1538],"action":"insert","payload":{"entity":{"x":32,"y":-72},"item":"coal","count":3},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":225,"inputs":[1496,1502,1540],"action":"insert","payload":{"entity":{"x":32,"y":-74},"item":"coal","count":3},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":242,"inputs":[1550],"action":"extract","payload":{"entity":{"x":26,"y":-75},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":243,"inputs":[1553],"action":"extract","payload":{"entity":{"x":26,"y":-73},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":244,"inputs":[1555],"action":"extract","payload":{"entity":{"x":26,"y":-71},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":245,"inputs":[1557],"action":"extract","payload":{"entity":{"x":26,"y":-69},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":246,"inputs":[1559],"action":"extract","payload":{"entity":{"x":26,"y":-67},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":247,"inputs":[1561],"action":"extract","payload":{"entity":{"x":26,"y":-65},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":248,"inputs":[1563],"action":"extract","payload":{"entity":{"x":26,"y":-63},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":249,"inputs":[1565],"action":"extract","payload":{"entity":{"x":26,"y":-61},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":250,"inputs":[1573,1575,1576],"action":"craft","payload":{"item":"burner-mining-drill","count":3},"why":"Queue funded parts and verify the order before spending again"}
+{"step":260,"inputs":[1584],"action":"build","payload":{"entities":[{"name":"burner-mining-drill","anchor":{"x":30,"y":-73},"direction":4}]},"why":"Install funded machines and verify every placement"}
+{"step":261,"inputs":[1589,1590,1591,1592,1593],"action":"insert","payload":{"entity":{"x":31,"y":-72},"item":"coal","count":5},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":268,"inputs":[1599],"action":"build","payload":{"entities":[{"name":"burner-mining-drill","anchor":{"x":30,"y":-71},"direction":4}]},"why":"Install funded machines and verify every placement"}
+{"step":269,"inputs":[1604,1605,1615,1616,1617],"action":"insert","payload":{"entity":{"x":31,"y":-71},"item":"coal","count":5},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":279,"inputs":[1629],"action":"extract","payload":{"entity":{"x":26,"y":-75},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":280,"inputs":[1631],"action":"extract","payload":{"entity":{"x":26,"y":-73},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":281,"inputs":[1633],"action":"extract","payload":{"entity":{"x":26,"y":-71},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":282,"inputs":[1635],"action":"extract","payload":{"entity":{"x":26,"y":-69},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":283,"inputs":[1637],"action":"extract","payload":{"entity":{"x":26,"y":-67},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":284,"inputs":[1639],"action":"extract","payload":{"entity":{"x":26,"y":-65},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":285,"inputs":[1641],"action":"extract","payload":{"entity":{"x":26,"y":-63},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":286,"inputs":[1643],"action":"extract","payload":{"entity":{"x":26,"y":-61},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":287,"inputs":[1650],"action":"craft","payload":{"item":"burner-mining-drill","count":1},"why":"Queue funded parts and verify the order before spending again"}
+{"step":288,"inputs":[1658],"action":"build","payload":{"entities":[{"name":"burner-mining-drill","anchor":{"x":30,"y":-69},"direction":4}]},"why":"Install funded machines and verify every placement"}
+{"step":289,"inputs":[1663,1664,1665,1666,1667],"action":"insert","payload":{"entity":{"x":31,"y":-69},"item":"coal","count":5},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":296,"inputs":[1674],"action":"extract","payload":{"entity":{"x":32,"y":-71},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":297,"inputs":[1676],"action":"extract","payload":{"entity":{"x":32,"y":-73},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":298,"inputs":[1678],"action":"extract","payload":{"entity":{"x":32,"y":-75},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":299,"inputs":[1708,1709],"action":"craft","payload":{"item":"burner-mining-drill","count":2},"why":"Queue funded parts and verify the order before spending again"}
+{"step":301,"inputs":[1717],"action":"build","payload":{"entities":[{"name":"burner-mining-drill","anchor":{"x":30,"y":-67},"direction":4}]},"why":"Install funded machines and verify every placement"}
+{"step":302,"inputs":[1722,1723,1724,1725,1726],"action":"insert","payload":{"entity":{"x":31,"y":-66},"item":"coal","count":5},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":309,"inputs":[1745],"action":"extract","payload":{"entity":{"x":26,"y":-75},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":310,"inputs":[1750],"action":"extract","payload":{"entity":{"x":26,"y":-71},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":311,"inputs":[1752],"action":"extract","payload":{"entity":{"x":26,"y":-69},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":312,"inputs":[1754],"action":"extract","payload":{"entity":{"x":26,"y":-67},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":313,"inputs":[1756],"action":"extract","payload":{"entity":{"x":26,"y":-65},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":314,"inputs":[1758],"action":"extract","payload":{"entity":{"x":26,"y":-63},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":315,"inputs":[1768],"action":"craft","payload":{"item":"burner-mining-drill","count":1},"why":"Queue funded parts and verify the order before spending again"}
+{"step":316,"inputs":[1776],"action":"build","payload":{"entities":[{"name":"burner-mining-drill","anchor":{"x":30,"y":-65},"direction":4}]},"why":"Install funded machines and verify every placement"}
+{"step":317,"inputs":[1781,1782,1783,1784,1785],"action":"insert","payload":{"entity":{"x":31,"y":-65},"item":"coal","count":5},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":324,"inputs":[1800],"action":"extract","payload":{"entity":{"x":32,"y":-73},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":325,"inputs":[1816],"action":"extract","payload":{"entity":{"x":26,"y":-73},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":326,"inputs":[1828],"action":"extract","payload":{"entity":{"x":26,"y":-61},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":327,"inputs":[1833],"action":"craft","payload":{"item":"burner-mining-drill","count":1},"why":"Queue funded parts and verify the order before spending again"}
+{"step":328,"inputs":[1845],"action":"build","payload":{"entities":[{"name":"burner-mining-drill","anchor":{"x":30,"y":-63},"direction":4}]},"why":"Install funded machines and verify every placement"}
+{"step":329,"inputs":[1850,1851,1852,1853,1854],"action":"insert","payload":{"entity":{"x":31,"y":-63},"item":"coal","count":5},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":336,"inputs":[1870],"action":"extract","payload":{"entity":{"x":32,"y":-71},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":337,"inputs":[1874],"action":"extract","payload":{"entity":{"x":32,"y":-75},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":338,"inputs":[1880],"action":"extract","payload":{"entity":{"x":26,"y":-75},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":339,"inputs":[1883],"action":"extract","payload":{"entity":{"x":26,"y":-73},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":340,"inputs":[1885],"action":"extract","payload":{"entity":{"x":26,"y":-71},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":341,"inputs":[1887],"action":"extract","payload":{"entity":{"x":26,"y":-69},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":342,"inputs":[1889],"action":"extract","payload":{"entity":{"x":26,"y":-67},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":343,"inputs":[1891],"action":"extract","payload":{"entity":{"x":26,"y":-65},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":344,"inputs":[1893],"action":"extract","payload":{"entity":{"x":26,"y":-63},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":345,"inputs":[1895],"action":"extract","payload":{"entity":{"x":26,"y":-61},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":346,"inputs":[1900,1901],"action":"craft","payload":{"item":"burner-mining-drill","count":2},"why":"Queue funded parts and verify the order before spending again"}
+{"step":357,"inputs":[1911],"action":"build","payload":{"entities":[{"name":"burner-mining-drill","anchor":{"x":30,"y":-61},"direction":4}]},"why":"Install funded machines and verify every placement"}
+{"step":358,"inputs":[1916,1917,1918,1919,1920],"action":"insert","payload":{"entity":{"x":31,"y":-61},"item":"coal","count":5},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":365,"inputs":[1928],"action":"extract","payload":{"entity":{"x":32,"y":-63},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":366,"inputs":[1930],"action":"extract","payload":{"entity":{"x":32,"y":-65},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":367,"inputs":[1932],"action":"extract","payload":{"entity":{"x":32,"y":-67},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":368,"inputs":[1934],"action":"extract","payload":{"entity":{"x":32,"y":-69},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":369,"inputs":[1936],"action":"extract","payload":{"entity":{"x":32,"y":-71},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":370,"inputs":[1938],"action":"extract","payload":{"entity":{"x":32,"y":-73},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":371,"inputs":[1940],"action":"extract","payload":{"entity":{"x":32,"y":-75},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":372,"inputs":[1949],"action":"extract","payload":{"entity":{"x":26,"y":-75},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":373,"inputs":[1954],"action":"extract","payload":{"entity":{"x":26,"y":-71},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":374,"inputs":[1956],"action":"extract","payload":{"entity":{"x":26,"y":-69},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":375,"inputs":[1958],"action":"extract","payload":{"entity":{"x":26,"y":-67},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":376,"inputs":[1960],"action":"extract","payload":{"entity":{"x":26,"y":-65},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":377,"inputs":[1962],"action":"extract","payload":{"entity":{"x":26,"y":-63},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":378,"inputs":[1973],"action":"craft","payload":{"item":"burner-mining-drill","count":1},"why":"Queue funded parts and verify the order before spending again"}
+{"step":380,"inputs":[1989],"action":"extract","payload":{"entity":{"x":26,"y":-75},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":381,"inputs":[1991],"action":"extract","payload":{"entity":{"x":26,"y":-73},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":382,"inputs":[1993],"action":"extract","payload":{"entity":{"x":26,"y":-71},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":383,"inputs":[1995],"action":"extract","payload":{"entity":{"x":26,"y":-69},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":384,"inputs":[1997],"action":"extract","payload":{"entity":{"x":26,"y":-67},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":385,"inputs":[1999],"action":"extract","payload":{"entity":{"x":26,"y":-65},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":386,"inputs":[2001],"action":"extract","payload":{"entity":{"x":26,"y":-63},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":387,"inputs":[2003],"action":"extract","payload":{"entity":{"x":26,"y":-61},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":388,"inputs":[2010,2011],"action":"craft","payload":{"item":"burner-mining-drill","count":2},"why":"Queue funded parts and verify the order before spending again"}
+{"step":390,"inputs":[2019],"action":"extract","payload":{"entity":{"x":32,"y":-61},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":391,"inputs":[2022],"action":"extract","payload":{"entity":{"x":32,"y":-63},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":392,"inputs":[2024],"action":"extract","payload":{"entity":{"x":32,"y":-65},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":393,"inputs":[2026],"action":"extract","payload":{"entity":{"x":32,"y":-67},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":394,"inputs":[2028],"action":"extract","payload":{"entity":{"x":32,"y":-69},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":395,"inputs":[2030],"action":"extract","payload":{"entity":{"x":32,"y":-71},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":396,"inputs":[2032],"action":"extract","payload":{"entity":{"x":32,"y":-73},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":397,"inputs":[2034],"action":"extract","payload":{"entity":{"x":32,"y":-75},"item":"iron-plate","count":"all"},"why":"Collect available iron to fund the next drills"}
+{"step":398,"inputs":[2039,2041],"action":"craft","payload":{"item":"burner-mining-drill","count":2},"why":"Queue funded parts and verify the order before spending again"}
+{"step":434,"inputs":[2230,2234,2238,2241,2244,2250,2255,2258],"action":"build","payload":{"entities":[{"name":"burner-mining-drill","anchor":{"x":-62,"y":-77},"direction":12},{"name":"burner-mining-drill","anchor":{"x":-64,"y":-77},"direction":0},{"name":"burner-mining-drill","anchor":{"x":-64,"y":-79},"direction":0},{"name":"burner-mining-drill","anchor":{"x":-64,"y":-81},"direction":0},{"name":"burner-mining-drill","anchor":{"x":-64,"y":-83},"direction":0},{"name":"burner-mining-drill","anchor":{"x":-64,"y":-85},"direction":4},{"name":"burner-mining-drill","anchor":{"x":-62,"y":-85},"direction":8},{"name":"burner-mining-drill","anchor":{"x":-62,"y":-83},"direction":8}]},"why":"Install funded machines and verify every placement"}
+{"step":442,"inputs":[2260],"action":"build","payload":{"entities":[{"name":"burner-mining-drill","anchor":{"x":-62,"y":-81},"direction":8}]},"why":"Install funded machines and verify every placement"}
+{"step":443,"inputs":[2273],"action":"insert","payload":{"entity":{"x":-62,"y":-84},"item":"coal","count":1},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":444,"inputs":[2275],"action":"insert","payload":{"entity":{"x":-63,"y":-85},"item":"coal","count":1},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":445,"inputs":[2277],"action":"insert","payload":{"entity":{"x":-64,"y":-83},"item":"coal","count":1},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":446,"inputs":[2279],"action":"insert","payload":{"entity":{"x":-64,"y":-81},"item":"coal","count":1},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":447,"inputs":[2281],"action":"insert","payload":{"entity":{"x":-63,"y":-79},"item":"coal","count":1},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":448,"inputs":[2283],"action":"insert","payload":{"entity":{"x":-63,"y":-77},"item":"coal","count":1},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":449,"inputs":[2285],"action":"insert","payload":{"entity":{"x":-62,"y":-76},"item":"coal","count":1},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":450,"inputs":[2290],"action":"insert","payload":{"entity":{"x":-62,"y":-80},"item":"coal","count":1},"why":"Fuel the installed machine while keeping coal for the loop"}
+{"step":451,"inputs":[2298],"action":"build","payload":{"entities":[{"name":"burner-mining-drill","anchor":{"x":-62,"y":-79},"direction":8}]},"why":"Install funded machines and verify every placement"}

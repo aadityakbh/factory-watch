@@ -23,6 +23,10 @@ require(not any(key in os.environ for key in ['RACE_OPERATOR','RCON_PASSWORD','R
 require(args[0]=='exec' and args[args.index('-C')+1]==str(work) and args[args.index('--sandbox')+1]=='workspace-write')
 files={'continuation.py':root/'continuation.py','route.py':root/'route.py','route.jsonl':root.parent/'generated'/(record+'.jsonl')}
 if record=='zaspar': files['opening.jsonl']=root.parent/'generated'/'opening_zaspar.jsonl'
+files['fuel.py']=root/'fuel.py'
+files['guide.jsonl']=root.parent/'generated'/('guide_'+record+'.jsonl')
+if role=='challenger':
+    files.update({name:root/name for name in ['execute.py',record+'_opening.jsonl']})
 expected=json.loads(os.environ['PRACTICE_DIGESTS'])
 require(set(files)==set(expected))
 for name,src in files.items():
@@ -36,8 +40,18 @@ client=factorio.FactorioClient()
 try:
     factorio.inventory_counts(client.observe_player())
     nxt,reason=route.opening(client,record)
+    if record=='jehor' and role=='challenger' and nxt==237:
+        import execute
+        nxt,reason=execute.run(client,opening_count=execute.first_furnaces())
     if record=='zaspar' and nxt==333:
-        nxt,reason=route.advance(client,nxt)
+        if role=='challenger':
+            import execute
+            nxt,reason=route.advance(client,nxt,418)
+            if nxt==423:
+                bag=factorio.inventory_counts(client.observe_player())
+                nxt,reason=execute.run(client,record=record,opening_count=bag.get('stone-furnace',0))
+        else:
+            nxt,reason=route.advance(client,nxt)
     route.log({'stage':'handoff','next_input':nxt,'reason':reason})
 except Exception as e:
     route.log({'stage':'handoff','reason':type(e).__name__+' '+str(e)[:160]})

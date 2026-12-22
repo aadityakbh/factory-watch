@@ -55,3 +55,27 @@ Expected SHA-256 of each original ZIP follows.
 | Zaspar | `0b99342464fa2377bc6b320fdebd76df041c79a95d3264d3e1f6fb8b2fea3197` |
 
 The decoder intentionally accepts only these two files. Each JSON manifest defines its version, expected ZIP and input digests, action names, payload widths, exceptions for variable-length records and phase boundaries. Some payloads remain opaque. The parser checks every record boundary and the timing of historical checksum entries. It does not compute new simulation checksums or verify a victory. An autonomous win needs separate evidence from a live game.
+
+## Build practice guides
+
+After exporting the two CSV files into `generated/`, run these commands from the repository root. Each translation replaces only its selected JSONL output. It works offline and issues no game actions.
+
+```sh
+python3 records/guide.py jehor --out generated/guide_jehor.jsonl
+python3 records/guide.py zaspar --out generated/guide_zaspar.jsonl
+python3 -B records/test_guide.py -v
+```
+
+The guides translate selected historical inputs into proposed jobs for a practice player. Look up `input_no` in the original CSV for the source click. Keep that CSV for walking inputs, menu actions and cursor history. `record_tick` gives historical timing. The final `launch-rocket` job represents the human's request with an inferred target. Only fresh engine evidence can establish an agent victory.
+
+| Guide | Jobs | Recorded | Inferred | Incomplete | Skips included in counts |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| JeHor | 18,771 | 8,099 | 6,734 | 3,938 | 3,236 |
+| Zaspar | 32,731 | 852 | 16,629 | 15,250 | 3,738 |
+
+* `confidence` describes how the historical payload was recovered. `recorded` includes JeHor placements corroborated by the final save. `inferred` depends on an interpretation. `hole` means an unresolved payload or unsupported action. No confidence value proves that a job succeeded.
+* Honor `skip` before processing payloads. Every non-normal build is a marker. The original guide suggested some hand placements for robots' ghosts. This version explicitly skips 311 additional JeHor and 3,737 additional Zaspar rows, including already incomplete jobs. Check prior success before acting on a conditional repeat.
+* Check inventory, targets, reach and occupancy through the ordinary game API. In particular, `observe_first` identifies estimates that need verification. Mining targets can refer to where the player initially held the cursor. Previous practice observations are historical. Blueprint contents remain unresolved.
+* The compact `guide_marks.json` binds annotations to exact CSV hashes. JeHor's hand labels use one-based input numbers. His build labels use one-based build ordinals and describe cursor choices and retrospective placement estimates. Zaspar's annotations include starter furnace and chest roles. These guides are for fixed-map practice only.
+
+The tests compare ordered payloads, ticks, conditional repeats, source IDs, skip reasons and confidence against digests of Fable's original working guides. They separately check the added marker skips. Without local CSVs the two full comparisons are skipped.

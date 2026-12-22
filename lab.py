@@ -31,6 +31,7 @@ def assemble(name,source):
         evidence['output']=dest.name
     run(*PY,'records/export.py',name,source,'--out','generated')
     run(*PY,'agent/route.py','compile',name,'generated/wr_'+name+'_actions.csv','generated/'+name+'.jsonl')
+    run(*PY,'records/guide.py',name,'--out','generated/guide_'+name+'.jsonl')
     if name=='zaspar':run(*PY,'agent/opening.py')
     (ROOT/'generated'/(name+'-setup.json')).write_text(json.dumps(evidence,indent=2)+'\n')
 
