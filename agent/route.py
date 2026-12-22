@@ -1,5 +1,6 @@
 """Recorded practice plan and normal API receipts. Safe to import offline."""
 import csv
+from functools import lru_cache
 import hashlib
 import itertools
 import json
@@ -62,17 +63,57 @@ def confirmed(job,payload):
         return sum(r.get('queued',0) for r in job['results']) == payload['count']
     return True
 
+def await_mining(client, job):
+    """A single inferred mine can miss the rock or get stuck behind new machines."""
+    previous=None
+    unchanged=0
+    current=job
+    while True:
+        try:
+            return client.wait_for_job(job['job_id'],initial=current,timeout=6.0)
+        except TimeoutError:
+            current=client.job_status(job['job_id'])
+            if current['status'] not in ('queued','running'):return current
+            if current['status']=='queued':
+                previous=None
+                unchanged=0
+                continue
+            obs=client.observe_player()['data']['player']
+            position=(obs['x'],obs['y'])
+            unchanged=unchanged+1 if previous==position else 0
+            previous=position
+            if unchanged>=2:
+                # Three equal observations across at least 12 seconds. Cancel only
+                # our current single-target job. Always wait for a terminal receipt.
+                client.job_cancel(job['job_id'])
+                log({'stage':'cancel-request','job_id':job['job_id'],
+                     'why':'Single mine still pending, unchanged position across two six-second checks'})
+                return client.wait_for_job(job['job_id'])
+
+
+@lru_cache(maxsize=1)
+def nonphysical_builds():
+    # Each player workspace holds one frozen plan. Shift/ghost markers can
+    # reserve future sites. Never translate one directly into a real machine.
+    return frozenset(r['input_no'] for r in rows()
+                     if r['action']=='build' and r.get('build_mode')!='normal')
+
+
 def act(client, ids, action, payload, why, *, attempt=1):
     """One job, mapped to the recorded source IDs. Never mark queueing as production."""
-    from factorio import action_job_ok
     if isinstance(ids,int): ids=[ids]
     if action not in ACTIONS or not why or not all(type(i) is int and i>0 for i in ids):
         raise ValueError('expected an ordinary action, numeric inputs and a reason')
+    if action=='build' and any(i in nonphysical_builds() for i in ids):
+        raise ValueError('Non-normal placement in batch. Split it and log the marker as unissued.')
     key = 'route-'+hashlib.sha256(json.dumps([ids, action,payload,attempt],sort_keys=True).encode()).hexdigest()[:28]
     job=client.submit_action(action,payload,detach=True,idempotency_key=key)
     entry={'inputs':ids,'job_id':job['job_id'],'action':action,'why':why,'attempt':attempt}
     log(dict(entry,stage='submitted'))
-    done=client.wait_for_job(job['job_id'],initial=job)
+    if action=='mine' and len(payload.get('targets',[]))==1:
+        done=await_mining(client,job)
+    else:
+        done=client.wait_for_job(job['job_id'],initial=job)
     log(dict(entry,stage='finished',ok=confirmed(done,payload),results=done.get('results',[]),status=done.get('status')))
     return done
 
@@ -81,7 +122,7 @@ def tile(r):
 
 def opening(client, record):
     """Execute the opening only until uncertainty. The adaptive agent takes over in-place."""
-    from factorio import action_job_ok,inventory_counts
+    from factorio import inventory_counts
     cutoff = {'jehor':237,'zaspar':333}[record]
     first = list(itertools.takewhile(lambda r:r['input_no']<cutoff,rows()))
     seen=set()
@@ -122,6 +163,8 @@ def opening(client, record):
             why='Mine the rock selected at the recorded click'
         elif kind=='build' and r.get('subject') in ('stone-furnace','burner-mining-drill'):
             entity={'name':r['subject'],'anchor':{'x':int(r['x'])-1,'y':int(r['y'])-1},'direction':int(r['direction'])}
+            if r.get('build_mode')!='normal':
+                return no,'Review placement mode without building'
             client.observe_placement([entity])
             action='build'
             payload={'entities':[entity]}
@@ -139,14 +182,10 @@ def opening(client, record):
             return no,'Verify failed or partial result before resuming'
     return cutoff,'Opening submitted. Verify production and continue with the next rock.'
 
-if __name__=='__main__':
-    import sys
-    if sys.argv[1:2]==['compile']:print(compile_route(*sys.argv[2:]))
-    else:peek(*map(int,sys.argv[1:]))
 
 def advance(client, start, stop=10**9):
     """Zaspar first 10m. Stop on unresolved inputs. Return control to the adaptive player."""
-    from factorio import inventory_counts, action_job_ok
+    from factorio import inventory_counts
     last_craft=None
     for raw in Path('opening.jsonl').read_text().splitlines():
         r=json.loads(raw)
@@ -198,3 +237,9 @@ def advance(client, start, stop=10**9):
                 and results[0].get('error')=='source_empty'):continue
         return i,results
     return None,'End of prepared action hints. Continue from the last input via route.rows.'
+
+
+if __name__=='__main__':
+    import sys
+    if sys.argv[1:2]==['compile']:print(compile_route(*sys.argv[2:]))
+    else:peek(*map(int,sys.argv[1:]))

@@ -21,7 +21,7 @@ require(work.name=='workspace' and work.parent.parent.parent.name==lane)
 require(os.environ.get('RACE_PLAYER') and os.environ['FACTORIO_API_BASE']=='http://127.0.0.1:'+str(38450+10*int(lane[4:])))
 require(not any(key in os.environ for key in ['RACE_OPERATOR','RCON_PASSWORD','RCON_PORT','AUTORIO_DATA_DIR']))
 require(args[0]=='exec' and args[args.index('-C')+1]==str(work) and args[args.index('--sandbox')+1]=='workspace-write')
-files={'route.py':root/'route.py','route.jsonl':root.parent/'generated'/(record+'.jsonl')}
+files={'continuation.py':root/'continuation.py','route.py':root/'route.py','route.jsonl':root.parent/'generated'/(record+'.jsonl')}
 if record=='zaspar': files['opening.jsonl']=root.parent/'generated'/'opening_zaspar.jsonl'
 expected=json.loads(os.environ['PRACTICE_DIGESTS'])
 require(set(files)==set(expected))
@@ -41,5 +41,7 @@ try:
     route.log({'stage':'handoff','next_input':nxt,'reason':reason})
 except Exception as e:
     route.log({'stage':'handoff','reason':type(e).__name__+' '+str(e)[:160]})
-args[-1]+=' The compiled prefix has already run ONCE. First read the tail of links.jsonl. Continue immediately from there, never restart the opening. Use route.py and follow TASK.md.'
-os.execv(cli,[cli,*args])
+args[-1]+=' The compiled prefix has already run ONCE. First read the tail of links.jsonl. Continue immediately from there, never restart the opening. Use route.py and follow TASK.md. End with STOP_RUN only on a verified win, safety or authorization issue, or if you cannot continue.'
+
+from continuation import play
+sys.exit(play(cli,args))

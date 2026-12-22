@@ -13,3 +13,4 @@ game/runner/.autorio/
 node_modules/
 records/_test/
 agent/plans/
+game/history/

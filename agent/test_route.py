@@ -15,7 +15,7 @@ class Fake:
     def submit_action(self,action,payload,**kwargs):
         self.sent.append([action,payload])
         return {'job_id':str(len(self.sent)), 'action':action}
-    def wait_for_job(self,key,initial):
+    def wait_for_job(self,key,initial,timeout=None):
         action,p=self.sent[-1]
         ok=action!='extract' or p['entity']!={'x':-15,'y':-4}
         if action=='extract' and p['entity']=={'x':26,'y':-75}:
@@ -29,6 +29,7 @@ class Fake:
 
 class Check(unittest.TestCase):
     def setUp(self):
+        route.nonphysical_builds.cache_clear()
         self.old=os.getcwd()
         self.d=tempfile.TemporaryDirectory()
         os.chdir(self.d.name)
@@ -59,10 +60,34 @@ class Check(unittest.TestCase):
         c=Fake()
         self.assertEqual(route.opening(c,'jehor')[0],237)
         self.assertEqual([p['entities'][0]['anchor'] for a,p in c.sent if a=='build'],[{'x':-25,'y':28},{'x':-23,'y':28}])
+    def test_shift_markers(self):
+        self.load('jehor')
+        fake=Fake()
+        for i in (659,662):
+            with self.assertRaises(ValueError):
+                route.act(fake,[645,i],'build',{},'mixed batch')
+        self.assertEqual([],fake.sent)
+        self.assertTrue(route.nonphysical_builds().isdisjoint({1429,2116}))
     def test_transfer(self):
         self.assertFalse(factorio.action_job_ok(dict(status='completed',action='insert',results=[dict(ok=True,inserted=0,removed=0)])))
     def test_partial(self):
         self.assertFalse(route.confirmed(dict(status='completed',action='insert',results=[dict(ok=True,inserted=1,removed=1)]),dict(count=2)))
+    def test_mine_stalled(self):
+        from unittest.mock import Mock
+        c=Mock()
+        c.job_status.return_value={'status':'running'}
+        c.observe_player.return_value={'data':{'player':{'x':1,'y':2}}}
+        c.wait_for_job.side_effect=[TimeoutError(),TimeoutError(),TimeoutError(),{'status':'cancelled'}]
+        self.assertEqual(route.await_mining(c,{'job_id':'mine-1'})['status'],'cancelled')
+        c.job_cancel.assert_called_once_with('mine-1')
+    def test_mine_travel(self):
+        from unittest.mock import Mock
+        c=Mock()
+        c.job_status.return_value={'status':'running'}
+        c.observe_player.side_effect=[{'data':{'player':{'x':x,'y':2}}} for x in [1,14,14,20]]
+        c.wait_for_job.side_effect=[TimeoutError() for i in range(4)]+[{'status':'completed'}]
+        self.assertEqual(route.await_mining(c,{'job_id':'mine-2'})['status'],'completed')
+        c.job_cancel.assert_not_called()
     def test_unsupported(self):
         with self.assertRaises(ValueError):route.act(Fake(),[32],'server-start',{},'invalid')
 if __name__=='__main__':unittest.main()

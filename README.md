@@ -82,7 +82,7 @@ python3 -B -m unittest discover -s watch
 python3 -B practice/test_prepare.py "/path/to/JeHor.zip" "/path/to/Zaspar.zip"
 JEHOR_ZIP="/path/to/JeHor.zip" ZASPAR_ZIP="/path/to/Zaspar.zip" python3 -B records/test_export.py
 # After preparing both original ZIPs with lab.py
-python3 -B agent/test_route.py
+python3 -B -m unittest discover -s agent
 python3 -B evidence/compare.py
 ```
 
