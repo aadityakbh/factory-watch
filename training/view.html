@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Factory Watch · Opening trial</title>
+<style>
+*{box-sizing:border-box}body{background:#101617;color:#f4f6f1;font:16px/1.48 -apple-system,BlinkMacSystemFont,Arial,sans-serif;margin:0}main{max-width:1050px;margin:auto;padding:28px 30px 40px}header,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #31413e;padding-bottom:14px;font-size:13px;letter-spacing:.1em;font-weight:650;text-transform:uppercase}.a{color:#85efd1}.warn{color:#ffcd86}h1{font-size:clamp(30px,5vw,46px);line-height:1.05;letter-spacing:-.038em;margin:26px 0 10px}h2{font-size:21px;margin:0 0 8px}p{margin:8px 0 15px;max-width:81ch;color:#bdcac6}.controls,.grid,.counts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.grid{grid-template-columns:1fr 1fr}.card{border:1px solid #3a4c48;border-radius:13px;padding:20px;margin:15px 0;background:#182221}label{display:grid;gap:5px;font-weight:500;font-size:14px;color:#c0ccc6}select{font:inherit;color:#f4f6f1;border:1px solid #506862;background:#101617;padding:9px;border-radius:8px;min-width:0;width:100%}.counts{padding:15px 0}.counts strong{display:block;font-size:34px;line-height:1.14;letter-spacing:-.03em}.counts span{color:#c6d4d0;font-size:14px}.metric{margin-top:18px}.metric b{font-variant-numeric:tabular-nums}.track{width:100%;background:#344541;border-radius:6px;height:11px;overflow:hidden;margin-top:7px}.fill{background:#83efd1;height:100%;border-radius:6px}.before{background:#acbdc0}.fine,details{font-size:14px;color:#b6c4bf}.pill{color:#101617;font-weight:600;font-size:12px;background:#ffcd86;padding:4px 10px;border-radius:12px}.notes{padding-top:15px;border-top:1px solid #344541}summary{cursor:pointer}strong{font-variant-numeric:tabular-nums}#stock{max-width:420px} #hint{margin:0}body .compact{margin:0 0 6px}@media(max-width:650px){main{padding:18px}.grid,.controls{grid-template-columns:1fr;gap:6px}.counts{gap:8px}.card{padding:14px;margin:9px 0}.counts strong{font-size:26px}.counts span{font-size:13px}}
+</style>
+<main>
+<header><span>Factory Watch &nbsp; / &nbsp; Opening trial</span><span class="pill">Offline simulation only</span></header>
+<h1>Feed the labs before leaving?</h1>
+<p>Three assemblers turn gears and copper into red science packs. Labs use those packs to unlock new technology. Should the engineer spend gears on drills first, or supply the labs before leaving to collect fuel?</p>
+<section class="card">
+<h2>Test the cost of walking and transfers</h2>
+<p class="fine">Choose how much time the planner sets aside and how long the work actually takes. The next practice controller budgets five seconds. Zero actual time assumes instant movement and delivery.</p>
+<div class="controls">
+<label>Time set aside for delivery<select id="margin"></select></label>
+<label>Simulated delivery time<select id="delay"></select></label>
+<label>Compare after<select id="trip"></select></label>
+</div>
+<div class="counts" id="totals" aria-live="polite"></div>
+<p class="fine" id="hint">Across 240 scenarios for this delivery time. The third control only changes the single example below. The measures can overlap.</p>
+</section>
+<div class="row"><h2>One recorded inventory</h2><select aria-label="Inventory sample" id="stock"></select></div>
+<p id="bag" class="compact"></p>
+<div class="grid" id="out" aria-live="polite"></div>
+<p id="explain"></p>
+<div class="notes"><strong class="a">What counts in the game</strong><p class="fine">New drills have to be placed, powered and supplied with furnaces before they yield more plates. One Logistics research unit needs one red science pack and 15 seconds in a base lab. Neither number measures a share of a rocket launch.</p>
+<details><summary>Assumptions and limitations</summary><p>20 player inventories from attempt 1e4b5be7 × four deadlines × three inserter delays. The example uses a 1.2-second inserter delay. Every case starts after electric mining research with three empty, powered red science assemblers, three base labs researching Logistics and an empty handcraft queue. Travel and API time are represented by one delay. The previous order only uses ready components for drills and waits until return to refill all three machines. Its labs therefore complete zero units in this window. The revised order can handcraft missing components and reserve inputs before leaving. Time set aside is a planning estimate. Changing it does not alter how long transfers actually take.</p>
+<p>The test excludes pathfinding, collisions, power shortages and later production. It counts finished drills and completed research units. It cannot verify a launch or estimate a record time.</p></details></div>
+</main>
+<script>
+const dataset=/*DATA*/null;
+const el=id=>document.getElementById(id);
+function choices(id,rows,n){rows.forEach((r,i)=>el(id).add(new Option(r,i)));el(id).selectedIndex=n;el(id).onchange=draw}
+const secs=a=>a.map(n=>n+(n===1?' second':' seconds')),delays=[0,1,5,15,30],trips=[30,45,60,90];
+choices('margin',secs([0,5,15,30]),1);choices('delay',secs(delays),2);choices('trip',secs(trips),2);
+choices('stock',dataset.rows.map((x,i)=>'Sample '+(i+1)+' · '+x[0]+' iron, '+x[1]+' copper, '+x[2]+' gears'),2)
+function bar(name,n,max,style){return '<div class="metric"><div class="row">'+name+'<b>'+n+'</b></div><div class="track"><div class="fill '+style+'" style="width:'+100*n/max+'%"></div></div></div>'}
+function draw(){
+const [m,d,t,i]=['margin','delay','trip','stock'].map(id=>el(id).selectedIndex);
+const [summary,samples]=dataset.report[m],s=summary[delays[d]],[first,packs,hand,data]=samples[i];
+el('totals').innerHTML=[[s.advance_labs_without_fewer_drills,'more research with at least as many drills','a'],[s.more_drills_vs_previous,'more drills ready','a'],[s.fewer_drills_vs_previous,'fewer drills ready','warn']].map(([n,l,c])=>'<div><strong class="'+c+'">'+n+' / '+s.cases+'</strong><span>'+l+'</span></div>').join('');
+el('bag').textContent=dataset.rows[i].map((n,j)=>n+' '+['iron plates','copper plates','gears','wire','circuits'][j]).join(' · ');
+const a=data[d][t];el('out').innerHTML=['Previous · wait to refill','Revised · plan both'].map((name,j)=>'<section class="card"><h2>'+name+'</h2>'+bar('Drills crafted',a[j*2],12,j?'':'before')+bar('Research units complete',a[1+j*2],18,j?'':'before')+'</section>').join('');
+el('explain').textContent=(packs?(!hand?'Feed the labs without ordering drills. ':first?'Queue drills, then feed the labs. ':'Feed the labs, then queue drills. ')+packs+' gears and '+packs+' copper per assembler. ':'No refill selected under the drill and time constraints. ')+'The new handcraft queue takes '+hand+' seconds at base speed. Both orders are compared after '+trips[t]+' seconds.';
+}
+draw()
+</script></html>

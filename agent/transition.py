@@ -53,6 +53,8 @@ class Transition:
         self.labs=1
         self.red_delivery=0
         self.direct_feed=False
+        self.feed_check=None
+        self.research_advanced=False
         self.drills=0
         self.committed=[]
         self.next_input=5488
@@ -227,7 +229,41 @@ class Transition:
         route.log(dict(stage='red-arms-placed',inputs=[7415,7419,7435],
                        why='Verify pack delivery and consumption after placement'))
 
+    def check_research(self, *, start=False):
+        """Compare player-visible research during the first trip, without idling.
+
+        A placement receipt cannot prove an inserter is supplying a lab. A
+        research increase confirms some work, not which arm supplied it.
+        """
+        if not start and self.feed_check is None:
+            return
+        data=self.c.observe_research()['data']
+        current=data.get('current') or {}
+        name=current.get('name')
+        progress=current.get('progress')
+        if not name or not isinstance(progress,(int,float)):
+            raise Review('Check the research queue before leaving the lab block')
+        now=time.monotonic()
+        if start:
+            if name!='logistics':
+                raise Review(f'Expected Logistics after electric mining. Check the active research: {name}')
+            self.feed_check=(name,progress,now)
+            return
+        previous,before,when=self.feed_check
+        finished=any(r.get('name')==previous for r in data['completed'])
+        advanced=finished or (name==previous and progress>before)
+        elapsed=round(now-when,3)
+        route.log(dict(stage='red-research-check',technology=previous,
+                       initial=before,current=name,progress=progress,completed=finished,
+                       advanced=advanced,elapsed_wall_s=elapsed))
+        if advanced:
+            self.research_advanced=True
+            self.feed_check=None
+        elif name!=previous or elapsed>=30:
+            raise Review('No confirmed research gain. Check power, red supply, inserter direction and the active technology')
+
     def service(self):
+        self.check_research()
         self.parts()
         # Never race a moving inserter for the same pack.
         if not self.direct_feed:self.red_pass()
@@ -263,6 +299,7 @@ class Transition:
     def plan_departure(self):
         """Fund the red labs before leaving and queue work for the trip."""
         self.parts()
+        self.check_research(start=True)
         proposed=allocation.plan(self.stock())
         route.log(dict(stage='departure-plan',proposal=proposed,
                        why='Reserve red inputs and craft electric drills on the same budget'))
@@ -280,10 +317,14 @@ class Transition:
             self.craft(DRILL,n,'Handcraft funded drills during the fuel and metal trip')
             self.drills+=n
         if proposed['queue_first']:order()
+        began=time.monotonic()
         if packs:
             self.fill(SCIENCE,GEAR,packs)
             self.fill(SCIENCE,CU,packs)
+        service_wall_s=time.monotonic()-began
         if not proposed['queue_first']:order()
+        route.log(dict(stage='departure-issued',refill_target_each=packs,
+                       service_wall_s=round(service_wall_s,3),drills_ordered=n))
 
     def supply_line(self,blocks):
         self.stage='industrial iron and power'
@@ -382,6 +423,7 @@ class Transition:
             result=str(e)
         summary=dict(stage=self.stage,review=result,executed=self.committed,
                      red_delivered=self.red_delivery,red_arms_placed=self.direct_feed,
+                     research_advanced_after_setup=self.research_advanced,
                      drills_ordered=self.drills)
         route.log(dict(stage='transition-result',result=summary))
         return self.next_input,summary

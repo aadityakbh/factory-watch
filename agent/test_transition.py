@@ -36,7 +36,8 @@ class Sim:
     def observe_player(self):
         return dict(data={'player':{'crafting_queue':[]}},bag=self.items)
     def observe_research(self):
-        return {'data':{'completed':[{'name':name} for n,name in [(10,'automation'),(35,t.DRILL)] if self.packs>=n]}}
+        return {'data':{'current':{'name':'logistics','progress':0.0},
+                        'completed':[{'name':name} for n,name in [(10,'automation'),(35,t.DRILL)] if self.packs>=n]}}
     def observe_entities(self,points):
         out=[]
         for p in points:
@@ -129,6 +130,32 @@ class TransitionTests(unittest.TestCase):
         self.assertEqual(len(self.c.turns),1)
         self.assertEqual(out['red_delivered'],0)
         self.assertIn('bad',out['review'])
+    def test_first_serviced_trip(self):
+        state=self.c.observe_research()
+        with patch.object(self.c,'observe_research',return_value=state):
+            self.p.check_research(start=True)
+            self.p.check_research()
+            self.assertFalse(self.p.research_advanced)
+            state['data']['current']['progress']=0.05
+            self.p.check_research()
+            self.assertTrue(self.p.research_advanced)
+            self.assertIsNone(self.p.feed_check)
+    def test_completed_while_away(self):
+        self.p.check_research(start=True)
+        new={'completed':[{'name':'logistics'}],'current':{'name':'steel-processing','progress':0}}
+        with patch.object(self.c,'observe_research',return_value={'data':new}):
+            self.p.check_research()
+            self.assertTrue(self.p.research_advanced)
+    def test_no_feed_or_queue(self):
+        with patch.object(t.time,'monotonic',side_effect=[1,30,31]):
+            self.p.check_research(start=True)
+            self.p.check_research()
+            with self.assertRaisesRegex(t.Review,'No confirmed research gain'):
+                self.p.check_research()
+        with patch.object(self.c,'observe_research',return_value={'data':{}}):
+            with self.assertRaisesRegex(t.Review,'research queue'):
+                self.p.check_research(start=True)
+        self.assertFalse(self.p.research_advanced)
     def test_clearance(self):
         self.c.items=Counter({t.FURNACE:24,'inserter':24,'transport-belt':68,t.POLE:11,t.DRILL:15,'coal':150})
         block=json.loads((BASE/'agent/scale_jehor.jsonl').read_text().splitlines()[1])
