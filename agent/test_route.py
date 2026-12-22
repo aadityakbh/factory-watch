@@ -1,0 +1,68 @@
+"""Offline. Requires the two plans generated from the input ZIPs."""
+import os,sys,unittest,tempfile,shutil,json
+from pathlib import Path
+from unittest.mock import patch
+import route
+BASE=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(BASE/'game/runner'))
+import factorio
+
+class Fake:
+    def __init__(self):
+        self.sent=[]
+        self.iron=2
+        self.waits=0
+    def submit_action(self,action,payload,**kwargs):
+        self.sent.append([action,payload])
+        return {'job_id':str(len(self.sent)), 'action':action}
+    def wait_for_job(self,key,initial):
+        action,p=self.sent[-1]
+        ok=action!='extract' or p['entity']!={'x':-15,'y':-4}
+        if action=='extract' and p['entity']=={'x':26,'y':-75}:
+            ok=sum(1 for a,k in self.sent if a=='extract' and k['entity']==p['entity'])>=6
+            if ok:self.iron+=1
+        return dict(initial,status='completed',results=[dict(ok=True,queued=p.get('count'),inserted=p.get('count') if isinstance(p.get('count'),int) else 1,removed=p.get('count') if isinstance(p.get('count'),int) else 1) if ok else dict(ok=False,error='source_empty')])
+    def observe_placement(self,_):return {}
+    def observe_player(self):
+        if any(a=='craft' and k['item']=='burner-mining-drill' for a,k in self.sent):self.waits+=1
+        return {'ok':True,'data':{'player':{'inventories':[{'name':'main','slots':[{'name':'stone','count':40},{'name':'iron-plate','count':self.iron},{'name':'burner-mining-drill','count':int(self.waits>2)}]}]}}}
+
+class Check(unittest.TestCase):
+    def setUp(self):
+        self.old=os.getcwd()
+        self.d=tempfile.TemporaryDirectory()
+        os.chdir(self.d.name)
+    def tearDown(self):
+        os.chdir(self.old)
+        self.d.cleanup()
+    def load(self,name):
+        shutil.copy(BASE/'generated'/(name+'.jsonl'),'route.jsonl')
+        shutil.copy(BASE/'generated'/'opening_zaspar.jsonl','opening.jsonl')
+    @patch('route.time.sleep')
+    def test_zaspar(self,_):
+        self.load('zaspar')
+        client=Fake()
+        self.assertEqual(route.opening(client,'zaspar')[0],333)
+        at,_=route.advance(client,333,418)
+        self.assertGreater(at,418)
+        receipts=[json.loads(x) for x in Path('links.jsonl').read_text().splitlines()]
+        finished=[i for r in receipts if r['stage']=='finished' and r['ok'] for i in r['inputs']]
+        self.assertNotIn(375,finished)
+        self.assertNotIn(51,finished)
+        self.assertIn(418,finished)
+        self.assertIn(397,finished)
+        self.assertEqual(client.iron,3)
+        self.assertEqual(client.waits,3)
+        self.assertTrue(all(p.get('count',1) not in (10000,100000) for a,p in client.sent))
+    def test_jehor(self):
+        self.load('jehor')
+        c=Fake()
+        self.assertEqual(route.opening(c,'jehor')[0],237)
+        self.assertEqual([p['entities'][0]['anchor'] for a,p in c.sent if a=='build'],[{'x':-25,'y':28},{'x':-23,'y':28}])
+    def test_transfer(self):
+        self.assertFalse(factorio.action_job_ok(dict(status='completed',action='insert',results=[dict(ok=True,inserted=0,removed=0)])))
+    def test_partial(self):
+        self.assertFalse(route.confirmed(dict(status='completed',action='insert',results=[dict(ok=True,inserted=1,removed=1)]),dict(count=2)))
+    def test_unsupported(self):
+        with self.assertRaises(ValueError):route.act(Fake(),[32],'server-start',{},'invalid')
+if __name__=='__main__':unittest.main()

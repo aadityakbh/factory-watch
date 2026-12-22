@@ -1,0 +1,41 @@
+{
+  "106": [
+    {
+      "input": 397,
+      "action": "craft",
+      "at": "2026-12-22T04:58:30.376Z",
+      "ok": true,
+      "error": null
+    },
+    {
+      "input": 418,
+      "action": "build",
+      "at": "2026-12-22T04:58:30.506Z",
+      "ok": false,
+      "error": "missing_item"
+    },
+    {
+      "input": 418,
+      "action": "build",
+      "at": "2026-12-22T04:58:51.377Z",
+      "ok": true,
+      "error": null
+    }
+  ],
+  "103": [
+    {
+      "input": 397,
+      "action": "craft",
+      "at": "2026-12-22T05:01:05.944Z",
+      "ok": true,
+      "error": null
+    },
+    {
+      "input": 418,
+      "action": "build",
+      "at": "2026-12-22T05:01:08.661Z",
+      "ok": true,
+      "error": null
+    }
+  ]
+}
