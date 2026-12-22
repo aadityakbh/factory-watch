@@ -57,6 +57,7 @@ class Transition:
         self.research_advanced=False
         self.drills=0
         self.committed=[]
+        self.completed_slots={}
         self.next_input=5488
 
     def stock(self):
@@ -112,7 +113,10 @@ class Transition:
         if r['action']=='build':
             self.wait(Counter(e['name'] for e in p['entities']))
         self.call(r['action'],p,self.stage,ids)
-        self.committed.append(step)
+        if slots is None:
+            self.committed.append(step)
+        else:
+            self.completed_slots.setdefault(step,[]).extend(slots)
 
     def fuel_and_plates(self,*,refuel=False):
         if refuel:
@@ -149,7 +153,7 @@ class Transition:
         self.wait({RED:4})
         self.put(LABS[0],RED,4,'Keep lab A working while lab B finishes')
         self.red_delivery+=4
-        self.wait({'lab':1,RED:2})
+        self.wait({'lab':1,RED:2},limit=75)
         self.install(768)
         self.labs=2
         self.put(LABS[1],RED,2,'Finish Automation in parallel')
@@ -422,6 +426,7 @@ class Transition:
         except Review as e:
             result=str(e)
         summary=dict(stage=self.stage,review=result,executed=self.committed,
+                     partial_build_slots=self.completed_slots,
                      red_delivered=self.red_delivery,red_arms_placed=self.direct_feed,
                      research_advanced_after_setup=self.research_advanced,
                      drills_ordered=self.drills)

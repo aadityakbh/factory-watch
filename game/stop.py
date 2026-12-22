@@ -4,7 +4,7 @@ import argparse,hashlib,http.client,json,re,zipfile
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('lane', choices=['test101','test103','test105','test106'])
+    parser.add_argument('lane', choices=[f'test{i}' for i in range(101,107)])
     parser.add_argument('run_id')
     parser.add_argument('--save-and-stop',action='store_true')
     args=parser.parse_args()

@@ -115,6 +115,8 @@ class TransitionTests(unittest.TestCase):
         self.assertEqual(out['drills_ordered'],15)
         self.assertEqual(out['red_delivered'],self.c.packs)
         self.assertTrue(out['red_arms_placed'])
+        self.assertNotIn(762,out['executed'])
+        self.assertEqual(out['partial_build_slots'],{762:[8,2,3,7]})
         placed=next(i for i,(a,p,ids,_) in enumerate(self.c.turns) if ids==[7415,7419,7435])
         self.assertEqual({xy for xy,v in self.c.machines.items() if v=='inserter' and xy in
                           {(-12,25),(-12,26),(-8,31)}},{(-12,25),(-12,26),(-8,31)})

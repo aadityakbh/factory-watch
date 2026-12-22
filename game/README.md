@@ -13,7 +13,7 @@ The repo launcher supports the four plan-based lanes. The two strategy-only cont
 
 ## Save and stop a lane
 
-Use the actual lane and ID printed when starting the run. Run the first command to inspect the selected ID. The second command **ends that timed attempt** and checks both copies of its save. The operator tool is separate from the agent. It never changes the player or game rules.
+The stop tool also covers test102 and test104 when the operator has registered those independent practice lanes. Use the actual lane and ID printed when starting the run. Run the first command to inspect the selected ID. The second command **ends that timed attempt** and checks both copies of its save. The operator tool is separate from the agent. It never changes the player or game rules.
 
 ```sh
 python3 game/stop.py test105 REPLACE_WITH_RUN_ID
