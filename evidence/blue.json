@@ -1,0 +1,1014 @@
+{
+  "attempt": "2026-12-21_21-01-52_PST-4dd7cda8",
+  "practice_only": true,
+  "interval": "First blue consumption sample to first Advanced Oil Processing unlock sample",
+  "start": {
+    "line": 2364,
+    "game_ticks": 246411,
+    "practice_wall_seconds": 4905.110136958,
+    "observed_at": "2026-12-22T06:23:37.244Z",
+    "science": 1170,
+    "blue_used": 8,
+    "advanced_oil": false
+  },
+  "end": {
+    "line": 2514,
+    "game_ticks": 263334,
+    "practice_wall_seconds": 5207.825421042,
+    "observed_at": "2026-12-22T06:28:40.006Z",
+    "science": 1245,
+    "blue_used": 80,
+    "advanced_oil": true
+  },
+  "game_seconds": 282.05,
+  "wall_seconds": 302.715,
+  "measured_science_gain": 75,
+  "matched_sites": 50,
+  "blue_delivered": 112,
+  "per_lab_deliveries": [
+    {
+      "anchor": [
+        -12,
+        -21
+      ],
+      "loads": [
+        4,
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "anchor": [
+        -8,
+        -21
+      ],
+      "loads": [
+        4,
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "anchor": [
+        -4,
+        -21
+      ],
+      "loads": [
+        4,
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "anchor": [
+        0,
+        -21
+      ],
+      "loads": [
+        4,
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "anchor": [
+        4,
+        -21
+      ],
+      "loads": [
+        4,
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "anchor": [
+        8,
+        -21
+      ],
+      "loads": [
+        4,
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "anchor": [
+        12,
+        -21
+      ],
+      "loads": [
+        4,
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "anchor": [
+        16,
+        -21
+      ],
+      "loads": [
+        4,
+        2,
+        4,
+        4
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "line": 638,
+      "id": "6cbfca4e-3296-432e-ada3-9eb11f28ac29",
+      "build": [
+        [
+          27,
+          [
+            "lab",
+            [
+              -12,
+              -21
+            ],
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "line": 850,
+      "id": "10679ebc-a117-470f-bf54-b30b3da32d21",
+      "build": [
+        [
+          0,
+          [
+            "inserter",
+            [
+              -11,
+              -18
+            ],
+            8
+          ]
+        ],
+        [
+          1,
+          [
+            "inserter",
+            [
+              -7,
+              -18
+            ],
+            8
+          ]
+        ],
+        [
+          2,
+          [
+            "inserter",
+            [
+              -3,
+              -18
+            ],
+            8
+          ]
+        ]
+      ]
+    },
+    {
+      "line": 852,
+      "id": "6d68d18c-c59f-49c9-a5d6-135dbbb46477",
+      "build": [
+        [
+          0,
+          [
+            "lab",
+            [
+              -8,
+              -21
+            ],
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            "lab",
+            [
+              -4,
+              -21
+            ],
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "line": 854,
+      "id": "afd37c6d-aed2-4735-a23b-2e6ac5e66f2e",
+      "build": [
+        [
+          0,
+          [
+            "assembling-machine-1",
+            [
+              -12,
+              -17
+            ],
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            "assembling-machine-1",
+            [
+              -8,
+              -17
+            ],
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            "assembling-machine-1",
+            [
+              -4,
+              -17
+            ],
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "line": 1132,
+      "id": "ec57bf70-4061-4511-846d-75f462ae9db1",
+      "build": [
+        [
+          0,
+          [
+            "assembling-machine-1",
+            [
+              -12,
+              -25
+            ],
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            "assembling-machine-1",
+            [
+              -8,
+              -25
+            ],
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            "assembling-machine-1",
+            [
+              -4,
+              -25
+            ],
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            "inserter",
+            [
+              -11,
+              -22
+            ],
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            "inserter",
+            [
+              -7,
+              -22
+            ],
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            "inserter",
+            [
+              -3,
+              -22
+            ],
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "line": 1608,
+      "id": "a4a3f567-64c5-4b0e-ad32-dd0b3f0f9da5",
+      "build": [
+        [
+          0,
+          [
+            "small-electric-pole",
+            [
+              -1,
+              -23
+            ],
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            "small-electric-pole",
+            [
+              -1,
+              -18
+            ],
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            "small-electric-pole",
+            [
+              3,
+              -23
+            ],
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            "small-electric-pole",
+            [
+              3,
+              -18
+            ],
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            "small-electric-pole",
+            [
+              7,
+              -23
+            ],
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            "small-electric-pole",
+            [
+              7,
+              -18
+            ],
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            "small-electric-pole",
+            [
+              11,
+              -23
+            ],
+            0
+          ]
+        ],
+        [
+          7,
+          [
+            "small-electric-pole",
+            [
+              11,
+              -18
+            ],
+            0
+          ]
+        ],
+        [
+          8,
+          [
+            "small-electric-pole",
+            [
+              15,
+              -23
+            ],
+            0
+          ]
+        ],
+        [
+          9,
+          [
+            "small-electric-pole",
+            [
+              15,
+              -18
+            ],
+            0
+          ]
+        ],
+        [
+          10,
+          [
+            "inserter",
+            [
+              1,
+              -18
+            ],
+            8
+          ]
+        ],
+        [
+          11,
+          [
+            "inserter",
+            [
+              1,
+              -22
+            ],
+            0
+          ]
+        ],
+        [
+          12,
+          [
+            "inserter",
+            [
+              5,
+              -18
+            ],
+            8
+          ]
+        ],
+        [
+          13,
+          [
+            "inserter",
+            [
+              5,
+              -22
+            ],
+            0
+          ]
+        ],
+        [
+          14,
+          [
+            "inserter",
+            [
+              9,
+              -18
+            ],
+            8
+          ]
+        ],
+        [
+          15,
+          [
+            "inserter",
+            [
+              9,
+              -22
+            ],
+            0
+          ]
+        ],
+        [
+          16,
+          [
+            "inserter",
+            [
+              13,
+              -18
+            ],
+            8
+          ]
+        ],
+        [
+          17,
+          [
+            "inserter",
+            [
+              13,
+              -22
+            ],
+            0
+          ]
+        ],
+        [
+          18,
+          [
+            "inserter",
+            [
+              17,
+              -18
+            ],
+            8
+          ]
+        ],
+        [
+          19,
+          [
+            "inserter",
+            [
+              17,
+              -22
+            ],
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "line": 1692,
+      "id": "c80e697c-12db-42c5-9e70-4ea28d5c07a2",
+      "build": [
+        [
+          0,
+          [
+            "lab",
+            [
+              0,
+              -21
+            ],
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            "lab",
+            [
+              4,
+              -21
+            ],
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            "lab",
+            [
+              8,
+              -21
+            ],
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            "lab",
+            [
+              12,
+              -21
+            ],
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            "lab",
+            [
+              16,
+              -21
+            ],
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "line": 1736,
+      "id": "2756ba77-d6ae-4214-a7f9-c3126a1f3d21",
+      "build": [
+        [
+          0,
+          [
+            "assembling-machine-1",
+            [
+              0,
+              -17
+            ],
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            "assembling-machine-1",
+            [
+              4,
+              -17
+            ],
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            "assembling-machine-1",
+            [
+              8,
+              -17
+            ],
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            "assembling-machine-1",
+            [
+              12,
+              -17
+            ],
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            "assembling-machine-1",
+            [
+              16,
+              -17
+            ],
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            "assembling-machine-1",
+            [
+              0,
+              -25
+            ],
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            "assembling-machine-1",
+            [
+              4,
+              -25
+            ],
+            0
+          ]
+        ],
+        [
+          7,
+          [
+            "assembling-machine-1",
+            [
+              8,
+              -25
+            ],
+            0
+          ]
+        ],
+        [
+          8,
+          [
+            "assembling-machine-1",
+            [
+              12,
+              -25
+            ],
+            0
+          ]
+        ],
+        [
+          9,
+          [
+            "assembling-machine-1",
+            [
+              16,
+              -25
+            ],
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "line": 8348,
+      "id": "2141ad5f-d383-4c27-a1c2-f3013d4d16ec",
+      "delivered": 4,
+      "to": [
+        -12,
+        -21
+      ]
+    },
+    {
+      "line": 8350,
+      "id": "1cc2863a-2e10-4d22-bf43-d72f1e879b55",
+      "delivered": 4,
+      "to": [
+        -8,
+        -21
+      ]
+    },
+    {
+      "line": 8352,
+      "id": "b99c5450-cf56-4ce4-ba6e-c06f40052267",
+      "delivered": 4,
+      "to": [
+        -4,
+        -21
+      ]
+    },
+    {
+      "line": 8354,
+      "id": "810d1afb-123f-46f6-a2df-81ed26c5ef59",
+      "delivered": 4,
+      "to": [
+        0,
+        -21
+      ]
+    },
+    {
+      "line": 8356,
+      "id": "312c0c27-f2ef-44d9-8ab7-83b3eb852f7e",
+      "delivered": 4,
+      "to": [
+        4,
+        -21
+      ]
+    },
+    {
+      "line": 8358,
+      "id": "26ad68d3-8d8d-487f-a356-664419cd5ed7",
+      "delivered": 4,
+      "to": [
+        8,
+        -21
+      ]
+    },
+    {
+      "line": 8360,
+      "id": "d7c5210a-562c-4ca1-ad3c-26cba0e553e0",
+      "delivered": 4,
+      "to": [
+        12,
+        -21
+      ]
+    },
+    {
+      "line": 8362,
+      "id": "57b9ec9e-5830-4696-90f3-1e5c8b2cd34e",
+      "delivered": 4,
+      "to": [
+        16,
+        -21
+      ]
+    },
+    {
+      "line": 8496,
+      "id": "e332fd04-443a-4e12-a66c-9692a49bf9d6",
+      "delivered": 2,
+      "to": [
+        -12,
+        -21
+      ]
+    },
+    {
+      "line": 8498,
+      "id": "abac8eb4-698f-4e1f-a079-d002ffcdc1ba",
+      "delivered": 2,
+      "to": [
+        -8,
+        -21
+      ]
+    },
+    {
+      "line": 8500,
+      "id": "24125093-fd30-4f0c-84c4-e5deba70f3f1",
+      "delivered": 2,
+      "to": [
+        -4,
+        -21
+      ]
+    },
+    {
+      "line": 8502,
+      "id": "98c6e318-95e8-44bb-bdd8-4808b0a4848f",
+      "delivered": 2,
+      "to": [
+        0,
+        -21
+      ]
+    },
+    {
+      "line": 8504,
+      "id": "cd6714a1-c0b8-4eef-8b80-f3a33fade03e",
+      "delivered": 2,
+      "to": [
+        4,
+        -21
+      ]
+    },
+    {
+      "line": 8506,
+      "id": "255dc6ea-53c6-4cc9-bde5-e1b1914b6f61",
+      "delivered": 2,
+      "to": [
+        8,
+        -21
+      ]
+    },
+    {
+      "line": 8508,
+      "id": "ac91a7c8-e968-4daf-8b22-6067d3baee8a",
+      "delivered": 2,
+      "to": [
+        12,
+        -21
+      ]
+    },
+    {
+      "line": 8510,
+      "id": "0453b0bc-6a49-400f-b509-4ac02a73a11a",
+      "delivered": 2,
+      "to": [
+        16,
+        -21
+      ]
+    },
+    {
+      "line": 8592,
+      "id": "179af4b5-1574-4823-8521-25137f7bba4f",
+      "delivered": 4,
+      "to": [
+        -12,
+        -21
+      ]
+    },
+    {
+      "line": 8594,
+      "id": "9fbe9cb8-d1a1-43f2-88cd-09d7b7e6f75a",
+      "delivered": 4,
+      "to": [
+        -8,
+        -21
+      ]
+    },
+    {
+      "line": 8596,
+      "id": "9b59065d-93be-4517-9bf3-e37a3c060507",
+      "delivered": 4,
+      "to": [
+        -4,
+        -21
+      ]
+    },
+    {
+      "line": 8598,
+      "id": "92871e05-46de-4402-a46b-134e1f08c712",
+      "delivered": 4,
+      "to": [
+        0,
+        -21
+      ]
+    },
+    {
+      "line": 8600,
+      "id": "c110898d-8be1-46b3-aebd-3933a4a13f4d",
+      "delivered": 4,
+      "to": [
+        4,
+        -21
+      ]
+    },
+    {
+      "line": 8602,
+      "id": "13745b89-9d62-4228-9d31-8fed4596f13d",
+      "delivered": 4,
+      "to": [
+        8,
+        -21
+      ]
+    },
+    {
+      "line": 8604,
+      "id": "6e0a10f9-14b0-41a1-b662-c231c5570380",
+      "delivered": 4,
+      "to": [
+        12,
+        -21
+      ]
+    },
+    {
+      "line": 8606,
+      "id": "af9582c6-3479-49f9-a698-19549af5e7ca",
+      "delivered": 4,
+      "to": [
+        16,
+        -21
+      ]
+    },
+    {
+      "line": 9000,
+      "id": "1ae9d060-110d-4205-acb9-6d8135914ea6",
+      "delivered": 4,
+      "to": [
+        -12,
+        -21
+      ]
+    },
+    {
+      "line": 9002,
+      "id": "ca0d6920-3257-472a-813b-b7380c013d65",
+      "delivered": 4,
+      "to": [
+        -8,
+        -21
+      ]
+    },
+    {
+      "line": 9004,
+      "id": "b64392df-0cd5-4329-8617-3f24b01265ca",
+      "delivered": 4,
+      "to": [
+        -4,
+        -21
+      ]
+    },
+    {
+      "line": 9006,
+      "id": "122acca4-7dbb-4faf-be81-573f8c82c6f9",
+      "delivered": 4,
+      "to": [
+        0,
+        -21
+      ]
+    },
+    {
+      "line": 9008,
+      "id": "69d46d2d-45b6-4b1c-b972-aa79879e9579",
+      "delivered": 4,
+      "to": [
+        4,
+        -21
+      ]
+    },
+    {
+      "line": 9010,
+      "id": "202d05d8-94cc-460a-a973-92b029970768",
+      "delivered": 4,
+      "to": [
+        8,
+        -21
+      ]
+    },
+    {
+      "line": 9012,
+      "id": "ba7a6426-ac00-437d-aba6-13c6c78a70b8",
+      "delivered": 4,
+      "to": [
+        12,
+        -21
+      ]
+    },
+    {
+      "line": 9014,
+      "id": "82d11249-6c1b-446b-ad47-d556b53fc679",
+      "delivered": 4,
+      "to": [
+        16,
+        -21
+      ]
+    }
+  ]
+}

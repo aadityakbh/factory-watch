@@ -26,9 +26,9 @@ if record=='zaspar': files['opening.jsonl']=root.parent/'generated'/'opening_zas
 files['fuel.py']=root/'fuel.py'
 files['guide.jsonl']=root.parent/'generated'/('guide_'+record+'.jsonl')
 if role=='challenger':
-    files.update({name:root/name for name in ['execute.py',record+'_opening.jsonl']})
+    files.update({name:root/name for name in ['execute.py',record+'_opening.jsonl','sustain.py','science_row.py','finish_materials.py']})
 if role=='challenger' and record=='jehor':
-    files.update({name:root/name for name in ('transition.py','sustain.py','scale_jehor.jsonl','engine_budget.py','redgreen.py','allocation.py')})
+    files.update({name:root/name for name in ('transition.py','scale_jehor.jsonl','engine_budget.py','redgreen.py','allocation.py')})
 expected=json.loads(os.environ['PRACTICE_DIGESTS'])
 require(set(files)==set(expected))
 for name,src in files.items():
