@@ -1,0 +1,389 @@
+{
+ "digests": {
+  "jehor_opening.jsonl": "84ef3fb93d79d335eaeea3c678c52e32ba61b54b419efa58bf852a02640d4891",
+  "execute.py": "21d7604eddfafc72313e9fe80863d5e921dddfbe816e09c0deb89cb26b7cbbaa",
+  "transition.py": "8cdf06d2a93771c4fcb7c3f005a8c7951e5be1d875fe686de9cff0d3385073e3"
+ },
+ "changed": [
+  [
+   151,
+   -23,
+   44
+  ],
+  [
+   278,
+   -23,
+   44
+  ],
+  [
+   358,
+   -23,
+   44
+  ],
+  [
+   430,
+   -23,
+   44
+  ]
+ ],
+ "order": [
+  0,
+  1,
+  2,
+  5,
+  4,
+  3,
+  6
+ ],
+ "builds": {
+  "517": [
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -45,
+     "y": -28
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -49,
+     "y": -24
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -48,
+     "y": -18
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -45,
+     "y": -17
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -38,
+     "y": -17
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -31,
+     "y": -17
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -24,
+     "y": -17
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -17,
+     "y": -17
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -14,
+     "y": -13
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -14,
+     "y": -6
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -14,
+     "y": 1
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -14,
+     "y": 8
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -14,
+     "y": 15
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -12,
+     "y": 21
+    },
+    "direction": 0
+   }
+  ],
+  "519": [
+   {
+    "name": "lab",
+    "anchor": {
+     "x": -15,
+     "y": 23
+    },
+    "direction": 0
+   }
+  ],
+  "733": [
+   {
+    "name": "assembling-machine-1",
+    "anchor": {
+     "x": -5,
+     "y": 23
+    },
+    "direction": 0
+   },
+   {
+    "name": "assembling-machine-1",
+    "anchor": {
+     "x": -5,
+     "y": 26
+    },
+    "direction": 0
+   }
+  ],
+  "734": [
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -5,
+     "y": 22
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -2,
+     "y": 27
+    },
+    "direction": 0
+   }
+  ],
+  "738": [
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -14,
+     "y": 18
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -18,
+     "y": 19
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -23,
+     "y": 19
+    },
+    "direction": 0
+   }
+  ],
+  "739": [
+   {
+    "name": "assembling-machine-1",
+    "anchor": {
+     "x": -20,
+     "y": 20
+    },
+    "direction": 0
+   },
+   {
+    "name": "assembling-machine-1",
+    "anchor": {
+     "x": -24,
+     "y": 20
+    },
+    "direction": 0
+   }
+  ],
+  "761": [
+   {
+    "name": "assembling-machine-1",
+    "anchor": {
+     "x": -11,
+     "y": 23
+    },
+    "direction": 0
+   },
+   {
+    "name": "assembling-machine-1",
+    "anchor": {
+     "x": -11,
+     "y": 26
+    },
+    "direction": 0
+   },
+   {
+    "name": "assembling-machine-1",
+    "anchor": {
+     "x": -8,
+     "y": 28
+    },
+    "direction": 0
+   }
+  ],
+  "762": [
+   {
+    "name": "inserter",
+    "anchor": {
+     "x": -6,
+     "y": 25
+    },
+    "direction": 4
+   },
+   {
+    "name": "inserter",
+    "anchor": {
+     "x": -8,
+     "y": 25
+    },
+    "direction": 4
+   },
+   {
+    "name": "inserter",
+    "anchor": {
+     "x": -12,
+     "y": 25
+    },
+    "direction": 4
+   },
+   {
+    "name": "inserter",
+    "anchor": {
+     "x": -12,
+     "y": 26
+    },
+    "direction": 4
+   },
+   {
+    "name": "inserter",
+    "anchor": {
+     "x": -8,
+     "y": 26
+    },
+    "direction": 4
+   },
+   {
+    "name": "inserter",
+    "anchor": {
+     "x": -6,
+     "y": 26
+    },
+    "direction": 4
+   },
+   {
+    "name": "inserter",
+    "anchor": {
+     "x": -7,
+     "y": 27
+    },
+    "direction": 0
+   },
+   {
+    "name": "inserter",
+    "anchor": {
+     "x": -8,
+     "y": 31
+    },
+    "direction": 0
+   },
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -7,
+     "y": 32
+    },
+    "direction": 0
+   }
+  ],
+  "764": [
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -8,
+     "y": 27
+    },
+    "direction": 0
+   }
+  ],
+  "768": [
+   {
+    "name": "lab",
+    "anchor": {
+     "x": -15,
+     "y": 26
+    },
+    "direction": 0
+   }
+  ],
+  "773": [
+   {
+    "name": "small-electric-pole",
+    "anchor": {
+     "x": -12,
+     "y": 24
+    },
+    "direction": 0
+   }
+  ],
+  "841": [
+   {
+    "name": "lab",
+    "anchor": {
+     "x": -10,
+     "y": 32
+    },
+    "direction": 0
+   }
+  ]
+ },
+ "slots": [
+  2,
+  3,
+  7
+ ]
+}

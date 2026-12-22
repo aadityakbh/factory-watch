@@ -1,0 +1,11 @@
+player,phase,label,action,input_id,request_tick,request_clock,outcome,interval_start_s,interval_end_s,first_pack_used_start_s,first_pack_used_end_s,stock_sample,iron_made,copper_made,drills_made,labs_made,red_made,green_made,blue_made,rocket_parts_made,official_elapsed_s
+JeHor,1,Miner unlock,first electric drill order,10351,38021,0:10:33.683,first electric drill made,600,720,,,0:10:00.000,1613,535,0,3,31,0,0,0,
+JeHor,2,Labs,last normal lab request in minutes 20–36,26776,88541,0:24:35.683,35 labs made,1320,1440,1440,1560,0:24:00.000,16215,4672,114,35,236,6,0,0,
+JeHor,3,Blue science,first blue pack recipe selection,51865,182485,0:50:41.417,first blue pack made,3108,3120,3264,3276,0:50:00.000,109276,25537,502,35,2575,2271,0,0,
+JeHor,4,Mixed,both processing unit and low-density structure recipes requested,68834,261052,1:12:30.867,at least one of each made,4488,4500,,,1:12:00.000,228336,64019,742,77,4500,4247,1614,0,
+JeHor,5,Win,launch requested,85418,368453,1:42:20.883,"victory in end save, event tick unknown",,6160.267,,,end save,570020,304053,1170,80,6970,6694,4376,106,6161
+Zaspar,1,Miner unlock,first electric drill order,8750,37530,0:10:25.500,first electric drill made,600,720,,,0:10:00.000,1755,552,0,3,30,0,0,0,
+Zaspar,2,Labs,last normal lab request in minutes 20–36,32135,113946,0:31:39.100,35 labs made,1800,1920,1920,2040,0:30:00.000,25257,5267,186,6,249,0,0,0,
+Zaspar,3,Blue science,first blue pack recipe selection,59929,206277,0:57:17.950,first blue pack made,3492,3504,3696,3708,0:56:00.000,106237,37923,378,35,2042,1765,0,0,
+Zaspar,4,Mixed,both processing unit and low-density structure recipes requested,86756,297685,1:22:41.417,at least one of each made,5172,5184,,,1:22:00.000,219702,74015,570,45,4355,4099,1598,0,
+Zaspar,5,Win,launch requested,120929,425557,1:58:12.617,victory at observed launch,7111.983,7111.983,,,end save,489425,224033,769,59,7635,7384,4058,100,7141

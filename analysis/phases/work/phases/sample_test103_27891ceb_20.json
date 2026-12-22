@@ -1,0 +1,23 @@
+{
+ "source": "Factory Watch matched",
+ "recorded_utc": "2026-12-22T05:57:41.095360+00:00",
+ "seat": "test103",
+ "attempt": "2026-12-21_21-32-02_PST-27891ceb",
+ "matched": {
+  "iron": 3993,
+  "drills": 12,
+  "labs": 7,
+  "furnaces": 76,
+  "assemblers": 18,
+  "packs": [
+   183,
+   3,
+   0,
+   0,
+   0
+  ],
+  "minute": 20,
+  "lag": 1.17,
+  "ironRate": 285.2
+ }
+}

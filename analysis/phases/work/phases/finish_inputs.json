@@ -1,0 +1,78 @@
+{
+ "JeHor": {
+  "prod3": [
+   4,
+   0
+  ],
+  "silo": [
+   1,
+   0
+  ],
+  "processor": [
+   2103,
+   66
+  ],
+  "structure": [
+   2084,
+   63
+  ],
+  "fuel": [
+   921,
+   9
+  ],
+  "parts": [
+   106,
+   15
+  ],
+  "processor_spent": [
+   1710,
+   100
+  ],
+  "structure_spent": [
+   1735,
+   100
+  ],
+  "fuel_spent": [
+   760,
+   100
+  ]
+ },
+ "Zaspar": {
+  "prod3": [
+   4,
+   0
+  ],
+  "silo": [
+   1,
+   0
+  ],
+  "processor": [
+   1696,
+   0
+  ],
+  "structure": [
+   1697,
+   0
+  ],
+  "fuel": [
+   928,
+   20
+  ],
+  "parts": [
+   100,
+   0
+  ],
+  "processor_spent": [
+   1668,
+   0
+  ],
+  "structure_spent": [
+   1692,
+   0
+  ],
+  "fuel_spent": [
+   720,
+   0
+  ]
+ }
+}

@@ -1,0 +1,1329 @@
+{
+ "recipes": {
+  "automation-science-pack": {
+   "inputs": {
+    "copper-plate": 1,
+    "iron-gear-wheel": 1
+   },
+   "count": 1,
+   "time": 5,
+   "category": "crafting",
+   "tech": "automation-science-pack",
+   "recipe": "automation-science-pack"
+  },
+  "iron-gear-wheel": {
+   "inputs": {
+    "iron-plate": 2
+   },
+   "count": 1,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": null,
+   "recipe": "iron-gear-wheel"
+  },
+  "logistic-science-pack": {
+   "inputs": {
+    "inserter": 1,
+    "transport-belt": 1
+   },
+   "count": 1,
+   "time": 6,
+   "category": "crafting",
+   "tech": "logistic-science-pack",
+   "recipe": "logistic-science-pack"
+  },
+  "inserter": {
+   "inputs": {
+    "electronic-circuit": 1,
+    "iron-gear-wheel": 1,
+    "iron-plate": 1
+   },
+   "count": 1,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": "electronics",
+   "recipe": "inserter"
+  },
+  "electronic-circuit": {
+   "inputs": {
+    "iron-plate": 1,
+    "copper-cable": 3
+   },
+   "count": 1,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": "electronics",
+   "recipe": "electronic-circuit"
+  },
+  "copper-cable": {
+   "inputs": {
+    "copper-plate": 1
+   },
+   "count": 2,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": "electronics",
+   "recipe": "copper-cable"
+  },
+  "transport-belt": {
+   "inputs": {
+    "iron-plate": 1,
+    "iron-gear-wheel": 1
+   },
+   "count": 2,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": null,
+   "recipe": "transport-belt"
+  },
+  "chemical-science-pack": {
+   "inputs": {
+    "engine-unit": 2,
+    "advanced-circuit": 3,
+    "sulfur": 1
+   },
+   "count": 2,
+   "time": 24,
+   "category": "crafting",
+   "tech": "chemical-science-pack",
+   "recipe": "chemical-science-pack"
+  },
+  "engine-unit": {
+   "inputs": {
+    "steel-plate": 1,
+    "iron-gear-wheel": 1,
+    "pipe": 2
+   },
+   "count": 1,
+   "time": 10,
+   "category": "advanced-crafting",
+   "tech": "engine",
+   "recipe": "engine-unit"
+  },
+  "steel-plate": {
+   "inputs": {
+    "iron-plate": 5
+   },
+   "count": 1,
+   "time": 16,
+   "category": "smelting",
+   "tech": "steel-processing",
+   "recipe": "steel-plate"
+  },
+  "pipe": {
+   "inputs": {
+    "iron-plate": 1
+   },
+   "count": 1,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": "steam-power",
+   "recipe": "pipe"
+  },
+  "advanced-circuit": {
+   "inputs": {
+    "electronic-circuit": 2,
+    "plastic-bar": 2,
+    "copper-cable": 4
+   },
+   "count": 1,
+   "time": 6,
+   "category": "crafting",
+   "tech": "advanced-circuit",
+   "recipe": "advanced-circuit"
+  },
+  "plastic-bar": {
+   "inputs": {
+    "petroleum-gas": 20,
+    "coal": 1
+   },
+   "count": 2,
+   "time": 1,
+   "category": "chemistry",
+   "tech": "plastics",
+   "recipe": "plastic-bar"
+  },
+  "sulfur": {
+   "inputs": {
+    "water": 30,
+    "petroleum-gas": 30
+   },
+   "count": 2,
+   "time": 1,
+   "category": "chemistry",
+   "tech": "sulfur-processing",
+   "recipe": "sulfur"
+  },
+  "production-science-pack": {
+   "inputs": {
+    "electric-furnace": 1,
+    "productivity-module": 1,
+    "rail": 30
+   },
+   "count": 3,
+   "time": 21,
+   "category": "crafting",
+   "tech": "production-science-pack",
+   "recipe": "production-science-pack"
+  },
+  "electric-furnace": {
+   "inputs": {
+    "steel-plate": 10,
+    "advanced-circuit": 5,
+    "stone-brick": 10
+   },
+   "count": 1,
+   "time": 5,
+   "category": "crafting",
+   "tech": "advanced-material-processing-2",
+   "recipe": "electric-furnace"
+  },
+  "stone-brick": {
+   "inputs": {
+    "stone": 2
+   },
+   "count": 1,
+   "time": 3.2,
+   "category": "smelting",
+   "tech": null,
+   "recipe": "stone-brick"
+  },
+  "productivity-module": {
+   "inputs": {
+    "advanced-circuit": 5,
+    "electronic-circuit": 5
+   },
+   "count": 1,
+   "time": 15,
+   "category": "crafting",
+   "tech": "productivity-module",
+   "recipe": "productivity-module"
+  },
+  "rail": {
+   "inputs": {
+    "stone": 1,
+    "iron-stick": 1,
+    "steel-plate": 1
+   },
+   "count": 2,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": "railway",
+   "recipe": "rail"
+  },
+  "iron-stick": {
+   "inputs": {
+    "iron-plate": 1
+   },
+   "count": 2,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": "railway",
+   "recipe": "iron-stick"
+  },
+  "utility-science-pack": {
+   "inputs": {
+    "low-density-structure": 3,
+    "processing-unit": 2,
+    "flying-robot-frame": 1
+   },
+   "count": 3,
+   "time": 21,
+   "category": "crafting",
+   "tech": "utility-science-pack",
+   "recipe": "utility-science-pack"
+  },
+  "low-density-structure": {
+   "inputs": {
+    "steel-plate": 2,
+    "copper-plate": 20,
+    "plastic-bar": 5
+   },
+   "count": 1,
+   "time": 15,
+   "category": "crafting",
+   "tech": "low-density-structure",
+   "recipe": "low-density-structure"
+  },
+  "processing-unit": {
+   "inputs": {
+    "electronic-circuit": 20,
+    "advanced-circuit": 2,
+    "sulfuric-acid": 5
+   },
+   "count": 1,
+   "time": 10,
+   "category": "crafting-with-fluid",
+   "tech": "processing-unit",
+   "recipe": "processing-unit"
+  },
+  "sulfuric-acid": {
+   "inputs": {
+    "sulfur": 5,
+    "iron-plate": 1,
+    "water": 100
+   },
+   "count": 50,
+   "time": 1,
+   "category": "chemistry",
+   "tech": "sulfur-processing",
+   "recipe": "sulfuric-acid"
+  },
+  "flying-robot-frame": {
+   "inputs": {
+    "electric-engine-unit": 1,
+    "battery": 2,
+    "steel-plate": 1,
+    "electronic-circuit": 3
+   },
+   "count": 1,
+   "time": 20,
+   "category": "crafting",
+   "tech": "robotics",
+   "recipe": "flying-robot-frame"
+  },
+  "electric-engine-unit": {
+   "inputs": {
+    "engine-unit": 1,
+    "lubricant": 15,
+    "electronic-circuit": 2
+   },
+   "count": 1,
+   "time": 10,
+   "category": "crafting-with-fluid",
+   "tech": "electric-engine",
+   "recipe": "electric-engine-unit"
+  },
+  "lubricant": {
+   "inputs": {
+    "heavy-oil": 10
+   },
+   "count": 10,
+   "time": 1,
+   "category": "chemistry",
+   "tech": "lubricant",
+   "recipe": "lubricant"
+  },
+  "battery": {
+   "inputs": {
+    "sulfuric-acid": 20,
+    "iron-plate": 1,
+    "copper-plate": 1
+   },
+   "count": 1,
+   "time": 4,
+   "category": "chemistry",
+   "tech": "battery",
+   "recipe": "battery"
+  },
+  "rocket-silo": {
+   "inputs": {
+    "steel-plate": 1000,
+    "concrete": 1000,
+    "pipe": 100,
+    "processing-unit": 200,
+    "electric-engine-unit": 200
+   },
+   "count": 1,
+   "time": 30,
+   "category": "crafting",
+   "tech": "rocket-silo",
+   "recipe": "rocket-silo"
+  },
+  "concrete": {
+   "inputs": {
+    "stone-brick": 5,
+    "iron-ore": 1,
+    "water": 100
+   },
+   "count": 10,
+   "time": 10,
+   "category": "crafting-with-fluid",
+   "tech": "concrete",
+   "recipe": "concrete"
+  },
+  "rocket-part": {
+   "inputs": {
+    "processing-unit": 10,
+    "low-density-structure": 10,
+    "rocket-fuel": 10
+   },
+   "count": 1,
+   "time": 3,
+   "category": "rocket-building",
+   "tech": "rocket-silo",
+   "recipe": "rocket-part"
+  },
+  "rocket-fuel": {
+   "inputs": {
+    "solid-fuel": 10,
+    "light-oil": 10
+   },
+   "count": 1,
+   "time": 15,
+   "category": "crafting-with-fluid",
+   "tech": "rocket-fuel",
+   "recipe": "rocket-fuel"
+  },
+  "solid-fuel": {
+   "inputs": {
+    "light-oil": 10
+   },
+   "count": 1,
+   "time": 1,
+   "category": "chemistry",
+   "tech": "advanced-oil-processing",
+   "recipe": "solid-fuel-from-light-oil"
+  },
+  "productivity-module-3": {
+   "inputs": {
+    "productivity-module-2": 4,
+    "advanced-circuit": 5,
+    "processing-unit": 5
+   },
+   "count": 1,
+   "time": 60,
+   "category": "crafting",
+   "tech": "productivity-module-3",
+   "recipe": "productivity-module-3"
+  },
+  "productivity-module-2": {
+   "inputs": {
+    "productivity-module": 4,
+    "advanced-circuit": 5,
+    "processing-unit": 5
+   },
+   "count": 1,
+   "time": 30,
+   "category": "crafting",
+   "tech": "productivity-module-2",
+   "recipe": "productivity-module-2"
+  },
+  "assembling-machine-2": {
+   "inputs": {
+    "steel-plate": 2,
+    "electronic-circuit": 3,
+    "iron-gear-wheel": 5,
+    "assembling-machine-1": 1
+   },
+   "count": 1,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": "automation-2",
+   "recipe": "assembling-machine-2"
+  },
+  "assembling-machine-1": {
+   "inputs": {
+    "electronic-circuit": 3,
+    "iron-gear-wheel": 5,
+    "iron-plate": 9
+   },
+   "count": 1,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": "automation",
+   "recipe": "assembling-machine-1"
+  },
+  "chemical-plant": {
+   "inputs": {
+    "steel-plate": 5,
+    "iron-gear-wheel": 5,
+    "electronic-circuit": 5,
+    "pipe": 5
+   },
+   "count": 1,
+   "time": 5,
+   "category": "crafting",
+   "tech": "oil-processing",
+   "recipe": "chemical-plant"
+  },
+  "oil-refinery": {
+   "inputs": {
+    "steel-plate": 15,
+    "iron-gear-wheel": 10,
+    "stone-brick": 10,
+    "electronic-circuit": 10,
+    "pipe": 10
+   },
+   "count": 1,
+   "time": 8,
+   "category": "crafting",
+   "tech": "oil-processing",
+   "recipe": "oil-refinery"
+  }
+ },
+ "tech": {
+  "advanced-circuit": {
+   "prerequisites": [
+    "plastics"
+   ],
+   "count": 200,
+   "time": 15,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "advanced-material-processing": {
+   "prerequisites": [
+    "steel-processing",
+    "logistic-science-pack"
+   ],
+   "count": 75,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "advanced-material-processing-2": {
+   "prerequisites": [
+    "advanced-material-processing",
+    "chemical-science-pack"
+   ],
+   "count": 250,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   }
+  },
+  "advanced-oil-processing": {
+   "prerequisites": [
+    "chemical-science-pack"
+   ],
+   "count": 75,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   }
+  },
+  "automation": {
+   "prerequisites": [
+    "automation-science-pack"
+   ],
+   "count": 10,
+   "time": 10,
+   "packs": {
+    "automation-science-pack": 1
+   }
+  },
+  "automation-2": {
+   "prerequisites": [
+    "automation",
+    "steel-processing",
+    "logistic-science-pack"
+   ],
+   "count": 40,
+   "time": 15,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "automation-science-pack": {
+   "prerequisites": [
+    "steam-power",
+    "electronics"
+   ],
+   "trigger": {
+    "type": "craft-item",
+    "target": "lab",
+    "count": 1
+   }
+  },
+  "battery": {
+   "prerequisites": [
+    "sulfur-processing"
+   ],
+   "count": 150,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "chemical-science-pack": {
+   "prerequisites": [
+    "advanced-circuit",
+    "sulfur-processing"
+   ],
+   "count": 75,
+   "time": 10,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "concrete": {
+   "prerequisites": [
+    "advanced-material-processing",
+    "automation-2"
+   ],
+   "count": 250,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "electric-energy-accumulators": {
+   "prerequisites": [
+    "electric-energy-distribution-1",
+    "battery"
+   ],
+   "count": 150,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "electric-energy-distribution-1": {
+   "prerequisites": [
+    "steel-processing",
+    "logistic-science-pack"
+   ],
+   "count": 120,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "electric-engine": {
+   "prerequisites": [
+    "lubricant"
+   ],
+   "count": 50,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   }
+  },
+  "electronics": {
+   "prerequisites": [],
+   "trigger": {
+    "type": "craft-item",
+    "target": "copper-plate",
+    "count": 10
+   }
+  },
+  "engine": {
+   "prerequisites": [
+    "steel-processing",
+    "logistic-science-pack"
+   ],
+   "count": 100,
+   "time": 15,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "flammables": {
+   "prerequisites": [
+    "oil-processing"
+   ],
+   "count": 50,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "fluid-handling": {
+   "prerequisites": [
+    "automation-2",
+    "engine"
+   ],
+   "count": 50,
+   "time": 15,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "logistic-science-pack": {
+   "prerequisites": [
+    "automation-science-pack"
+   ],
+   "count": 75,
+   "time": 5,
+   "packs": {
+    "automation-science-pack": 1
+   }
+  },
+  "logistics": {
+   "prerequisites": [
+    "automation-science-pack"
+   ],
+   "count": 20,
+   "time": 15,
+   "packs": {
+    "automation-science-pack": 1
+   }
+  },
+  "logistics-2": {
+   "prerequisites": [
+    "logistics",
+    "logistic-science-pack"
+   ],
+   "count": 200,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "low-density-structure": {
+   "prerequisites": [
+    "advanced-material-processing",
+    "chemical-science-pack"
+   ],
+   "count": 300,
+   "time": 45,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   }
+  },
+  "lubricant": {
+   "prerequisites": [
+    "advanced-oil-processing"
+   ],
+   "count": 50,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   }
+  },
+  "modules": {
+   "prerequisites": [
+    "advanced-circuit"
+   ],
+   "count": 100,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "oil-gathering": {
+   "prerequisites": [
+    "fluid-handling"
+   ],
+   "count": 100,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "oil-processing": {
+   "prerequisites": [
+    "oil-gathering"
+   ],
+   "trigger": {
+    "type": "mine-entity",
+    "target": "crude-oil",
+    "count": 1
+   }
+  },
+  "plastics": {
+   "prerequisites": [
+    "oil-processing"
+   ],
+   "count": 200,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "processing-unit": {
+   "prerequisites": [
+    "chemical-science-pack"
+   ],
+   "count": 300,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   }
+  },
+  "production-science-pack": {
+   "prerequisites": [
+    "productivity-module",
+    "advanced-material-processing-2",
+    "railway"
+   ],
+   "count": 100,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   }
+  },
+  "productivity-module": {
+   "prerequisites": [
+    "modules"
+   ],
+   "count": 50,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "productivity-module-2": {
+   "prerequisites": [
+    "productivity-module",
+    "processing-unit"
+   ],
+   "count": 75,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   }
+  },
+  "productivity-module-3": {
+   "prerequisites": [
+    "productivity-module-2",
+    "production-science-pack"
+   ],
+   "count": 300,
+   "time": 60,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1,
+    "production-science-pack": 1
+   }
+  },
+  "radar": {
+   "prerequisites": [
+    "automation-science-pack"
+   ],
+   "count": 20,
+   "time": 10,
+   "packs": {
+    "automation-science-pack": 1
+   }
+  },
+  "railway": {
+   "prerequisites": [
+    "logistics-2",
+    "engine"
+   ],
+   "count": 75,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "robotics": {
+   "prerequisites": [
+    "electric-engine",
+    "battery"
+   ],
+   "count": 75,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   }
+  },
+  "rocket-fuel": {
+   "prerequisites": [
+    "flammables",
+    "advanced-oil-processing"
+   ],
+   "count": 300,
+   "time": 45,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   }
+  },
+  "rocket-silo": {
+   "prerequisites": [
+    "concrete",
+    "rocket-fuel",
+    "electric-energy-accumulators",
+    "solar-energy",
+    "utility-science-pack",
+    "speed-module-3",
+    "productivity-module-3",
+    "radar"
+   ],
+   "count": 1000,
+   "time": 60,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1,
+    "production-science-pack": 1,
+    "utility-science-pack": 1
+   }
+  },
+  "solar-energy": {
+   "prerequisites": [
+    "steel-processing",
+    "logistic-science-pack"
+   ],
+   "count": 250,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "speed-module": {
+   "prerequisites": [
+    "modules"
+   ],
+   "count": 50,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "speed-module-2": {
+   "prerequisites": [
+    "speed-module",
+    "processing-unit"
+   ],
+   "count": 75,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   }
+  },
+  "speed-module-3": {
+   "prerequisites": [
+    "speed-module-2",
+    "production-science-pack"
+   ],
+   "count": 300,
+   "time": 60,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1,
+    "production-science-pack": 1
+   }
+  },
+  "steam-power": {
+   "prerequisites": [],
+   "trigger": {
+    "type": "craft-item",
+    "target": "iron-plate",
+    "count": 50
+   }
+  },
+  "steel-processing": {
+   "prerequisites": [
+    "automation-science-pack"
+   ],
+   "count": 50,
+   "time": 5,
+   "packs": {
+    "automation-science-pack": 1
+   }
+  },
+  "sulfur-processing": {
+   "prerequisites": [
+    "oil-processing"
+   ],
+   "count": 150,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "utility-science-pack": {
+   "prerequisites": [
+    "robotics",
+    "processing-unit",
+    "low-density-structure"
+   ],
+   "count": 100,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   }
+  },
+  "electric-mining-drill": {
+   "prerequisites": [
+    "automation-science-pack"
+   ],
+   "count": 25,
+   "time": 10,
+   "packs": {
+    "automation-science-pack": 1
+   }
+  }
+ },
+ "history": [
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "rail",
+   "start_sec": "5064",
+   "end_sec": "5076",
+   "count": "70"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "electric-furnace",
+   "start_sec": "4956",
+   "end_sec": "4968",
+   "count": "3"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "productivity-module",
+   "start_sec": "3024",
+   "end_sec": "3036",
+   "count": "1"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "battery",
+   "start_sec": "3228",
+   "end_sec": "3240",
+   "count": "4"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "processing-unit",
+   "start_sec": "4488",
+   "end_sec": "4500",
+   "count": "1"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "electric-engine-unit",
+   "start_sec": "3384",
+   "end_sec": "3396",
+   "count": "3"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "flying-robot-frame",
+   "start_sec": "3444",
+   "end_sec": "3456",
+   "count": "9"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "low-density-structure",
+   "start_sec": "4452",
+   "end_sec": "4464",
+   "count": "1"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "production-science-pack",
+   "start_sec": "5112",
+   "end_sec": "5124",
+   "count": "9"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "utility-science-pack",
+   "start_sec": "5052",
+   "end_sec": "5064",
+   "count": "9"
+  },
+  {
+   "player": "JeHor",
+   "flow": "consumed",
+   "item": "production-science-pack",
+   "start_sec": "5160",
+   "end_sec": "5172",
+   "count": "4"
+  },
+  {
+   "player": "JeHor",
+   "flow": "consumed",
+   "item": "utility-science-pack",
+   "start_sec": "5592",
+   "end_sec": "5604",
+   "count": "35"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "rail",
+   "start_sec": "5724",
+   "end_sec": "5736",
+   "count": "2"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "electric-furnace",
+   "start_sec": "5736",
+   "end_sec": "5748",
+   "count": "2"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "productivity-module",
+   "start_sec": "3456",
+   "end_sec": "3468",
+   "count": "4"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "battery",
+   "start_sec": "3660",
+   "end_sec": "3672",
+   "count": "1"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "processing-unit",
+   "start_sec": "5172",
+   "end_sec": "5184",
+   "count": "1"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "electric-engine-unit",
+   "start_sec": "3852",
+   "end_sec": "3864",
+   "count": "5"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "flying-robot-frame",
+   "start_sec": "3888",
+   "end_sec": "3900",
+   "count": "2"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "low-density-structure",
+   "start_sec": "5112",
+   "end_sec": "5124",
+   "count": "1"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "production-science-pack",
+   "start_sec": "5784",
+   "end_sec": "5796",
+   "count": "6"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "utility-science-pack",
+   "start_sec": "6180",
+   "end_sec": "6192",
+   "count": "24"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "consumed",
+   "item": "production-science-pack",
+   "start_sec": "5964",
+   "end_sec": "5976",
+   "count": "44"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "consumed",
+   "item": "utility-science-pack",
+   "start_sec": "6348",
+   "end_sec": "6360",
+   "count": "21"
+  }
+ ],
+ "metals": [
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "iron-plate",
+   "start_min": "78",
+   "end_min": "80",
+   "count": "19126",
+   "cumulative": "302693"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "iron-plate",
+   "start_min": "80",
+   "end_min": "82",
+   "count": "20787",
+   "cumulative": "323480"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "iron-plate",
+   "start_min": "82",
+   "end_min": "84",
+   "count": "24748",
+   "cumulative": "348228"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "iron-plate",
+   "start_min": "84",
+   "end_min": "86",
+   "count": "25555",
+   "cumulative": "373783"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "copper-plate",
+   "start_min": "78",
+   "end_min": "80",
+   "count": "15174",
+   "cumulative": "107765"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "copper-plate",
+   "start_min": "80",
+   "end_min": "82",
+   "count": "17490",
+   "cumulative": "125255"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "copper-plate",
+   "start_min": "82",
+   "end_min": "84",
+   "count": "17088",
+   "cumulative": "142343"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "copper-plate",
+   "start_min": "84",
+   "end_min": "86",
+   "count": "17337",
+   "cumulative": "159680"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "iron-plate",
+   "start_min": "78",
+   "end_min": "80",
+   "count": "8960",
+   "cumulative": "210761"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "iron-plate",
+   "start_min": "80",
+   "end_min": "82",
+   "count": "8941",
+   "cumulative": "219702"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "iron-plate",
+   "start_min": "82",
+   "end_min": "84",
+   "count": "8903",
+   "cumulative": "228605"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "iron-plate",
+   "start_min": "84",
+   "end_min": "86",
+   "count": "8930",
+   "cumulative": "237535"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "copper-plate",
+   "start_min": "78",
+   "end_min": "80",
+   "count": "2700",
+   "cumulative": "70181"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "copper-plate",
+   "start_min": "80",
+   "end_min": "82",
+   "count": "3834",
+   "cumulative": "74015"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "copper-plate",
+   "start_min": "82",
+   "end_min": "84",
+   "count": "9422",
+   "cumulative": "83437"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "copper-plate",
+   "start_min": "84",
+   "end_min": "86",
+   "count": "7882",
+   "cumulative": "91319"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+[
+ {
+  "attempt": "2026-12-21_21-01-52_PST-4dd7cda8",
+  "observed": "2026-12-22T06:37:49+00:00",
+  "game_tick": 294782,
+  "science": 1384,
+  "next": "battery",
+  "expected_science": 1395,
+  "center_game_seconds": 4954.283,
+  "conditions": "8 labs stay powered and supplied at 30s per unit on Battery, all 139 surplus units assigned to Battery. Observation times only, asynchronous service within one 30s cycle.",
+  "bracket": [
+   4924.283333333334,
+   4984.283333333334
+  ]
+ },
+ {
+  "attempt": "2026-12-21_21-01-52_PST-4dd7cda8",
+  "at_tick": 297170,
+  "based_on": "2026-12-22T06:38:31+00:00",
+  "science": 1395,
+  "next": "lubricant",
+  "expected_science": 1445,
+  "center_game_s": 5140.333333333333,
+  "interval_game_s": [
+   5110.333333333333,
+   5170.333333333333
+  ],
+  "assumptions": "Lubricant next. Eight powered labs at base speed. Immediate red, green and blue supply, one-cycle tolerance. Count failed timing or wrong technology, keep stopped games censored."
+ }
+]

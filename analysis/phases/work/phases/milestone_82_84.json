@@ -1,0 +1,172 @@
+{
+ "test102": {
+  "recorded_utc": "2026-12-22T06:39:38.314826+00:00",
+  "practice": "jehor",
+  "role": "challenger",
+  "runId": "2026-12-21_21-01-52_PST-4dd7cda8",
+  "current": {
+   "iron": 23959,
+   "drills": 5,
+   "labs": 8,
+   "furnaces": 83,
+   "assemblers": 46,
+   "packs": [
+    1415,
+    1239,
+    96,
+    0,
+    0
+   ]
+  },
+  "matched": {
+   "iron": 23399,
+   "drills": 5,
+   "labs": 8,
+   "furnaces": 83,
+   "assemblers": 46,
+   "packs": [
+    1391,
+    1208,
+    80,
+    0,
+    0
+   ],
+   "minute": 82,
+   "lag": 1.0,
+   "ironRate": 333.2
+  },
+  "settings": {
+   "research": {
+    "automation": 693.016,
+    "electric-mining-drill": 770.657,
+    "steel-processing": 770.712,
+    "logistic-science-pack": 966.649,
+    "automation-2": 1367.044,
+    "engine": 1367.099,
+    "fluid-handling": 1738.556,
+    "oil-gathering": 1860.017,
+    "logistics": 2269.996,
+    "plastics": 2365.77,
+    "sulfur-processing": 2365.971,
+    "advanced-circuit": 3315.496,
+    "chemical-science-pack": 4506.928,
+    "advanced-material-processing": 4507.0,
+    "advanced-oil-processing": 4607.392,
+    "battery": 4920.959,
+    "lubricant": 5217.778,
+    "modules": 5217.832
+   },
+   "recipe": {
+    "automation-science-pack": 891.058,
+    "iron-gear-wheel": 892.716,
+    "copper-cable": 975.136,
+    "electronic-circuit": 975.19,
+    "logistic-science-pack": 1367.166,
+    "basic-oil-processing": 2397.873,
+    "plastic-bar": 3315.572,
+    "engine-unit": 3515.329,
+    "sulfur": 3989.224,
+    "advanced-circuit": 4507.17,
+    "chemical-science-pack": 4607.445,
+    "sulfuric-acid": 5203.968,
+    "advanced-oil-processing": 5209.503,
+    "battery": 5799.017
+   }
+  },
+  "stage": "Unlock purple science",
+  "observation": "6 research steps still open for purple science.",
+  "blueMade": 320,
+  "blueUsed": 96,
+  "w": 5865.646731625
+ },
+ "test105": {
+  "recorded_utc": "2026-12-22T06:39:38.314826+00:00",
+  "practice": "jehor",
+  "role": "reference",
+  "runId": "2026-12-21_20-58-34_PST-cb2f7bf3",
+  "current": {
+   "iron": 107611,
+   "drills": 336,
+   "labs": 35,
+   "furnaces": 978,
+   "assemblers": 188,
+   "packs": [
+    1975,
+    1744,
+    0,
+    0,
+    0
+   ]
+  },
+  "matched": {
+   "iron": 104126,
+   "drills": 332,
+   "labs": 35,
+   "furnaces": 950,
+   "assemblers": 173,
+   "packs": [
+    1931,
+    1700,
+    0,
+    0,
+    0
+   ],
+   "minute": 84,
+   "lag": 1.8,
+   "ironRate": 2856.4
+  },
+  "settings": {
+   "research": {
+    "automation": 472.915,
+    "electric-mining-drill": 472.97,
+    "logistics": 473.023,
+    "fast-inserter": 473.076,
+    "logistic-science-pack": 473.13,
+    "steel-processing": 473.185,
+    "radar": 473.245,
+    "automation-2": 3008.123,
+    "advanced-material-processing": 3008.18,
+    "engine": 3008.237,
+    "research-speed-1": 3158.426,
+    "fluid-handling": 3388.192,
+    "research-speed-2": 3545.061,
+    "oil-gathering": 3598.576,
+    "plastics": 4583.801,
+    "sulfur-processing": 4583.872,
+    "advanced-circuit": 5101.02,
+    "chemical-science-pack": 5297.756,
+    "modules": 5312.65,
+    "productivity-module": 5639.351,
+    "battery": 5695.346,
+    "solar-energy": 5696.113,
+    "electric-energy-distribution-1": 5696.277,
+    "flammables": 5696.79
+   },
+   "recipe": {
+    "iron-gear-wheel": 798.805,
+    "copper-cable": 802.486,
+    "automation-science-pack": 808.737,
+    "pipe": 811.673,
+    "transport-belt": 1244.02,
+    "electronic-circuit": 1500.807,
+    "small-electric-pole": 1874.921,
+    "inserter": 2427.068,
+    "electric-mining-drill": 2447.71,
+    "logistic-science-pack": 2917.62,
+    "steel-furnace": 4257.146,
+    "assembling-machine-1": 5701.286,
+    "assembling-machine-2": 5701.557,
+    "underground-belt": 5708.527,
+    "splitter": 5708.603,
+    "fast-inserter": 5708.669,
+    "long-handed-inserter": 5708.73,
+    "steam-engine": 6044.882
+   }
+  },
+  "stage": "Refine oil",
+  "observation": "Crude produced, no petroleum gas yet.",
+  "blueMade": 0,
+  "blueUsed": 0,
+  "w": 6064.216805417
+ }
+}

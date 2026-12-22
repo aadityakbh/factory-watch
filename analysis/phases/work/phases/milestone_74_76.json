@@ -1,0 +1,159 @@
+{
+ "test102": {
+  "recorded_utc": "2026-12-22T06:30:16.778689+00:00",
+  "practice": "jehor",
+  "role": "challenger",
+  "runId": "2026-12-21_21-01-52_PST-4dd7cda8",
+  "current": {
+   "iron": 21279,
+   "drills": 5,
+   "labs": 8,
+   "furnaces": 78,
+   "assemblers": 46,
+   "packs": [
+    1274,
+    1096,
+    80,
+    0,
+    0
+   ]
+  },
+  "matched": {
+   "iron": 21047,
+   "drills": 5,
+   "labs": 8,
+   "furnaces": 78,
+   "assemblers": 46,
+   "packs": [
+    1263,
+    1080,
+    80,
+    0,
+    0
+   ],
+   "minute": 74,
+   "lag": 1.58,
+   "ironRate": 322.6
+  },
+  "settings": {
+   "research": {
+    "automation": 693.016,
+    "electric-mining-drill": 770.657,
+    "steel-processing": 770.712,
+    "logistic-science-pack": 966.649,
+    "automation-2": 1367.044,
+    "engine": 1367.099,
+    "fluid-handling": 1738.556,
+    "oil-gathering": 1860.017,
+    "logistics": 2269.996,
+    "plastics": 2365.77,
+    "sulfur-processing": 2365.971,
+    "advanced-circuit": 3315.496,
+    "chemical-science-pack": 4506.928,
+    "advanced-material-processing": 4507.0,
+    "advanced-oil-processing": 4607.392,
+    "battery": 4920.959,
+    "lubricant": 5217.778,
+    "modules": 5217.832
+   },
+   "recipe": {
+    "automation-science-pack": 891.058,
+    "iron-gear-wheel": 892.716,
+    "copper-cable": 975.136,
+    "electronic-circuit": 975.19,
+    "logistic-science-pack": 1367.166,
+    "basic-oil-processing": 2397.873,
+    "plastic-bar": 3315.572,
+    "engine-unit": 3515.329,
+    "sulfur": 3989.224,
+    "advanced-circuit": 4507.17,
+    "chemical-science-pack": 4607.445,
+    "sulfuric-acid": 5203.968,
+    "advanced-oil-processing": 5209.503
+   }
+  },
+  "stage": "Unlock purple science",
+  "observation": "6 research steps still open for purple science.",
+  "blueMade": 186,
+  "blueUsed": 80,
+  "w": 5304.185975333
+ },
+ "test105": {
+  "recorded_utc": "2026-12-22T06:30:16.778689+00:00",
+  "practice": "jehor",
+  "role": "reference",
+  "runId": "2026-12-21_20-58-34_PST-cb2f7bf3",
+  "current": {
+   "iron": 81076,
+   "drills": 267,
+   "labs": 35,
+   "furnaces": 721,
+   "assemblers": 150,
+   "packs": [
+    1546,
+    1315,
+    0,
+    0,
+    0
+   ]
+  },
+  "matched": {
+   "iron": 80745,
+   "drills": 267,
+   "labs": 35,
+   "furnaces": 719,
+   "assemblers": 150,
+   "packs": [
+    1546,
+    1315,
+    0,
+    0,
+    0
+   ],
+   "minute": 76,
+   "lag": 1.55,
+   "ironRate": 2405.4
+  },
+  "settings": {
+   "research": {
+    "automation": 472.915,
+    "electric-mining-drill": 472.97,
+    "logistics": 473.023,
+    "fast-inserter": 473.076,
+    "logistic-science-pack": 473.13,
+    "steel-processing": 473.185,
+    "radar": 473.245,
+    "automation-2": 3008.123,
+    "advanced-material-processing": 3008.18,
+    "engine": 3008.237,
+    "research-speed-1": 3158.426,
+    "fluid-handling": 3388.192,
+    "research-speed-2": 3545.061,
+    "oil-gathering": 3598.576,
+    "plastics": 4583.801,
+    "sulfur-processing": 4583.872,
+    "advanced-circuit": 5101.02,
+    "chemical-science-pack": 5297.756,
+    "modules": 5312.65
+   },
+   "recipe": {
+    "iron-gear-wheel": 798.805,
+    "copper-cable": 802.486,
+    "automation-science-pack": 808.737,
+    "pipe": 811.673,
+    "transport-belt": 1244.02,
+    "electronic-circuit": 1500.807,
+    "small-electric-pole": 1874.921,
+    "inserter": 2427.068,
+    "electric-mining-drill": 2447.71,
+    "logistic-science-pack": 2917.62,
+    "steel-furnace": 4257.146
+   }
+  },
+  "stage": "Refine oil",
+  "observation": "Crude produced, no petroleum gas yet.",
+  "blueMade": 0,
+  "blueUsed": 0,
+  "w": 5500.989237708
+ }
+}

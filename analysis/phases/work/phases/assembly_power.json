@@ -1,0 +1,21 @@
+{
+ "assembling-machine-1": {
+  "speed": "0.5",
+  "allowed": [
+   "crafting",
+   "advanced-crafting"
+  ],
+  "kW": 75,
+  "pollution": 4
+ },
+ "assembling-machine-2": {
+  "speed": "0.75",
+  "allowed": [
+   "crafting",
+   "advanced-crafting",
+   "crafting-with-fluid"
+  ],
+  "kW": 150,
+  "pollution": 3
+ }
+}

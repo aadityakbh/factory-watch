@@ -1,0 +1,185 @@
+{
+ "planner_hash": "1ceff1a5cada54bd698e43c4e71ba0f573179287fa7689ddd821f2ced23bdf9c",
+ "costs": {
+  "with_modules": {
+   "light-oil": 79200,
+   "iron-ore": 157847,
+   "water": 86300,
+   "stone": 19690,
+   "heavy-oil": 8010,
+   "petroleum-gas": 301520,
+   "coal": 13441,
+   "copper-ore": 139018
+  },
+  "without_modules": {
+   "light-oil": 110000,
+   "iron-ore": 163825,
+   "water": 89450,
+   "stone": 19690,
+   "heavy-oil": 8010,
+   "petroleum-gas": 315670,
+   "coal": 14081,
+   "copper-ore": 149238
+  }
+ },
+ "recipe": {
+  "light-oil": {
+   "inputs": {
+    "water": 50,
+    "crude-oil": 100
+   },
+   "count": 45,
+   "time": 5,
+   "category": "oil-processing",
+   "tech": "advanced-oil-processing",
+   "recipe": "advanced-oil-processing",
+   "outputs": {
+    "heavy-oil": 25,
+    "light-oil": 45,
+    "petroleum-gas": 55
+   },
+   "alternatives": [
+    {
+     "inputs": {
+      "coal": 10,
+      "heavy-oil": 25,
+      "steam": 50
+     },
+     "count": 20,
+     "time": 5,
+     "category": "oil-processing",
+     "tech": "coal-liquefaction",
+     "recipe": "coal-liquefaction",
+     "outputs": {
+      "heavy-oil": 90,
+      "light-oil": 20,
+      "petroleum-gas": 10
+     }
+    },
+    {
+     "inputs": {
+      "water": 30,
+      "heavy-oil": 40
+     },
+     "count": 30,
+     "time": 2,
+     "category": "chemistry",
+     "tech": "advanced-oil-processing",
+     "recipe": "heavy-oil-cracking",
+     "outputs": {
+      "light-oil": 30
+     }
+    }
+   ]
+  },
+  "petroleum-gas": {
+   "inputs": {
+    "crude-oil": 100
+   },
+   "count": 45,
+   "time": 5,
+   "category": "oil-processing",
+   "tech": "oil-processing",
+   "recipe": "basic-oil-processing",
+   "outputs": {
+    "petroleum-gas": 45
+   },
+   "alternatives": [
+    {
+     "inputs": {
+      "water": 50,
+      "crude-oil": 100
+     },
+     "count": 55,
+     "time": 5,
+     "category": "oil-processing",
+     "tech": "advanced-oil-processing",
+     "recipe": "advanced-oil-processing",
+     "outputs": {
+      "heavy-oil": 25,
+      "light-oil": 45,
+      "petroleum-gas": 55
+     }
+    },
+    {
+     "inputs": {
+      "coal": 10,
+      "heavy-oil": 25,
+      "steam": 50
+     },
+     "count": 10,
+     "time": 5,
+     "category": "oil-processing",
+     "tech": "coal-liquefaction",
+     "recipe": "coal-liquefaction",
+     "outputs": {
+      "heavy-oil": 90,
+      "light-oil": 20,
+      "petroleum-gas": 10
+     }
+    },
+    {
+     "inputs": {
+      "water": 30,
+      "light-oil": 30
+     },
+     "count": 20,
+     "time": 2,
+     "category": "chemistry",
+     "tech": "advanced-oil-processing",
+     "recipe": "light-oil-cracking",
+     "outputs": {
+      "petroleum-gas": 20
+     }
+    }
+   ]
+  },
+  "storage-tank": {
+   "inputs": {
+    "iron-plate": 20,
+    "steel-plate": 5
+   },
+   "count": 1,
+   "time": 3,
+   "category": "crafting",
+   "tech": "fluid-handling",
+   "recipe": "storage-tank",
+   "outputs": {
+    "storage-tank": 1
+   }
+  },
+  "oil-refinery": {
+   "inputs": {
+    "steel-plate": 15,
+    "iron-gear-wheel": 10,
+    "stone-brick": 10,
+    "electronic-circuit": 10,
+    "pipe": 10
+   },
+   "count": 1,
+   "time": 8,
+   "category": "crafting",
+   "tech": "oil-processing",
+   "recipe": "oil-refinery",
+   "outputs": {
+    "oil-refinery": 1
+   }
+  },
+  "chemical-plant": {
+   "inputs": {
+    "steel-plate": 5,
+    "iron-gear-wheel": 5,
+    "electronic-circuit": 5,
+    "pipe": 5
+   },
+   "count": 1,
+   "time": 5,
+   "category": "crafting",
+   "tech": "oil-processing",
+   "recipe": "chemical-plant",
+   "outputs": {
+    "chemical-plant": 1
+   }
+  }
+ }
+}

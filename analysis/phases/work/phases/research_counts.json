@@ -1,0 +1,79 @@
+{
+ "end": [
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "utility-science-pack",
+   "start_min": "102",
+   "save_tick": "369616",
+   "partial_count": "0",
+   "total": "1026"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "science",
+   "start_min": "102",
+   "save_tick": "369616",
+   "partial_count": "0",
+   "total": "6640"
+  },
+  {
+   "player": "JeHor",
+   "flow": "consumed",
+   "item": "utility-science-pack",
+   "start_min": "102",
+   "save_tick": "369616",
+   "partial_count": "0",
+   "total": "613"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "utility-science-pack",
+   "start_min": "118",
+   "save_tick": "426720",
+   "partial_count": "0",
+   "total": "1080"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "science",
+   "start_min": "118",
+   "save_tick": "426720",
+   "partial_count": "0",
+   "total": "7400"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "consumed",
+   "item": "utility-science-pack",
+   "start_min": "118",
+   "save_tick": "426720",
+   "partial_count": "0",
+   "total": "660"
+  }
+ ],
+ "rocket_silo": {
+  "prerequisites": [
+   "concrete",
+   "rocket-fuel",
+   "electric-energy-accumulators",
+   "solar-energy",
+   "utility-science-pack",
+   "speed-module-3",
+   "productivity-module-3",
+   "radar"
+  ],
+  "count": 1000,
+  "time": 60,
+  "packs": {
+   "automation-science-pack": 1,
+   "logistic-science-pack": 1,
+   "chemical-science-pack": 1,
+   "production-science-pack": 1,
+   "utility-science-pack": 1
+  }
+ }
+}

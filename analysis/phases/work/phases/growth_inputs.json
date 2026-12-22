@@ -1,0 +1,72 @@
+{
+ "version": "2.1.28",
+ "machines": {
+  "stone-furnace": {
+   "speed": 1.0,
+   "power_kw": 90
+  },
+  "steel-furnace": {
+   "speed": 2.0,
+   "power_kw": 90
+  },
+  "assembling-machine-1": {
+   "speed": 0.5,
+   "power_kw": 75
+  }
+ },
+ "recipes": {
+  "iron-plate": {
+   "inputs": {
+    "iron-ore": 1
+   },
+   "count": 1,
+   "time": 3.2,
+   "category": "smelting",
+   "tech": null,
+   "recipe": "iron-plate",
+   "outputs": {
+    "iron-plate": 1
+   }
+  },
+  "steel-plate": {
+   "inputs": {
+    "iron-plate": 5
+   },
+   "count": 1,
+   "time": 16,
+   "category": "smelting",
+   "tech": "steel-processing",
+   "recipe": "steel-plate",
+   "outputs": {
+    "steel-plate": 1
+   }
+  },
+  "stone-brick": {
+   "inputs": {
+    "stone": 2
+   },
+   "count": 1,
+   "time": 3.2,
+   "category": "smelting",
+   "tech": null,
+   "recipe": "stone-brick",
+   "outputs": {
+    "stone-brick": 1
+   }
+  },
+  "steel-furnace": {
+   "inputs": {
+    "steel-plate": 6,
+    "stone-brick": 10
+   },
+   "count": 1,
+   "time": 3,
+   "category": "crafting",
+   "tech": "advanced-material-processing",
+   "recipe": "steel-furnace",
+   "outputs": {
+    "steel-furnace": 1
+   }
+  }
+ }
+}

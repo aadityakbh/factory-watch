@@ -1,0 +1,241 @@
+{
+ "tech": {
+  "automation-2": {
+   "prerequisites": [
+    "automation",
+    "steel-processing",
+    "logistic-science-pack"
+   ],
+   "count": 40,
+   "time": 15,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "advanced-material-processing": {
+   "prerequisites": [
+    "steel-processing",
+    "logistic-science-pack"
+   ],
+   "count": 75,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "engine": {
+   "prerequisites": [
+    "steel-processing",
+    "logistic-science-pack"
+   ],
+   "count": 100,
+   "time": 15,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "research-speed-1": {
+   "count": 100,
+   "time": 30,
+   "modifier": "0.2",
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "fluid-handling": {
+   "prerequisites": [
+    "automation-2",
+    "engine"
+   ],
+   "count": 50,
+   "time": 15,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "research-speed-2": {
+   "count": 200,
+   "time": 30,
+   "modifier": "0.3",
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "oil-gathering": {
+   "prerequisites": [
+    "fluid-handling"
+   ],
+   "count": 100,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "plastics": {
+   "prerequisites": [
+    "oil-processing"
+   ],
+   "count": 200,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "sulfur-processing": {
+   "prerequisites": [
+    "oil-processing"
+   ],
+   "count": 150,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "advanced-circuit": {
+   "prerequisites": [
+    "plastics"
+   ],
+   "count": 200,
+   "time": 15,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "chemical-science-pack": {
+   "prerequisites": [
+    "advanced-circuit",
+    "sulfur-processing"
+   ],
+   "count": 75,
+   "time": 10,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  }
+ },
+ "first": [
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "plastic-bar",
+   "start_sec": "2856",
+   "end_sec": "2868",
+   "count": "68"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "sulfur",
+   "start_sec": "3000",
+   "end_sec": "3012",
+   "count": "4"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "advanced-circuit",
+   "start_sec": "2880",
+   "end_sec": "2892",
+   "count": "5"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "engine-unit",
+   "start_sec": "3060",
+   "end_sec": "3072",
+   "count": "2"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "electric-engine-unit",
+   "start_sec": "3384",
+   "end_sec": "3396",
+   "count": "3"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "chemical-science-pack",
+   "start_sec": "3108",
+   "end_sec": "3120",
+   "count": "8"
+  },
+  {
+   "player": "JeHor",
+   "flow": "consumed",
+   "item": "plastic-bar",
+   "start_sec": "2868",
+   "end_sec": "2880",
+   "count": "10"
+  },
+  {
+   "player": "JeHor",
+   "flow": "consumed",
+   "item": "sulfur",
+   "start_sec": "3072",
+   "end_sec": "3084",
+   "count": "2"
+  },
+  {
+   "player": "JeHor",
+   "flow": "consumed",
+   "item": "advanced-circuit",
+   "start_sec": "3000",
+   "end_sec": "3012",
+   "count": "5"
+  },
+  {
+   "player": "JeHor",
+   "flow": "consumed",
+   "item": "engine-unit",
+   "start_sec": "3072",
+   "end_sec": "3084",
+   "count": "4"
+  },
+  {
+   "player": "JeHor",
+   "flow": "consumed",
+   "item": "electric-engine-unit",
+   "start_sec": "3420",
+   "end_sec": "3432",
+   "count": "9"
+  },
+  {
+   "player": "JeHor",
+   "flow": "consumed",
+   "item": "chemical-science-pack",
+   "start_sec": "3264",
+   "end_sec": "3276",
+   "count": "32"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "petroleum-gas",
+   "start_sec": "2844",
+   "end_sec": "2856",
+   "count": "180.0"
+  },
+  {
+   "player": "JeHor",
+   "flow": "consumed",
+   "item": "petroleum-gas",
+   "start_sec": "2844",
+   "end_sec": "2856",
+   "count": "40.0"
+  }
+ ]
+}

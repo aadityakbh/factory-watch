@@ -1,0 +1,280 @@
+{
+ "recipe": {
+  "lab": {
+   "inputs": {
+    "electronic-circuit": 10,
+    "iron-gear-wheel": 10,
+    "transport-belt": 4
+   },
+   "count": 1,
+   "time": 2,
+   "category": "crafting",
+   "tech": "electronics",
+   "recipe": "lab",
+   "outputs": {
+    "lab": 1
+   }
+  },
+  "iron-gear-wheel": {
+   "inputs": {
+    "iron-plate": 2
+   },
+   "count": 1,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": null,
+   "recipe": "iron-gear-wheel",
+   "outputs": {
+    "iron-gear-wheel": 1
+   }
+  },
+  "electronic-circuit": {
+   "inputs": {
+    "iron-plate": 1,
+    "copper-cable": 3
+   },
+   "count": 1,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": "electronics",
+   "recipe": "electronic-circuit",
+   "outputs": {
+    "electronic-circuit": 1
+   }
+  },
+  "transport-belt": {
+   "inputs": {
+    "iron-plate": 1,
+    "iron-gear-wheel": 1
+   },
+   "count": 2,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": null,
+   "recipe": "transport-belt",
+   "outputs": {
+    "transport-belt": 2
+   }
+  },
+  "copper-cable": {
+   "inputs": {
+    "copper-plate": 1
+   },
+   "count": 2,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": "electronics",
+   "recipe": "copper-cable",
+   "outputs": {
+    "copper-cable": 2
+   }
+  },
+  "assembling-machine-1": {
+   "inputs": {
+    "electronic-circuit": 3,
+    "iron-gear-wheel": 5,
+    "iron-plate": 9
+   },
+   "count": 1,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": "automation",
+   "recipe": "assembling-machine-1",
+   "outputs": {
+    "assembling-machine-1": 1
+   }
+  },
+  "assembling-machine-2": {
+   "inputs": {
+    "steel-plate": 2,
+    "electronic-circuit": 3,
+    "iron-gear-wheel": 5,
+    "assembling-machine-1": 1
+   },
+   "count": 1,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": "automation-2",
+   "recipe": "assembling-machine-2",
+   "outputs": {
+    "assembling-machine-2": 1
+   }
+  },
+  "electric-mining-drill": {
+   "inputs": {
+    "electronic-circuit": 3,
+    "iron-gear-wheel": 5,
+    "iron-plate": 10
+   },
+   "count": 1,
+   "time": 2,
+   "category": "crafting",
+   "tech": "electric-mining-drill",
+   "recipe": "electric-mining-drill",
+   "outputs": {
+    "electric-mining-drill": 1
+   }
+  },
+  "inserter": {
+   "inputs": {
+    "electronic-circuit": 1,
+    "iron-gear-wheel": 1,
+    "iron-plate": 1
+   },
+   "count": 1,
+   "time": 0.5,
+   "category": "crafting",
+   "tech": "electronics",
+   "recipe": "inserter",
+   "outputs": {
+    "inserter": 1
+   }
+  },
+  "logistic-science-pack": {
+   "inputs": {
+    "inserter": 1,
+    "transport-belt": 1
+   },
+   "count": 1,
+   "time": 6,
+   "category": "crafting",
+   "tech": "logistic-science-pack",
+   "recipe": "logistic-science-pack",
+   "outputs": {
+    "logistic-science-pack": 1
+   }
+  },
+  "automation-science-pack": {
+   "inputs": {
+    "copper-plate": 1,
+    "iron-gear-wheel": 1
+   },
+   "count": 1,
+   "time": 5,
+   "category": "crafting",
+   "tech": "automation-science-pack",
+   "recipe": "automation-science-pack",
+   "outputs": {
+    "automation-science-pack": 1
+   }
+  },
+  "steel-plate": {
+   "inputs": {
+    "iron-plate": 5
+   },
+   "count": 1,
+   "time": 16,
+   "category": "smelting",
+   "tech": "steel-processing",
+   "recipe": "steel-plate",
+   "outputs": {
+    "steel-plate": 1
+   }
+  }
+ },
+ "tech": {
+  "automation-2": {
+   "prerequisites": [
+    "automation",
+    "steel-processing",
+    "logistic-science-pack"
+   ],
+   "count": 40,
+   "time": 15,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "engine": {
+   "prerequisites": [
+    "steel-processing",
+    "logistic-science-pack"
+   ],
+   "count": 100,
+   "time": 15,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "fluid-handling": {
+   "prerequisites": [
+    "automation-2",
+    "engine"
+   ],
+   "count": 50,
+   "time": 15,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "oil-gathering": {
+   "prerequisites": [
+    "fluid-handling"
+   ],
+   "count": 100,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "oil-processing": {
+   "prerequisites": [
+    "oil-gathering"
+   ],
+   "trigger": {
+    "type": "mine-entity",
+    "target": "crude-oil",
+    "count": 1
+   }
+  },
+  "plastics": {
+   "prerequisites": [
+    "oil-processing"
+   ],
+   "count": 200,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "advanced-circuit": {
+   "prerequisites": [
+    "plastics"
+   ],
+   "count": 200,
+   "time": 15,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "sulfur-processing": {
+   "prerequisites": [
+    "oil-processing"
+   ],
+   "count": 150,
+   "time": 30,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  },
+  "chemical-science-pack": {
+   "prerequisites": [
+    "advanced-circuit",
+    "sulfur-processing"
+   ],
+   "count": 75,
+   "time": 10,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,379 @@
+{
+ "sites": {
+  "basic-oil-processing": 45,
+  "advanced-oil-processing": 5
+ },
+ "totals": [
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "productivity-module-3",
+   "start_min": "102",
+   "save_tick": "369616",
+   "partial_count": "0",
+   "total": "4"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "rocket-fuel",
+   "start_min": "102",
+   "save_tick": "369616",
+   "partial_count": "9",
+   "total": "921"
+  },
+  {
+   "player": "JeHor",
+   "flow": "produced",
+   "item": "rocket-part",
+   "start_min": "102",
+   "save_tick": "369616",
+   "partial_count": "15",
+   "total": "106"
+  },
+  {
+   "player": "JeHor",
+   "flow": "consumed",
+   "item": "rocket-fuel",
+   "start_min": "102",
+   "save_tick": "369616",
+   "partial_count": "100",
+   "total": "760"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "productivity-module-3",
+   "start_min": "118",
+   "save_tick": "426720",
+   "partial_count": "0",
+   "total": "4"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "rocket-fuel",
+   "start_min": "118",
+   "save_tick": "426720",
+   "partial_count": "20",
+   "total": "928"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "produced",
+   "item": "rocket-part",
+   "start_min": "118",
+   "save_tick": "426720",
+   "partial_count": "0",
+   "total": "100"
+  },
+  {
+   "player": "Zaspar",
+   "flow": "consumed",
+   "item": "rocket-fuel",
+   "start_min": "118",
+   "save_tick": "426720",
+   "partial_count": "0",
+   "total": "720"
+  }
+ ],
+ "recipes": {
+  "petroleum-gas": {
+   "inputs": {
+    "crude-oil": 100
+   },
+   "count": 45,
+   "time": 5,
+   "category": "oil-processing",
+   "tech": "oil-processing",
+   "recipe": "basic-oil-processing",
+   "outputs": {
+    "petroleum-gas": 45
+   },
+   "alternatives": [
+    {
+     "inputs": {
+      "water": 50,
+      "crude-oil": 100
+     },
+     "count": 55,
+     "time": 5,
+     "category": "oil-processing",
+     "tech": "advanced-oil-processing",
+     "recipe": "advanced-oil-processing",
+     "outputs": {
+      "heavy-oil": 25,
+      "light-oil": 45,
+      "petroleum-gas": 55
+     }
+    },
+    {
+     "inputs": {
+      "coal": 10,
+      "heavy-oil": 25,
+      "steam": 50
+     },
+     "count": 10,
+     "time": 5,
+     "category": "oil-processing",
+     "tech": "coal-liquefaction",
+     "recipe": "coal-liquefaction",
+     "outputs": {
+      "heavy-oil": 90,
+      "light-oil": 20,
+      "petroleum-gas": 10
+     }
+    },
+    {
+     "inputs": {
+      "water": 30,
+      "light-oil": 30
+     },
+     "count": 20,
+     "time": 2,
+     "category": "chemistry",
+     "tech": "advanced-oil-processing",
+     "recipe": "light-oil-cracking",
+     "outputs": {
+      "petroleum-gas": 20
+     }
+    }
+   ]
+  },
+  "heavy-oil": {
+   "inputs": {
+    "water": 50,
+    "crude-oil": 100
+   },
+   "count": 25,
+   "time": 5,
+   "category": "oil-processing",
+   "tech": "advanced-oil-processing",
+   "recipe": "advanced-oil-processing",
+   "outputs": {
+    "heavy-oil": 25,
+    "light-oil": 45,
+    "petroleum-gas": 55
+   },
+   "alternatives": [
+    {
+     "inputs": {
+      "coal": 10,
+      "heavy-oil": 25,
+      "steam": 50
+     },
+     "count": 90,
+     "time": 5,
+     "category": "oil-processing",
+     "tech": "coal-liquefaction",
+     "recipe": "coal-liquefaction",
+     "outputs": {
+      "heavy-oil": 90,
+      "light-oil": 20,
+      "petroleum-gas": 10
+     }
+    }
+   ]
+  },
+  "light-oil": {
+   "inputs": {
+    "water": 50,
+    "crude-oil": 100
+   },
+   "count": 45,
+   "time": 5,
+   "category": "oil-processing",
+   "tech": "advanced-oil-processing",
+   "recipe": "advanced-oil-processing",
+   "outputs": {
+    "heavy-oil": 25,
+    "light-oil": 45,
+    "petroleum-gas": 55
+   },
+   "alternatives": [
+    {
+     "inputs": {
+      "coal": 10,
+      "heavy-oil": 25,
+      "steam": 50
+     },
+     "count": 20,
+     "time": 5,
+     "category": "oil-processing",
+     "tech": "coal-liquefaction",
+     "recipe": "coal-liquefaction",
+     "outputs": {
+      "heavy-oil": 90,
+      "light-oil": 20,
+      "petroleum-gas": 10
+     }
+    },
+    {
+     "inputs": {
+      "water": 30,
+      "heavy-oil": 40
+     },
+     "count": 30,
+     "time": 2,
+     "category": "chemistry",
+     "tech": "advanced-oil-processing",
+     "recipe": "heavy-oil-cracking",
+     "outputs": {
+      "light-oil": 30
+     }
+    }
+   ]
+  },
+  "solid-fuel": {
+   "inputs": {
+    "light-oil": 10
+   },
+   "count": 1,
+   "time": 1,
+   "category": "chemistry",
+   "tech": "advanced-oil-processing",
+   "recipe": "solid-fuel-from-light-oil",
+   "outputs": {
+    "solid-fuel": 1
+   },
+   "alternatives": [
+    {
+     "inputs": {
+      "petroleum-gas": 20
+     },
+     "count": 1,
+     "time": 1,
+     "category": "chemistry",
+     "tech": "oil-processing",
+     "recipe": "solid-fuel-from-petroleum-gas",
+     "outputs": {
+      "solid-fuel": 1
+     }
+    },
+    {
+     "inputs": {
+      "heavy-oil": 20
+     },
+     "count": 1,
+     "time": 1,
+     "category": "chemistry",
+     "tech": "advanced-oil-processing",
+     "recipe": "solid-fuel-from-heavy-oil",
+     "outputs": {
+      "solid-fuel": 1
+     }
+    }
+   ]
+  },
+  "rocket-fuel": {
+   "inputs": {
+    "solid-fuel": 10,
+    "light-oil": 10
+   },
+   "count": 1,
+   "time": 15,
+   "category": "crafting-with-fluid",
+   "tech": "rocket-fuel",
+   "recipe": "rocket-fuel",
+   "outputs": {
+    "rocket-fuel": 1
+   }
+  },
+  "rocket-part": {
+   "inputs": {
+    "processing-unit": 10,
+    "low-density-structure": 10,
+    "rocket-fuel": 10
+   },
+   "count": 1,
+   "time": 3,
+   "category": "rocket-building",
+   "tech": "rocket-silo",
+   "recipe": "rocket-part",
+   "outputs": {
+    "rocket-part": 1
+   }
+  },
+  "lubricant": {
+   "inputs": {
+    "heavy-oil": 10
+   },
+   "count": 10,
+   "time": 1,
+   "category": "chemistry",
+   "tech": "lubricant",
+   "recipe": "lubricant",
+   "outputs": {
+    "lubricant": 10
+   }
+  },
+  "electric-engine-unit": {
+   "inputs": {
+    "engine-unit": 1,
+    "lubricant": 15,
+    "electronic-circuit": 2
+   },
+   "count": 1,
+   "time": 10,
+   "category": "crafting-with-fluid",
+   "tech": "electric-engine",
+   "recipe": "electric-engine-unit",
+   "outputs": {
+    "electric-engine-unit": 1
+   }
+  },
+  "flying-robot-frame": {
+   "inputs": {
+    "electric-engine-unit": 1,
+    "battery": 2,
+    "steel-plate": 1,
+    "electronic-circuit": 3
+   },
+   "count": 1,
+   "time": 20,
+   "category": "crafting",
+   "tech": "robotics",
+   "recipe": "flying-robot-frame",
+   "outputs": {
+    "flying-robot-frame": 1
+   }
+  },
+  "utility-science-pack": {
+   "inputs": {
+    "low-density-structure": 3,
+    "processing-unit": 2,
+    "flying-robot-frame": 1
+   },
+   "count": 3,
+   "time": 21,
+   "category": "crafting",
+   "tech": "utility-science-pack",
+   "recipe": "utility-science-pack",
+   "outputs": {
+    "utility-science-pack": 3
+   }
+  },
+  "rocket-silo": {
+   "inputs": {
+    "steel-plate": 1000,
+    "concrete": 1000,
+    "pipe": 100,
+    "processing-unit": 200,
+    "electric-engine-unit": 200
+   },
+   "count": 1,
+   "time": 30,
+   "category": "crafting",
+   "tech": "rocket-silo",
+   "recipe": "rocket-silo",
+   "outputs": {
+    "rocket-silo": 1
+   }
+  }
+ },
+ "base": "2.1.28",
+ "capacity": 25000,
+ "parts": 100,
+ "productivity_per_module": "0.1",
+ "slots": 4
+}
