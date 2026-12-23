@@ -1,0 +1,135 @@
+{
+  "sample": {
+    "start": "21:14:51",
+    "end": "21:22:51",
+    "samples": 448,
+    "active": {
+      "1": 254,
+      "0": 51,
+      "2": 117,
+      "3": 15,
+      "4": 11
+    },
+    "busySamples": 6,
+    "queueWhileIdle": 51,
+    "swapBursts": 43,
+    "example": {
+      "when": "21:18:36",
+      "games": [
+        {
+          "name": "loop-overlap178-3043",
+          "MiB": 194
+        },
+        {
+          "name": "loop-overlap178-2000",
+          "MiB": 195
+        },
+        {
+          "name": "loop-reuse38-hand6-west80-m8-s25-c36",
+          "MiB": 180
+        },
+        {
+          "name": "loop-reuse38-hand6-west80-m8-s25-c0",
+          "MiB": 176
+        }
+      ]
+    }
+  },
+  "experiments": {
+    "blue": {
+      "attempts": 12,
+      "states": {
+        "passed": 12
+      },
+      "medianSeconds": 30.53,
+      "improvements": [
+        {
+          "name": "loop-overlap178-3043",
+          "parent": "weave138-rally",
+          "id": "checkpoint-a8jffg8_",
+          "before": [
+            4,
+            870,
+            874,
+            2,
+            3,
+            2292,
+            87905,
+            22103,
+            33
+          ],
+          "after": [
+            4,
+            872,
+            874,
+            2,
+            3,
+            2293,
+            88374,
+            22360,
+            34
+          ]
+        }
+      ]
+    },
+    "early": {
+      "attempts": 18,
+      "states": {
+        "passed": 18
+      },
+      "medianSeconds": 4.28,
+      "improvements": [
+        {
+          "name": "loop-reuse38-hand6-west80",
+          "parent": "fast36-steam",
+          "id": "checkpoint-fvch3k_s",
+          "before": [
+            279,
+            2178,
+            280,
+            27673,
+            8596,
+            101,
+            48,
+            2734
+          ],
+          "after": [
+            283,
+            2400,
+            280,
+            27673,
+            8596,
+            101,
+            48,
+            2738
+          ]
+        },
+        {
+          "name": "loop-reuse38-hand6-west80-m8-s75-c36",
+          "parent": "loop-reuse38-hand6-west80",
+          "id": "checkpoint-ucc5qk6d",
+          "before": [
+            283,
+            2400,
+            280,
+            27673,
+            8596,
+            101,
+            48,
+            2738
+          ],
+          "after": [
+            285,
+            2472,
+            328,
+            27673,
+            8596,
+            101,
+            48,
+            2738
+          ]
+        }
+      ]
+    }
+  }
+}

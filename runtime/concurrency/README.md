@@ -2,6 +2,8 @@
 
 The scheduler on the original Mac can start six isolated games under normal conditions. A short proof or a single route still requests one slot. The budget is an upper bound and does not create work. When pressure is high, expect fewer games.
 
+See [the rolling queue](rolling/README.md) for the current experiment loop, its measured improvements and why an idle screen can still have work waiting.
+
 ## Measured behavior
 
 Four groups replayed the same four distinct routes from a saved factory to minute 64 on a 24 GiB Mac. The first pair used an isolated candidate scheduler. The last pair used the installed scheduler. The checks used one game process per plan. They did not contribute to the practice score.
@@ -18,6 +20,8 @@ All 16 runs matched their archived route's state, checkpoint, final step, last g
 ## Admission rules
 
 The desktop scheduler checks macOS pressure, processor load, reserved seats and the global lock before starting a game. Critical pressure blocks new starts. At warning level the scheduler uses [Admission](rehearsal_memory.py) to allow one more slot per three quiet seconds, up to four. It spaces starts by at least a second within each batch during a warning. After a warning, the existing gradual recovery to six applies.
+
+When swap writes reach 32 MiB/s during a warning, new starts pause. Sampling threads share the same observation for 750 ms. This prevents two nearly simultaneous reads from treating a short write spike as a full second of sustained traffic. A hard cooldown lasts at least eight seconds. With nine quiet seconds, at least 320 MiB free or speculative, 3 GiB file-backed and 14 GiB of disk free, recovery can add one seat every three seconds after the cooldown. Otherwise the shared scheduler keeps the slower ramp. Running games keep their seats.
 
 The warning budget checks free and speculative pages, file-backed pages, available disk space, swap traffic and page-outs. The thresholds are local operating choices for this Mac. Missing samples, a long sampling gap, low headroom or high traffic drop the admission ceiling to one. Existing games can finish. The controller never terminates another application to free RAM.
 

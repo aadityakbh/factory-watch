@@ -52,6 +52,7 @@ def main():
         "evidence",
         "checkpoints",
         "concurrency",
+        "concurrency/rolling",
         "coordination",
         "coordination/live",
         "coordination/continuous",

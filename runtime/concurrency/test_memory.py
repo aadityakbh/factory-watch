@@ -38,3 +38,31 @@ class PressureTests(unittest.TestCase):
         with patch("rehearsal_memory.sample", side_effect=OSError()):
             self.assertEqual(self.gate.read(), 1)
         self.assertEqual(self.gate.observe(replace(self.start, at=14)), 1)
+
+    def test_staggered_recovery_needs_fresh_headroom(self):
+        self.start = replace(self.start, file_backed=3200)
+        self.warm()
+        with patch("rehearsal_memory.time.monotonic", return_value=13.1):
+            self.assertEqual(
+                [self.gate.recovery_limit(x) for x in (7, 8, 11, 14, 17)],
+                [0, 1, 2, 3, 4],
+            )
+        with patch("rehearsal_memory.time.monotonic", return_value=19.0):
+            self.assertEqual(self.gate.recovery_limit(17), 1)
+        self.gate.reset()
+        self.assertEqual(self.gate.recovery_limit(17), 1)
+        self.assertEqual(self.gate.recovery_limit(21), 2)
+
+    def test_severe_writes_preserve_brake_and_cached_result(self):
+        with (
+            patch("rehearsal_memory.time.monotonic", return_value=1.01),
+            patch(
+                "rehearsal_memory.sample",
+                side_effect=[self.start, replace(self.start, at=1, swap_out=1060)],
+            ) as probe,
+        ):
+            self.assertEqual(self.gate.read(), 1)
+            self.assertEqual(self.gate.read(), 0)
+            self.assertEqual(self.gate.read(), 0)
+            self.assertEqual(probe.call_count, 2)
+            self.assertEqual(self.gate.recovery_limit(12), 1)

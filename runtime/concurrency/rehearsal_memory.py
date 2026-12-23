@@ -10,6 +10,7 @@ import re
 import shutil
 import subprocess
 import time
+import threading
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -50,26 +51,60 @@ class Admission:
     def __init__(self):
         self.previous = None
         self.since = None
+        self._guard = threading.RLock()
+        self._last = 1
 
     def reset(self):
-        self.previous = self.since = None
+        with self._guard:
+            self.previous = self.since = None
+            self._last = 1
 
     def read(self):
-        try:
-            return self.observe(sample())
-        except (KeyError, OSError, subprocess.SubprocessError, ValueError):
-            self.reset()
-            return 1
+        # Two concurrent families can reach the one-second poll boundary
+        # together. Do not turn a few milliseconds of I/O into a rate spike.
+        with self._guard:
+            if self.previous and 0 <= time.monotonic() - self.previous.at < 0.75:
+                return self._last
+            try:
+                self._last = self.observe(sample())
+            except (KeyError, OSError, subprocess.SubprocessError, ValueError):
+                self.reset()
+            return self._last
+
+    def recovery_limit(self, age):
+        """Recover one seat at a time after the shared emergency cooldown."""
+        with self._guard:
+            if age < 8:
+                return 0
+            x = self.previous
+            # Recover earlier only when a full set of quiet samples, at
+            # least 3 GiB of file-backed memory and ample disk all agree.
+            if (
+                x
+                and self.since is not None
+                and x.at - self.since >= 9
+                and 0 <= time.monotonic() - x.at < 2
+                and x.disk >= 14336
+                and x.idle >= 320
+                and x.file_backed >= 3072
+            ):
+                return min(4, 1 + int((age - 8) // 3))
+            return 1 if age < 20 else 2 if age < 30 else 4
 
     def observe(self, now):
         prev = self.previous
         self.previous = now
+        dt = now.at - prev.at if prev else 0
+        # Existing swap usage can remain high for hours after recovery.
+        # A current burst of writes is a reason to defer even a first seat.
+        if 0 < dt <= 3 and (now.swap_out - prev.swap_out) / dt >= 32:
+            self.since = None
+            return 0
         # Free + speculative and file-backed pages overlap. Treat them as
         # separate minimum checks. Never sum them as physical headroom.
         if now.disk < 12288 or now.idle < 192 or now.file_backed < 2304:
             self.since = None
             return 1
-        dt = now.at - prev.at if prev else 0
         if not 0 < dt <= 3:
             self.since = now.at
             return 1
