@@ -106,7 +106,7 @@
         ? "Verified from start"
         : r.startTick > 751
           ? "Checkpoint test"
-          : "From start";
+          : r.startTick === 751 ? "From start" : "Start unknown";
     const tag = (i) => "Game " + String.fromCharCode(65 + i);
     const split = latestSplit;
     const timing = (e, k) => {
@@ -268,6 +268,7 @@
         return (
           {
             "wall limit": "Run exceeded the computer time limit",
+            "command time limit": "Controller time limit reached",
             "engine failed": "Engine exited without a result",
             "no new decision log": "No new input log before timeout",
           }[r.reason] || "Engine interrupted"
@@ -446,6 +447,8 @@
         return "Retry the same plan. A computer interruption tells us nothing about the route.";
       if (r.state === "cut") {
         const reason = why(r);
+        if (stopLabel(r) === "Game time limit")
+          return "The plan was unfinished at minute " + r.target + ". Last recorded activity · " + reason + ".";
         if (r.reason?.startsWith("short:")) return reason + ". Split the pickup or wait for stock.";
         if (r.reason?.startsWith("full:"))
           return reason + ". Reduce the batch or clear space first.";
@@ -757,9 +760,9 @@
           : r.state === "running"
             ? "Live engine"
             : r.infrastructure
-              ? "Unscored"
+              ? stopLabel(r) + " · Unscored"
               : r.state === "cut"
-                ? "Stopped · " + why(r)
+                ? stopLabel(r) + " · " + why(r)
                 : r.verifiedFromStart
                   ? "Verified from start · five logs matched"
                   : "Test ended · assigned moves completed",

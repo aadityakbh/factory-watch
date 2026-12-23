@@ -32,6 +32,7 @@ factory-watch/
 │   ├── game/          Start, save and stop a game
 │   ├── agent/         Decide and execute actions
 │   ├── checkpoints/   Create a split and check the resumed route
+│   ├── coordination/  Verify shared actions, follow-ups and finish timing
 │   └── watch/         Single-game viewer and six-game monitor
 ├── runs/
 │   ├── data/          Frozen trial inputs and one trace per route

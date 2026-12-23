@@ -1,5 +1,7 @@
 # One synchronized decision
 
+See [live practice](live/README.md) for the separate in-game experiment, the action receipts and a check you can run without Factorio.
+
 Run from this directory with Python 3.10 or later. The included fixtures require only the standard library. The last two commands intentionally exit with status 1.
 
 ```sh

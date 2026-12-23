@@ -1,0 +1,97 @@
+--- a/supply_run.py
++++ b/supply_run.py
+@@ -76,6 +76,9 @@
+  assert 'why==oldwhy' in raw
+  assert 'SAMPLE_END' in raw
+  ctl.write_text(raw)
++ if end==179*3600:
++  import finish_window
++  finish_window.install(d)
+  return d
+ def log(name,record):
+  f=HERE/'supply-history.jsonl'
+@@ -346,7 +349,9 @@
+   path.unlink(missing_ok=True)
+   tmp.unlink(missing_ok=True)
+
+-def group(variants,minutes=14,cap=5,cp=None,prune=True,*,direct_blue_min=None,proof=False,controls=()):
++def group(variants,minutes=14,cap=5,cp=None,prune=True,*,direct_blue_min=None,proof=False,controls=(),live_inputs=None):
++ if live_inputs is not None and (proof or prune or cp is None):
++  raise ValueError('Live input requires a separate unpruned checkpoint experiment')
+  # Opt-ins apply only to the named candidates. Preserve existing defaults.
+  if direct_blue_min is not None:
+   if not isinstance(direct_blue_min,dict) or not direct_blue_min.keys()<=variants.keys():
+@@ -361,6 +366,10 @@
+  # length, wall timeout scaling and physical admission checks unchanged.
+  if type(minutes) is not int or not 12<=minutes<=240:
+   raise ValueError('game horizon must be 12 to 240 whole minutes')
++ import finish_window
++ requested=minutes
++ minutes=finish_window.horizon(variants,requested)
++ finalists={k for k,plan in variants.items() if minutes==finish_window.MINUTE and finish_window.contender(plan)}
+  end=minutes*3600
+  jobs={};todo=list(variants.items());result={}
+  import supply_prune
+@@ -368,17 +377,28 @@
+  if isinstance(controls,str):controls=(controls,)
+  exempt=set(controls)
+  if not exempt<=variants.keys():raise ValueError('controls must name submitted plans')
++ # A cut at the old clock is not evidence against a full finish attempt.
++ exempt.update(finalists)
+  exempt.update(k for k in variants if not prune or proof or cp is None or HERE.name=='control-checks' or supply_team.protected(k))
+  if len(exempt)<len(variants) and hasattr(supply_prune,'prime_binary'):
+   supply_prune.prime_binary(B)
+  bridge=supply_team.Bridge(HERE,cp,minutes,exempt)
+  ready={}
++ input_flags={}
+  history_token=None
+  failed=[]
+  checked={}
+  def prepare(label,rows):
+   if label not in ready:
+    d=ready[label]=new(label,rows,end,cp)
++   if live_inputs is not None:
++    # Prepare before admission. The existing seat and pressure checks still
++    # own startup. Keep the ordinary controller and proof path unchanged.
++    flags=live_inputs.install(label,d)
++    if flags and (len(flags)!=4 or flags[:3]!=['--enable-lua-udp','0','--test-arg'] or
++                  not isinstance(flags[3],str) or len(flags[3])>1024):
++     raise ValueError('Unexpected local practice link flags')
++    input_flags[label]=flags
+    if label not in exempt:
+     try:supply_prune.stamp_binary(d,B)
+     except (OSError,AttributeError,ValueError):pass
+@@ -436,6 +456,7 @@
+   d=ready.pop(label)
+   fl=(d/'console.log').open('x')
+   args=[str(B),'--config',str(d/'config.ini'),'--mod-directory',str(d/'mods'),'--test-ticks',str(end+2400),'--test-save',str(d/'start.zip'),'--disable-audio']
++  if live_inputs is not None:args.extend(input_flags.pop(label))
+   p=subprocess.Popen(args,cwd=d,env=dict(os.environ,SteamAppId='427520',SteamGameId='427520'),stdout=fl,stderr=subprocess.STDOUT)
+   now=time.monotonic()
+   jobs[label]=dict(p=p,d=d,f=fl,t0=now,last=now,size=0,started=time.time(),killed='')
+@@ -522,6 +543,16 @@
+      ok=(p.returncode==0 and 'SAMPLE_END '+str(end) in logtext and 'Test passed at tick' in logtext and fin.get('tick')==end and last.get('event')=='done' and last['step']==len(variants[label])-1)
+      why=j['killed'] or last.get('why','') or ('' if ok else 'engine failed')
+      r=dict(id=d.name,checkpoint=cp.name if cp else None,start=j['started'],seconds=round(t-j['t0'],3),state='passed' if ok else 'cut',reason=why,minute=minutes,step=last.get('step'),last_tick=last.get('raw_tick'),measured=fin,decision=hashlib.sha256(dec.read_bytes()).hexdigest() if dec.exists() else None)
++     if label in finalists:
++      finish=dict(won=False,deadline_tick=finish_window.DEADLINE)
++      if ok:
++       try:finish=finish_window.audit(d)
++       except ValueError as exc:
++        ok=False;why='invalid finish evidence: '+str(exc)
++        r.update(state='cut',reason=why)
++      if not ok:finish.update(reason=why,step=r['step'],last_tick=r['last_tick'])
++      r.update(finish=finish,requested_minute=requested)
++      (d/'finish-result.json').write_text(json.dumps(finish,indent=2))
+      if not ok and (j['killed'] or why=='engine failed'):
+       r.update(infrastructure=True,stage='simulation' if j['size'] else 'startup')
+      if not ok:print([l[-200:] for l in logtext.splitlines() if 'ROUTE_ERROR' in l or 'Error ' in l][-2:],flush=True)
+@@ -530,7 +561,7 @@
+      if label in exempt:r['protected']=True
+      (d/'supply-result.json').write_text(json.dumps(r,indent=2))
+      log(label,r);result[label]=r
+-     bridge.finished(d,r,label,variants[label])
++     if live_inputs is None:bridge.finished(d,r,label,variants[label])
+      print(label,r['state'],r['seconds'],r['step'],r['last_tick'],why,*(fin.get(k) for k in ['iron','copper','red','installed','mining','fuel']),flush=True)
+      del jobs[label];freed=True
+     if freed:

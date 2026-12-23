@@ -37,6 +37,8 @@ This command reads the packet in [runs/replays/packets](../runs/replays/packets/
 
 ## Follow a search decision
 
+[Live practice](../runtime/coordination/live/README.md) follows the order from one running game to another. It includes the in-game checks, what happens if a message arrives late, and the timing rule for a confirmed victory.
+
 The minute-68 study began from a different saved factory. [Choice four](../runs/data/traces/uct68-2-3.jsonl) put boiler fuel ahead of red science. [The alternative](../runs/data/traces/withheld-4.jsonl) reversed those stops. Both used 18 inputs and 24 furnaces. Their labs consumed 825 and 824 green packs respectively.
 
 Run `python3 replay.py --json` to see the exact trial IDs under `comparison`. It rebuilds the choices and reads the measured outcomes. The experiment used a separate scripted controller. Starting a live agent today creates a new game.

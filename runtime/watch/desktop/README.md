@@ -4,6 +4,8 @@ These are the Watch modules used by the installed six-slot desktop display. For 
 
 ## Read a card
 
+**Split** labels the last comparable action. An early stop reports the resource problem or the game clock limit. A memory cooldown affects new starts. It does not imply a running game has stopped. Linked games can show a scout or the count of shared actions executed.
+
 **Place electric drill #25** shows when each player placed that drill. If we placed it at 16:31 and Zaspar did at 15:41, the card reads **50s behind (5.3%)**. The gap applies to that action alone. A faster drill placement can still lead to a slower rocket launch.
 
 - The two bars share one scale. A shorter bar means less time. The [score](pace-score.js) divides our time minus Zaspar’s by his time for that same action. It uses the original game clock even for resumed runs. The clocks round to seconds. Green means earlier or even, amber up to 10% later, orange up to 25% later, and coral beyond that. Stopped games have gray comparisons.

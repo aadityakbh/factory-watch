@@ -582,3 +582,51 @@ body.streamWall .paced[data-mode="cut"] .engFoot span {
     line-height: 14px;
   }
 }
+
+body.streamWall .paced .engScene .endBadge {
+  max-width: calc(100% - 20px);
+  white-space: normal;
+}
+body.streamWall .paced .engLine.paceScore {
+  height: auto;
+  align-self: stretch;
+}
+/* Allow a long split and its timing to use separate lines on narrow cards. */
+@container (max-width: 520px) {
+  body.streamWall .paced .engLine.paceScore .matchLabel {
+    flex-wrap: wrap;
+    gap: 0 6px;
+    line-height: 14px;
+  }
+  body.streamWall .paced .engLine.paceScore .matchName {
+    font-size: 12px;
+  }
+  body.streamWall .paced .paceScore .distance {
+    font-size: 13px;
+    line-height: 14px;
+    margin-left: auto;
+  }
+  body.streamWall .paced .engLine.paceScore .countBars {
+    gap: 2px 8px;
+    font-size: 12px;
+  }
+  body.streamWall .paced .paceScore .readout {
+    font-size: 12px;
+  }
+}
+@media (max-width: 380px) {
+  body.streamWall .paced .engBar > div:first-of-type {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+  body.streamWall .paced .engBar > div:first-of-type b {
+    font-size: 13px;
+    max-width: 100%;
+  }
+  body.streamWall .paced .engBar > div:first-of-type small {
+    padding: 0;
+    line-height: 14px;
+    background: transparent;
+  }
+}

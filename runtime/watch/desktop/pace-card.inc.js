@@ -39,19 +39,48 @@ function clearScore(c, reason) {
   c.op.title = c.op.parentNode.title = reason;
   c.op.parentNode.setAttribute("aria-label", reason + ". Open run details.");
 }
+// The controller can report the same reason while walking at the deadline
+// or after an individual action stalls. Use only the newest terminal receipt.
+function stopLabel(r) {
+  if (r.reason === "wall limit") return "Wall time limit";
+  if (r.reason === "command time limit") return "Controller limit";
+  if (r.reason === "no new decision log") return "Log stalled";
+  if (r.reason === "engine failed") return "Engine failure";
+  if (r.infrastructure) return "System stop";
+  const receipt = r.logs?.[0];
+  if (receipt?.event === "cut" && r.target > 0 && receipt.tick === r.target * 3600)
+    return "Game time limit";
+  if (receipt?.event === "blocked") return "Action blocked";
+  if (receipt?.event === "failed") return "Action failed";
+  return "Stopped";
+}
+
+function collaboration(r) {
+  const q = r.coordination;
+  if (!Number.isSafeInteger(q?.accepted) || q.accepted < 0) return null;
+  const field = (v) => typeof v === "string" ? v.trim().slice(0, 60) : "";
+  const label = amount(q.accepted) + " accepted";
+  const source = field(q.source), phase = field(q.phase);
+  const detail = [label, source && "Source " + source, phase && "Phase " + phase];
+  const badge = phase === "scouting" ? "Scout" :
+    phase === "listening" ? "Listening" :
+    phase === "rejected" ? "Relay rejected" : label;
+  return { label: badge, detail: detail.filter(Boolean).join(" · ") };
+}
+
 function runStatus(r, review) {
   if (stale) return "Last reading";
   if (review) return "Replay";
   if (r.type === "Guest") return "Reference";
-  if (r.infrastructure) return "Unscored";
+  if (r.infrastructure || r.state === "cut") return stopLabel(r);
   const resumed = r.startTick > 751;
+  const knownStart = resumed || r.startTick === 751;
   if (r.state === "running") {
-    if (r.startTick == null) return "Live";
+    if (!knownStart) return "Live";
     return resumed ? "Live · resumed" : "Live · from start";
   }
-  if (r.state === "cut") return "Stopped";
   if (r.verifiedFromStart) return "Verified from start";
-  if (r.startTick == null) return "Finished";
+  if (!knownStart) return "Finished";
   return resumed ? "Finished · resumed" : "Finished · from start";
 }
 
@@ -59,8 +88,9 @@ function runStatus(r, review) {
 function activity(r) {
   if (stale) return "Feed paused";
   if (r.type === "Guest") return "Recorded inputs";
-  if (r.infrastructure) return "Engine interrupted";
+  if (r.infrastructure) return "Unscored · system stop";
   if (r.state === "cut") {
+    if (stopLabel(r) === "Game time limit") return "Unfinished at " + r.target + " min";
     const [reason, item, qty] = String(r.reason || "").split(":");
     if (reason === "short" && item)
       return (
@@ -94,7 +124,8 @@ function paceCard(c, r, a, t, e) {
   if (!c.ours) makeScore(c);
   const review = !!c.rate;
   const mode = stale ? "stale" : review ? "replay" : r.state;
-  const status = runStatus(r, review);
+  const shared = stale || review || r.type === "Guest" ? null : collaboration(r);
+  const status = runStatus(r, review) + (shared ? " · " + shared.label : "");
   const match = stale || r.type === "Guest" || r.infrastructure ? null : e;
   if (c.captionRow !== r || c.captionSplit !== e || c.captionStatus !== status) {
     c.captionSplit = e;
@@ -109,7 +140,7 @@ function paceCard(c, r, a, t, e) {
     const runName = labelName.charAt(0).toUpperCase() + labelName.slice(1);
     label(c.name, runName);
     label(c.state, owner);
-    c.state.title = [owner, r.name, statusLine(r), e ? subtitle(e) + " · " + gap(e) : ""]
+    c.state.title = [owner, r.name, shared?.detail, statusLine(r), e ? subtitle(e) + " · " + gap(e) : ""]
       .filter(Boolean)
       .join(" · ");
   }
@@ -132,14 +163,14 @@ function paceCard(c, r, a, t, e) {
   }
   const last = r.state === "cut" && !review;
   c.node.dataset.pace = last ? "unknown" : g.tone;
-  label(c.match, g.label);
+  label(c.match, "Split · " + g.label);
   label(c.direction, g.text);
   label(c.ours.value, timing(match, "us"));
   label(c.zaspar.value, timing(match, "ref"));
   c.ours.ink.style.width = 100 * g.ourWidth + "%";
   c.zaspar.ink.style.width = 100 * g.refWidth + "%";
   c.op.hidden = false;
-  const title = (last ? "Stopped early. " : "") + g.label + " · " + clocks(match) +
+  const title = (last ? "Stopped early. " : "") + "Split · " + g.label + " · " + clocks(match) +
     " · " + g.text + ". " + hint(match) + " Shorter bars are faster. The percentage uses Zaspar’s time for this action.";
   c.op.title = title;
   c.op.parentNode.title = title;
@@ -163,6 +194,8 @@ function explainPace(box, r, tick) {
       " · " +
       (r.type === "Guest" ? "Recorded input replay" : "1 automated player"),
   );
+  const shared = r.type === "Guest" ? null : collaboration(r);
+  if (shared) el(p, "p", "muted", "Coordination · " + shared.detail);
   if (team?.helpers?.length)
     el(p, "p", "muted", "Strategy contributors · " + team.helpers.join(", "));
   el(
@@ -172,7 +205,7 @@ function explainPace(box, r, tick) {
     statusLine(r) + " · " + proof(r) + (r.target ? " · Test ends at " + clock(r.target * 60) : ""),
   );
   if (g) {
-    el(p, "h3", "", g.label + " · " + g.text);
+    el(p, "h3", "", "Split · " + g.label + " · " + g.text);
     el(p, "b", "", clocks(mark) + " · game time from the start");
     el(p, "p", "muted", hint(mark) +
       " Shorter bars mean less time. The percentage is the time difference divided by Zaspar’s time for this action.");

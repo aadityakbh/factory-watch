@@ -1,0 +1,49 @@
+{
+    "scope": "99_part_checkpoint_only",
+    "case": "ending-6-8-6",
+    "matchedProposal": "triple",
+    "controlVictoryTicks": {
+        "original": 18295630,
+        "triple": 18295650,
+        "plastic6": 18292307
+    },
+    "otherTrialsChecked": 26,
+    "afterStep": 115250,
+    "afterTick": 18268780,
+    "checkpoint": "e2ee55bcca0c89076cd64fd84aa7778982d2321069df8a46495860cfab08a6fd",
+    "split": [
+        6,
+        8,
+        6
+    ],
+    "changedSteps": [
+        115397,
+        115398,
+        115399,
+        115400,
+        115401,
+        115402,
+        115428,
+        115429,
+        115451,
+        115452
+    ],
+    "folder": "final-part-ai25gqlf",
+    "seconds": 10.591,
+    "passed": true,
+    "last": 115468,
+    "rawTick": 18295738,
+    "entitiesLost": 6,
+    "parts": 100,
+    "launches": 1,
+    "orderTick": 18294488,
+    "victoryTick": 18295650,
+    "counterTick": 18295738,
+    "savedTicks": {
+        "original": -20,
+        "triple": 0,
+        "plastic6": -3343
+    },
+    "circuitWaitTicks": 1759,
+    "decisionSha256": "60aa33f5432159125b48e26d234ce4e31b2ddfc0ac82b82b9f5b0b97083cf2be"
+}

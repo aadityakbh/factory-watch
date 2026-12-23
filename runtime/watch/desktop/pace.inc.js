@@ -213,16 +213,16 @@ function summarizeRace(box) {
       " games live · " +
       (snapshot.queued || 0) +
       " queued · " +
-      (chats ? chats.length + " active Codex chats" : "Chat count unavailable"),
+      (chats ? chats.length + " active Codex chat" + (chats.length === 1 ? "" : "s") : "Chat count unavailable"),
   );
   if (snapshot.seats?.reason)
     el(
       detail,
       "p",
       "",
-      /memory/i.test(snapshot.seats.reason)
-        ? "When memory runs low, the scheduler limits new starts or pauses them entirely. Running games can finish. Watch fills the remaining cards with recent results."
-        : snapshot.seats.reason + " limits this batch to " + snapshot.seats.cap + " games.",
+      snapshot.seats.reason + " · " +
+        (snapshot.seats.cap === 0 ? "New starts paused." : "Estimated limit of " + snapshot.seats.cap + " concurrent games.") +
+        " Existing games can finish. The remaining cards show recent results.",
     );
   el(
     detail,
@@ -301,23 +301,15 @@ function raceBar() {
   const hr = hist.hour || snapshot.lastHour || {};
   const status = $("sync");
   const chats = activeChats();
-  const memory = /memory/i.test(seats.reason);
   const limit = Number.isInteger(seats.cap) ? seats.cap : null;
-  let capacity = "";
-  if (memory) {
-    capacity = limit == null ? "Low RAM" :
-      !limit ? "Low RAM · new starts paused" :
-      n > limit ? "Low RAM · new starts limited" :
-      "Low RAM · ≈" + limit + (limit === 1 ? " slot" : " slots");
-  } else if (seats.reason && limit != null) {
-    capacity = "Limit " + limit + "/6";
-  }
+  const capacity = !seats.reason || limit == null ? "" :
+    limit === 0 ? seats.reason : "Limit " + limit + "/6";
   const past = Math.max(0, entries.length - n);
-  const msg = n ? "Running" : queued ? "Waiting to start" : "Queue empty";
+  const msg = n ? "Running" : queued ? (limit === 0 ? "Starts paused" : "Waiting to start") : "Queue empty";
   label(status, stale ? "Offline · last readings" : msg + (capacity ? " · " + capacity : ""));
   status.title =
     (seats.reason ? seats.reason + " · " : "") +
-    (memory ? "Estimated capacity for new starts. Existing games can finish. " : "") +
+    (limit != null ? "Estimated capacity for new starts. Existing games can finish. " : "") +
     "Observed " +
     time(snapshot.now) +
     " · " +
@@ -331,7 +323,7 @@ function raceBar() {
     review.id = "reviewToggle";
   }
   label(review, "Team review ↗");
-  review.title = chats ? chats.length + " active Factorio chats" : "Game evidence and decisions";
+  review.title = chats ? chats.length + " active Factorio chat" + (chats.length === 1 ? "" : "s") : "Game evidence and decisions";
   // The host retains the original metric IDs for its Archive controls.
   const full = hist.finishTick;
   const ref = snapshot.benchmarkTick;
@@ -349,7 +341,7 @@ function raceBar() {
     "endings",
     "Queued",
     stale ? "—" : games(queued),
-    "Games waiting to start. Memory pressure can delay a start.",
+    "Games waiting to start." + (queued && seats.reason ? " " + seats.reason + "." : ""),
   );
   kpi(
     "save",
@@ -384,7 +376,7 @@ function raceBar() {
     count.id = "iterationCount";
     status.before(count);
   }
-  label(count, amount(hr.total) + " tests/h" + (chats ? " · " + chats.length + " chats" : ""));
+  label(count, amount(hr.total) + " tests/h" + (chats ? " · " + chats.length + " chat" + (chats.length === 1 ? "" : "s") : ""));
   count.title =
     "Tests completed or stopped in the last hour. " +
     (chats ? "Active Codex chats are separate from the in-game player." : "");

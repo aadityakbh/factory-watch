@@ -12,6 +12,8 @@ The launch below came from an accelerated scripted run. The optional live adapte
 
 ## Recorded result
 
+[Live handoffs and the finish clock](coordination/live/README.md) covers two controlled transfers and the checks required before crediting a launch.
+
 **One full practice win. No speedrun record.** A scripted engineer launched a rocket from the initial practice save on Zaspar’s known map. Factorio recorded the win after **84:42:07 in game**. Accelerated verification took **49:38** on the computer. The human reference finished in [1:59:01 real time](https://www.speedrun.com/factorio/runs/yvk04e8m).
 
 [Compare checkpoint strategies](../runs/replays/zaspar/search/README.md) · [Read the launch evidence](../runs/replays/zaspar/README.md) · [Open the report locally](../runs/replays/zaspar/report.html) · [Follow the timeline](../runs/replays/zaspar/continuous/timeline.csv) · [Check all six endings](../runs/replays/zaspar/endings/watch.csv)

@@ -1,0 +1,84 @@
+{
+  "referenceTick": 426719,
+  "deadlineTick": 642719,
+  "fromStart": {
+    "name": "relay138-overlap",
+    "id": "checkpoint-6onluasw",
+    "matched": [
+      "decision.txt",
+      "route.jsonl",
+      "gates.jsonl",
+      "supply.jsonl",
+      "machines.jsonl"
+    ],
+    "steps": 10901,
+    "lastTick": 636686,
+    "orders": 0,
+    "decisions": 640049,
+    "decisionDigest": "d2d6a067ff6e1366337e4df5e51255896a865517aa7b4e9bd69f7d1e40b698ac",
+    "planDigest": "fe6d9ee73f54559372d2224f740b594f7dea1ee79b5c0f817285784eda2fbf4d",
+    "measured": {
+      "tick": 640800,
+      "blueUsed": 830,
+      "structures": 0,
+      "cpu_made": 0,
+      "purple": 3,
+      "purple_used": 0,
+      "yellow": 0,
+      "yellow_used": 0,
+      "rocketFuel": 0,
+      "rocket_parts": 0,
+      "electric_units": 2,
+      "frames": 0,
+      "battery": 0,
+      "lubricant": 590
+    }
+  },
+  "endgamePractice": {
+    "resultFile": "final-part-result.json",
+    "wonFromStart": false,
+    "withinGrace": false,
+    "confirmed": {
+      "launch_tick": 18295650,
+      "order_tick": 18294488,
+      "finished_tick": 18295738,
+      "silo": 10844,
+      "step": 115468,
+      "rocket_parts": 100,
+      "launched": 1
+    },
+    "decision": "Keep plastic6 as the faster saved ending. Test inputs before the last part."
+  },
+  "resupply": {
+    "omit": {
+      "id": "checkpoint-nf19i28w",
+      "step": 9373,
+      "last_tick": 534395,
+      "reason": "short:iron-plate:31/90"
+    },
+    "chest95": {
+      "id": "checkpoint-b1vq__ag",
+      "step": 9379,
+      "last_tick": 535432,
+      "reason": "short:coal:35/40"
+    },
+    "chest22": {
+      "id": "checkpoint-ek15kev7",
+      "step": 9374,
+      "last_tick": 534417,
+      "reason": "short:iron-plate:53/90"
+    },
+    "furnace22": {
+      "id": "checkpoint-gtia5zoq",
+      "step": 9374,
+      "last_tick": 534396,
+      "reason": "short:iron-plate:53/90"
+    },
+    "furnace22-coal": {
+      "id": "checkpoint-0skfuzn8",
+      "step": 9375,
+      "last_tick": 534403,
+      "reason": "short:iron-plate:53/90"
+    }
+  }
+}
