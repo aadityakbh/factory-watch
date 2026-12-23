@@ -4,6 +4,7 @@ from collections import Counter, defaultdict
 import gzip
 from hashlib import sha256
 import json
+import runpy
 from pathlib import Path
 
 
@@ -135,6 +136,8 @@ def main():
           f"{blocked} blocked. {state['stone-furnace','full_output']} full furnace outputs.")
     print(f"{len(alerts)} one-second power warnings. Checked {len(done):,} completed orders "
           "across a save boundary. No continuous replay or launch verified.")
+
+    runpy.run_path(str(HERE / "twelve.py"))["compare"](ref, receipt)
 
 
 if __name__ == "__main__":

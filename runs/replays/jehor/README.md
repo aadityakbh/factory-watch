@@ -4,6 +4,8 @@
 
 This is one selected checkpoint experiment, `jr-watch-reserve`. It measures a research tradeoff. It cannot establish an overall lead, a finish time or a repeatable gain across maps.
 
+[Compare the twelve-lab follow-up](twelve.md) to see how redistributing six red packs changed green science use at minute 28 and why the advantage disappeared by minute 30. The same offline command checks both studies.
+
 ## Check the result offline
 
 From the repository root, run `python3 -B runs/replays/jehor/verify.py` with Python 3.10 or newer. The checker uses the standard library and the [archived JeHor samples](../../../runtime/watch/desktop/jehor-scale.json). It checks the plan against recorded actions and prints every two-minute comparison through minute 26. No game, save file or account is needed.

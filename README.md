@@ -14,7 +14,7 @@ The first command checks 4,478 recorded events and reproduces all 12 route selec
 | I want to | Start here |
 | --- | --- |
 | Understand the live games, Team view and reference clocks | [Desktop Watch](runtime/watch/desktop/README.md) |
-| Check the JeHor opening at minute 26 | [Six labs, a research lead and 40 stalled drills](runs/replays/jehor/README.md) |
+| Check the JeHor opening | [Six labs at minute 26](runs/replays/jehor/README.md) · [How six red packs changed minute 28](runs/replays/jehor/twelve.md) |
 | Decide how many games to run at once | [Throughput and map memory tests](runtime/concurrency/measurements/README.md) |
 | Compare three eastern routes | [102 game minutes against JeHor](runs/replays/east/README.md) · [minute samples](runs/replays/east/sustained-minutes.csv) |
 | Find the Factory Watch, checkpoint and replay code | [How a run works](docs/mechanics.md) · [repository tree](docs/structure.md) |
