@@ -4,6 +4,7 @@ Choose a question first. All commands below run from the project root. The suppl
 
 | Question | Evidence or command |
 | --- | --- |
+| When did production stop on the eastern route? | [Timeline and evidence](east/README.md) · `python3 -B runs/replays/east/verify.py` |
 | Did restarts preserve recorded actions? | [Save and resume](../../runtime/checkpoints/README.md) · `python3 -B runtime/checkpoints/verify.py` |
 | What happened in the opening? | [First plate comparison](packets/Opening%20replay.html) · [25 opening trials](packets/Opening%20runs.html) |
 | Which action changed a trial? | [29 linked traces](../README.md) · `python3 replay.py --json` |
