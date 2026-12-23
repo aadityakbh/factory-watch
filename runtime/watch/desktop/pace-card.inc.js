@@ -68,7 +68,7 @@ function activity(r) {
       );
     if (reason === "approach") {
       const goal = scienceLabel(r.move).split(" at (")[0].replace(/^Walking to /i, "");
-      return goal && goal.length <= 22 ? "Stopped · " + goal : "Stopped on approach";
+      return goal && goal.length <= 22 ? "Stopped · " + goal : "Stopped while walking";
     }
     if (reason === "missing_item" && item) return "Missing " + compact(item);
     return why(r);

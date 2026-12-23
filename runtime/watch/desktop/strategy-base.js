@@ -273,7 +273,7 @@
           }[r.reason] || "Engine interrupted"
         );
       const [err, item, qty] = String(r.reason || "").split(":");
-      if (err === "approach") return "Stopped on approach";
+      if (err === "approach") return "Still walking to the next task";
       if (err === "cannot_craft") return "Can’t craft " + compact(item);
       if (err === "short")
         return (
