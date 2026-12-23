@@ -127,8 +127,8 @@ function paceCard(c, r, a, t, e) {
     if (stale) return clearScore(c, "Feed paused");
     if (r.type === "Guest") return clearScore(c, "Human replay");
     if (r.infrastructure) return clearScore(c, "System stop");
-    if (r.state === "cut" && !review) return clearScore(c, "Stopped before a shared action");
-    return clearScore(c, review || r.state === "running" ? "Waiting for a shared action" : "No shared action");
+    if (r.state === "cut" && !review) return clearScore(c, "Stopped before a timed milestone");
+    return clearScore(c, review || r.state === "running" ? "Waiting for a timed milestone" : "No timed milestone");
   }
   const last = r.state === "cut" && !review;
   c.node.dataset.pace = last ? "unknown" : g.tone;

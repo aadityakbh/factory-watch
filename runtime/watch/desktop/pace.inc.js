@@ -306,7 +306,8 @@ function raceBar() {
   let capacity = "";
   if (memory) {
     capacity = limit == null ? "Low RAM" :
-      !limit ? "Low RAM · starts paused" :
+      !limit ? "Low RAM · new starts paused" :
+      n > limit ? "Low RAM · new starts limited" :
       "Low RAM · ≈" + limit + (limit === 1 ? " slot" : " slots");
   } else if (seats.reason && limit != null) {
     capacity = "Limit " + limit + "/6";

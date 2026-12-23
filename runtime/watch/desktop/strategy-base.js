@@ -100,7 +100,7 @@
       Number.isFinite(a?.us?.[k]) && Number.isFinite(a?.zaspar?.[k])
         ? format(a.us[k]) + " vs " + format(a.zaspar[k])
         : "No sample";
-    const subtitle = (e) => (e?.step != null ? e.label + " placed" : e?.label);
+    const subtitle = (e) => (e?.step != null ? e.label + " placed" : splitName(e?.label || ""));
     const proof = (r) =>
       r.verifiedFromStart
         ? "Verified from start"
@@ -109,7 +109,13 @@
           : "From start";
     const tag = (i) => "Game " + String.fromCharCode(65 + i);
     const split = latestSplit;
-    const timing = (e, k) => (e ? (e.approx ? "≈" : "") + clock(Math.round(e[k] / 60)) : "—");
+    const timing = (e, k) => {
+      if (!e) return "—";
+      const seconds = Math.round(e[k] / 60);
+      const hours = Math.round(Math.max(e.us, e.ref) / 60) >= 3600;
+      const prefix = hours && seconds < 3600 ? "00:" : "";
+      return (e.approx ? "≈" : "") + prefix + clock(seconds);
+    };
     const gap = (e) => paceScore(e)?.text || "No matching action";
     const clocks = (e) => "Ours " + timing(e, "us") + " · Zaspar " + timing(e, "ref");
     const moves = (r) =>

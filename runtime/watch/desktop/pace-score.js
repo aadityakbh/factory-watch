@@ -10,6 +10,11 @@ function latestSplit(row, tick = row.tick) {
   return row.splits?.findLast((e) => usableSplit(e) && e.us <= tick);
 }
 
+// Some monitor versions abbreviate large research thresholds.
+function splitName(label) {
+  return label.replace(/^(Use [\d,]+ (?:green|blue))$/, "$1 packs");
+}
+
 function paceScore(e) {
   if (!usableSplit(e)) return null;
   const { us, ref } = e;
@@ -35,7 +40,7 @@ function paceScore(e) {
   const label = e.step != null ? "Place " + e.label.toLowerCase() :
     e.label === "Engine units" ? "Make engine units" :
     e.label === "Red circuits" ? "Make red circuits" :
-    e.label.replace(/^First (.+)$/, "Make $1");
+    splitName(e.label).replace(/^First (.+)$/, "Make $1");
   return {
     label, text, tone, us, ref, diff, pct,
     ourWidth: us / max, refWidth: ref / max,

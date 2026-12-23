@@ -46,6 +46,13 @@ test("replay only shows actions reached at the cursor", () => {
   assert.equal(latestSplit(row).ref,72*3600);
   assert.equal(latestSplit({tick:1}),undefined);
 });
+test("large research targets still say which item was used", () => {
+  for (const color of ["green", "blue"]) {
+    const label = "Use 1,750 " + color;
+    assert.equal(paceScore(mark(100, 58, {label})).label, label + " packs");
+  }
+  assert.equal(paceScore(mark(108, 68)).label, "Use 400 blue packs");
+});
 test("bars share a scale and shorter is faster",()=>{
   for (const [n,tone] of [[85,"good"],[100,"good"],[110,"close"],[120,"behind"],[150,"low"]]) {
     const s=paceScore(mark(n,100));
