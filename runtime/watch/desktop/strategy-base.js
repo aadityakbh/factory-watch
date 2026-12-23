@@ -395,7 +395,7 @@
           "sulfur-processing": "Sulfur",
           "rocket-silo": "Rocket silo",
         }[raw] || compact(raw).replace(/^./, (s) => s.toUpperCase());
-      return text + " research · " + Math.floor(100 * r.progress) + "%";
+      return text + " research · " + researchPercent(r.progress);
     }
     const topic = (r) =>
       r.continuous && r.name === "launch-practice" ? "84h win replay · new ending" :

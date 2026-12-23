@@ -116,3 +116,31 @@ test("a late result distinguishes packs made from packs used and physical parts"
   assert.equal(result({YellowMade: 6, Yellow: 0, Purple: 99}), "99 purple used");
   assert.equal(result({Yellow: 6, Parts: 1}), "1 rocket part");
 });
+
+test("late research uses the technology reading, independently of consumed packs", () => {
+  const room = {amount: String, compact: s => s.replaceAll("-", " ")};
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, "pace-card.inc.js"), "utf8"), room);
+  const r = {
+    research: "productivity-module-3", progress: 0.8146638888777954,
+    state: "cut", stats: {Purple: 245, PurpleMade: 249, Yellow: 0, Parts: 0},
+    labSnapshot: {working: 3, total: 21},
+  };
+  const data = room.researchReading(r);
+  assert.equal(data.title, "Productivity module 3");
+  assert.equal(data.pack, "245 purple used");
+  assert.equal(data.first.text, "81.5%");
+  assert.equal(data.first.fraction, r.progress);
+  assert.equal(data.second.text, "3 / 21");
+  assert.equal(room.researchPercent(0.629999999995), "63%");
+  assert.equal(room.researchPercent(0.999999), "99.9%");
+  assert.equal(room.researchPercent(1), "100%");
+  assert.equal(room.researchReading({...r, progress: null}).first.name, "Drills mining");
+  assert.equal(room.researchReading({...r, labSnapshot: null}).second.text, "—");
+  for (const n of [69, 99, 189, 300]) {
+    const row = {...r, stats: {Purple: n}};
+    assert.equal(room.researchReading(row).pack, n + " purple used");
+  }
+  for (const skip of [{infrastructure: true}, {type: "Guest"}, {continuous: true},
+    {stats: {Purple: 0, PurpleMade: 6}}, {stats: {Purple: 189, Parts: 1}}])
+    assert.equal(room.researchReading({...r, ...skip}), null);
+});

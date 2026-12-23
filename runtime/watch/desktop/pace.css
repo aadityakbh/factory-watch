@@ -662,3 +662,19 @@ body.streamWall.singleRace .mission #launchLine .launchTask {
 body.streamWall.singleRace .mission #launchLine b {
   font-size: 12px; letter-spacing: 0; white-space: normal;
 }
+
+/* The two gauges measure the current technology and the working labs. */
+body.streamWall.gridRace #panels.six article.paced[data-pace="research"] {
+  --paceColor: #c9aaff;
+}
+body.streamWall .paced[data-pace="research"] .paceScore .zaspar .gauge .ink {
+  background: #62d6c4;
+}
+body.streamWall .paced[data-pace="research"] .paceScore .distance {
+  font-size: clamp(12px, 1vw, 15px);
+}
+body.streamWall .paced[data-pace="research"] .paceScore .matchName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}

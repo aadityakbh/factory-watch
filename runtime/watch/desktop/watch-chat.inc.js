@@ -77,7 +77,7 @@ function drawGameChat() {
   label(room.lamp, stale ? "Offline" : first ? snapshot.active.length + " live" : waiting ? "Waiting" : "Idle");
   label(room.current, stale ? "Last reading" :
     first ? first.name + " · " + (first.tick ? inGame(first.tick) : "Starting") :
-    waiting ? waiting + " queued · " + (held ? "starts held" : "awaiting a slot") : "No game running");
+    waiting ? waiting + " queued · " + (held ? "starts held" : "awaiting a slot") : "No game running · Queue empty");
   const pending = snapshot.pendingNames || [];
   room.queue.hidden = stale || !waiting || (!first && !pending.length);
   label(room.queue, (first ? waiting + " queued" + (held ? " · starts held" : "") : "Queued") +

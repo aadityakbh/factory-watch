@@ -128,6 +128,54 @@ function activity(r) {
   return marker < 0 ? description : "Research · " + description.slice(0, marker);
 }
 
+// Pack use is cumulative across technologies. Research is the engine's
+// fraction of the current technology. Never divide one to estimate the other.
+function researchReading(r) {
+  const s = r.stats || {};
+  if (r.infrastructure || r.type === "Guest" || r.continuous || s.Parts > 0) return null;
+  const yellow = Number.isInteger(s.Yellow) && s.Yellow > 0;
+  if (!yellow && !(Number.isInteger(s.Purple) && s.Purple > 0)) return null;
+  const pack = yellow ? amount(s.Yellow) + " yellow used" : amount(s.Purple) + " purple used";
+  const progress = r.progress;
+  const studying = r.research && r.research !== "-" && Number.isFinite(progress)
+    && progress >= 0 && progress <= 1;
+  const title = studying ? compact(r.research).replace(/^./, s => s.toUpperCase()) : "Factory activity";
+  const detail = r.research === "productivity-module-3" ? " This technology requires 300 research units." : "";
+  const lab = r.labSnapshot;
+  function ratio(name, n, total) {
+    if (!Number.isInteger(n) || !Number.isInteger(total) || n < 0 || total < 1 || n > total)
+      return {name, text: "—", fraction: 0};
+    return {name, text: n + " / " + total, fraction: n / total};
+  }
+  const first = studying ? {name: "Research", fraction: progress, text: researchPercent(progress)}
+    : ratio("Drills mining", s.Drills, s.Installed);
+  const second = ratio("Labs active", lab?.working, lab?.total);
+  const explanation = title + " · " + first.name + " " + first.text + "." + detail +
+    " " + pack + " across the game. " + second.name + " " + second.text +
+    ". Open the log for the last timed comparison with Zaspar.";
+  return {title, pack, first, second, explanation};
+}
+
+function researchPercent(progress) {
+  // Keep the display below 100% while the labs are still finishing a unit.
+  return (progress === 1 ? 100 : Math.min(99.9, Math.round(progress * 1000) / 10)) + "%";
+}
+
+function researchCard(c, score) {
+  c.node.dataset.pace = "research";
+  label(c.match, score.title);
+  label(c.direction, score.pack);
+  for (const [line, reading] of [[c.ours, score.first], [c.zaspar, score.second]]) {
+    label(line.keyLabel, reading.name);
+    label(line.value, reading.text);
+    line.ink.style.width = 100 * reading.fraction + "%";
+  }
+  c.op.hidden = false;
+  c.op.title = c.op.parentNode.title = score.explanation;
+  c.op.parentNode.setAttribute("aria-label", score.explanation);
+  c.lastScoreId = null;
+}
+
 function launchCard(c, r) {
   const total = Number.isSafeInteger(r.lastStep) ? r.lastStep + 1 : 0;
   const done = Math.min(r.completed || 0, total);
@@ -183,10 +231,14 @@ function paceCard(c, r, a, t, e) {
   const shared = stale || review || r.type === "Guest" ? null : collaboration(r);
   const status = runStatus(r, review) + (shared ? " · " + shared.label : "");
   const match = stale || r.type === "Guest" || r.infrastructure ? null : e;
+  const trackResearch = !stale && !review;
   if (c.captionRow !== r || c.captionSplit !== e || c.captionStatus !== status) {
+    c.researchScore = trackResearch ? researchReading(r) : null;
     c.captionSplit = e;
     c.captionStatus = status;
-    c.activity = activity(r);
+    const s = r.stats || {};
+    c.activity = c.researchScore && r.state === "passed" && s.Installed > 0 && Number.isInteger(s.Drills)
+      ? s.Drills + " of " + s.Installed + " drills mining" : activity(r);
     c.meter.title =
       r.state === "cut"
         ? [why(r), scienceLabel(r.move)].filter(Boolean).join(" · ")
@@ -205,6 +257,14 @@ function paceCard(c, r, a, t, e) {
   if (c.node.dataset.mode !== mode) c.node.dataset.mode = mode;
   chapter(c, r, a, t);
   if (r.continuous && !stale && !review) return launchCard(c, r);
+  if (trackResearch && c.researchScore) {
+    if (c.drawnResearch !== c.researchScore) {
+      researchCard(c, c.researchScore);
+      c.drawnResearch = c.researchScore;
+    }
+    return;
+  }
+  c.drawnResearch = null;
   label(c.ours.keyLabel, "Ours");
   label(c.zaspar.keyLabel, "Zaspar");
   if (c.lastScoreSample === match && c.lastScoreStatus === status && c.lastScoreId === c.d.id)
@@ -263,6 +323,14 @@ function explainPace(box, r, tick) {
     "",
     statusLine(r) + " · " + proof(r) + (r.continuous ? " · Full practice" : r.target ? " · Test ends at " + clock(r.target * 60) : ""),
   );
+  if (tick >= r.tick) {
+    const data = researchReading(r);
+    if (data) {
+      el(p, "p", "", data.pack + " across the game · " + data.second.text + " labs active");
+      if (r.research === "productivity-module-3")
+        el(p, "p", "muted", "This technology requires 300 research units. Labs can consume packs before they finish a unit. The research bar follows the game’s own measurement.");
+    }
+  }
   if (r.continuous && tick >= r.tick) {
     const playback = practicePlayback(r, snapshot.now);
     if (playback) {
