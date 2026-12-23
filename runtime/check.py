@@ -41,6 +41,7 @@ def main():
         "checkpoints/verify.py",
         "../runs/replays/east/verify.py",
         "../runs/replays/jehor/verify.py",
+        "../runs/replays/jehor/handoff/verify.py",
         "../runs/replays/zaspar/verify.py",
         "../runs/replays/zaspar/search/check_flow.py",
     ):
@@ -54,7 +55,7 @@ def main():
         "agent",
         "evidence",
         "checkpoints",
-        "concurrency",
+        "concurrency",  # Discovery includes the throughput and overlap measurements.
         "concurrency/rolling",
         "coordination",
         "coordination/live",

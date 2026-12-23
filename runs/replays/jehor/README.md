@@ -6,6 +6,8 @@ This is one selected checkpoint experiment, `jr-watch-reserve`. It measures a re
 
 [Compare the twelve-lab follow-up](twelve.md) to see how redistributing six red packs changed green science use at minute 28 and why the advantage disappeared by minute 30. The same offline command checks both studies.
 
+[See the 34-minute handoff between Watch and Player](handoff/README.md) for a separate 13-drill opening. The engineer collected 464 copper plates while waiting for inserters. The report checks which orders both routes reused and explains why a minute-by-minute power count missed earlier shortages.
+
 ## Check the result offline
 
 From the repository root, run `python3 -B runs/replays/jehor/verify.py` with Python 3.10 or newer. The checker uses the standard library and the [archived JeHor samples](../../../runtime/watch/desktop/jehor-scale.json). It checks the plan against recorded actions and prints every two-minute comparison through minute 26. No game, save file or account is needed.

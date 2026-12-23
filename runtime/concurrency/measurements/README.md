@@ -34,6 +34,12 @@ Samples at 14:29:20.843 and 14:29:21.617 matched the same six JeHor processes. C
 
 System swap writes totaled **442.48 MiB before 14:22 and zero afterward**. Every increase occurred between 14:20:29.547 and 14:20:31.847 with zero sampled games. System counters cannot identify the cause.
 
+### Follow-up during active JeHor trials
+
+On December 23, 2026, from 15:00:40.469233 to 15:02:45.380147 EST, **at least three JeHor processes overlapped for 82.240 of 124.911 seconds (65.84%)**. Exactly three ran for 72.258 seconds, four for 7.427 and five for 2.556. Peak combined physical footprint was 798.9 MiB. The system recorded zero swap writes.
+
+The [152 native samples](active.csv) include only processes matched to [20 JeHor starts](active_starts.csv) by anonymous ID and time. Five were already running. This separate check holds each count until the next reading, skipping gaps over 1.5 seconds. The total uses unrounded intervals. Process overlap includes startup and shutdown. Without endpoint results it cannot show how much useful work finished.
+
 ## Map costs in headless WebKit
 
 | Experiment | Visible | Hidden | Visible minus hidden |
@@ -51,6 +57,7 @@ From this folder with Python 3.10 or newer and only the standard library, run
 
 ```sh
 python3 -B measure.py
+python3 -B overlap.py
 python3 -B -m unittest -q
 ```
 
