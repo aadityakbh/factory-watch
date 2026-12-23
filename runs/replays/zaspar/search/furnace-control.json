@@ -1,0 +1,80 @@
+{
+  "name": "mining72-clear59",
+  "chain": [
+    "checkpoint-zhy4h7cb",
+    "checkpoint-m3otqlzu",
+    "checkpoint-pafbzfzf",
+    "checkpoint-pn7c5l1t",
+    "checkpoint-v7kbvjar",
+    "checkpoint-o76rz3v5",
+    "checkpoint-fb54yvet",
+    "checkpoint-hzbthraj",
+    "checkpoint-zzzr5gwl",
+    "checkpoint-8lkfgime",
+    "checkpoint-9j_4_8xa",
+    "checkpoint-56h250zt"
+  ],
+  "snapshot": "e5cc17f10e24a5131960d548537d3bd968036d6c7f21bcaa7741ef16e9b27d96",
+  "verified": [
+    "decision.txt",
+    "route.jsonl",
+    "supply.jsonl",
+    "machines.jsonl",
+    "gates.jsonl"
+  ],
+  "result": {
+    "id": "checkpoint-btbgos_j",
+    "checkpoint": null,
+    "start": 1797980479.005461,
+    "seconds": 55.972,
+    "state": "passed",
+    "reason": "",
+    "minute": 72,
+    "step": 4330,
+    "last_tick": 252642,
+    "measured": {
+      "tick": 259200,
+      "step": 4331,
+      "iron": 35742,
+      "copper": 8991,
+      "red": 1182,
+      "coal": 11978,
+      "drills": 79,
+      "fuel": 19,
+      "installed": 66,
+      "mining": 37,
+      "powered": 66,
+      "gears": 3985,
+      "wire": 6462,
+      "circuits": 1925,
+      "steel": true,
+      "research": "-",
+      "progress": 0,
+      "steam": 8
+    },
+    "decision": "d1a90b34f5644fb3e14ebda6cb208526c5df4e1decd8653a6c0c443131549c32"
+  },
+  "matches": {
+    "decision.txt": {
+      "lines": 258449,
+      "sha256": "d1a90b34f5644fb3e14ebda6cb208526c5df4e1decd8653a6c0c443131549c32"
+    },
+    "route.jsonl": {
+      "lines": 5102,
+      "sha256": "fe930aae6f597a0b1c9cfd61f6009877e25542be9f7db81a3fd7ee9c851b1b98"
+    },
+    "supply.jsonl": {
+      "lines": 72,
+      "sha256": "1d8579395ba2827e37814731b52d6dc6ae380d6d13b65054bccc2c4ea9d1fd96"
+    },
+    "machines.jsonl": {
+      "lines": 72,
+      "sha256": "5d99a22a3ab851a73ef1cfacafc0d9871fd948719b9b721752526059ae3f5b56"
+    },
+    "gates.jsonl": {
+      "lines": 53,
+      "sha256": "23ed7e5d8fefc3886f677d9b4c39fb2adc3fa5793b93d59737fe3b2a5da36404"
+    }
+  },
+  "plan_sha256": "75b9d63690b9cc6526557215504ddb95eb24eedfe275876de0d246571a49f631"
+}

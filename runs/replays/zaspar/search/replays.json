@@ -1,0 +1,92 @@
+[
+  {
+    "fromStart": "checkpoint-c2oy7rc_",
+    "route": "science68-5-16",
+    "minute": 68,
+    "wallSeconds": 75.564,
+    "moves": 3767,
+    "logs": {
+      "decision.txt": {
+        "records": 244049,
+        "sha256": "8e65e8fa6b3ff990521253734b1125c999ebcec060cee0879736cca397502fcd"
+      },
+      "route.jsonl": {
+        "records": 4556,
+        "sha256": "d2a8615a73a201c404744e7e359f1bba834021dd9e1f846ac8aa7355eb7c9b80"
+      },
+      "supply.jsonl": {
+        "records": 68,
+        "sha256": "c667c73e5d8967c2aba7199d9fdfe88bf1e34a65747bfbf0ccaea19c55346727"
+      },
+      "machines.jsonl": {
+        "records": 68,
+        "sha256": "115647621569872f021f0d7b8cc5f3b8983cae6f5745baf6b7e971bab4baa45b"
+      },
+      "gates.jsonl": {
+        "records": 49,
+        "sha256": "ffb90196d196372320ca164f1bf51a367a700532d0db709b75ee50101d7ef4d7"
+      }
+    },
+    "segments": 16
+  },
+  {
+    "fromStart": "checkpoint-o04wpkw7",
+    "route": "uct68-1-0",
+    "minute": 68,
+    "wallSeconds": 67.915,
+    "moves": 3791,
+    "logs": {
+      "decision.txt": {
+        "records": 244049,
+        "sha256": "5e13f2157873772ccfdf8a1ee34cd40ed3131b0e31f3fa1a671ffc59ae50af73"
+      },
+      "route.jsonl": {
+        "records": 4579,
+        "sha256": "49fe07b4cd6a4e83d9379ea495255486858e27c523cdfbdfc1d1885eaa5e5c18"
+      },
+      "supply.jsonl": {
+        "records": 68,
+        "sha256": "5d8b7a7d70c320616a5de623711765f668f4b7214428d1ad03c50da6120fc5d9"
+      },
+      "machines.jsonl": {
+        "records": 68,
+        "sha256": "998509e20061a47752114bf194a743807c3030ea555ea1db3d9e87b0b27f4478"
+      },
+      "gates.jsonl": {
+        "records": 49,
+        "sha256": "196551632b23a294811c131ddc7ec2fe1bf34f364c97219dd8d72aba6f5581ab"
+      }
+    },
+    "segments": 16
+  },
+  {
+    "fromStart": "checkpoint-qn_r3ub1",
+    "route": "give70-2-1",
+    "minute": 70,
+    "wallSeconds": 154.733,
+    "moves": 3872,
+    "logs": {
+      "decision.txt": {
+        "records": 251249,
+        "sha256": "ea8c7229b3e6ff6eabf44ac513e9b86c0ab3c6eda4cee4bf29c0fcc127ec7e8d"
+      },
+      "route.jsonl": {
+        "records": 4759,
+        "sha256": "a74913ecb2644e8f0bc9bf9c2dd0ec1fb86d4036c9a8499f842cc30b269b0362"
+      },
+      "supply.jsonl": {
+        "records": 70,
+        "sha256": "f56fae7ebe42a2cae20eb148625063edb65e87e9600535e0e4012494356f44c3"
+      },
+      "machines.jsonl": {
+        "records": 70,
+        "sha256": "0a14912d155b2c5cc2e983ec1b66389c7e82a84cdfcee34bd08a90f401ab637e"
+      },
+      "gates.jsonl": {
+        "records": 51,
+        "sha256": "8d17703f030fad1bcb2ab6cadb090e5f4d380b310d4efa26967c114a534de0e2"
+      }
+    },
+    "segments": 17
+  }
+]

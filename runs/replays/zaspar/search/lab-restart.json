@@ -1,0 +1,37 @@
+{
+  "scope": "Practice checkpoint to minute 82",
+  "route": "copper17-batch11",
+  "source": "checkpoint-90irlnhh",
+  "checkpoint": "checkpoint-d_fq0shh",
+  "restart": "checkpoint-78b3jkea",
+  "tick": 271053,
+  "sourceSeconds": 120.246,
+  "restartSeconds": 9.286,
+  "matches": {
+    "decision.txt": {
+      "before": 69084,
+      "after": 24146,
+      "combinedSha256": "97251711a992cba272478b358f360767c732430cf64fb8beb152bfbbd6d3e639"
+    },
+    "route.jsonl": {
+      "before": 1190,
+      "after": 209,
+      "combinedSha256": "066493a9434abeabff9203f6388281354c83ac0de61f3629600d810617b44fbb"
+    },
+    "supply.jsonl": {
+      "before": 19,
+      "after": 7,
+      "combinedSha256": "39ccdda647087a637217336eb079de37c2d748487d2c75ffff7ab523b2e785d9"
+    },
+    "gates.jsonl": {
+      "before": 19,
+      "after": 7,
+      "combinedSha256": "c16289c0fcda558b860bc5dfd22f63f58a86a82fb83805d6e495ae24c11453a4"
+    },
+    "machines.jsonl": {
+      "before": 19,
+      "after": 7,
+      "combinedSha256": "36849bd6821ae7940a98c255fe743c56f941175606bbf5255eb55a9b03671b8c"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "tick": 18294967,
+  "step": 115464,
+  "action": "launch-rocket",
+  "event": "done",
+  "position": {
+    "y": -47.20703125,
+    "x": 9.1484375
+  },
+  "red_used": 6127,
+  "green_used": 5808,
+  "electric": true,
+  "drills": 57,
+  "inventory": {
+    "transport-belt": 2,
+    "coal": 4,
+    "iron-plate": 21,
+    "copper-plate": 7,
+    "steel-plate": 2,
+    "firearm-magazine": 0
+  },
+  "queue": 0,
+  "iron": 290774,
+  "copper": 195462,
+  "launch": {
+    "order_tick": 18294468,
+    "launch_tick": 18295630,
+    "silo": 10844,
+    "finished": true,
+    "finished_now": false,
+    "continuing": true,
+    "rockets": 1
+  },
+  "source_step": 115464,
+  "coal": 143179,
+  "ore": 291210,
+  "burners": 33,
+  "red": 6142,
+  "automation": true,
+  "raw_tick": 18295718
+}

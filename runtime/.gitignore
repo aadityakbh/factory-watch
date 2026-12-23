@@ -1,0 +1,16 @@
+**/__pycache__/
+.DS_Store
+*.zip
+.env*
+*.log
+*.pyc
+data/
+generated/
+initial-practice/
+game/lanes/
+game/runner/benchmarks/
+game/runner/.autorio/
+node_modules/
+records/_test/
+agent/plans/
+game/history/

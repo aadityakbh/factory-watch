@@ -1,0 +1,272 @@
+body.fwBody {
+  display: block !important;
+  height: auto !important;
+  overflow: auto !important;
+  background: #0c1018;
+  color: #eef3f9;
+  font:
+    15px -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  margin: 0 !important;
+}
+.fwNow,
+.fwNow * {
+  box-sizing: border-box;
+}
+.fwNow {
+  max-width: 1730px;
+  margin: auto;
+  padding: 0 clamp(20px, 3.7vw, 66px) 30px;
+}
+.fwNow .fwTop,
+.fwNow .fwRow,
+.fwNow .fwLine,
+.fwNow .fwCardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.fwNow .fwTop {
+  min-height: 74px;
+  border-bottom: 1px solid #273344;
+}
+.fwBrand {
+  font-size: 20px;
+  letter-spacing: -0.6px;
+}
+.fwBrand:before {
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  transform: rotate(45deg);
+  border: 4px double #948bff;
+  margin: 0 14px -3px 3px;
+}
+.fwNow .fwStatus {
+  margin-right: auto;
+  color: #70e5bd;
+  font-weight: 600;
+  font-size: 14px;
+}
+.fwNow button,
+.fwBack {
+  cursor: pointer;
+  font:
+    600 14px -apple-system,
+    BlinkMacSystemFont,
+    sans-serif !important;
+  border: 1px solid #465368 !important;
+  background: #1a2232 !important;
+  color: #dfe9fa !important;
+  padding: 10px 16px !important;
+  border-radius: 8px !important;
+  white-space: nowrap;
+}
+.fwNow button:hover,
+.fwBack:hover {
+  background: #303c58 !important;
+}
+.fwNow .fwRow {
+  margin-top: 26px;
+}
+.fwNow h1,
+.fwNow h2,
+.fwNow p {
+  display: block;
+  margin: 0;
+  line-height: 1.25;
+}
+.fwNow h1 {
+  letter-spacing: -1px;
+  font-size: 32px;
+}
+.fwNow h2 {
+  font-size: 22px;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.fwNow .fwCount {
+  font-weight: 600;
+  color: #b8c6e1;
+  font-size: 18px;
+}
+.fwNow .fwSub,
+.fwNow .fwEmpty p {
+  font-size: 15px;
+  color: #afbed1;
+  margin: 8px 0 22px;
+}
+.fwNow .fwGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.fwNow .fwN4,
+.fwNow .fwN2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.fwNow .fwN0,
+.fwNow .fwN1 {
+  grid-template-columns: minmax(0, 1fr);
+}
+.fwNow .fwCard,
+.fwNow .fwEmpty {
+  padding: 20px;
+  border-radius: 14px;
+  background: #151c28;
+  border: 1px solid #2a3648;
+}
+.fwNow .fwEmpty {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  min-height: 45vh;
+}
+.fwNow .fwEmpty i {
+  font-size: 50px;
+  font-style: normal;
+  color: #948bff;
+}
+.fwNow .fwMeta,
+.fwNow .fwFoot,
+.fwNow .fwLine span,
+.fwNow .fwStats span {
+  font-size: 13px;
+  color: #a8b9cf;
+  display: block;
+  line-height: 1.45;
+}
+.fwNow .fwLine {
+  margin: 18px 0 8px;
+  align-items: end;
+}
+.fwNow .fwReal {
+  text-align: right;
+  font-weight: 600;
+  font-size: 18px;
+}
+.fwNow .fwTime {
+  font-size: clamp(25px, 2.1vw, 43px);
+  letter-spacing: -0.8px;
+  font-variant-numeric: tabular-nums;
+  color: #8cecc9;
+}
+.fwNow .fwMove {
+  color: #c7d8ed;
+  font-size: 14px;
+  margin: 10px 0;
+}
+.fwNow .fwStats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 14px 0;
+}
+.fwNow .fwStats b {
+  font-size: 19px;
+}
+.fwNow .fwRoute {
+  display: block;
+  width: 100%;
+  height: clamp(65px, 9vh, 136px);
+  background: #0e1622;
+  border-radius: 7px;
+}
+.fwNow .fwN1 .fwRoute {
+  height: clamp(90px, 23vh, 320px);
+}
+.fwNow progress {
+  display: block;
+  width: 100%;
+  height: 6px;
+  accent-color: #9385ff;
+}
+.fwNow .fwFoot {
+  margin-top: 20px;
+}
+@media (max-width: 1090px) {
+  .fwNow .fwGrid:not(.fwN0):not(.fwN1) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 750px) {
+  .fwNow .fwGrid:not(.fwN0):not(.fwN1) {
+    grid-template-columns: 1fr;
+  }
+  .fwNow .fwStatus {
+    display: none;
+  }
+}
+header.fwNow {
+  padding-bottom: 0;
+}
+.fwNow nav,
+.fwNow #controls:not([hidden]) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.fwNow nav a {
+  text-decoration: none;
+}
+.fwNow nav .active {
+  color: #8cecc9 !important;
+  border-color: #4e9b8e !important;
+}
+.fwNow #controls {
+  margin-bottom: 16px;
+}
+.fwNow select {
+  font: inherit;
+  color: inherit;
+  background: #151c28;
+  border: 1px solid #465368;
+  border-radius: 8px;
+  padding: 9px 12px;
+}
+.fwNow input {
+  min-width: 100px;
+  flex: 1;
+  accent-color: #9385ff;
+  cursor: pointer;
+}
+.fwNow output {
+  font:
+    600 17px ui-monospace,
+    monospace;
+}
+.fwNow .fwMove {
+  min-height: 2.5em;
+}
+.fwNow .fwReason {
+  font-size: 13px;
+  color: #ffc699;
+}
+.fwNow .fwPass {
+  color: #8cecc9;
+}
+.fwNow .fwStop {
+  color: #ffc699;
+}
+.fwNow .fwMeta strong {
+  color: #ecf5ff;
+}
+@media (max-width: 650px) {
+  .fwNow .fwTop {
+    flex-wrap: wrap;
+    padding: 16px 0;
+  }
+  .fwNow h1 {
+    font-size: 25px;
+  }
+  .fwNow select {
+    width: 100%;
+  }
+  .fwNow .fwCount {
+    font-size: 14px;
+  }
+}

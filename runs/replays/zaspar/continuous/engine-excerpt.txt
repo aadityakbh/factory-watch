@@ -1,0 +1,5 @@
+   0.000 2026-12-22 12:08:02; Factorio 2.1.28 (build 88205, mac-arm64, steam)
+   1.608 Script @__one-engineer__/control.lua:208: ROUTE_BEGIN 751
+2976.717 Script @__one-engineer__/control.lua:230: ROUTE_END 18295719
+2976.719 Info RunTest.cpp:105: Test passed at tick 18295720
+2977.193 Goodbye

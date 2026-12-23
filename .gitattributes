@@ -1,0 +1,7 @@
+# Preserve the original bytes of checksum-protected evidence and runtime files.
+* text=auto eol=lf
+runs/data/** -text
+runs/replays/** -text
+runtime/game/runner/** -text
+*.zip binary
+runs/replays/zaspar/**/*.csv whitespace=cr-at-eol

@@ -1,0 +1,73 @@
+{
+  "name": "bridge41-pairs",
+  "chain": [
+    "checkpoint-zhy4h7cb",
+    "checkpoint-m3otqlzu",
+    "checkpoint-pafbzfzf",
+    "checkpoint-9f5gjk25",
+    "checkpoint-zjyor6mz"
+  ],
+  "verified": [
+    "decision.txt",
+    "route.jsonl",
+    "supply.jsonl",
+    "machines.jsonl",
+    "gates.jsonl"
+  ],
+  "snapshot": "15cdbb9f5b95c25a88ef999dfc64f2e7904aa88900ae3b133c4c314edb568730",
+  "result": {
+    "id": "checkpoint-uzh9wdi0",
+    "checkpoint": null,
+    "start": 1797981403.571002,
+    "seconds": 43.931,
+    "state": "passed",
+    "reason": "",
+    "minute": 72,
+    "step": 4529,
+    "last_tick": 250541,
+    "measured": {
+      "tick": 259200,
+      "step": 4530,
+      "iron": 45132,
+      "copper": 12424,
+      "red": 1198,
+      "coal": 13124,
+      "drills": 79,
+      "fuel": 20,
+      "installed": 66,
+      "mining": 56,
+      "powered": 66,
+      "gears": 4068,
+      "wire": 6862,
+      "circuits": 2040,
+      "steel": true,
+      "research": "advanced-material-processing",
+      "progress": 0.19814074074077076,
+      "steam": 8
+    },
+    "decision": "84b0edc950fa436efea42963f9cde5a606c5d4c1d192d447d314af59f1cd5f69"
+  },
+  "matches": {
+    "decision.txt": {
+      "lines": 258449,
+      "sha256": "84b0edc950fa436efea42963f9cde5a606c5d4c1d192d447d314af59f1cd5f69"
+    },
+    "route.jsonl": {
+      "lines": 5207,
+      "sha256": "2f4e7824b617e1cfe576b081049dcf2e29975fef80d62f37a63b6fb76e2f163b"
+    },
+    "supply.jsonl": {
+      "lines": 72,
+      "sha256": "2fcb86869a75e25b8c51db7de6668e2a0619f2ce752d38dc367ca01be33673a4"
+    },
+    "machines.jsonl": {
+      "lines": 72,
+      "sha256": "24a6be79d252633243d3bffdbebe64a44bdef99bc459d598388736b3034ab12f"
+    },
+    "gates.jsonl": {
+      "lines": 53,
+      "sha256": "9f78899cc7c864afa53b49289861fa92de833b2a6be2ccd77d995ce75e7bf311"
+    }
+  },
+  "plan_sha256": "87caebe64a080f7a9f0a3bd25c682cdcd0e4f8fa37ef950c4199366c836b37ea"
+}

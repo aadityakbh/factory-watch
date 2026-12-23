@@ -1,0 +1,23 @@
+{
+  "game_version": "2.1.28",
+  "initial_save_sha256": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+  "checkpoint_sha256": "23b985713b95eb68843d84f57ec7bea77ed6ab358e7aec472d8de3c088b62401",
+  "after_step": 3712,
+  "after_tick": 210757,
+  "target_tick": 244800,
+  "build": 88205,
+  "controller_sha256": {
+    "control.lua": "767c479aa4a420d8509355ad1fa31b13aa9fbef648d256818a38aa3c3035e846",
+    "curriculum.lua": "2eda08ccc5ffbbc3980eb0cd6075c3921d099e4b95020bf6492eccfbf482afb3",
+    "info.json": "ea79449cfd421bf31d37f2c86af2ac92fd159a6d8c1d9acd74f470cdd8ba45f4"
+  },
+  "repeat_of": "uct68-2-3",
+  "matching_log_sha256": {
+    "decision.txt": "31e1be7ca87425135d3f207e926fbaa57d2df912c4cbdc004bb3939615aeaef3",
+    "gates.jsonl": "3c683688f7084f717ded450c2ca39490f7e40960c4c80530db8be1699bba99b7",
+    "supply.jsonl": "8f88ee1abf51814d7e9a56350f50db97203831cdff62975bee110af80ee677f9",
+    "route.jsonl": "00820ff37882f6518064c191ab0df1d731824eaaefa902d1b071eac04e0b2931",
+    "machines.jsonl": "8e94a5cbd27275aabef0d1710f14faf618b1389fda7f8bb0caa1820e61a46969",
+    "flows.jsonl": "c6d463698d169445b631b93bfad00eddaf68eec8d3d822c66f1899f4cce5158d"
+  }
+}

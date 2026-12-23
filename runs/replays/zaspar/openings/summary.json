@@ -1,0 +1,10 @@
+{
+  "measured": 1613,
+  "excluded": 25,
+  "actions_finished": 1256,
+  "cut": 357,
+  "skipped": 20,
+  "median_wall_seconds": 4.908,
+  "observed_replacements": 231,
+  "median_refill_seconds": 0.126
+}

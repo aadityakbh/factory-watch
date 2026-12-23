@@ -1,0 +1,65 @@
+"""Check the practice snapshot offline without starting Factorio or a model."""
+
+import argparse
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+
+
+def run(*args):
+    subprocess.run(args, cwd=ROOT, check=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--prepared",
+        action="store_true",
+        help="Also check the two prepared replay inputs and all four adapter configurations.",
+    )
+    args = parser.parse_args()
+    if sys.version_info < (3, 10):
+        parser.error("Python 3.10 or later is required.")
+    if args.prepared:
+        if not shutil.which("node"):
+            parser.error("--prepared requires Node.js.")
+        for record in ("jehor", "zaspar"):
+            if not (ROOT / "initial-practice" / f"{record}-practice.zip").is_file():
+                parser.error(f"Prepare {record} with lab.py first. See README.md.")
+
+    # The embedded release fixture includes the checked build and its source.
+    from evidence.finish import contract
+
+    for record in ("jehor", "zaspar"):
+        contract(record)
+    print("Both map definitions and 40 release files passed verification.", flush=True)
+    python = (sys.executable, "-B")
+    for path in (
+        "checkpoints/verify.py",
+        "../runs/replays/zaspar/verify.py",
+        "../runs/replays/zaspar/search/check_flow.py",
+    ):
+        run(*python, path)
+    for suite in (
+        "watch",
+        "watch/live",
+        "training",
+        "records",
+        "agent",
+        "evidence",
+        "checkpoints",
+    ):
+        print(f"Testing {suite}", flush=True)
+        run(*python, "-m", "unittest", "discover", "-s", suite)
+    if args.prepared:
+        for record in ("jehor", "zaspar"):
+            for mode in ((), ("--challenge",)):
+                run("node", "agent/start.mjs", record, "--check", *mode)
+    print("Offline checks passed. No game or model was launched.")
+
+
+if __name__ == "__main__":
+    main()

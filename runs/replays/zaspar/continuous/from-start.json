@@ -1,0 +1,16 @@
+{
+ "id": "checkpoint-j71f3l8j",
+ "pid": 69838,
+ "state": "completed",
+ "start": 1797959281.9712331,
+ "updated": 1797962259.951744,
+ "action": 115464,
+ "raw_tick": 18295718,
+ "last": 115464,
+ "reason": "",
+ "verified_prefix_ticks": 18294968,
+ "parts": 100,
+ "launches": 1,
+ "mode": "continuous practice",
+ "start_sha": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19"
+}

@@ -1,0 +1,222 @@
+{
+  "selection": {
+    "save": "checkpoint-y5mho2ai",
+    "seed": 22,
+    "goalMinute": 68,
+    "engineTests": 12,
+    "firstResults": [
+      "checkpoint-gas1whvs",
+      "checkpoint-5ph16xhj",
+      "checkpoint-74almtlz",
+      "checkpoint-qxhwb91u",
+      "checkpoint-5oz5usxf",
+      "checkpoint-5vyq3kgg"
+    ],
+    "withFeedback": [
+      [
+        19,
+        20,
+        "plastic",
+        "green",
+        "red",
+        "steam",
+        "plates",
+        "sulfur",
+        "engines"
+      ],
+      [
+        18,
+        20,
+        "green",
+        "plastic",
+        "red",
+        "sulfur",
+        "steam",
+        "plates",
+        "engines"
+      ],
+      [
+        19,
+        18,
+        "steam",
+        "green",
+        "red",
+        "sulfur",
+        "plates",
+        "plastic",
+        "engines"
+      ],
+      [
+        18,
+        24,
+        "green",
+        "plates",
+        "steam",
+        "sulfur",
+        "red",
+        "plastic",
+        "engines"
+      ],
+      [
+        18,
+        18,
+        "plates",
+        "green",
+        "red",
+        "sulfur",
+        "steam",
+        "plastic",
+        "engines"
+      ],
+      [
+        19,
+        12,
+        "plastic",
+        "steam",
+        "green",
+        "red",
+        "sulfur",
+        "plates",
+        "engines"
+      ]
+    ],
+    "withoutFeedback": [
+      [
+        19,
+        20,
+        "plastic",
+        "green",
+        "red",
+        "steam",
+        "plates",
+        "sulfur",
+        "engines"
+      ],
+      [
+        18,
+        20,
+        "green",
+        "plastic",
+        "red",
+        "sulfur",
+        "steam",
+        "plates",
+        "engines"
+      ],
+      [
+        19,
+        18,
+        "steam",
+        "green",
+        "red",
+        "sulfur",
+        "plates",
+        "plastic",
+        "engines"
+      ],
+      [
+        18,
+        24,
+        "green",
+        "plates",
+        "red",
+        "sulfur",
+        "steam",
+        "plastic",
+        "engines"
+      ],
+      [
+        18,
+        18,
+        "plates",
+        "green",
+        "red",
+        "sulfur",
+        "steam",
+        "plastic",
+        "engines"
+      ],
+      [
+        19,
+        12,
+        "steam",
+        "plastic",
+        "green",
+        "red",
+        "sulfur",
+        "plates",
+        "engines"
+      ]
+    ],
+    "changed": 2,
+    "exactOrderMatch": true
+  },
+  "pruning": {
+    "prior": "checkpoint-otjm5ney",
+    "skipped": "checkpoint-ztcs7u13",
+    "save": "checkpoint-0dk97aop",
+    "moves": 1198,
+    "cause": "short:coal:1/2",
+    "prefixSha256": "2b435d3da373143e055522b3b8080a4ff208a31afc06d648e3e6bcc419a316b3"
+  },
+  "reuse": {
+    "save": "checkpoint-d_fq0shh",
+    "fromTick": 271053,
+    "prefixes": [
+      {
+        "name": "labs75-redistribute",
+        "id": "checkpoint-9x9m5xtu",
+        "moves": 4396,
+        "samePrefix": 0
+      },
+      {
+        "name": "reuse8-wire64",
+        "id": "checkpoint-o1mnu149",
+        "moves": 4476,
+        "samePrefix": 4396
+      },
+      {
+        "name": "next56",
+        "id": "checkpoint-l65w3_hm",
+        "moves": 4698,
+        "samePrefix": 4476
+      }
+    ],
+    "checkpointOnly": [
+      {
+        "name": "next56",
+        "id": "checkpoint-l65w3_hm",
+        "minute": 90,
+        "iron": 36826,
+        "blueMade": 136,
+        "blueUsed": 121,
+        "mining": 0,
+        "boilerCoal": 0
+      },
+      {
+        "name": "spare56-early",
+        "id": "checkpoint-tt0472i6",
+        "minute": 90,
+        "iron": 37001,
+        "blueMade": 136,
+        "blueUsed": 128,
+        "mining": 19,
+        "boilerCoal": 20
+      },
+      {
+        "name": "spare56-later",
+        "id": "checkpoint-psi2pr0d",
+        "minute": 90,
+        "iron": 37001,
+        "blueMade": 136,
+        "blueUsed": 128,
+        "mining": 19,
+        "boilerCoal": 19
+      }
+    ],
+    "ZasparAt90": {
+      "iron": 255272,
+      "blueMade": 2126
+    }
+  }
+}

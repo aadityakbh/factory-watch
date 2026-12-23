@@ -1,0 +1,86 @@
+{
+  "name": "cycle80-east",
+  "chain": [
+    "checkpoint-zhy4h7cb",
+    "checkpoint-m3otqlzu",
+    "checkpoint-pafbzfzf",
+    "checkpoint-pn7c5l1t",
+    "checkpoint-v7kbvjar",
+    "checkpoint-o76rz3v5",
+    "checkpoint-fb54yvet",
+    "checkpoint-hzbthraj",
+    "checkpoint-zzzr5gwl",
+    "checkpoint-8lkfgime",
+    "checkpoint-ci252hyx",
+    "checkpoint-meuemdex",
+    "checkpoint-vksantp3",
+    "checkpoint-1ilk1xfb",
+    "checkpoint-y5mho2ai",
+    "checkpoint-u_x_4nlf",
+    "checkpoint-xr3ad0pf"
+  ],
+  "snapshot": "8a054d664dd5e7ace9dfd31016051feb52cb3bff537c37c02f7b3b444fcda8ad",
+  "verified": [
+    "decision.txt",
+    "route.jsonl",
+    "supply.jsonl",
+    "machines.jsonl",
+    "gates.jsonl"
+  ],
+  "result": {
+    "id": "checkpoint-rgh5ak5y",
+    "checkpoint": null,
+    "start": 1797978153.870792,
+    "seconds": 290.753,
+    "state": "passed",
+    "reason": "",
+    "minute": 82,
+    "step": 4204,
+    "last_tick": 269621,
+    "measured": {
+      "tick": 295200,
+      "step": 4205,
+      "iron": 34990,
+      "copper": 8991,
+      "red": 1185,
+      "coal": 12832,
+      "drills": 79,
+      "fuel": 10,
+      "installed": 66,
+      "mining": 13,
+      "powered": 66,
+      "gears": 4013,
+      "wire": 6846,
+      "circuits": 1925,
+      "steel": true,
+      "research": "-",
+      "progress": 0,
+      "steam": 8
+    },
+    "decision": "8e44d33991fd939547d9a55524a7eb33c6886dbd76f7ea562c57166f5b9ea9e3"
+  },
+  "matches": {
+    "decision.txt": {
+      "lines": 294449,
+      "sha256": "8e44d33991fd939547d9a55524a7eb33c6886dbd76f7ea562c57166f5b9ea9e3"
+    },
+    "route.jsonl": {
+      "lines": 5248,
+      "sha256": "b4776f9476e2784da3cb4cc806393fda5b07fea9a762f00e1ff8ebb2f4fffbc2"
+    },
+    "supply.jsonl": {
+      "lines": 82,
+      "sha256": "be8ed142b2ce5f4dde6f6ff956c250e7177f9b20f8424b35a3d8e216314defa7"
+    },
+    "machines.jsonl": {
+      "lines": 82,
+      "sha256": "a2fa311ccc424faf56042b725754ab62808bf8a67a630656fc83321086eb688c"
+    },
+    "gates.jsonl": {
+      "lines": 63,
+      "sha256": "76201bab04e75baddf21287d53a9af7d3f55530f1bdd633205aa9f6eba5570b4"
+    }
+  },
+  "plan_sha256": "4bfbcad2fbcc1ce97033706b607e508ae7956e4b9bf5f5a91d6b20992b2c85d9",
+  "advancedOilBy": 77
+}

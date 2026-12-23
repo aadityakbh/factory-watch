@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Factory Watch · Six games</title>
+    <link rel="stylesheet" href="/current.css" />
+    <script defer src="/current.js"></script>
+  </head>
+  <body class="fwBody">
+    <header class="fwNow">
+      <div class="fwTop">
+        <b class="fwBrand">Factory Watch</b>
+        <span class="fwStatus" id="status">Connecting</span>
+        <nav aria-label="Views">
+          <button id="home" class="active" aria-current="page">Watch</button>
+          <a href="/swarm" class="fwBack">Swarm archive ↗</a>
+        </nav>
+      </div>
+    </header>
+    <main class="fwNow wrap">
+      <div class="fwRow">
+        <h1 id="title">Game wall</h1>
+        <b class="fwCount" id="total"></b>
+      </div>
+      <p class="fwSub" id="detail"></p>
+      <div id="controls" hidden>
+        <select id="batch" aria-label="Trial group"></select>
+        <button id="play">Play</button>
+        <input type="range" id="tick" aria-label="Map clock" step="1" />
+        <output for="tick" id="clock"></output>
+        <button id="end">End</button>
+      </div>
+      <section class="fwGrid" id="slots" aria-label="Games"></section>
+      <small class="fwFoot" id="foot" role="status"></small>
+    </main>
+  </body>
+</html>

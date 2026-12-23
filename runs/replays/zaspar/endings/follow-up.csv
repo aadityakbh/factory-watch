@@ -1,0 +1,21 @@
+Case,Outcome,Engine seconds,Map tick of victory,Ticks saved through launch,Game seconds saved,Ticks waiting for advanced circuits,Ticks in test,Entities lost,Cause of failure
+original,Launch,9.826,18295630,0,0.0,7465,26938,6,
+pair,Launch,9.76,18295658,-28,-0.467,2772,26966,6,
+triple,Launch,10.165,18295650,-20,-0.333,1702,26958,6,
+pairSteel,Launch,9.968,18295567,63,1.05,2103,26875,6,
+tripleSteel,Launch,9.819,18295559,71,1.183,1039,26867,6,
+first,Stopped,10.921,,,,,23614,59,Engineer died
+wire6,Launch,10.951,18292305,3325,55.417,1199,23613,45,
+wire10,Stopped,10.507,,,,,22138,41,short:processing-unit:1/3
+plastic6,Launch,10.871,18292307,3323,55.383,0,23615,6,
+plastic10,Launch,11.099,18292398,3232,53.867,1673,23706,6,
+wire6repeat,Launch,9.227,18292305,3325,55.417,1199,23613,45,
+wire4,Stopped,9.268,,,,,23802,51,Engineer died
+wire8,Launch,9.167,18292305,3325,55.417,1356,23613,57,
+wire6soon,Launch,9.12,18292305,3325,55.417,1199,23613,45,
+wire6after,Launch,9.233,18292396,3234,53.9,2015,23704,51,
+plastic6repeat,Launch,11.105,18292307,3323,55.383,0,23615,6,
+plastic4,Launch,11.078,18292307,3323,55.383,0,23615,6,
+plastic8,Launch,11.166,18292307,3323,55.383,1112,23615,6,
+plastic6after,Launch,11.24,18292308,3322,55.367,87,23616,6,
+plastic8after,Launch,11.183,18292308,3322,55.367,1815,23616,6,

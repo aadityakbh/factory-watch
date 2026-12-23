@@ -1,0 +1,8 @@
+{"step":3713,"raw_tick":210758,"action":"craft","event":"done","position":{"x":13.44140625,"y":-60.44140625},"request":{"item":"inserter","count":64}}
+{"step":3714,"raw_tick":210759,"action":"craft","event":"done","position":{"x":13.44140625,"y":-60.44140625},"request":{"item":"transport-belt","count":32}}
+{"step":3715,"raw_tick":210760,"action":"craft","event":"done","position":{"x":13.44140625,"y":-60.44140625},"request":{"item":"iron-gear-wheel","count":64}}
+{"step":3716,"raw_tick":210761,"action":"extract","event":"wait","position":{"x":13.44140625,"y":-60.44140625},"request":{"item":"engine-unit","count":12,"entity":{"x":11,"y":-56}},"why":"short:engine-unit:2/12"}
+{"step":3716,"raw_tick":211752,"action":"extract","event":"wait","position":{"x":13.44140625,"y":-60.44140625},"request":{"item":"engine-unit","count":12,"entity":{"x":11,"y":-56}},"why":"short:engine-unit:3/12"}
+{"step":3716,"raw_tick":212952,"action":"extract","event":"wait","position":{"x":13.44140625,"y":-60.44140625},"request":{"item":"engine-unit","count":12,"entity":{"x":11,"y":-56}},"why":"short:engine-unit:4/12"}
+{"step":3716,"raw_tick":214061,"action":"extract","event":"blocked","position":{"x":13.44140625,"y":-60.44140625},"request":{"item":"engine-unit","count":12,"entity":{"x":11,"y":-56}},"why":"short:engine-unit:4/12"}
+{"event":"measurement","tick":212400,"green_used":641,"iron":29104,"research":"sulfur-processing","research_progress":0.9676339303341273,"engines":11,"sulfur":0,"sulfur_held":0}

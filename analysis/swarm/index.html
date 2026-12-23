@@ -1,0 +1,2495 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Factory Watch • Swarm analysis</title>
+<style>
+:root {
+  color-scheme:light;
+  --paper:#f5f5ef; --card:#fff; --ink:#142f37; --muted:#526670; --line:#dce2df;
+  --teal:#00786b; --blue:#395bb6; --rust:#ad501b; --soft:#e0f2ea; --warm:#f8efe4;
+  --track:#eaeeec; --mono:ui-monospace,"SFMono-Regular",Consolas,monospace;
+}
+* {box-sizing:border-box}
+body {margin:0; background:var(--paper); color:var(--ink); font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-variant-numeric:tabular-nums}
+nav {background:#123339; color:#fbfff9}
+main, .nav-inner {width:min(1170px,93%); margin:auto}
+.nav-inner, .row {display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap}
+.nav-inner {min-height:64px; padding:12px 0}
+.brand, .legend, .switch, .tabs {display:flex; gap:10px; align-items:center; flex-wrap:wrap}
+.brand {font-weight:680; letter-spacing:-.03em; font-size:18px}
+.brand span {margin-left:5px; padding-left:15px; border-left:1px solid #537374; font-weight:460; color:#bed6d2}
+.stamp, .label, code, .small {font:12px/1.45 var(--mono)}
+.stamp {color:#c1d7d0}
+header {padding:36px 0 24px}
+h1,h2,h3,p {margin:0}
+h1,h2,h3 {line-height:1.16; letter-spacing:-.036em}
+h1 {font-size:clamp(33px,4.25vw,55px); font-weight:680; margin:12px 0}
+h2 {font-size:clamp(22px,2.15vw,29px); font-weight:650}
+h3 {font-size:18px}
+p {color:var(--muted)}
+header p {font-size:17px; max-width:815px}
+.label {color:var(--teal); letter-spacing:.105em; text-transform:uppercase; font-weight:650}
+code {color:var(--ink); overflow-wrap:anywhere}
+.grid {display:grid; grid-template-columns:minmax(0,2.12fr) minmax(265px,1fr); gap:18px}
+.grid.lower {grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+section,aside {min-width:0; background:var(--card); border:1px solid var(--line); border-radius:15px; padding:24px; margin-bottom:18px}
+section>p, aside>p {margin:10px 0 18px; font-size:14px}
+aside {display:flex; flex-direction:column}
+aside h2 {margin-top:10px}
+.tabs {gap:2px; background:var(--track); border-radius:9px; padding:4px}
+button, select {cursor:pointer; line-height:1.35;  font-family:inherit; font-weight:600; font-size:13px; color:var(--ink); border:1px solid var(--line); border-radius:7px; background:var(--card); padding:8px 10px; max-width:100%}
+.tabs button {background:none; border:0}
+.tabs [aria-pressed=true] {background:var(--card); box-shadow:0 1px 3px #152c3924; color:var(--teal)}
+button:hover {color:var(--teal)}
+:focus-visible {outline:3px solid var(--blue); outline-offset:3px}
+input {accent-color:var(--teal)}
+.switch {font-size:13px; gap:6px; cursor:pointer}
+.switch input {width:16px; height:16px}
+.plot-title {margin:22px 0 2px}
+.legend {margin:12px 0; gap:10px 21px; font-size:13px}
+.legend strong {font-size:19px; margin-left:5px}
+.key {display:inline-block; width:10px; height:10px; margin-right:5px; background:currentColor; border-radius:50%}
+.a {color:var(--teal)}
+.b {color:var(--blue)}
+.c {color:var(--rust)}
+#chart {display:block; width:100%; height:242px; overflow:visible; cursor:crosshair}
+#chart text {fill:var(--muted); font:11px var(--mono)}
+.readout {display:flex; align-items:center; gap:12px; margin:8px 0 12px}
+.readout input {min-width:70px; flex:1; cursor:ew-resize}
+output {min-width:98px; font:600 12px var(--mono); color:var(--teal); padding:7px; background:var(--soft); border-radius:5px; text-align:center}
+.note {font-size:13px; padding-top:12px; border-top:1px solid var(--line); margin:0}
+.signal {border-top:1px solid var(--line); padding:17px 0 12px}
+.signal b {font-size:25px; font-weight:650; letter-spacing:-.045em}
+.signal p {font-size:13px; margin-top:9px}
+.cells {display:grid; grid-template-columns:repeat(22,minmax(0,1fr)); gap:3px; margin:8px 0}
+.cells i {background:var(--teal); border-radius:1.5px; height:11px}
+.cells .off {background:#d8874a}
+.cells .empty {background:var(--line)}
+#labs {grid-template-columns:repeat(11,minmax(0,1fr))}
+#labs i {height:16px}
+.callout {padding:14px; background:var(--warm); border-radius:9px; font-size:14px; margin-top:auto}
+.callout b {display:block; color:var(--rust); margin-bottom:3px}
+.kpi {display:grid; grid-template-columns:repeat(4,1fr); margin:16px 0; gap:10px}
+.kpi div {border-left:2px solid var(--line); padding-left:10px; line-height:1.2; font-size:12px; color:var(--muted)}
+.kpi b {display:block; font-size:clamp(22px,2.5vw,32px); color:var(--ink); font-weight:640; margin-bottom:5px; letter-spacing:-.045em}
+.stack {display:flex; height:11px; border-radius:3px; overflow:hidden; margin-bottom:12px}
+.stack i {background:var(--teal)}
+.stack i:nth-child(2) {background:#d8874a}
+.stack i:nth-child(3) {background:var(--blue)}
+table {width:100%; font-size:13px; border-collapse:collapse}
+th,td {text-align:right; padding:7px 4px; border-bottom:1px solid var(--line)}
+th {font-size:12px; color:var(--muted); font-weight:560; vertical-align:bottom}
+th:first-child,td:first-child {text-align:left; padding-left:0}
+tr:last-child td {border:0}
+td code {font-size:12px}
+#routes td:nth-child(2) {width:32%}
+.bar {display:block; height:10px; border-radius:2px; background:var(--track); overflow:hidden}
+.bar i {display:block; height:100%; background:#94b0e7}
+.bar i i {background:var(--teal)}
+#routes tr:last-child {font-weight:650; color:var(--teal); background:var(--soft)}
+#routes tr:hover {background:var(--soft)}
+#reasons {margin:14px 0}
+.cause {display:grid; grid-template-columns:1.65fr 1fr 38px; align-items:center; gap:10px; font-size:13px; margin:9px 0}
+.cause strong {text-align:right; font-weight:580}
+.cause i {background:#d8874a}
+.compare {display:grid; grid-template-columns:1fr 1.35fr; align-items:center; gap:28px}
+.compare h2 {margin:9px 0}
+.compare p {font-size:14px}
+.compare tbody tr:first-child {background:var(--soft)}
+.small {color:var(--muted)}
+details {border-top:1px solid var(--line); padding-top:14px; font-size:14px}
+summary {cursor:pointer; font-weight:600}
+details p {margin-top:10px}
+footer {display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between; align-items:center; padding:10px 0 36px; color:var(--muted); font-size:13px}
+footer div {max-width:790px}
+a {color:var(--teal)}
+[hidden] {display:none!important}
+@media(max-width:920px){
+ .grid,.grid.lower {grid-template-columns:minmax(0,1fr)}
+ .grid {gap:0}
+ .compare {grid-template-columns:1fr}
+ .cells {max-width:420px}
+ .signal {padding:10px 0}
+}
+@media(max-width:580px){
+ main,.nav-inner {width:94%}
+ .nav-inner {gap:6px}
+ header {padding:24px 3px 18px}
+ header p {font-size:15px}
+ section,aside {padding:15px; border-radius:11px; margin-bottom:12px}
+ .tabs button {padding:8px}
+ .stamp {font-size:11px}
+ .brand {font-size:16px}
+ .plot-title {margin-top:15px}
+ .legend {gap:0 12px; font-size:12px}
+ .legend strong {font-size:16px}
+ #chart {height:205px}
+ .row {gap:10px}
+ #routes td:first-child {width:39%; overflow-wrap:anywhere}
+ #routes td:nth-child(2) {width:22%}
+ td code {font-size:10.5px}
+ td,th {font-size:11px; padding:7px 2px}
+ .kpi {grid-template-columns:1fr 1fr}
+ .cause {font-size:12px; gap:6px}
+ .compare {gap:15px}
+}
+@media(prefers-color-scheme:dark){
+ :root {color-scheme:dark; --paper:#132124; --card:#1a3034; --ink:#e2f0ef; --muted:#b4c7c8; --line:#385155; --teal:#6bdbc7; --blue:#96b0ff; --rust:#f0b57a; --warm:#403328; --soft:#1c4745; --track:#2a4449}
+ .bar i {background:#657bb8}
+}
+.fw-study {
+  --focus:#245fc5; --orig:#77879d; --muted:#52647a; --ink:#172b46;
+  --track:#edf1f5; --rule:#d9e0ea; --tint:#eef4ff;
+  font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-variant-numeric:tabular-nums; color:var(--ink); text-align:left;
+}
+.fw-study .fw-options {display:flex; flex-wrap:wrap; gap:8px; padding:0; margin-bottom:20px}
+.fw-study .fw-options button, #swarmPanel .fw-study .fw-options button {
+  background:none; font:550 13px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color:var(--muted); padding:7px 12px; white-space:normal; cursor:pointer; border-radius:7px;
+  border:1px solid var(--rule); margin:0;
+}
+.fw-study .fw-options button[aria-pressed=true], #swarmPanel .fw-study .fw-options button[aria-pressed=true] {
+  background:var(--tint); border-color:var(--focus); color:var(--focus);
+}
+.fw-study .fw-options button:hover, #swarmPanel .fw-study .fw-options button:hover {color:var(--focus)}
+.fw-study h2, #swarmPanel .fw-study h2 {font:650 clamp(24px,2.45vw,35px)/1.15 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; letter-spacing:-.04em; margin:0 0 10px; color:var(--ink)}
+.fw-study p, #swarmPanel .fw-study p {margin:0; max-width:900px; color:var(--muted); font-size:15px; line-height:1.5}
+.fw-study .fw-charts {display:grid; grid-template-columns:1fr 1fr; margin:24px 0 18px; column-gap:5%}
+.fw-study .fw-measure {display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; column-gap:12px; margin-bottom:12px}
+.fw-study .fw-measure b {font-size:17px; line-height:1.35; letter-spacing:-.025em}
+.fw-study .fw-measure span {font-size:13px; color:var(--muted)}
+.fw-study .fw-reading {display:grid; grid-template-columns:60px 1fr 94px; gap:10px; align-items:center; font-size:14px; margin:6px 0}
+.fw-study .fw-reading b {text-align:right; font-size:16px; font-weight:620}
+.fw-study .fw-after {color:var(--focus); font-weight:550}
+.fw-study .fw-track {background:var(--track); border-radius:3px; overflow:hidden; display:flex; height:16px; gap:3px}
+.fw-study .fw-labs {background:none}
+.fw-study .fw-track i {display:block; background:var(--track); border-radius:2px; height:100%}
+.fw-study .fw-labs i {flex:1}
+.fw-study .fw-track i.fw-filled {background:var(--orig)}
+.fw-study .fw-after i.fw-filled {background:var(--focus)}
+.fw-study p.fw-result, #swarmPanel .fw-study p.fw-result {color:var(--ink); max-width:970px}
+.fw-study details, #swarmPanel .fw-study details {border:0; margin:12px 0 0; padding:0}
+.fw-study details p, #swarmPanel .fw-study details p {font-size:13px; margin-top:7px}
+.fw-study details summary {font-weight:550; font-size:13px; color:var(--focus); cursor:pointer}
+.fw-study .fw-ids {font-family:ui-monospace,monospace; overflow-wrap:anywhere}
+@media (max-width:840px) {
+  .fw-study .fw-charts {grid-template-columns:1fr; gap:15px}
+  .fw-study .fw-reading {grid-template-columns:52px 1fr 85px; gap:7px; font-size:13px}
+  .fw-study .fw-reading b {font-size:14px}
+}
+@media (max-width:600px) {
+  .fw-study .fw-options {display:grid; grid-template-columns:1fr 1fr; gap:6px}
+  .fw-study .fw-options button, #swarmPanel .fw-study .fw-options button {font-size:12px; padding:7px 3px}
+  .fw-study .fw-track {gap:2px}
+  .fw-study .fw-measure b {font-size:16px}
+  .fw-study p, #swarmPanel .fw-study p {font-size:14px}
+}
+.fw-feedback {display:grid;grid-template-columns:1fr 1fr;column-gap:5%;row-gap:15px;border-top:1px solid #d9e0ea;padding-top:18px;margin-top:20px}
+.fw-feedback h3, #swarmPanel .fw-feedback h3 {font-size:16px;line-height:1.35;letter-spacing:-.025em;margin:0 0 6px;color:inherit}
+.fw-feedback p, #swarmPanel .fw-feedback p {font-size:14px;line-height:1.5;margin:0;color:inherit}
+@media(max-width:840px){.fw-feedback{grid-template-columns:1fr}}
+
+.fw-study {--focus:var(--teal); --muted:#52647a; --ink:#162f37; --tint:var(--soft)}
+#findings {margin-top:22px; padding:clamp(18px,2.8vw,34px)}
+.study-head {display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.study-head span {font-size:13px;color:var(--muted)}
+#production {margin:28px 0 16px}
+#production p {max-width:920px;font-size:15px;margin-top:9px}
+@media(prefers-color-scheme:dark) {
+ .fw-study {--ink:#e2f0ef; --muted:#b4c7c8;--track:#2a4449;--rule:#385155;--orig:#8295aa}
+ .fw-feedback {border-color:var(--line)}
+}
+#moreCauses {margin-bottom:14px}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <div class="brand" role="heading" aria-level="1">
+      <svg width="27" height="26" viewBox="0 0 27 26" aria-hidden="true">
+        <path fill="#82dcc4" d="M1 15h6v10H1zm9-6h6v16h-6zm9-8h6v24h-6z"/>
+        <path fill="#eeb36c" d="M1 6h6v6H1z"/>
+      </svg>
+      Factory Watch <span>Swarm analysis</span>
+    </div>
+    <div class="stamp">22 DEC 2026 &nbsp; / &nbsp; 18:39 ET &nbsp; / &nbsp; FACTORIO 2.1.28</div>
+  </div>
+</nav>
+<main>
+<section id="findings">
+  <div class="study-head">
+    <div class="label">Four route comparisons</div>
+    <span>Each pair starts from the same saved factory on Zaspar’s map.</span>
+  </div>
+  <div id="swFindings"></div>
+  <div class="fw-feedback">
+  <div>
+    <h3>What carried over between runs?</h3>
+    <p>Each game had one engineer. The next attempt could load a saved factory and reuse the part of the route that worked. The scheduler also skipped eight plans that would have repeated a known failure.</p>
+  </div>
+  <div>
+    <h3>Did the scores change what the bot tried?</h3>
+    <p>Yes. With the same map and search seed, the first six scores changed two of the next six routes. One used one extra green pack. The other tied. Both sets finished all six routes with the same best research result.</p>
+  </div>
+</div>
+</section>
+<div id="production">
+  <h2>Blue science production stopped at minute 93</h2>
+  <p>The longer route made 262 blue packs. Over the next 13 game minutes the factory made no more. Use the slider to inspect a minute or switch to a separate pair of 72-minute routes.</p>
+</div>
+<noscript>Enable JavaScript to inspect the recorded measurements.</noscript>
+<div class="grid">
+<section aria-label="Production over time">
+  <div class="row">
+    <div class="tabs" role="group" aria-label="Experiment">
+      <button id="long" aria-pressed="true">106-minute run</button>
+      <button id="industry" aria-pressed="false">72-minute routes</button>
+    </div>
+    <label class="switch"><input type="checkbox" id="reference"> Show human reference</label>
+  </div>
+  <div class="row plot-title">
+    <h2 id="metricTitle">Blue science packs</h2>
+    <select id="metric" aria-label="Production metric" hidden>
+      <option value="blue_made">Blue packs made</option>
+      <option value="blue_used">Blue packs used</option>
+      <option value="green_used">Green packs used</option>
+      <option value="iron">Iron plates</option>
+      <option value="copper">Copper plates</option>
+      <option value="circuits">Electronic circuits</option>
+    </select>
+  </div>
+  <div id="legend" class="legend" aria-live="polite"></div>
+  <svg id="chart" role="img" aria-label="Cumulative science production and consumption"></svg>
+  <label class="readout"><output id="minute" for="time"></output><input id="time" aria-label="Game minute" type="range" min="0" step="1"></label>
+  <p class="note" id="chartNote"></p>
+</section>
+<aside>
+  <div class="label">Final reading &nbsp; / &nbsp; Minute 106</div>
+  <h2>Why the drills were idle</h2>
+  <p>All 66 drills had power. Forty-eight had nowhere to put the ore they mined.</p>
+  <div class="signal">
+    <div class="row"><h3>Drills mining</h3><b id="drillCount"></b></div>
+    <div class="cells" id="drills" aria-hidden="true"></div>
+    <p>48 waited for output space. Two had exhausted their deposits.</p>
+  </div>
+  <div class="signal">
+    <div class="row"><h3>Labs working</h3><b id="labCount"></b></div>
+    <div class="cells" id="labs" aria-hidden="true"></div>
+    <p>Seven lacked at least one required science pack.</p>
+  </div>
+  <div class="callout"><b>A test for the next run</b>Start from the same save and change only furnace pickups. Measure active drills and blue packs used at the same deadline.</div>
+</aside>
+</div>
+<div class="grid lower">
+<section>
+  <div class="row">
+    <h2>Routes at the same minute</h2>
+    <div class="tabs" role="group" aria-label="Comparison minute">
+      <button id="m68" aria-pressed="false">68</button>
+      <button id="m70" aria-pressed="true">70</button>
+    </div>
+  </div>
+  <p>Each row is a separate replay from the initial world. Switch minutes to see how much blue science the labs had used. Two minutes were enough to reverse the ranking of the second and third routes.</p>
+  <div class="legend"><span><i class="key a"></i>Used in labs</span><span><i class="key" style="color:#94b0e7"></i>Made but unused</span></div>
+  <table>
+    <thead><tr><th>Route</th><th id="deadline">Minute 70</th><th>Made</th><th>Used</th></tr></thead>
+    <tbody id="routes"></tbody>
+  </table>
+  <p id="rankNote" class="note"></p>
+</section>
+<section>
+  <h2>What the queues recorded</h2>
+  <p>A pass means the engineer completed the assigned steps on time. The 2,362 attempts include repeats and different deadlines. They cannot tell us how often a bot wins a game.</p>
+  <div class="kpi" id="counts"></div>
+  <div class="stack" id="stack" aria-hidden="true"></div>
+  <div class="row">
+    <label for="reason" class="label">Reasons</label>
+    <select id="reason">
+      <option value="causes">Route stops</option>
+      <option value="system_causes">System stops</option>
+      <option value="skip_causes">Prelaunch skips</option>
+    </select>
+  </div>
+  <div id="reasons"></div>
+  <button id="moreCauses" aria-expanded="false">Show all reasons</button>
+  <p id="reasonNote" class="note"></p>
+  <details><summary>How many runs started from a save?</summary>
+    <p>2,242 attempts resumed from a save. The other 120 started at the beginning. Separate from these attempts, the queue skipped 15 infeasible plans and eight with the same save, controller and previously blocked sequence of actions.</p>
+    <p>From 16:48 Eastern through the cutoff, 26 replays matched five joined logs byte for byte. The 106-minute route matched 5,995 planned actions and 380,849 controller decisions.</p>
+  </details>
+</section>
+</div>
+<section class="compare">
+  <div>
+    <div class="label">Controlled comparison &nbsp; / &nbsp; Minute 68</div>
+    <h2>One extra pack across six routes</h2>
+    <p>The fourth choice sent the engineer to the boilers before red science. The labs used 825 green packs instead of 824. That one pack lifted average advanced circuit research by <strong id="delta"></strong> percentage points. Both groups reached the same best result.</p>
+  </div>
+  <div>
+    <table>
+      <thead><tr><th>Feedback</th><th>Changed</th><th>Finished</th><th>Mean research</th></tr></thead>
+      <tbody id="feedback"></tbody>
+    </table>
+    <p class="note">“Changed” counts replacements relative to the recorded choices. Means include completed routes only. The groups share trials. The ledger contains 24 original trials and excludes five additional controls.</p>
+  </div>
+</section>
+<footer>
+  <div>One known map with assisted controls. The <a href="https://www.speedrun.com/factorio/runs/yvk04e8m" target="_blank" rel="noreferrer">Zaspar reference</a> ran on 2.0.77. Times are in game. These routes stop before launch. The separate scripted victory is outside this comparison.</div>
+  <button id="export" type="button">Download data ↓</button>
+</footer>
+</main>
+<script type="application/json" id="snapshot">
+{
+  "captured_at": "2026-12-22T18:39:00-05:00",
+  "scope": "Nine scheduler histories on one practice map. Each run controls a single engineer. The separate repeatability controls are excluded.",
+  "operations": {
+    "passed": 1718,
+    "cut": 625,
+    "infrastructure": 19,
+    "pruned": 23,
+    "causes": [
+      {
+        "cause": "Insufficient quantity",
+        "count": 340
+      },
+      {
+        "cause": "Full inventory or destination",
+        "count": 81
+      },
+      {
+        "cause": "Empty source",
+        "count": 52
+      },
+      {
+        "cause": "Missing item",
+        "count": 44
+      },
+      {
+        "cause": "Cannot craft",
+        "count": 28
+      },
+      {
+        "cause": "Cannot build",
+        "count": 18
+      },
+      {
+        "cause": "Missing entity",
+        "count": 11
+      },
+      {
+        "cause": "Missing mining target",
+        "count": 10
+      },
+      {
+        "cause": "Still approaching",
+        "count": 10
+      },
+      {
+        "cause": "Blocked transfer",
+        "count": 8
+      },
+      {
+        "cause": "Out of reach",
+        "count": 7
+      },
+      {
+        "cause": "Research rejected",
+        "count": 6
+      },
+      {
+        "cause": "Still transferring",
+        "count": 4
+      },
+      {
+        "cause": "Locked action",
+        "count": 4
+      },
+      {
+        "cause": "Still mining",
+        "count": 1
+      },
+      {
+        "cause": "Still crafting",
+        "count": 1
+      }
+    ],
+    "system_causes": [
+      {
+        "cause": "Coal transfer check",
+        "count": 12
+      },
+      {
+        "cause": "Startup timeout",
+        "count": 3
+      },
+      {
+        "cause": "Command time limit",
+        "count": 3
+      },
+      {
+        "cause": "Decision log timeout",
+        "count": 1
+      }
+    ],
+    "skip_causes": [
+      {
+        "cause": "Preflight check",
+        "count": 15
+      },
+      {
+        "cause": "Repeated blocked prefix",
+        "count": 8
+      }
+    ],
+    "terminal": 2362,
+    "first_result_at": "2026-12-22T11:59:39.719-05:00",
+    "last_result_at": "2026-12-22T18:38:28.001-05:00",
+    "checkpoint_attempts": 2242,
+    "matches_since_1648": 26
+  },
+  "progression": [
+    {
+      "route": "give70-2-1",
+      "blue_made": 8,
+      "blue_used": 8,
+      "iron": 30757,
+      "mining": 6,
+      "made_at_68": 8,
+      "used_at_68": 8,
+      "advanced_oil_complete": false
+    },
+    {
+      "route": "finish40-extra",
+      "blue_made": 40,
+      "blue_used": 40,
+      "iron": 33009,
+      "mining": 13,
+      "made_at_68": 40,
+      "used_at_68": 21,
+      "advanced_oil_complete": false
+    },
+    {
+      "route": "labs52-fast",
+      "blue_made": 52,
+      "blue_used": 44,
+      "iron": 30757,
+      "mining": 6,
+      "made_at_68": 28,
+      "used_at_68": 18,
+      "advanced_oil_complete": false
+    },
+    {
+      "route": "iron-shift-54-wave3",
+      "blue_made": 54,
+      "blue_used": 46,
+      "iron": 32973,
+      "mining": 13,
+      "made_at_68": 28,
+      "used_at_68": 17,
+      "advanced_oil_complete": false
+    },
+    {
+      "route": "prior64-hundred-fuel70",
+      "blue_made": 56,
+      "blue_used": 51,
+      "iron": 33010,
+      "mining": 10,
+      "made_at_68": 42,
+      "used_at_68": 27,
+      "advanced_oil_complete": false
+    },
+    {
+      "route": "walk41-refill60",
+      "blue_made": 60,
+      "blue_used": 56,
+      "iron": 33010,
+      "mining": 6,
+      "made_at_68": 56,
+      "used_at_68": 36,
+      "advanced_oil_complete": false
+    },
+    {
+      "route": "plastic59-through",
+      "blue_made": 80,
+      "blue_used": 70,
+      "iron": 33010,
+      "mining": 6,
+      "made_at_68": 56,
+      "used_at_68": 36,
+      "advanced_oil_complete": false
+    },
+    {
+      "route": "mining72-clear59",
+      "blue_made": 80,
+      "blue_used": 70,
+      "iron": 33527,
+      "mining": 38,
+      "made_at_68": 56,
+      "used_at_68": 36,
+      "advanced_oil_complete": false
+    },
+    {
+      "route": "scale12-clear72",
+      "blue_made": 80,
+      "blue_used": 76,
+      "iron": 36915,
+      "mining": 43,
+      "made_at_68": 80,
+      "used_at_68": 57,
+      "advanced_oil_complete": false
+    },
+    {
+      "route": "bridge41-pairs",
+      "blue_made": 80,
+      "blue_used": 76,
+      "iron": 42940,
+      "mining": 52,
+      "made_at_68": 80,
+      "used_at_68": 57,
+      "advanced_oil_complete": false
+    },
+    {
+      "route": "lab39-mid",
+      "blue_made": 80,
+      "blue_used": 76,
+      "iron": 44514,
+      "mining": 56,
+      "made_at_68": 80,
+      "used_at_68": 76,
+      "advanced_oil_complete": true
+    },
+    {
+      "route": "lab21-flow",
+      "blue_made": 80,
+      "blue_used": 76,
+      "iron": 44485,
+      "mining": 52,
+      "made_at_68": 80,
+      "used_at_68": 76,
+      "advanced_oil_complete": true
+    },
+    {
+      "route": "lab21-reserve",
+      "blue_made": 100,
+      "blue_used": 76,
+      "iron": 44400,
+      "mining": 46,
+      "made_at_68": 100,
+      "used_at_68": 76,
+      "advanced_oil_complete": true
+    },
+    {
+      "route": "lab21-deliver",
+      "blue_made": 100,
+      "blue_used": 79,
+      "iron": 44400,
+      "mining": 46,
+      "made_at_68": 100,
+      "used_at_68": 79,
+      "advanced_oil_complete": true
+    }
+  ],
+  "long_run": [
+    {
+      "minute": 65,
+      "blue_made": 70,
+      "blue_used": 46,
+      "iron": 39843,
+      "copper": 10904,
+      "mining": 16,
+      "research": "advanced-oil-processing",
+      "progress_pct": 56.47,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 961,
+      "powered": 66
+    },
+    {
+      "minute": 66,
+      "blue_made": 80,
+      "blue_used": 63,
+      "iron": 40182,
+      "copper": 10904,
+      "mining": 23,
+      "research": "advanced-oil-processing",
+      "progress_pct": 81.79,
+      "reference_blue_made": 524,
+      "reference_blue_used": 374,
+      "green_used": 980,
+      "powered": 66
+    },
+    {
+      "minute": 67,
+      "blue_made": 80,
+      "blue_used": 73,
+      "iron": 41231,
+      "copper": 11119,
+      "mining": 55,
+      "research": "advanced-oil-processing",
+      "progress_pct": 96.01,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 992,
+      "powered": 66
+    },
+    {
+      "minute": 68,
+      "blue_made": 80,
+      "blue_used": 76,
+      "iron": 42314,
+      "copper": 11472,
+      "mining": 45,
+      "research": "advanced-material-processing",
+      "progress_pct": 14.43,
+      "reference_blue_made": 650,
+      "reference_blue_used": 453,
+      "green_used": 1005,
+      "powered": 66
+    },
+    {
+      "minute": 69,
+      "blue_made": 80,
+      "blue_used": 76,
+      "iron": 43419,
+      "copper": 11831,
+      "mining": 57,
+      "research": "advanced-material-processing",
+      "progress_pct": 40.39,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1026,
+      "powered": 66
+    },
+    {
+      "minute": 70,
+      "blue_made": 80,
+      "blue_used": 76,
+      "iron": 44514,
+      "copper": 12186,
+      "mining": 56,
+      "research": "advanced-material-processing",
+      "progress_pct": 68.27,
+      "reference_blue_made": 790,
+      "reference_blue_used": 453,
+      "green_used": 1046,
+      "powered": 66
+    },
+    {
+      "minute": 71,
+      "blue_made": 80,
+      "blue_used": 76,
+      "iron": 45350,
+      "copper": 12544,
+      "mining": 52,
+      "research": "advanced-material-processing",
+      "progress_pct": 84.8,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1054,
+      "powered": 66
+    },
+    {
+      "minute": 72,
+      "blue_made": 80,
+      "blue_used": 76,
+      "iron": 45674,
+      "copper": 12804,
+      "mining": 16,
+      "research": "advanced-material-processing",
+      "progress_pct": 93.93,
+      "reference_blue_made": 924,
+      "reference_blue_used": 453,
+      "green_used": 1062,
+      "powered": 66
+    },
+    {
+      "minute": 73,
+      "blue_made": 94,
+      "blue_used": 82,
+      "iron": 45955,
+      "copper": 12804,
+      "mining": 14,
+      "research": "lubricant",
+      "progress_pct": 6.63,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1072,
+      "powered": 66
+    },
+    {
+      "minute": 74,
+      "blue_made": 108,
+      "blue_used": 92,
+      "iron": 46229,
+      "copper": 12804,
+      "mining": 14,
+      "research": "lubricant",
+      "progress_pct": 25.74,
+      "reference_blue_made": 1058,
+      "reference_blue_used": 453,
+      "green_used": 1082,
+      "powered": 66
+    },
+    {
+      "minute": 75,
+      "blue_made": 136,
+      "blue_used": 105,
+      "iron": 46491,
+      "copper": 12804,
+      "mining": 12,
+      "research": "lubricant",
+      "progress_pct": 51.64,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1095,
+      "powered": 66
+    },
+    {
+      "minute": 76,
+      "blue_made": 136,
+      "blue_used": 119,
+      "iron": 46753,
+      "copper": 12804,
+      "mining": 12,
+      "research": "lubricant",
+      "progress_pct": 77.07,
+      "reference_blue_made": 1188,
+      "reference_blue_used": 577,
+      "green_used": 1108,
+      "powered": 66
+    },
+    {
+      "minute": 77,
+      "blue_made": 164,
+      "blue_used": 135,
+      "iron": 47015,
+      "copper": 12804,
+      "mining": 13,
+      "research": "electric-engine",
+      "progress_pct": 8.44,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1124,
+      "powered": 66
+    },
+    {
+      "minute": 78,
+      "blue_made": 164,
+      "blue_used": 149,
+      "iron": 47279,
+      "copper": 12804,
+      "mining": 14,
+      "research": "electric-engine",
+      "progress_pct": 39.74,
+      "reference_blue_made": 1330,
+      "reference_blue_used": 713,
+      "green_used": 1139,
+      "powered": 66
+    },
+    {
+      "minute": 79,
+      "blue_made": 164,
+      "blue_used": 159,
+      "iron": 47541,
+      "copper": 12804,
+      "mining": 12,
+      "research": "electric-engine",
+      "progress_pct": 63.23,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1149,
+      "powered": 66
+    },
+    {
+      "minute": 80,
+      "blue_made": 164,
+      "blue_used": 163,
+      "iron": 47803,
+      "copper": 12804,
+      "mining": 12,
+      "research": "electric-engine",
+      "progress_pct": 74.73,
+      "reference_blue_made": 1464,
+      "reference_blue_used": 914,
+      "green_used": 1154,
+      "powered": 66
+    },
+    {
+      "minute": 81,
+      "blue_made": 178,
+      "blue_used": 171,
+      "iron": 48065,
+      "copper": 12804,
+      "mining": 13,
+      "research": "electric-engine",
+      "progress_pct": 87.2,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1162,
+      "powered": 66
+    },
+    {
+      "minute": 82,
+      "blue_made": 192,
+      "blue_used": 178,
+      "iron": 48329,
+      "copper": 12804,
+      "mining": 14,
+      "research": "battery",
+      "progress_pct": 6.33,
+      "reference_blue_made": 1598,
+      "reference_blue_used": 1126,
+      "green_used": 1179,
+      "powered": 66
+    },
+    {
+      "minute": 83,
+      "blue_made": 192,
+      "blue_used": 178,
+      "iron": 48591,
+      "copper": 12804,
+      "mining": 12,
+      "research": "battery",
+      "progress_pct": 21.0,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1201,
+      "powered": 66
+    },
+    {
+      "minute": 84,
+      "blue_made": 192,
+      "blue_used": 178,
+      "iron": 48853,
+      "copper": 12804,
+      "mining": 12,
+      "research": "battery",
+      "progress_pct": 35.66,
+      "reference_blue_made": 1728,
+      "reference_blue_used": 1271,
+      "green_used": 1223,
+      "powered": 66
+    },
+    {
+      "minute": 85,
+      "blue_made": 192,
+      "blue_used": 178,
+      "iron": 49476,
+      "copper": 12965,
+      "mining": 44,
+      "research": "battery",
+      "progress_pct": 50.33,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1245,
+      "powered": 66
+    },
+    {
+      "minute": 86,
+      "blue_made": 192,
+      "blue_used": 178,
+      "iron": 50569,
+      "copper": 13192,
+      "mining": 45,
+      "research": "battery",
+      "progress_pct": 65.0,
+      "reference_blue_made": 1870,
+      "reference_blue_used": 1381,
+      "green_used": 1267,
+      "powered": 66
+    },
+    {
+      "minute": 87,
+      "blue_made": 192,
+      "blue_used": 178,
+      "iron": 51665,
+      "copper": 13414,
+      "mining": 41,
+      "research": "battery",
+      "progress_pct": 79.46,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1288,
+      "powered": 66
+    },
+    {
+      "minute": 88,
+      "blue_made": 192,
+      "blue_used": 178,
+      "iron": 52768,
+      "copper": 13637,
+      "mining": 48,
+      "research": "battery",
+      "progress_pct": 90.99,
+      "reference_blue_made": 2002,
+      "reference_blue_used": 1483,
+      "green_used": 1304,
+      "powered": 66
+    },
+    {
+      "minute": 89,
+      "blue_made": 192,
+      "blue_used": 182,
+      "iron": 53871,
+      "copper": 13865,
+      "mining": 48,
+      "research": "robotics",
+      "progress_pct": 4.33,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1323,
+      "powered": 66
+    },
+    {
+      "minute": 90,
+      "blue_made": 192,
+      "blue_used": 189,
+      "iron": 54793,
+      "copper": 14004,
+      "mining": 33,
+      "research": "robotics",
+      "progress_pct": 16.77,
+      "reference_blue_made": 2126,
+      "reference_blue_used": 1624,
+      "green_used": 1333,
+      "powered": 66
+    },
+    {
+      "minute": 91,
+      "blue_made": 220,
+      "blue_used": 201,
+      "iron": 54886,
+      "copper": 14004,
+      "mining": 9,
+      "research": "robotics",
+      "progress_pct": 29.54,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1342,
+      "powered": 66
+    },
+    {
+      "minute": 92,
+      "blue_made": 248,
+      "blue_used": 217,
+      "iron": 54905,
+      "copper": 14004,
+      "mining": 6,
+      "research": "robotics",
+      "progress_pct": 48.32,
+      "reference_blue_made": 2268,
+      "reference_blue_used": 1782,
+      "green_used": 1357,
+      "powered": 66
+    },
+    {
+      "minute": 93,
+      "blue_made": 262,
+      "blue_used": 231,
+      "iron": 54907,
+      "copper": 14004,
+      "mining": 4,
+      "research": "robotics",
+      "progress_pct": 68.56,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1372,
+      "powered": 66
+    },
+    {
+      "minute": 94,
+      "blue_made": 262,
+      "blue_used": 247,
+      "iron": 54907,
+      "copper": 14004,
+      "mining": 4,
+      "research": "robotics",
+      "progress_pct": 89.89,
+      "reference_blue_made": 2410,
+      "reference_blue_used": 1782,
+      "green_used": 1388,
+      "powered": 66
+    },
+    {
+      "minute": 95,
+      "blue_made": 262,
+      "blue_used": 254,
+      "iron": 54907,
+      "copper": 14004,
+      "mining": 4,
+      "research": "modules",
+      "progress_pct": 10.57,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1405,
+      "powered": 66
+    },
+    {
+      "minute": 96,
+      "blue_made": 262,
+      "blue_used": 254,
+      "iron": 54907,
+      "copper": 14004,
+      "mining": 4,
+      "research": "modules",
+      "progress_pct": 22.09,
+      "reference_blue_made": 2542,
+      "reference_blue_used": 1782,
+      "green_used": 1414,
+      "powered": 66
+    },
+    {
+      "minute": 97,
+      "blue_made": 262,
+      "blue_used": 254,
+      "iron": 54907,
+      "copper": 14004,
+      "mining": 4,
+      "research": "modules",
+      "progress_pct": 35.34,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1428,
+      "powered": 66
+    },
+    {
+      "minute": 98,
+      "blue_made": 262,
+      "blue_used": 254,
+      "iron": 54907,
+      "copper": 14004,
+      "mining": 4,
+      "research": "modules",
+      "progress_pct": 50.74,
+      "reference_blue_made": 2666,
+      "reference_blue_used": 1782,
+      "green_used": 1443,
+      "powered": 66
+    },
+    {
+      "minute": 99,
+      "blue_made": 262,
+      "blue_used": 254,
+      "iron": 55332,
+      "copper": 14189,
+      "mining": 28,
+      "research": "modules",
+      "progress_pct": 66.87,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1462,
+      "powered": 66
+    },
+    {
+      "minute": 100,
+      "blue_made": 262,
+      "blue_used": 254,
+      "iron": 56004,
+      "copper": 14417,
+      "mining": 31,
+      "research": "modules",
+      "progress_pct": 88.27,
+      "reference_blue_made": 2808,
+      "reference_blue_used": 1843,
+      "green_used": 1483,
+      "powered": 66
+    },
+    {
+      "minute": 101,
+      "blue_made": 262,
+      "blue_used": 254,
+      "iron": 56653,
+      "copper": 14641,
+      "mining": 31,
+      "research": "speed-module",
+      "progress_pct": 19.55,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1505,
+      "powered": 66
+    },
+    {
+      "minute": 102,
+      "blue_made": 262,
+      "blue_used": 254,
+      "iron": 57282,
+      "copper": 14864,
+      "mining": 30,
+      "research": "speed-module",
+      "progress_pct": 62.53,
+      "reference_blue_made": 2950,
+      "reference_blue_used": 1927,
+      "green_used": 1525,
+      "powered": 66
+    },
+    {
+      "minute": 103,
+      "blue_made": 262,
+      "blue_used": 254,
+      "iron": 57854,
+      "copper": 15089,
+      "mining": 31,
+      "research": "speed-module",
+      "progress_pct": 89.37,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1536,
+      "powered": 66
+    },
+    {
+      "minute": 104,
+      "blue_made": 262,
+      "blue_used": 254,
+      "iron": 58293,
+      "copper": 15204,
+      "mining": 25,
+      "research": "productivity-module",
+      "progress_pct": 5.83,
+      "reference_blue_made": 3082,
+      "reference_blue_used": 2037,
+      "green_used": 1544,
+      "powered": 66
+    },
+    {
+      "minute": 105,
+      "blue_made": 262,
+      "blue_used": 254,
+      "iron": 58592,
+      "copper": 15204,
+      "mining": 15,
+      "research": "productivity-module",
+      "progress_pct": 21.83,
+      "reference_blue_made": null,
+      "reference_blue_used": null,
+      "green_used": 1552,
+      "powered": 66
+    },
+    {
+      "minute": 106,
+      "blue_made": 262,
+      "blue_used": 254,
+      "iron": 58891,
+      "copper": 15204,
+      "mining": 16,
+      "research": "productivity-module",
+      "progress_pct": 37.83,
+      "reference_blue_made": 3206,
+      "reference_blue_used": 2190,
+      "green_used": 1560,
+      "powered": 66
+    }
+  ],
+  "industry": [
+    {
+      "minute": 22,
+      "green_used": 24,
+      "iron": 7865,
+      "copper": 2752,
+      "circuits": 612,
+      "blue_made": null,
+      "blue_used": null,
+      "reference_green_used": 0,
+      "reference_iron": 11436,
+      "reference_copper": 2943,
+      "reference_circuits": 1353,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 24,
+      "baseline_iron": 7865,
+      "baseline_copper": 2752,
+      "baseline_circuits": 614,
+      "baseline_blue_made": null,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 24,
+      "green_used": 48,
+      "iron": 9344,
+      "copper": 3196,
+      "circuits": 798,
+      "blue_made": null,
+      "blue_used": null,
+      "reference_green_used": 0,
+      "reference_iron": 13971,
+      "reference_copper": 3392,
+      "reference_circuits": 1627,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 48,
+      "baseline_iron": 9351,
+      "baseline_copper": 3196,
+      "baseline_circuits": 726,
+      "baseline_blue_made": null,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 26,
+      "green_used": 70,
+      "iron": 11090,
+      "copper": 3400,
+      "circuits": 986,
+      "blue_made": null,
+      "blue_used": null,
+      "reference_green_used": 0,
+      "reference_iron": 17884,
+      "reference_copper": 3843,
+      "reference_circuits": 1902,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 71,
+      "baseline_iron": 11141,
+      "baseline_copper": 3477,
+      "baseline_circuits": 846,
+      "baseline_blue_made": null,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 28,
+      "green_used": 93,
+      "iron": 12707,
+      "copper": 4428,
+      "circuits": 1114,
+      "blue_made": null,
+      "blue_used": null,
+      "reference_green_used": 0,
+      "reference_iron": 21662,
+      "reference_copper": 4301,
+      "reference_circuits": 2177,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 94,
+      "baseline_iron": 12734,
+      "baseline_copper": 4519,
+      "baseline_circuits": 995,
+      "baseline_blue_made": null,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 30,
+      "green_used": 117,
+      "iron": 14654,
+      "copper": 4823,
+      "circuits": 1245,
+      "blue_made": null,
+      "blue_used": null,
+      "reference_green_used": 0,
+      "reference_iron": 25257,
+      "reference_copper": 5267,
+      "reference_circuits": 2451,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 118,
+      "baseline_iron": 14811,
+      "baseline_copper": 4991,
+      "baseline_circuits": 1084,
+      "baseline_blue_made": null,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 32,
+      "green_used": 177,
+      "iron": 16357,
+      "copper": 5574,
+      "circuits": 1434,
+      "blue_made": null,
+      "blue_used": null,
+      "reference_green_used": 0,
+      "reference_iron": 28863,
+      "reference_copper": 7930,
+      "reference_circuits": 2724,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 142,
+      "baseline_iron": 16452,
+      "baseline_copper": 5765,
+      "baseline_circuits": 1204,
+      "baseline_blue_made": null,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 34,
+      "green_used": 211,
+      "iron": 18049,
+      "copper": 5938,
+      "circuits": 1567,
+      "blue_made": null,
+      "blue_used": null,
+      "reference_green_used": 61,
+      "reference_iron": 32581,
+      "reference_copper": 10606,
+      "reference_circuits": 3317,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 166,
+      "baseline_iron": 18406,
+      "baseline_copper": 6117,
+      "baseline_circuits": 1320,
+      "baseline_blue_made": null,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 36,
+      "green_used": 240,
+      "iron": 19121,
+      "copper": 6715,
+      "circuits": 1721,
+      "blue_made": null,
+      "blue_used": null,
+      "reference_green_used": 187,
+      "reference_iron": 36387,
+      "reference_copper": 13269,
+      "reference_circuits": 4229,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 210,
+      "baseline_iron": 19151,
+      "baseline_copper": 6794,
+      "baseline_circuits": 1410,
+      "baseline_blue_made": null,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 38,
+      "green_used": 282,
+      "iron": 20037,
+      "copper": 6956,
+      "circuits": 1876,
+      "blue_made": null,
+      "blue_used": null,
+      "reference_green_used": 283,
+      "reference_iron": 40886,
+      "reference_copper": 15726,
+      "reference_circuits": 5144,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 252,
+      "baseline_iron": 20467,
+      "baseline_copper": 7148,
+      "baseline_circuits": 1440,
+      "baseline_blue_made": null,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 40,
+      "green_used": 312,
+      "iron": 21671,
+      "copper": 7666,
+      "circuits": 1974,
+      "blue_made": null,
+      "blue_used": null,
+      "reference_green_used": 401,
+      "reference_iron": 45385,
+      "reference_copper": 18090,
+      "reference_circuits": 6058,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 295,
+      "baseline_iron": 22095,
+      "baseline_copper": 7856,
+      "baseline_circuits": 1440,
+      "baseline_blue_made": null,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 42,
+      "green_used": 356,
+      "iron": 23307,
+      "copper": 8381,
+      "circuits": 2132,
+      "blue_made": null,
+      "blue_used": null,
+      "reference_green_used": 522,
+      "reference_iron": 49918,
+      "reference_copper": 20426,
+      "reference_circuits": 6972,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 322,
+      "baseline_iron": 23669,
+      "baseline_copper": 8573,
+      "baseline_circuits": 1559,
+      "baseline_blue_made": null,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 44,
+      "green_used": 400,
+      "iron": 25241,
+      "copper": 9082,
+      "circuits": 2201,
+      "blue_made": null,
+      "blue_used": null,
+      "reference_green_used": 639,
+      "reference_iron": 56023,
+      "reference_copper": 22770,
+      "reference_circuits": 7891,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 361,
+      "baseline_iron": 24846,
+      "baseline_copper": 9073,
+      "baseline_circuits": 1560,
+      "baseline_blue_made": null,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 46,
+      "green_used": 444,
+      "iron": 27384,
+      "copper": 9715,
+      "circuits": 2342,
+      "blue_made": null,
+      "blue_used": null,
+      "reference_green_used": 757,
+      "reference_iron": 63841,
+      "reference_copper": 25155,
+      "reference_circuits": 9050,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 395,
+      "baseline_iron": 26476,
+      "baseline_copper": 9593,
+      "baseline_circuits": 1560,
+      "baseline_blue_made": null,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 48,
+      "green_used": 488,
+      "iron": 29429,
+      "copper": 10162,
+      "circuits": 2458,
+      "blue_made": null,
+      "blue_used": null,
+      "reference_green_used": 900,
+      "reference_iron": 72261,
+      "reference_copper": 27616,
+      "reference_circuits": 10474,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 438,
+      "baseline_iron": 28622,
+      "baseline_copper": 10253,
+      "baseline_circuits": 1610,
+      "baseline_blue_made": null,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 50,
+      "green_used": 532,
+      "iron": 30595,
+      "copper": 10261,
+      "circuits": 2647,
+      "blue_made": 0,
+      "blue_used": null,
+      "reference_green_used": 1077,
+      "reference_iron": 80744,
+      "reference_copper": 30142,
+      "reference_circuits": 11910,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 480,
+      "baseline_iron": 30522,
+      "baseline_copper": 10589,
+      "baseline_circuits": 1680,
+      "baseline_blue_made": 0,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 52,
+      "green_used": 576,
+      "iron": 31795,
+      "copper": 10261,
+      "circuits": 2810,
+      "blue_made": 0,
+      "blue_used": null,
+      "reference_green_used": 1292,
+      "reference_iron": 89246,
+      "reference_copper": 32703,
+      "reference_circuits": 13350,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 522,
+      "baseline_iron": 31679,
+      "baseline_copper": 10589,
+      "baseline_circuits": 1800,
+      "baseline_blue_made": 0,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 54,
+      "green_used": 620,
+      "iron": 32830,
+      "copper": 10621,
+      "circuits": 2828,
+      "blue_made": 0,
+      "blue_used": null,
+      "reference_green_used": 1441,
+      "reference_iron": 97754,
+      "reference_copper": 35296,
+      "reference_circuits": 14771,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 564,
+      "baseline_iron": 32759,
+      "baseline_copper": 10589,
+      "baseline_circuits": 1920,
+      "baseline_blue_made": 0,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 56,
+      "green_used": 684,
+      "iron": 34019,
+      "copper": 10907,
+      "circuits": 2930,
+      "blue_made": 0,
+      "blue_used": null,
+      "reference_green_used": 1611,
+      "reference_iron": 106237,
+      "reference_copper": 37923,
+      "reference_circuits": 16139,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 606,
+      "baseline_iron": 33621,
+      "baseline_copper": 11035,
+      "baseline_circuits": 1966,
+      "baseline_blue_made": 0,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 58,
+      "green_used": 758,
+      "iron": 35160,
+      "copper": 10907,
+      "circuits": 2930,
+      "blue_made": 0,
+      "blue_used": null,
+      "reference_green_used": 1774,
+      "reference_iron": 114685,
+      "reference_copper": 40557,
+      "reference_circuits": 17461,
+      "reference_blue_made": 0,
+      "reference_blue_used": 0,
+      "baseline_green_used": 653,
+      "baseline_iron": 34828,
+      "baseline_copper": 11367,
+      "baseline_circuits": 2040,
+      "baseline_blue_made": 0,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 60,
+      "green_used": 830,
+      "iron": 36596,
+      "copper": 10907,
+      "circuits": 2930,
+      "blue_made": 0,
+      "blue_used": null,
+      "reference_green_used": 1968,
+      "reference_iron": 123144,
+      "reference_copper": 43224,
+      "reference_circuits": 18789,
+      "reference_blue_made": 110,
+      "reference_blue_used": 0,
+      "baseline_green_used": 732,
+      "baseline_iron": 35577,
+      "baseline_copper": 11367,
+      "baseline_circuits": 2040,
+      "baseline_blue_made": 0,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 62,
+      "green_used": 917,
+      "iron": 38190,
+      "copper": 10907,
+      "circuits": 2930,
+      "blue_made": 0,
+      "blue_used": null,
+      "reference_green_used": 2097,
+      "reference_iron": 131621,
+      "reference_copper": 45901,
+      "reference_circuits": 20109,
+      "reference_blue_made": 250,
+      "reference_blue_used": 32,
+      "baseline_green_used": 806,
+      "baseline_iron": 36774,
+      "baseline_copper": 11367,
+      "baseline_circuits": 2040,
+      "baseline_blue_made": 0,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 64,
+      "green_used": 943,
+      "iron": 39545,
+      "copper": 10907,
+      "circuits": 2930,
+      "blue_made": 42,
+      "blue_used": null,
+      "reference_green_used": 2271,
+      "reference_iron": 140129,
+      "reference_copper": 48581,
+      "reference_circuits": 21429,
+      "reference_blue_made": 394,
+      "reference_blue_used": 197,
+      "baseline_green_used": 892,
+      "baseline_iron": 38239,
+      "baseline_copper": 11367,
+      "baseline_circuits": 2040,
+      "baseline_blue_made": 0,
+      "baseline_blue_used": null
+    },
+    {
+      "minute": 66,
+      "green_used": 982,
+      "iron": 40116,
+      "copper": 10907,
+      "circuits": 2930,
+      "blue_made": 94,
+      "blue_used": 63,
+      "reference_green_used": 2437,
+      "reference_iron": 148633,
+      "reference_copper": 51281,
+      "reference_circuits": 22746,
+      "reference_blue_made": 524,
+      "reference_blue_used": 374,
+      "baseline_green_used": 933,
+      "baseline_iron": 40375,
+      "baseline_copper": 11367,
+      "baseline_circuits": 2040,
+      "baseline_blue_made": 28,
+      "baseline_blue_used": 18
+    },
+    {
+      "minute": 68,
+      "green_used": 1006,
+      "iron": 42212,
+      "copper": 11429,
+      "circuits": 2930,
+      "blue_made": 100,
+      "blue_used": 79,
+      "reference_green_used": 2570,
+      "reference_iron": 157353,
+      "reference_copper": 53981,
+      "reference_circuits": 24114,
+      "reference_blue_made": 650,
+      "reference_blue_used": 453,
+      "baseline_green_used": 971,
+      "baseline_iron": 41242,
+      "baseline_copper": 11367,
+      "baseline_circuits": 2040,
+      "baseline_blue_made": 80,
+      "baseline_blue_used": 57
+    },
+    {
+      "minute": 70,
+      "green_used": 1047,
+      "iron": 44400,
+      "copper": 12140,
+      "circuits": 2982,
+      "blue_made": 100,
+      "blue_used": 79,
+      "reference_green_used": 2616,
+      "reference_iron": 166308,
+      "reference_copper": 56681,
+      "reference_circuits": 25542,
+      "reference_blue_made": 790,
+      "reference_blue_used": 453,
+      "baseline_green_used": 991,
+      "baseline_iron": 42940,
+      "baseline_copper": 11712,
+      "baseline_circuits": 2040,
+      "baseline_blue_made": 80,
+      "baseline_blue_used": 76
+    },
+    {
+      "minute": 72,
+      "green_used": 1074,
+      "iron": 46149,
+      "copper": 12854,
+      "circuits": 3050,
+      "blue_made": 100,
+      "blue_used": 86,
+      "reference_green_used": 2704,
+      "reference_iron": 175250,
+      "reference_copper": 59381,
+      "reference_circuits": 27001,
+      "reference_blue_made": 924,
+      "reference_blue_used": 453,
+      "baseline_green_used": 1007,
+      "baseline_iron": 45132,
+      "baseline_copper": 12424,
+      "baseline_circuits": 2040,
+      "baseline_blue_made": 80,
+      "baseline_blue_used": 78
+    }
+  ],
+  "bottlenecks": {
+    "drills": {
+      "working": 16,
+      "waiting_for_space_in_destination": 48,
+      "no_minable_resources": 2
+    },
+    "labs": {
+      "working": 4,
+      "missing_science_packs": 7
+    },
+    "last_blue_increase": 93
+  },
+  "reference": {
+    "player": "Zaspar",
+    "game_version": "2.0.77",
+    "source": "https://www.speedrun.com/factorio/runs/yvk04e8m",
+    "minute_70": {
+      "produced": 790,
+      "consumed": 453
+    }
+  },
+  "practice_version": "2.1.28",
+  "long_run_route": "lab106-fulltime",
+  "industry_route": "lab21-deliver",
+  "industry_baseline": "bridge41-pairs",
+  "progression_minute": 70,
+  "matched": {
+    "as_of": "2026-12-22T18:39:00-05:00",
+    "design": "Four selected comparisons on one known practice map in Factorio 2.1.28. One run per route. Seven distinct checkpoint runs because two comparisons share lab21-reserve. Five from-start replays verify the same plans and do not increase the sample size.",
+    "source": "Recorded plans and checkpoint, decision, route, supply, machine and research logs. Run IDs join outcomes.csv and full_replay_run joins replays.csv. A null replay ID means only the checkpoint result is included.",
+    "units": "Both routes in a pair are sampled at the same game minute. Pack and plate counts are cumulative. Working labs are a point sample out of 11. Percentages apply only to the named technology. There are 60 ticks per game second. Matched ticks count identical decision records from the checkpoint through the last common action.",
+    "initial_save_sha256": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+    "comparisons": [
+      {
+        "question": "Did moving existing red and green packs help the labs use blue packs?",
+        "minute": 98,
+        "checkpoint": "checkpoint-ytubhtxt",
+        "checkpoint_sha256": "0a49b9a0e421564ed5e0804ed1f4d2255363d2acaef06a7c4fc977f3f64ae251",
+        "checkpoint_tick": 311879,
+        "actions_already_in_save": 5269,
+        "shared_actions_from_start": 5627,
+        "matched_ticks_through_shared_actions": 27962,
+        "last_shared_action_tick": 339841,
+        "before": {
+          "route": "robot86-pairs",
+          "run": "checkpoint-3jxe6eye",
+          "full_replay_run": null,
+          "recorded_to_minute": 99,
+          "planned_actions": 5627,
+          "last_action_tick": 339841,
+          "controller_limit_ticks": 360000,
+          "blue_delivered": 262,
+          "blue_made": 262,
+          "blue_used": 239,
+          "red_used": 1569,
+          "green_used": 1378,
+          "labs_working": 2,
+          "labs_total": 11,
+          "technology": "robotics",
+          "technology_pct": 81.44,
+          "iron_plates": 45742,
+          "copper_plates": 12666,
+          "electronic_circuits": 2830
+        },
+        "after": {
+          "route": "robot86-active",
+          "run": "checkpoint-egi_7sis",
+          "full_replay_run": "checkpoint-fmszqtlk",
+          "recorded_to_minute": 98,
+          "planned_actions": 5643,
+          "last_action_tick": 340017,
+          "controller_limit_ticks": 360000,
+          "blue_delivered": 262,
+          "blue_made": 262,
+          "blue_used": 254,
+          "red_used": 1596,
+          "green_used": 1405,
+          "labs_working": 2,
+          "labs_total": 11,
+          "technology": "modules",
+          "technology_pct": 14.2,
+          "iron_plates": 45742,
+          "copper_plates": 12666,
+          "electronic_circuits": 2830
+        },
+        "change": "The original plan ended. The revision added 16 actions to collect 30 red and 30 green packs and put five of each into six labs. The technology order stayed the same.",
+        "limits": "Both trials were sampled at minute 98. The original ran to 99 and the revision to 98. Their controllers differed only in the sampling deadline apart from the planned actions. By minute 98 only two labs were running in both trials.",
+        "earlier_sample": {
+          "minute": 95,
+          "before": {
+            "blue_made": 262,
+            "blue_used": 227,
+            "red_used": 1557,
+            "green_used": 1366,
+            "labs_working": 2,
+            "labs_total": 11,
+            "technology": "robotics",
+            "technology_pct": 65.44,
+            "iron_plates": 45742,
+            "copper_plates": 12666,
+            "electronic_circuits": 2830
+          },
+          "after": {
+            "blue_made": 262,
+            "blue_used": 234,
+            "red_used": 1567,
+            "green_used": 1376,
+            "labs_working": 8,
+            "labs_total": 11,
+            "technology": "robotics",
+            "technology_pct": 72.04,
+            "iron_plates": 45742,
+            "copper_plates": 12666,
+            "electronic_circuits": 2830
+          }
+        }
+      },
+      {
+        "question": "Did the labs use more of the 100 blue packs already produced?",
+        "minute": 72,
+        "checkpoint": "checkpoint-k7y5pjia",
+        "checkpoint_sha256": "ed90264c0a206a73a733de5eac9ba989f10d816a6e14a9843537871a2b990ee7",
+        "checkpoint_tick": 76305,
+        "actions_already_in_save": 1731,
+        "shared_actions_from_start": 4645,
+        "matched_ticks_through_shared_actions": 165245,
+        "last_shared_action_tick": 241550,
+        "before": {
+          "route": "lab21-reserve",
+          "run": "checkpoint-5a919fm5",
+          "full_replay_run": "checkpoint-60320h8l",
+          "recorded_to_minute": 72,
+          "planned_actions": 4818,
+          "last_action_tick": 251421,
+          "controller_limit_ticks": 360000,
+          "blue_delivered": 80,
+          "blue_made": 100,
+          "blue_used": 78,
+          "red_used": 1258,
+          "green_used": 1069,
+          "labs_working": 2,
+          "labs_total": 11,
+          "technology": "lubricant",
+          "technology_pct": 2.06,
+          "iron_plates": 46149,
+          "copper_plates": 12854,
+          "electronic_circuits": 3063
+        },
+        "after": {
+          "route": "lab21-deliver",
+          "run": "checkpoint-l89joktx",
+          "full_replay_run": "checkpoint-36rbka79",
+          "recorded_to_minute": 72,
+          "planned_actions": 4836,
+          "last_action_tick": 252739,
+          "controller_limit_ticks": 360000,
+          "blue_delivered": 100,
+          "blue_made": 100,
+          "blue_used": 86,
+          "red_used": 1262,
+          "green_used": 1074,
+          "labs_working": 5,
+          "labs_total": 11,
+          "technology": "lubricant",
+          "technology_pct": 10.67,
+          "iron_plates": 46149,
+          "copper_plates": 12854,
+          "electronic_circuits": 3050
+        },
+        "change": "Collect the remaining 20 blue packs from seven machines and distribute them across 11 labs. Increase the final supply of belts and inserters from six to eight of each per green science assembler across seven machines. Adjust the crafting orders to supply them.",
+        "limits": "The routes used the same research queue. Both the delivery trip and green supply changed, so their separate effects are unknown. The revision produced 13 fewer electronic circuits.",
+        "earlier_sample": {
+          "minute": 68,
+          "before": {
+            "blue_made": 100,
+            "blue_used": 76,
+            "red_used": 1194,
+            "green_used": 1006,
+            "labs_working": 9,
+            "labs_total": 11,
+            "technology": "advanced-material-processing",
+            "technology_pct": 14.78,
+            "iron_plates": 42212,
+            "copper_plates": 11429,
+            "electronic_circuits": 2930
+          },
+          "after": {
+            "blue_made": 100,
+            "blue_used": 79,
+            "red_used": 1194,
+            "green_used": 1006,
+            "labs_working": 9,
+            "labs_total": 11,
+            "technology": "advanced-material-processing",
+            "technology_pct": 15.15,
+            "iron_plates": 42212,
+            "copper_plates": 11429,
+            "electronic_circuits": 2930
+          }
+        }
+      },
+      {
+        "question": "Did another supply trip keep research moving after the 80-pack opening?",
+        "minute": 106,
+        "checkpoint": "checkpoint-l6sp3j36",
+        "checkpoint_sha256": "82d42d03272448df18cdd4fac4f3b4e7cc817d4137982fc53a3583c38f38f75b",
+        "checkpoint_tick": 239563,
+        "actions_already_in_save": 4562,
+        "shared_actions_from_start": 5965,
+        "matched_ticks_through_shared_actions": 115229,
+        "last_shared_action_tick": 354792,
+        "before": {
+          "route": "lab106-steam",
+          "run": "checkpoint-99qy9j8y",
+          "full_replay_run": null,
+          "recorded_to_minute": 106,
+          "planned_actions": 5965,
+          "last_action_tick": 354792,
+          "controller_limit_ticks": 360000,
+          "blue_delivered": 262,
+          "blue_made": 262,
+          "blue_used": 254,
+          "red_used": 1712,
+          "green_used": 1521,
+          "labs_working": 2,
+          "labs_total": 11,
+          "technology": "speed-module",
+          "technology_pct": 61.1,
+          "iron_plates": 58891,
+          "copper_plates": 15204,
+          "electronic_circuits": 2984
+        },
+        "after": {
+          "route": "lab106-fulltime",
+          "run": "checkpoint-y_d991t7",
+          "full_replay_run": "checkpoint-7h_jx1_p",
+          "recorded_to_minute": 106,
+          "planned_actions": 5995,
+          "last_action_tick": 362853,
+          "controller_limit_ticks": 381600,
+          "blue_delivered": 262,
+          "blue_made": 262,
+          "blue_used": 254,
+          "red_used": 1751,
+          "green_used": 1560,
+          "labs_working": 4,
+          "labs_total": 11,
+          "technology": "productivity-module",
+          "technology_pct": 37.83,
+          "iron_plates": 58891,
+          "copper_plates": 15204,
+          "electronic_circuits": 3032
+        },
+        "change": "Add 30 actions. Move 33 red and 33 green packs to seven labs in two trips, craft 48 circuits, 48 inserters and 24 batches of belts, feed two green science assemblers, and queue Productivity Module after Speed Module.",
+        "limits": "The controller limit also rose from 360,000 to 381,600 ticks. The original plan finished before the old limit. The extension needed the higher limit. Compare Speed Module at minute 102 while both routes were researching it. By 106 they were on different technologies.",
+        "earlier_sample": {
+          "minute": 102,
+          "before": {
+            "blue_made": 262,
+            "blue_used": 254,
+            "red_used": 1689,
+            "green_used": 1498,
+            "labs_working": 5,
+            "labs_total": 11,
+            "technology": "speed-module",
+            "technology_pct": 13.37,
+            "iron_plates": 57282,
+            "copper_plates": 14864,
+            "electronic_circuits": 2984
+          },
+          "after": {
+            "blue_made": 262,
+            "blue_used": 254,
+            "red_used": 1714,
+            "green_used": 1525,
+            "labs_working": 9,
+            "labs_total": 11,
+            "technology": "speed-module",
+            "technology_pct": 62.53,
+            "iron_plates": 57282,
+            "copper_plates": 14864,
+            "electronic_circuits": 3032
+          }
+        }
+      },
+      {
+        "question": "Did making 20 extra blue packs immediately help research?",
+        "minute": 72,
+        "checkpoint": "checkpoint-k7y5pjia",
+        "checkpoint_sha256": "ed90264c0a206a73a733de5eac9ba989f10d816a6e14a9843537871a2b990ee7",
+        "checkpoint_tick": 76305,
+        "actions_already_in_save": 1731,
+        "shared_actions_from_start": 4101,
+        "matched_ticks_through_shared_actions": 135487,
+        "last_shared_action_tick": 211792,
+        "before": {
+          "route": "lab21-flow",
+          "run": "checkpoint-y4kqn6xu",
+          "full_replay_run": "checkpoint-u5vu9mod",
+          "recorded_to_minute": 72,
+          "planned_actions": 4774,
+          "last_action_tick": 250991,
+          "controller_limit_ticks": 360000,
+          "blue_delivered": 80,
+          "blue_made": 80,
+          "blue_used": 76,
+          "red_used": 1258,
+          "green_used": 1070,
+          "labs_working": 3,
+          "labs_total": 11,
+          "technology": "lubricant",
+          "technology_pct": 1.53,
+          "iron_plates": 46234,
+          "copper_plates": 12892,
+          "electronic_circuits": 3066
+        },
+        "after": {
+          "route": "lab21-reserve",
+          "run": "checkpoint-5a919fm5",
+          "full_replay_run": "checkpoint-60320h8l",
+          "recorded_to_minute": 72,
+          "planned_actions": 4818,
+          "last_action_tick": 251421,
+          "controller_limit_ticks": 360000,
+          "blue_delivered": 80,
+          "blue_made": 100,
+          "blue_used": 78,
+          "red_used": 1258,
+          "green_used": 1069,
+          "labs_working": 2,
+          "labs_total": 11,
+          "technology": "lubricant",
+          "technology_pct": 2.06,
+          "iron_plates": 46149,
+          "copper_plates": 12854,
+          "electronic_circuits": 3063
+        },
+        "change": "Use 20 spare engines, 10 sulfur and 30 more advanced circuits for another 20 blue packs. Supply the extra circuit production and keep the original blue deliveries.",
+        "limits": "Both delivered 80 packs. The extra 20 stayed in the machines, so the two additional packs used cannot be credited to delivery of those 20. The revised run made 85 fewer iron plates and 38 fewer copper plates.",
+        "earlier_sample": {
+          "minute": 68,
+          "before": {
+            "blue_made": 80,
+            "blue_used": 76,
+            "red_used": 1194,
+            "green_used": 1006,
+            "labs_working": 9,
+            "labs_total": 11,
+            "technology": "advanced-material-processing",
+            "technology_pct": 14.87,
+            "iron_plates": 42297,
+            "copper_plates": 11467,
+            "electronic_circuits": 2930
+          },
+          "after": {
+            "blue_made": 100,
+            "blue_used": 76,
+            "red_used": 1194,
+            "green_used": 1006,
+            "labs_working": 9,
+            "labs_total": 11,
+            "technology": "advanced-material-processing",
+            "technology_pct": 14.78,
+            "iron_plates": 42212,
+            "copper_plates": 11429,
+            "electronic_circuits": 2930
+          }
+        }
+      }
+    ]
+  },
+  "experiment": {
+    "comparison": {
+      "recorded": {
+        "changed": 0,
+        "trial_ids": [
+          "uct68-2-0",
+          "uct68-2-1",
+          "uct68-2-2",
+          "uct68-2-3",
+          "uct68-2-4",
+          "uct68-2-5"
+        ],
+        "completed": 6,
+        "total": 6,
+        "best_trial": "uct68-2-0",
+        "best_research_pct": 93.08229422257872,
+        "mean_research_pct": 92.16562755592068,
+        "mean_green_used": 826.1666666666666,
+        "mean_iron": 30401.333333333332
+      },
+      "no_updates": {
+        "changed": 2,
+        "trial_ids": [
+          "uct68-2-0",
+          "uct68-2-1",
+          "uct68-2-2",
+          "withheld-4",
+          "uct68-2-4",
+          "withheld-6"
+        ],
+        "completed": 6,
+        "total": 6,
+        "best_trial": "uct68-2-0",
+        "best_research_pct": 93.08229422257872,
+        "mean_research_pct": 92.08229422258813,
+        "mean_green_used": 826,
+        "mean_iron": 30401.166666666668
+      },
+      "equal_scores": {
+        "changed": 3,
+        "trial_ids": [
+          "equal-1",
+          "equal-2",
+          "uct68-2-1",
+          "uct68-2-3",
+          "equal-5",
+          "uct68-2-4"
+        ],
+        "completed": 5,
+        "total": 6,
+        "best_trial": "equal-2",
+        "best_research_pct": 93.08229422257872,
+        "mean_research_pct": 91.98229422258908,
+        "mean_green_used": 825.8,
+        "mean_iron": 30512
+      },
+      "research": {
+        "changed": 0,
+        "trial_ids": [
+          "uct68-2-0",
+          "uct68-2-1",
+          "uct68-2-2",
+          "uct68-2-3",
+          "uct68-2-4",
+          "uct68-2-5"
+        ],
+        "completed": 6,
+        "total": 6,
+        "best_trial": "uct68-2-0",
+        "best_research_pct": 93.08229422257872,
+        "mean_research_pct": 92.16562755592068,
+        "mean_green_used": 826.1666666666666,
+        "mean_iron": 30401.333333333332
+      }
+    },
+    "trial_count": 29,
+    "events": 4478
+  }
+}
+</script>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const data = JSON.parse(byId("snapshot").textContent);
+const fmt = n => n == null ? "—" : n.toLocaleString("en-US");
+const chart = byId("chart");
+const time = byId("time");
+const metric = byId("metric");
+let longRun = true;
+let rows = [];
+let series = [];
+let scale = {};
+
+function configure() {
+  const reference = byId("reference").checked;
+  const key = longRun ? "blue_made" : metric.value;
+  rows = longRun ? data.long_run : data.industry;
+  series = longRun ? [["blue_made", "Made"], ["blue_used", "Used"]]
+    : [[key, data.industry_route], ["baseline_" + key, data.industry_baseline]];
+  if (reference) series.push(["reference_" + key, longRun ? "Zaspar made" : "Zaspar"]);
+  byId("long").setAttribute("aria-pressed", longRun);
+  byId("industry").setAttribute("aria-pressed", !longRun);
+  metric.hidden = longRun;
+  byId("metricTitle").textContent = longRun ? "Blue science packs" : "Production by route";
+  time.max = rows.length - 1;
+  time.value = time.max;
+  let note = longRun
+    ? "lab106-fulltime • This route had produced 80 blue packs by minute 70. Shading marks the 13 minutes without new blue packs."
+    : "Two separate routes sampled every two minutes. A dash marks an unavailable observation. This comparison uses a different opening from the longer run.";
+  if (reference) note += " The reference uses Factorio 2.0.77. Only even minutes have reference samples.";
+  byId("chartNote").textContent = note;
+  draw();
+}
+
+function draw() {
+  const width = chart.clientWidth, height = chart.clientHeight;
+  const left = 49, right = width - 14, top = 10, bottom = height - 29;
+  const max = Math.max(1, ...series.flatMap(([key]) => rows.map(r => r[key] ?? 0)));
+  const unit = 10 ** Math.floor(Math.log10(max / 4));
+  const step = Math.ceil(max / (4 * unit)) * unit;
+  const x = i => left + i * (right - left) / (rows.length - 1);
+  const y = value => bottom - value * (bottom - top) / (4 * step);
+  scale = {left, right, top, bottom, x, y};
+  let svg = "";
+  if (longRun) {
+    const stop = x(rows.findIndex(r => r.minute === data.bottlenecks.last_blue_increase));
+    svg += `<rect x="${stop}" y="${top}" width="${right-stop}" height="${bottom-top}" fill="var(--warm)"/>`;
+  }
+  for (let n = 0; n <= 4; n++) {
+    const pos = y(n * step);
+    svg += `<path d="M${left} ${pos}H${right}" stroke="var(--line)"/>
+      <text text-anchor="end" x="${left-7}" y="${pos+4}">${fmt(n*step)}</text>`;
+  }
+  const ticks = width < 460 ? 4 : 7;
+  for (let i = 0; i <= ticks; i++) {
+    const k = Math.round(i * (rows.length - 1) / ticks);
+    svg += `<text text-anchor="middle" x="${x(k)}" y="${height-7}">${rows[k].minute}</text>`;
+  }
+  series.forEach(([key], j) => {
+    const points = rows.flatMap((row, i) => row[key] == null ? [] : [x(i) + "," + y(row[key])]);
+    const dash = j === 2 ? 'stroke-dasharray="5 4"' : "";
+    svg += `<polyline class="${"abc"[j]}" points="${points.join(" ")}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" ${dash}/>`;
+  });
+  chart.innerHTML = svg + '<g id="cursor"></g>';
+  showReading();
+}
+
+function showReading() {
+  const i = Number(time.value), row = rows[i], {top,bottom,x,y} = scale;
+  byId("minute").textContent = "Minute " + row.minute;
+  time.setAttribute("aria-valuetext", row.minute + " game minutes");
+  const labels = byId("legend");
+  labels.replaceChildren();
+  let marker = `<path d="M${x(i)} ${top}V${bottom}" stroke="var(--muted)" stroke-dasharray="3 3"/>`;
+  series.forEach(([key, name], j) => {
+    const value = row[key], color = "abc"[j];
+    const label = document.createElement("span");
+    label.innerHTML = `<i class="key ${color}"></i><span></span><strong class="${color}">${fmt(value)}</strong>`;
+    label.querySelector("span").textContent = name;
+    labels.append(label);
+    if (value != null) marker += `<circle class="${color}" cx="${x(i)}" cy="${y(value)}" r="4.8" stroke="var(--card)" stroke-width="2" fill="currentColor"/>`;
+  });
+  byId("cursor").innerHTML = marker;
+  const title = longRun ? "Blue science" : metric.selectedOptions[0].text;
+  chart.setAttribute("aria-label", title + " at game minute " + row.minute + ". " +
+    series.map(([key, name]) => name + " " + fmt(row[key])).join(", "));
+}
+
+function selectTime(e) {
+  const localX = e.clientX - chart.getBoundingClientRect().left;
+  time.value = Math.round((localX - scale.left) / (scale.right - scale.left) * (rows.length - 1));
+  showReading();
+}
+
+function drawCells(id, countId, values) {
+  const [working, waiting, empty = 0] = values;
+  byId(id).innerHTML = "<i></i>".repeat(working) +
+    '<i class="off"></i>'.repeat(waiting) + '<i class="empty"></i>'.repeat(empty);
+  byId(countId).textContent = working + " / " + (working + waiting + empty);
+}
+
+function showRoutes(minute) {
+  byId("m68").setAttribute("aria-pressed", minute === 68);
+  byId("m70").setAttribute("aria-pressed", minute === 70);
+  byId("deadline").textContent = "Minute " + minute;
+  const body = byId("routes");
+  body.replaceChildren();
+  for (const route of data.progression) {
+    const made = minute === 70 ? route.blue_made : route.made_at_68;
+    const used = minute === 70 ? route.blue_used : route.used_at_68;
+    const row = body.insertRow();
+    row.innerHTML = `<td><code></code></td>
+      <td><span class="bar"><i style="width:${made}%"><i style="width:${made ? used*100/made : 0}%"></i></i></span></td>
+      <td>${made}</td><td>${used}</td>`;
+    row.querySelector("code").textContent = route.route;
+  }
+  byId("rankNote").textContent = minute === 70
+    ? "At minute 70, labs52-fast had used four more packs than finish40-extra. Zaspar’s reference had made 790 and used 453."
+    : "At minute 68, labs52-fast had used three fewer packs than finish40-extra. Switch to minute 70 to see the order reverse.";
+}
+
+const ops = data.operations;
+function showCauses() {
+  const key = byId("reason").value;
+  const entries = ops[key];
+  const total = entries.reduce((sum, item) => sum + item.count, 0);
+  const graph = byId("reasons");
+  graph.replaceChildren();
+  const more = byId("moreCauses");
+  const expanded = more.getAttribute("aria-expanded") === "true";
+  more.hidden = entries.length <= 5;
+  more.textContent = expanded ? "Show top five" : "Show all " + entries.length + " reasons";
+  for (const {cause, count} of expanded ? entries : entries.slice(0, 5)) {
+    const row = document.createElement("div");
+    row.className = "cause";
+    row.innerHTML = `<span></span><span class="bar"><i style="width:${count * 100 / total}%"></i></span><strong>${count}</strong>`;
+    row.firstChild.textContent = cause;
+    graph.append(row);
+  }
+  const notes = {
+    causes:"Insufficient quantities accounted for 340 of 625 route stops. Bar lengths show shares of route stops.",
+    system_causes:"Three attempts reached the controller’s command limit. Extending the budget let one retry reach minute 106.",
+    skip_causes:"These 23 plans were excluded before launch. They sit outside the 2,362 attempted runs."
+  };
+  byId("reasonNote").textContent = notes[key];
+}
+
+function renderSummary() {
+  const {drills, labs} = data.bottlenecks;
+  drawCells("drills", "drillCount", [drills.working, drills.waiting_for_space_in_destination, drills.no_minable_resources]);
+  drawCells("labs", "labCount", [labs.working, labs.missing_science_packs]);
+  const states = [["terminal","Attempts"],["passed","Passed"],["cut","Route stops"],["infrastructure","System stops"]];
+  byId("counts").innerHTML = states.map(([key,name]) => `<div><b>${fmt(ops[key])}</b>${name}</div>`).join("");
+  byId("stack").innerHTML = states.slice(1).map(([key]) =>
+    `<i style="width:${ops[key] * 100 / ops.terminal}%"></i>`).join("");
+  const {comparison} = data.experiment;
+  const variants = {recorded:"Recorded", no_updates:"No updates", equal_scores:"Equal scores", research:"Research fraction"};
+  for (const [key,name] of Object.entries(variants)) {
+    const row = comparison[key];
+    byId("feedback").insertRow().innerHTML = `<td>${name}</td><td>${row.changed}</td>
+      <td>${row.completed}/${row.total}</td><td>${row.mean_research_pct.toFixed(3)}%</td>`;
+  }
+  byId("delta").textContent = (comparison.recorded.mean_research_pct - comparison.no_updates.mean_research_pct).toFixed(3);
+}
+
+byId("long").onclick = () => {longRun = true; configure()};
+byId("industry").onclick = () => {longRun = false; configure()};
+byId("reference").onchange = metric.onchange = configure;
+byId("m68").onclick = () => showRoutes(68);
+byId("m70").onclick = () => showRoutes(70);
+byId("reason").onchange = () => {
+  byId("moreCauses").setAttribute("aria-expanded", "false");
+  showCauses();
+};
+byId("moreCauses").onclick = e => {
+  e.currentTarget.setAttribute("aria-expanded", e.currentTarget.getAttribute("aria-expanded") !== "true");
+  showCauses();
+};
+byId("export").onclick = () => {
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([byId("snapshot").textContent], {type:"application/json"}));
+  link.download = "factory-watch-swarm.json";
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+};
+time.oninput = showReading;
+chart.onpointerdown = selectTime;
+chart.onpointermove = e => {if (e.pointerType === "mouse") selectTime(e)};
+window.addEventListener("resize", draw);
+function showFindings(host, evidence) {
+  const examples = {
+    "robot86-active": {
+      tab: "Refill six labs",
+      title: "Restocking six labs helped finish Robotics by minute 98",
+      change: "The factory already had enough blue science. Six labs needed red and green packs to use it. The revised route added 16 actions to give each of those labs five red and five green packs.",
+      result: "The original route was 81% through Robotics. The revised route finished it and started Modules. By then both factories were back down to two active labs.",
+      left: ["Labs working", "labs_working", 11, true],
+      right: ["Blue packs used", "blue_used", 262],
+    },
+    "lab21-reserve": {
+      tab: "Make 20 more packs",
+      title: "The extra 20 blue packs stayed in the machines",
+      change: "The engineer used spare engines to make more blue science. Both routes delivered 80 packs to the labs, even though the revised factory produced 100.",
+      result: "At minute 68 both routes had used 76 packs. By minute 72 the revised labs had used two more. Neither of those came from the 20 packs left in the machines.",
+      left: ["Blue packs made", "blue_made", 100],
+      right: ["Blue packs used", "blue_used", 100],
+    },
+    "lab21-deliver": {
+      tab: "Deliver the extra packs",
+      title: "The labs used eight more blue packs by minute 72",
+      change: "Both factories made 100 blue packs. The revised engineer collected the remaining 20 from seven machines, delivered them to the labs and restocked the green science line.",
+      result: "Five labs were running instead of two. Research into Lubricant reached 10.67% compared with 2.06%. Two things changed, so the logs cannot isolate the effect of the delivery trip alone.",
+      left: ["Blue packs delivered", "blue_delivered", 100],
+      right: ["Blue packs used", "blue_used", 100],
+    },
+    "lab106-fulltime": {
+      tab: "Extend the run",
+      title: "A second supply trip kept research moving",
+      change: "The revised route restocked seven labs, fed two green science machines and queued another technology. Both factories had used the same 254 blue packs by minute 106.",
+      result: "The revised factory finished Speed Module and started Productivity Module. The other factory was 61% through Speed Module. The revision also needed a higher command limit to run the extra steps.",
+      left: ["Speed Module research", "technology_pct", 100, true],
+      right: ["Green packs used", "green_used", 1600],
+    },
+  };
+  const format = (value, key) => key === "technology_pct"
+    ? value.toFixed(2) + "%" : value.toLocaleString("en-US");
+  const element = (tag, text, cls) => {
+    const el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text !== undefined) el.textContent = text;
+    return el;
+  };
+
+  const scope = element("div", undefined, "fw-study");
+  const tabs = element("div", undefined, "fw-options");
+  tabs.setAttribute("aria-label", "Compare two routes from the same save");
+  tabs.setAttribute("role", "group");
+  const body = element("div");
+  body.setAttribute("aria-live", "polite");
+  scope.append(tabs, body);
+  host.replaceChildren(scope);
+
+  function chart(pair, [name, key, ceiling, earlier]) {
+    const sample = earlier ? pair.earlier_sample : pair;
+    const group = element("div", undefined, "fw-pair");
+    const heading = element("div", undefined, "fw-measure");
+    heading.append(element("b", name), element("span", "Minute " + sample.minute));
+    group.append(heading);
+    for (const [id, label] of [["before", "Original"], ["after", "Revised"]]) {
+      const value = sample[id][key];
+      const row = element("div", undefined, "fw-reading fw-" + id);
+      const track = element("div", undefined, "fw-track");
+      track.setAttribute("aria-hidden", "true");
+      if (key === "labs_working") {
+        track.classList.add("fw-labs");
+        for (let i = 0; i < ceiling; i++) {
+          track.append(element("i", undefined, i < value ? "fw-filled" : ""));
+        }
+      } else {
+        const fill = element("i", undefined, "fw-filled");
+        fill.style.width = (100 * value / ceiling) + "%";
+        track.append(fill);
+      }
+      const total = key === "labs_working" ? " of 11" :
+        key === "blue_used" ? " of " + sample[id].blue_made : "";
+      row.append(element("span", label), track, element("b", format(value, key) + total));
+      group.append(row);
+    }
+    return group;
+  }
+
+  function select(route) {
+    const pair = evidence.comparisons.find(c => c.after.route === route);
+    const ex = examples[route];
+    for (const b of tabs.children) b.setAttribute("aria-pressed", b.dataset.case === route);
+    const charts = element("div", undefined, "fw-charts");
+    charts.append(chart(pair, ex.left), chart(pair, ex.right));
+    const details = element("details");
+    const shared = format(pair.shared_actions_from_start);
+    details.append(
+      element("summary", "Check the two runs"),
+      element("p", "Both runs loaded the same save and followed the same first " + shared +
+        " actions from the start. Each route was tested once. The bars compare the two games at the minute shown."),
+      element("p", "Original route · " + pair.before.route + "  /  Revised route · " + pair.after.route, "fw-ids"),
+      element("p", pair.limits),
+    );
+    body.replaceChildren(
+      element("h2", ex.title),
+      element("p", ex.change, "fw-intro"),
+      charts,
+      element("p", ex.result, "fw-result"),
+      details,
+    );
+  }
+  for (const [route, ex] of Object.entries(examples)) {
+    const button = element("button", ex.tab);
+    button.type = "button";
+    button.dataset.case = route;
+    button.onclick = () => select(route);
+    tabs.append(button);
+  }
+  select("robot86-active");
+}
+
+showFindings(byId("swFindings"), data.matched);
+renderSummary();
+showRoutes(70);
+showCauses();
+configure();
+</script>
+</body>
+</html>

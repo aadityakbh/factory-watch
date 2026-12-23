@@ -1,0 +1,122 @@
+[
+  {
+    "name": "withheld-4",
+    "group": "control",
+    "route": [
+      18,
+      24,
+      "green",
+      "plates",
+      "red",
+      "sulfur",
+      "steam",
+      "plastic",
+      "engines"
+    ],
+    "state": "passed",
+    "reason": "",
+    "last_tick": 222565,
+    "green_used": 824,
+    "iron": 30757,
+    "engines": 40,
+    "sulfur": 54,
+    "sulfur_held": 4,
+    "research_pct": 91.08229422259754
+  },
+  {
+    "name": "withheld-6",
+    "group": "control",
+    "route": [
+      19,
+      12,
+      "steam",
+      "plastic",
+      "green",
+      "red",
+      "sulfur",
+      "plates",
+      "engines"
+    ],
+    "state": "passed",
+    "reason": "",
+    "last_tick": 238894,
+    "green_used": 828,
+    "iron": 29986,
+    "engines": 40,
+    "sulfur": 54,
+    "sulfur_held": 4,
+    "research_pct": 93.08229422257872
+  },
+  {
+    "name": "equal-1",
+    "group": "control",
+    "route": [
+      19,
+      20,
+      "steam",
+      "plastic",
+      "green",
+      "red",
+      "sulfur",
+      "plates",
+      "engines"
+    ],
+    "state": "cut",
+    "reason": "short:engine-unit:11/12",
+    "last_tick": 222507,
+    "green_used": null,
+    "iron": null,
+    "engines": null,
+    "sulfur": null,
+    "sulfur_held": null,
+    "research_pct": null
+  },
+  {
+    "name": "equal-2",
+    "group": "control",
+    "route": [
+      19,
+      24,
+      "steam",
+      "green",
+      "red",
+      "sulfur",
+      "plates",
+      "plastic",
+      "engines"
+    ],
+    "state": "passed",
+    "reason": "",
+    "last_tick": 222565,
+    "green_used": 828,
+    "iron": 30757,
+    "engines": 40,
+    "sulfur": 54,
+    "sulfur_held": 4,
+    "research_pct": 93.08229422257872
+  },
+  {
+    "name": "equal-5",
+    "group": "control",
+    "route": [
+      19,
+      16,
+      "plastic",
+      "green",
+      "red",
+      "steam",
+      "sulfur",
+      "plates",
+      "engines"
+    ],
+    "state": "passed",
+    "reason": "",
+    "last_tick": 222565,
+    "green_used": 828,
+    "iron": 30214,
+    "engines": 40,
+    "sulfur": 54,
+    "sulfur_held": 4,
+    "research_pct": 93.08229422257872
+  }
+]

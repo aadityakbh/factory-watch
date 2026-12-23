@@ -1,0 +1,80 @@
+{
+  "available": true,
+  "checkpointTick": 210757,
+  "targetTick": 244800,
+  "baseline": {
+    "name": "science68-5-16",
+    "green": 818,
+    "iron": 30098,
+    "engines": 40,
+    "plastic": 174,
+    "sulfur": 54,
+    "researchPct": 87.5,
+    "finalActionTick": 235475,
+    "mining": 7,
+    "tests": 12,
+    "passed": 8,
+    "medianGreen": 814.5,
+    "medianResearchPct": 86.3
+  },
+  "search": {
+    "name": "uct68-1-0",
+    "green": 828,
+    "iron": 30757,
+    "engines": 40,
+    "plastic": 174,
+    "sulfur": 54,
+    "researchPct": 93.1,
+    "finalActionTick": 222565,
+    "mining": 6,
+    "tests": 12,
+    "passed": 10,
+    "medianGreen": 826.5,
+    "medianResearchPct": 92.3
+  },
+  "fresh": {
+    "verified": true,
+    "seconds": 67.915,
+    "files": 5
+  },
+  "modeled": 3143,
+  "visits": 60000,
+  "rounds": 2,
+  "changes": [
+    "Supply 19 packs per machine instead of 16",
+    "Take 780 plates across 24 furnaces instead of 12",
+    "Collect plastic first and engines last"
+  ],
+  "delta": {
+    "green": 10,
+    "iron": 659,
+    "researchPoints": 5.6,
+    "seconds": 215.17
+  },
+  "source": "Same map and save. Best of 12 per approach by green packs used, then iron produced. Each run has one engineer. No rocket was attempted in this test.",
+  "contrasts": [
+    {
+      "change": "Supply 19 sets per machine instead of 16",
+      "metric": "Green packs used",
+      "before": 816,
+      "after": 828,
+      "fixed": "Same visit order and 24 furnaces"
+    },
+    {
+      "change": "Collect from 24 furnaces instead of 12",
+      "metric": "Iron plates produced",
+      "before": 29933,
+      "after": 30757,
+      "fixed": "Same visit order and 19 sets per machine"
+    }
+  ],
+  "followup": {
+    "tests": 6,
+    "passed": 4
+  },
+  "baselineFresh": {
+    "verified": true,
+    "seconds": 75.564,
+    "files": 5
+  }
+}

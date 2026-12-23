@@ -1,0 +1,7 @@
+Panel,Method,Outcome,Parts,Victory tick,Launch counter,Test seconds,Reason stopped,Test ID,Plan
+1,"Hand wire, original order",Stopped,99,,0,8.087,lost gun-turret,checkpoint-mbjg2zuw,finish-115250-71a866e8df4d-0-0-0
+2,"Hand wire, 10 circuits",Stopped,99,,0,7.751,lost gun-turret,checkpoint-8nz_8l5p,finish-115250-71a866e8df4d-0-0-10
+3,"Machine wire, 8 circuits",Launch,100,18295630,1,8.475,,checkpoint-vtpx261k,finish-115250-71a866e8df4d-0-1-8
+4,"Machine wire, 10 circuits",Launch,100,18295630,1,8.563,,checkpoint-ajiv92mv,finish-115250-71a866e8df4d-0-1-10
+5,"Machine wire, 12 circuits",Launch,100,18295630,1,8.308,,checkpoint-9tddwccz,finish-115250-71a866e8df4d-0-1-12
+6,"Machine wire, 20 circuits",Launch,100,18299340,1,8.402,,checkpoint-y8um1tp9,finish-115250-71a866e8df4d-0-1-20

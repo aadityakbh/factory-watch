@@ -1,0 +1,38 @@
+Map tick,Game time (h:mm:ss),Earliest recorded confirmation,Action index from zero if available,Log in evidence ZIP
+2345,0:00:39,First iron ore,,game/milestones.jsonl
+2605,0:00:43,First iron plate,,game/milestones.jsonl
+15437,0:04:17,First coal,,game/milestones.jsonl
+19761,0:05:29,First copper plate,,game/milestones.jsonl
+26990,0:07:29,First automation science pack,,game/milestones.jsonl
+40493,0:11:14,First electric mining drill,,game/milestones.jsonl
+227964,1:03:19,Petroleum gas produced,1975,game/flows.jsonl
+412666,1:54:37,Blue science produced,3358,game/flows.jsonl
+412840,1:54:40,Blue science consumed,3365,game/flows.jsonl
+541253,2:30:20,Advanced oil processing researched,3809,game/flows.jsonl
+600832,2:46:53,Battery produced,4260,game/flows.jsonl
+694174,3:12:49,Lubricant produced,4685,game/flows.jsonl
+1409852,6:31:37,Processing unit produced,8378,game/flows.jsonl
+1917983,8:52:46,Yellow science researched,11531,game/flows.jsonl
+2004683,9:16:51,Flying robot frame produced,12019,game/flows.jsonl
+2011105,9:18:38,Yellow science produced,12023,game/flows.jsonl
+2545251,11:47:00,Purple science researched,15639,game/flows.jsonl
+2631365,12:10:56,Purple science produced,16205,game/flows.jsonl
+2982633,13:48:30,Rocket fuel produced,19082,game/flows.jsonl
+3350481,15:30:41,Purple science consumed,21511,game/flows.jsonl
+5431309,25:08:41,Yellow science consumed,37038,game/flows.jsonl
+12859142,59:31:59,Rocket silo researched,82977,game/flows.jsonl
+14418900,66:45:15,At least 1 of 100 parts finished,90626,game/flows.jsonl
+14893336,68:57:02,At least 10 of 100 parts finished,92489,game/flows.jsonl
+15346892,71:03:01,At least 20 of 100 parts finished,94616,game/flows.jsonl
+15680570,72:35:42,At least 30 of 100 parts finished,96626,game/flows.jsonl
+16151976,74:46:39,At least 40 of 100 parts finished,99543,game/flows.jsonl
+16537410,76:33:43,At least 50 of 100 parts finished,101951,game/flows.jsonl
+16859868,78:03:17,At least 60 of 100 parts finished,104156,game/flows.jsonl
+17228906,79:45:48,At least 70 of 100 parts finished,106817,game/flows.jsonl
+17576089,81:22:14,At least 80 of 100 parts finished,109668,game/flows.jsonl
+17945916,83:04:58,At least 90 of 100 parts finished,112662,game/flows.jsonl
+18260870,84:32:27,At least 99 of 100 parts finished,115211,game/flows.jsonl
+18294468,84:41:47,At least 100 of 100 parts finished,115464,game/flows.jsonl
+18294468,84:41:47,Launch requested,115464,game/ascent.jsonl
+18295630,84:42:07,Engine reported rocket launch and victory,115464,game/ascent.jsonl
+18295718,84:42:08,One launch confirmed by production counter,115464,game/flows.jsonl

@@ -1,0 +1,9 @@
+{
+ "id": "checkpoint-j71f3l8j",
+ "matched_through": 18295718,
+ "state": "identical",
+ "checked": 1797962259.951036,
+ "last": 18295718,
+ "confirmed_segments": 224,
+ "decision_sha256": "3bcc88d83358893da2506ea40c35c31261aab2d2dd3b7fba90014e786b8c1957"
+}

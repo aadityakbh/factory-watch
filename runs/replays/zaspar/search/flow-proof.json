@@ -1,0 +1,84 @@
+{
+  "name": "split80-staged",
+  "chain": [
+    "checkpoint-zhy4h7cb",
+    "checkpoint-m3otqlzu",
+    "checkpoint-pafbzfzf",
+    "checkpoint-pn7c5l1t",
+    "checkpoint-v7kbvjar",
+    "checkpoint-o76rz3v5",
+    "checkpoint-fb54yvet",
+    "checkpoint-hzbthraj",
+    "checkpoint-zzzr5gwl",
+    "checkpoint-8lkfgime",
+    "checkpoint-ci252hyx",
+    "checkpoint-meuemdex",
+    "checkpoint-vksantp3",
+    "checkpoint-1ilk1xfb",
+    "checkpoint-ngol0toe"
+  ],
+  "snapshot": "c972f883f2f80d0744ee95f8893919917a3e84c904eaec812277309c75cd6d7f",
+  "verified": [
+    "decision.txt",
+    "route.jsonl",
+    "supply.jsonl",
+    "machines.jsonl",
+    "gates.jsonl"
+  ],
+  "result": {
+    "id": "checkpoint-xyy1lng6",
+    "checkpoint": null,
+    "start": 1797978629.7907789,
+    "seconds": 205.658,
+    "state": "passed",
+    "reason": "",
+    "minute": 77,
+    "step": 4204,
+    "last_tick": 258203,
+    "measured": {
+      "tick": 277200,
+      "step": 4205,
+      "iron": 33590,
+      "copper": 8991,
+      "red": 1185,
+      "coal": 12232,
+      "drills": 79,
+      "fuel": 20,
+      "installed": 66,
+      "mining": 13,
+      "powered": 66,
+      "gears": 4013,
+      "wire": 6846,
+      "circuits": 1925,
+      "steel": true,
+      "research": "-",
+      "progress": 0,
+      "steam": 8
+    },
+    "decision": "fca384ac3c438699430048b879b8ae30a938b7a5c96568379e3ababa1545aa15"
+  },
+  "matches": {
+    "decision.txt": {
+      "lines": 276449,
+      "sha256": "fca384ac3c438699430048b879b8ae30a938b7a5c96568379e3ababa1545aa15"
+    },
+    "route.jsonl": {
+      "lines": 5188,
+      "sha256": "e03a8a5f20913b533b26b65298ebf2d515ed1387cb263e9b9d9a46edb403e2f2"
+    },
+    "supply.jsonl": {
+      "lines": 77,
+      "sha256": "a36c17a06ad0f25af240f5868a062eaf21227f09d58d287e23dbba22fd3edfbd"
+    },
+    "machines.jsonl": {
+      "lines": 77,
+      "sha256": "02977b3f8bc54352bb9712b4fe49646365bc768ecabfc2062abb88a6d6fab61f"
+    },
+    "gates.jsonl": {
+      "lines": 58,
+      "sha256": "652f10c1737e4ee48f4b90121f2bb3d4148ee9a6c4135f109b5dfd92b525e06a"
+    }
+  },
+  "plan_sha256": "e5769b0ddce3b11cb96bc4d0ad02bd62eb1bf74e6b659b3116120b85d6a80af9",
+  "advancedOilBy": 74
+}

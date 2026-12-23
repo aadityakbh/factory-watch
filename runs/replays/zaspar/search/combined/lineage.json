@@ -1,0 +1,20 @@
+{
+  "sameFirstOrders": 3248,
+  "fromRoute": "scale12-clear72",
+  "otherRoute": "iron41-cu19",
+  "sharedBlocks": [
+    {
+      "change": "Automatic iron collection",
+      "previousStep": 3236,
+      "combinedStep": 3334,
+      "orders": 56
+    },
+    {
+      "change": "Copper collection",
+      "previousStep": 4383,
+      "combinedStep": 4485,
+      "orders": 38
+    }
+  ],
+  "stepNumbering": "zero-based, excluding only the step number from equality"
+}

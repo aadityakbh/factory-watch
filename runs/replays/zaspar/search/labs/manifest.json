@@ -1,0 +1,73 @@
+{
+  "name": "bonus41-early",
+  "chain": [
+    "checkpoint-zhy4h7cb",
+    "checkpoint-m3otqlzu",
+    "checkpoint-pafbzfzf",
+    "checkpoint-9f5gjk25",
+    "checkpoint-pirqp1mq"
+  ],
+  "verified": [
+    "decision.txt",
+    "route.jsonl",
+    "supply.jsonl",
+    "machines.jsonl",
+    "gates.jsonl"
+  ],
+  "snapshot": "15cdbb9f5b95c25a88ef999dfc64f2e7904aa88900ae3b133c4c314edb568730",
+  "result": {
+    "id": "checkpoint-q0bgzt9y",
+    "checkpoint": null,
+    "start": 1797982873.7738712,
+    "seconds": 44.657,
+    "state": "passed",
+    "reason": "",
+    "minute": 72,
+    "step": 4853,
+    "last_tick": 251612,
+    "measured": {
+      "tick": 259200,
+      "step": 4854,
+      "iron": 45293,
+      "copper": 12554,
+      "red": 1270,
+      "coal": 13124,
+      "drills": 79,
+      "fuel": 25,
+      "installed": 66,
+      "mining": 48,
+      "powered": 66,
+      "gears": 4732,
+      "wire": 8318,
+      "circuits": 2392,
+      "steel": true,
+      "research": "lubricant",
+      "progress": 0.21587777777781408,
+      "steam": 10
+    },
+    "decision": "77d680d4c286c35c813a5252a02761c229bd61a007e3c77a9ac2c5095f996658"
+  },
+  "matches": {
+    "decision.txt": {
+      "lines": 258449,
+      "sha256": "77d680d4c286c35c813a5252a02761c229bd61a007e3c77a9ac2c5095f996658"
+    },
+    "route.jsonl": {
+      "lines": 5390,
+      "sha256": "c406f1e006c9f56dcc5d8e490b2c8f801a117eb420ee4ab1a095771fb6027cbb"
+    },
+    "supply.jsonl": {
+      "lines": 72,
+      "sha256": "2b1e8f6ea83ca10b857e6258a9e9b46a43fc97dd706562dfd154a3871ce7118f"
+    },
+    "machines.jsonl": {
+      "lines": 72,
+      "sha256": "99da3b3a6652aa8e71c806371168a1993ebbca133c6e86288ebc98ff36f8d67f"
+    },
+    "gates.jsonl": {
+      "lines": 53,
+      "sha256": "e50f3d7fd5e1b3bf8033022c741b53c4aabf5d80c601d77ccea0455486e0004b"
+    }
+  },
+  "plan_sha256": "e2ef8090b7d7e0a75b40a1a83813a411212284126382ba61351eb90028558602"
+}
