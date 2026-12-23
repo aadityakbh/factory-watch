@@ -2,31 +2,66 @@
 // Replace only the six inputs to that renderer. The archive has its own clock.
 (() => {
   "use strict";
+  // Each page owns its data feed. Swarm already has live clocks in /api/swarm.
+  // Loading the game renderer here would also start six hidden canvases and
+  // independent board, replay, and live polling loops.
+  const nav = document.querySelector("header nav");
+  const go = (where) => {
+    if (location.hash !== "#" + where) location.hash = where;
+    location.reload();
+  };
+  if (location.hash === "#swarm") {
+    const home = document.getElementById("home");
+    home.textContent = "Watch";
+    home.onclick = () => go("live");
+    const archive = document.createElement("button");
+    archive.className = "fwBack";
+    archive.textContent = "Archive";
+    archive.onclick = () => go("archive");
+    nav.append(archive);
+    document.body.classList.add("streamWall", "analyticsOnly");
+    document.title = "Factory Watch · Swarm analytics";
+    const message = document.getElementById("sync");
+    message.textContent = "Loading analytics…";
+    const css = document.createElement("link");
+    css.rel = "stylesheet";
+    css.href = "/swarm.css";
+    document.head.append(css);
+    const load = () => {
+      const js = document.createElement("script");
+      js.src = "/swarm.js";
+      js.onerror = () => {
+        js.remove();
+        message.textContent = "Reconnecting…";
+        setTimeout(load, 5000);
+      };
+      js.onload = () => {
+        message.hidden = true;
+        const panel = document.getElementById("swarmPanel");
+        // Swarm closes via its own button, Escape or a navigation link.
+        // The overlay uses history.replaceState, without firing hashchange.
+        if (panel)
+          new MutationObserver(() => {
+            if (panel.hidden && location.hash !== "#archive") go("live");
+          }).observe(panel, { attributes: true, attributeFilter: ["hidden"] });
+      };
+      document.head.append(js);
+    };
+    document.body.hidden = false;
+    load();
+    return;
+  }
+  window.addEventListener("hashchange", () => {
+    if (location.hash === "#swarm") location.reload();
+  });
   const archival = location.hash === "#archive";
   window.factoryStream = !archival;
   window.factoryTabs = true;
   const main = document.createElement("script");
   main.src = "/wall.js";
   main.onload = () => {
-    const loadSwarm = () => {
-      const css = document.createElement("link"),
-        js = document.createElement("script");
-      css.rel = "stylesheet";
-      css.href = "/swarm.css";
-      js.src = "/swarm.js";
-      js.onerror = () => {
-        css.remove();
-        js.remove();
-        setTimeout(loadSwarm, 30000);
-      };
-      document.head.append(css, js);
-    };
-    loadSwarm();
-    const nav = document.querySelector("header nav");
-    const go = (where) => {
-      location.hash = where;
-      location.reload();
-    };
+    const swarm = btn(nav, "fwBack", "Swarm analytics", () => go("swarm"));
+    swarm.id = "swarmTab";
     label($("home"), "Watch");
     $("home").classList.toggle("active", !archival);
     $("home").setAttribute("aria-current", archival ? "false" : "page");
@@ -52,10 +87,10 @@
     }
     const sampleAt = (r, t = r.tick) => r.scale?.findLast((p) => p.minute * 3600 <= t);
     const metricNames = {
-      iron: "Iron made",
-      greenUsed: "Green used",
+      iron: "Iron plates made",
+      greenUsed: "Green packs used",
       blue: "Blue made",
-      blueUsed: "Blue used",
+      blueUsed: "Blue packs used",
       ironPerMinute: "Iron/min",
     };
     const pair = (a, k, format = amount) =>
@@ -231,6 +266,8 @@
           }[r.reason] || "Engine interrupted"
         );
       const [err, item, qty] = String(r.reason || "").split(":");
+      if (err === "approach") return "Stopped on approach";
+      if (err === "cannot_craft") return "Can’t craft " + compact(item);
       if (err === "short")
         return (
           "Short on " +

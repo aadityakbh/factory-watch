@@ -136,7 +136,22 @@ function summarizeRace(box) {
         inGame(ref) +
         ". Accelerated playback changes real waiting time. It earns no credit on the game clock.",
     );
-  if (Number.isFinite(stats.endings))
+  if (Number.isFinite(stats.watchEndings) && Number.isFinite(stats.endings))
+    el(
+      field,
+      "p",
+      "",
+      "Both checkpoint batches began with 99 of the 100 rocket parts built. " +
+        amount(stats.watchEndings) +
+        " of " +
+        amount(stats.watchTrials) +
+        " first attempts launched. " +
+        amount(stats.endings) +
+        " of " +
+        amount(stats.endingTrials) +
+        " follow-ups launched, including repeats. Full wins count only games played from the start.",
+    );
+  else if (Number.isFinite(stats.endings))
     el(
       field,
       "p",
@@ -238,7 +253,7 @@ function raceBar() {
   if (!$("launchStrip")) {
     const strip = el(document.querySelector(".mission"), "div", "launchStrip");
     strip.id = "launchStrip";
-    for (const key of ["goal", "save", "parts", "clock", "wins"]) {
+    for (const key of ["goal", "endings", "save", "parts", "clock", "wins"]) {
       const cell = btn(strip, "recordCell", "", compare);
       cell.id = "metric-" + key;
       el(cell, "small");
@@ -260,8 +275,13 @@ function raceBar() {
   const hr = hist.hour || snapshot.lastHour || {};
   const status = $("sync");
   const chats = activeChats();
+  const capacity = /memory/i.test(seats.reason) ? "RAM limit " : "Limit ";
   const msg =
-    n + " live · " + queued + " queued" + (seats.reason ? " · " + seats.cap + "/6 slots" : "");
+    n +
+    " live · " +
+    queued +
+    " queued" +
+    (seats.reason && Number.isInteger(seats.cap) ? " · " + capacity + seats.cap + "/6" : "");
   label(status, stale ? "Offline · last readings" : msg);
   status.title =
     (seats.reason ? seats.reason + " · " : "") +
@@ -283,10 +303,20 @@ function raceBar() {
     ref = snapshot.benchmarkTick;
   kpi(
     "goal",
-    "Wins",
+    "Full wins",
     amount(hist.wins ?? (full ? 1 : null)),
     "Only wins from the original start count. Open verified replays.",
     () => link.click(),
+  );
+  const endingBatch = (won, total) =>
+    Number.isFinite(won) && Number.isFinite(total) ? amount(won) + "/" + amount(total) : "—";
+  kpi(
+    "endings",
+    "Checkpoint launches",
+    endingBatch(hist.watchEndings, hist.watchTrials) +
+      " → " +
+      endingBatch(hist.endings, hist.endingTrials),
+    "Two test batches started with 99 of 100 rocket parts. The second includes repeat attempts. Open the breakdown.",
   );
   kpi(
     "save",
@@ -297,12 +327,12 @@ function raceBar() {
     "Scored engine tests across the monitored queues. Includes stopped tests.",
     archiveGrades,
   );
-  kpi("parts", "Best finish", inGame(full), "Fastest verified full practice victory.", () =>
+  kpi("parts", "Best game time", inGame(full), "Fastest verified full practice victory.", () =>
     link.click(),
   );
   kpi(
     "clock",
-    "Zaspar",
+    "Zaspar’s time",
     inGame(ref),
     "Engine victory on the original recording. The published real time is 1:59:01.",
   );
@@ -317,10 +347,13 @@ function raceBar() {
     el(badge, "span");
     el(badge, "i");
   }
-  label(cell.querySelector("small"), "Best blue used · 72m");
-  label(cell.querySelector("b"), score ? amount(score.us) + " vs " + amount(target) : "—");
+  label(cell.querySelector("small"), "Blue packs used by 72 min");
+  label(
+    cell.querySelector("b"),
+    score ? "Our best " + amount(score.us) + " vs " + amount(target) : "—",
+  );
   const badge = cell.querySelector(".targetRatio");
-  label(badge.firstChild, score?.text || "—");
+  label(badge.firstChild, score ? score.text + " of Zaspar" : "No sample");
   badge.style.setProperty("--score", Math.min(100, score?.percent || 0) + "%");
   badge.dataset.pace = score?.tone || "unknown";
   cell.title =

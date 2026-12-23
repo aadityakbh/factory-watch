@@ -17,7 +17,7 @@ function makeScore(c) {
   c.sub.replaceChildren();
   c.sub.className = "matchLabel";
   c.match = el(c.sub, "span", "matchName");
-  c.rival = el(c.sub, "span", "matchRival", "Zaspar = 100%");
+  c.rival = el(c.sub, "span", "matchRival", "Pace vs Zaspar");
   c.gauge = el(row, "span", "gauge");
   c.ink = el(c.gauge, "span", "ink");
   c.gauge.setAttribute("aria-hidden", "true");
@@ -40,7 +40,30 @@ function runStatus(r, review) {
   if (r.infrastructure) return "Unscored";
   if (r.state === "running") return "Live";
   if (r.state === "cut") return "Stopped";
-  return r.verifiedFromStart ? "Verified" : "Finished";
+  return r.verifiedFromStart ? "Verified start" : "Finished";
+}
+
+// One short explanation on the card. The log retains the complete receipt.
+function activity(r) {
+  if (stale) return "Feed paused";
+  if (r.type === "Guest") return "Recorded inputs";
+  if (r.infrastructure) return "Engine interrupted";
+  if (r.state === "cut") {
+    const [reason, item, qty] = String(r.reason || "").split(":");
+    if (reason === "short" && item)
+      return (
+        compact(item).replace(/^./, (x) => x.toUpperCase()) + " short" + (qty ? " · " + qty : "")
+      );
+    if (reason === "approach") return "Stopped on approach";
+    return why(r);
+  }
+  if (r.state === "running" && r.move && !["done", "idle"].includes(r.phase)) {
+    const step = r.move.replace(/ at \(-?\d+, -?\d+\)$/, "");
+    if (step.length <= 28) return step;
+  }
+  const description = statusLine(r);
+  const marker = description.indexOf(" research · ");
+  return marker < 0 ? description : "Research · " + description.slice(0, marker);
 }
 
 function paceCard(c, r, a, t, e) {
@@ -52,6 +75,8 @@ function paceCard(c, r, a, t, e) {
   if (c.captionRow !== r || c.captionSplit !== e || c.captionStatus !== status) {
     c.captionSplit = e;
     c.captionStatus = status;
+    c.activity = activity(r);
+    c.meter.title = r.state === "cut" ? why(r) : [r.move, statusLine(r)].filter(Boolean).join(" · ");
     const owner = raceOwner(r);
     const labelName = r.name.replace(/-start$/, "").replace(/[-_]/g, " ");
     const runName = labelName.charAt(0).toUpperCase() + labelName.slice(1);
@@ -62,7 +87,7 @@ function paceCard(c, r, a, t, e) {
       .join(" · ");
   }
   label(c.endBadge, status);
-  label(c.meter, review ? "Replay · " + c.rate + "×" : "");
+  label(c.meter, review ? "Replay · " + c.rate + "×" : c.activity);
   if (c.node.dataset.mode !== mode) c.node.dataset.mode = mode;
   chapter(c, r, a, t);
   if (c.lastScoreSample === match && c.lastScoreStatus === status && c.lastScoreId === c.d.id) return;
