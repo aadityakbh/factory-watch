@@ -107,6 +107,7 @@ function activity(r) {
   if (r.state === "passed") {
     const s = r.stats || {};
     if (s.Parts > 0) return amount(s.Parts) + (s.Parts === 1 ? " rocket part" : " rocket parts");
+    if (s.RocketFuel > 0) return amount(s.RocketFuel) + " rocket fuel made";
     if (s.Yellow > 0) return amount(s.Yellow) + " yellow used";
     if (s.Purple > 0) return amount(s.Purple) + " purple used";
     if (s.PurpleMade > 0) return amount(s.PurpleMade) + " purple made";
@@ -134,8 +135,13 @@ function researchReading(r) {
   const s = r.stats || {};
   if (r.infrastructure || r.type === "Guest" || r.continuous || s.Parts > 0) return null;
   const yellow = Number.isInteger(s.Yellow) && s.Yellow > 0;
-  if (!yellow && !(Number.isInteger(s.Purple) && s.Purple > 0)) return null;
-  const pack = yellow ? amount(s.Yellow) + " yellow used" : amount(s.Purple) + " purple used";
+  const fuel = Number.isSafeInteger(s.RocketFuel) && s.RocketFuel > 0;
+  if (!fuel && !yellow && !(Number.isInteger(s.Purple) && s.Purple > 0)) return null;
+  const pack = r.research === "rocket-silo" && Number.isSafeInteger(s.Yellow) && s.Yellow >= 0
+    ? amount(s.Yellow) + " yellow used" :
+    fuel ? amount(s.RocketFuel) + " rocket fuel" :
+    r.research === "rocket-fuel" && Number.isInteger(s.BlueUsed) ? amount(s.BlueUsed) + " blue used" :
+    yellow ? amount(s.Yellow) + " yellow used" : amount(s.Purple) + " purple used";
   const progress = r.progress;
   const studying = r.research && r.research !== "-" && Number.isFinite(progress)
     && progress >= 0 && progress <= 1;
@@ -202,6 +208,53 @@ function launchCard(c, r) {
   c.lastScoreId = null;
 }
 
+// Keep running games first. An open recording can use a history slot even
+// when it scrolls out of the latest results. Follow releases that slot.
+function visibleRuns(active, recent, cards) {
+  const live = new Map(active.map(r => [trialKey(r), r]));
+  const history = new Map(recent.map(r => [trialKey(r), r]));
+  const fixed = new Set();
+  const rows = [];
+  for (const c of cards) {
+    const {id, liveRow} = c.d;
+    if (live.has(id)) {
+      rows.push(live.get(id));
+      live.delete(id);
+    } else if (liveRow.ended && (c.rate || c.held)) {
+      fixed.add(id);
+      if (!history.has(id)) history.set(id, liveRow);
+    }
+  }
+  rows.push(...live.values());
+  const free = Math.max(0, 6 - rows.length - fixed.size);
+  let used = 0;
+  for (const [id, row] of history) {
+    if (fixed.has(id) || used++ < free) rows.push(row);
+  }
+  return rows.slice(0, 6);
+}
+
+// Each card owns its canvas, playback clock and control handlers. Move those
+// together when a live game arrives instead of resetting the old slot.
+function alignCards(cards, rows) {
+  const next = rows.map(row => cards.find(c => c?.d?.id === row.id));
+  if (!next.some((c, i) => c && c.i !== i)) return false;
+  const spare = cards.filter(c => c && !next.includes(c));
+  const length = Math.max(cards.length, rows.length);
+  for (let i = 0; i < length; i++) {
+    const c = cards[i] = next[i] || spare.shift();
+    if (!c || c.i === i) continue;
+    c.i = i;
+    c.pick.setAttribute("aria-label", "Playback speed for view " + (i + 1));
+    if (c.lane) {
+      c.lane.textContent = String.fromCharCode(65 + i);
+      c.lane.setAttribute("aria-label", tag(i));
+      c.name.title = c.name.title.replace(/^Game [A-F] · /, tag(i) + " · ");
+    }
+  }
+  return true;
+}
+
 // A finished card is parked on its last observation. Only live views and
 // active replays can be paused. A replay uses the existing speed picker.
 function watchPlayback(c) {
@@ -239,6 +292,11 @@ function paceCard(c, r, a, t, e) {
     const s = r.stats || {};
     c.activity = c.researchScore && r.state === "passed" && s.Installed > 0 && Number.isInteger(s.Drills)
       ? s.Drills + " of " + s.Installed + " drills mining" : activity(r);
+    const target = snapshot.benchmarkTick;
+    if (trackResearch && c.researchScore && r.state === "passed" && !r.launches &&
+        Number.isSafeInteger(target) && target > 0 && r.tick > target && s.Parts === 0) {
+      c.activity = inGame(r.tick - target) + " past target";
+    }
     c.meter.title =
       r.state === "cut"
         ? [why(r), scienceLabel(r.move)].filter(Boolean).join(" · ")
@@ -327,6 +385,14 @@ function explainPace(box, r, tick) {
     const data = researchReading(r);
     if (data) {
       el(p, "p", "", data.pack + " across the game · " + data.second.text + " labs active");
+      if (r.research === "rocket-silo") {
+        const {RocketFuel, Parts} = r.stats;
+        const stock = [];
+        if (Number.isSafeInteger(RocketFuel)) stock.push(amount(RocketFuel) + " rocket fuel made");
+        if (Number.isSafeInteger(Parts)) stock.push(amount(Parts) + " / 100 rocket parts");
+        if (stock.length) el(p, "p", "", stock.join(" · "));
+        el(p, "p", "muted", "The percentage tracks silo research. The factory still has to build the silo, assemble 100 rocket parts and launch.");
+      }
       if (r.research === "productivity-module-3")
         el(p, "p", "muted", "This technology requires 300 research units. Labs can consume packs before they finish a unit. The research bar follows the game’s own measurement.");
     }

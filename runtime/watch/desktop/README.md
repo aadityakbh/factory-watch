@@ -6,7 +6,7 @@ These are the Watch modules used by the installed six-slot desktop display. For 
 
 Open `/wall#live-chat` on the installed host. Running games appear first in the grid. The header counts queued plans and the sidebar shows a waiting plan above the last result when the scheduler provides its name. The live count excludes queued plans and replays. A hold on new starts still allows games in progress to finish.
 
-**Live chat** shows only notes published for the game by Player, Swarms, Ideas and Watch. **Watch · Game log** is an automatic summary of the last result. It marks interrupted attempts as unscored. The three replay shortcuts open recent recordings. **Latest** catches up after scrolling back.
+**Live chat** shows only notes published for the game by Player, Swarms, Ideas and Watch. **Watch · Game log** is an automatic summary of the last result. It marks interrupted attempts as unscored. Up to three replay shortcuts open recordings on the grid. **Latest** catches up after scrolling back.
 
 The host supplies two fields on `/api/live-only`. [board_feed.py](board_feed.py) reads a bounded tail of the public game board into `board`. [idea_feed.py](idea_feed.py) matches each note in `ideas` to an experiment name, saved result and optional action number. Neither reader needs private conversation history. [watch-chat.inc.js](watch-chat.inc.js) combines these with the last game outcome by publication time. Chat has no permission to issue game orders.
 
@@ -20,9 +20,13 @@ The host supplies two fields on `/api/live-only`. [board_feed.py](board_feed.py)
 - An **≈** marks the first recorded sample past a production or research threshold. The actual crossing happened between observations. **Order unclear** means the intervals overlap. A missing reference leaves the comparison blank.
 - The five steps show the current task, from drills through launch. Select a step for the reference target. Each step takes a different amount of time.
 - **Now** shows the player's activity. **Last** shows the most recent completed action. An early stop shows its reason. Completed late tests show actual packs used, packs made if none have been consumed, or physical rocket parts once production begins. These values come from the latest in-segment observation within one game minute. See the log for the final move. **From save** means the player loaded a save. **Verified from start** means an independent run from the opening matched the recorded logs.
-- Choose a replay speed to review recent observations. The comparison follows the replay cursor. **Follow** returns to the latest sample. Select the comparison or **Log** for the full move, earlier splits and grades.
+- Choose a replay speed to review recent observations. The comparison follows the replay cursor. If a live game takes the front position, your replay keeps its clock, speed and pause state as it moves. Each replay uses one of the six slots. Six live games take priority over all recordings. **Follow** releases the slot and returns to current results. Select the comparison or **Log** for the full move, earlier splits and grades.
 
 **Research** replaces the last timed split when labs have used purple or yellow packs. The card shows the current technology’s progress from the game and the fraction of labs working at the latest sample. The pack count is cumulative for the game. A lab can consume a pack before it finishes the corresponding research unit. For example, a run at minute 366 had used 245 purple packs while Productivity Module 3 was 81.5% complete. That technology requires 300 units. Open **Log** to see the earlier timed comparison. During a replay, the card only uses splits available at the playback clock.
+
+**Rocket silo** shows the percentage of silo research complete and how many yellow packs the labs have consumed across the game. The game reports these separately. A lab can take its next pack before completing its current work. **Log** lists rocket fuel made and rocket parts assembled out of 100. Only a recorded launch counts as a win.
+
+A result in **Live chat** compares quantities with Zaspar only when the final tick matches the reference minute. **Past target** is the time elapsed since Zaspar’s launch at that point in the run. It cannot predict when this factory will finish.
 
 Earlier cards follow drill placements and then green and blue pack use. An early chemical plant can reflect a different build order. **Log** keeps the individual times and measures seconds gained or lost between matching placements. See the [action analysis and controlled tests](../../coordination/continuous/README.md).
 
@@ -43,6 +47,10 @@ If a full replay is active, its card shows the game clock, real elapsed time, av
 The [synchronized decision demo](../../coordination/README.md) checks one possible next order against two recorded game histories. It runs offline. No live game receives that order.
 
 ## Memory and live updates
+
+[queue_reports.py](queue_reports.py) reads waiting names, counts and capacity from the same scheduler reports. Reports expire after 12 seconds. A surviving file from an old process cannot indefinitely keep the queue active. The [Swarm endpoint](swarm_hook.py) applies the same time window to its list of waiting games. It uses one count for that list and the summary, excluding games already running.
+
+[cast_summary.py](cast_summary.py) retains the counters needed by Watch until the source file changes. When multiple Swarm requests arrive within 450 milliseconds, the viewer shares the encoded response from the first request. The next request outside that window gets a new reading. The installed server passes the Swarm source directory to `swarm_hook.serve(request, key, root)`. The offline tests use temporary files.
 
 The desktop loads the analytics script and stylesheet only on `#swarm`. The Watch page makes one data request for shared actions when you expand that section in Team review. That page reads the scheduler's own game clocks and recent trials from `/api/swarm`. The heavy game renderer and its background requests run on Watch or Archive. Switching back starts a fresh view at the latest sample. The viewer never pauses a running game.
 

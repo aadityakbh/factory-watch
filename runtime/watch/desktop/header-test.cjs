@@ -144,3 +144,107 @@ test("late research uses the technology reading, independently of consumed packs
     {stats: {Purple: 0, PurpleMade: 6}}, {stats: {Purple: 189, Parts: 1}}])
     assert.equal(room.researchReading({...r, ...skip}), null);
 });
+
+test("each reported result stays attributed to its own game, even on simultaneous finishes", () => {
+  const room = {stale:false, amount: String, inGame: t => String(t) + " ticks", compact: s => s};
+  for (const file of ["pace-card.inc.js", "watch-chat.inc.js"])
+    vm.runInNewContext(fs.readFileSync(path.join(__dirname, file), "utf8"), room);
+  const a = {ended: 91, name: "research", state:"passed", trialId:"v1", tick:900,
+    research:"rocket-fuel", progress:.26451, stats:{Purple:602, PurpleMade:609, BlueUsed:2135, Parts:0}};
+  const b = {...a, name:"fuel", trialId:"v2", research:"concrete",stats:{...a.stats, RocketFuel:15}};
+  const rows = room.gamePosts({benchmarkTick:750,recent:[a,b,b]});
+  assert.equal(rows.length,2);
+  assert.equal(rows[0].case,"research");
+  assert.match(rows[0].text,/Fuel research 26.5%/);
+  assert.equal(rows[1].case,"fuel");
+  assert.match(rows[1].text,/15 rocket fuel made · 0 rocket parts · 150 ticks past target/);
+  assert.equal(room.researchReading(a).pack, "2135 blue used");
+  assert.equal(room.researchReading(b).pack, "15 rocket fuel");
+  assert.equal(room.activity(b),"15 rocket fuel made");
+});
+
+test("the right rail only compares a finish with a matching reference minute", () => {
+  const room={inGame:String, amount:String};
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname,"watch-chat.inc.js"),"utf8"),room);
+  const result={ended:177,name:"a",trialId:"a",state:"passed",tick:54*3600,
+    scale:[{minute:54, us:{iron:37720,greenUsed:1008}, zaspar:{iron:97754,greenUsed:1441}}]};
+  const text=x=>room.gamePosts({recent:[x]})[0].text;
+  assert.match(text(result),/green used 1008 vs Zaspar 1441/);
+  assert.doesNotMatch(text({...result,tick:55*3600}),/Zaspar/);
+  assert.doesNotMatch(text({...result,infrastructure:true}),/Zaspar/);
+  assert.doesNotMatch(text({...result,type:"Guest"}),/Zaspar/);
+});
+
+test("waiting, playing and offline are distinct even with a memory hold", () => {
+  const script = fs.readFileSync(path.join(__dirname, "watch-chat.inc.js"), "utf8");
+  const room = {inGame: () => "1:05"};
+  vm.runInNewContext(script, room);
+  const data = {
+    active: [], queued: 2, pendingNames: ["waves", "guard"], now: 320,
+    recent: [{name: "mine", ended: 140, state: "passed"}],
+    seats: {cap: 0, reason: "High load and low RAM"},
+  };
+  const delayed = room.roomStatus(data, false);
+  assert.equal(delayed.lamp, "Waiting");
+  assert.equal(delayed.current, "Queued · waves +1");
+  assert.equal(delayed.queue, data.seats.reason);
+  assert.match(delayed.detail, /mine · orders completed · 3m ago/);
+  assert.equal(room.roomStatus({...data, queued: 0}, false).lamp, "Idle");
+  data.active = [{name: "drills", tick: 3900}];
+  const playing = room.roomStatus(data, false);
+  assert.equal(playing.lamp, "1 live");
+  assert.equal(playing.current, "drills · 1:05");
+  assert.equal(playing.queue, "Queued · waves +1 · High load and low RAM");
+  assert.equal(room.roomStatus(data, true).lamp, "Offline");
+  assert.equal(room.roomStatus(data, true).queue, "");
+});
+
+test("a paused run keeps its own controls as new live games take the front slots", () => {
+  const room = {tag: i => "Game " + String.fromCharCode(65 + i)};
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, "pace-card.inc.js"), "utf8"), room);
+  const label = () => ({setAttribute(key, value) { this[key] = value; }});
+  const saved = {d: {id: "replay"}, i: 0, t: 910, rate: 30, held: true,
+    lane: label(), pick: label(), name: {title: "Game A · test"}};
+  const cards = [saved, {d: {id: "outgoing"}, i: 1, pick: label()}];
+  assert.ok(room.alignCards(cards, [{id: "new"}, saved.d]));
+  assert.equal(cards[1], saved);
+  assert.equal(cards[0].i, 0);
+  assert.equal(cards[1].t, 910);
+  assert.equal(cards[1].rate, 30);
+  assert.ok(cards[1].held);
+  assert.equal(saved.lane["aria-label"], "Game B");
+  assert.equal(saved.pick["aria-label"], "Playback speed for view 2");
+  assert.equal(saved.name.title, "Game B · test");
+  assert.ok(!room.alignCards(cards, [{id: "new"}, saved.d]));
+  assert.ok(room.alignCards(cards, [saved.d]));
+  assert.equal(cards[0], saved);
+  assert.equal(saved.lane.textContent, "A");
+});
+
+test("older recordings use only history slots and release them on Follow", () => {
+  const room = {trialKey: r => r.name};
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, "pace-card.inc.js"), "utf8"), room);
+  const older = {name: "older", ended: 100};
+  const card = {rate: 30, d: {id: "older", liveRow: older}};
+  const games = Array.from({length: 6}, (_, i) => ({name: String(i)}));
+  const past = games.map(r => ({name: "past-" + r.name, ended: 300}));
+  const visible = n => Array.from(room.visibleRuns(games.slice(0, n), past, [card]));
+  assert.deepEqual(visible(5), [...games.slice(0, 5), older]);
+  assert.deepEqual(visible(6), games);
+  assert.deepEqual(visible(2), [...games.slice(0, 2), ...past.slice(0, 3), older]);
+  card.rate = 0;
+  assert.deepEqual(visible(5), [...games.slice(0, 5), past[0]]);
+});
+
+test("silo research shows measured progress and yellow consumption even when fuel is unchanged", () => {
+  const room = {amount: String, compact: s => s, inGame: String};
+  for (const file of ["pace-card.inc.js", "watch-chat.inc.js"])
+    vm.runInNewContext(fs.readFileSync(path.join(__dirname, file), "utf8"), room);
+  const run = {name: "silo", tick: 2394000, ended: 99, state: "passed", research: "rocket-silo",
+    progress: 0.011999999999988244, stats: {RocketFuel: 15, Yellow: 12, Parts: 0}};
+  assert.equal(room.researchReading(run).pack, "12 yellow used");
+  assert.match(room.gamePosts({recent: [run]})[0].text,/Silo research 1.2% · 12 yellow used · 0 rocket parts/);
+  run.stats.Yellow = 0;
+  assert.equal(room.researchReading(run).pack, "0 yellow used");
+  assert.equal(room.researchReading(run).first.text, "1.2%");
+});

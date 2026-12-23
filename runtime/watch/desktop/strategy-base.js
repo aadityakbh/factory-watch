@@ -138,7 +138,6 @@
     };
     let snapshot = null,
       stale = false,
-      order = [],
       entries = [];
     function scienceLabel(value) {
       return String(value || "").replace(/production[-_ ]science[-_ ]pack/gi, "purple science");
@@ -276,6 +275,8 @@
         );
       const [err, item, qty] = String(r.reason || "").split(":");
       if (err === "approach") return "Still walking to the next task";
+      if (err === "transfer_blocked")
+        return item ? compact(item).replace(/^./, s => s.toUpperCase()) + " transfer blocked" : "Transfer blocked";
       if (err === "cannot_craft") return "Can’t craft " + compact(item);
       if (err === "short")
         return (
@@ -289,7 +290,7 @@
       if (err === "not_visible") return "Target outside visible area";
       if (err === "full")
         return (
-          (r.action === "extract" ? "Inventory full · " : "Destination full · ") + compact(item)
+          (r.action === "extract" ? "Inventory full · " : "Destination full · ") + compact(item).replace("iron gear wheel", "gears")
         );
       if (err === "source_empty")
         return r.action === "insert"
@@ -964,17 +965,12 @@
     }
     trialLog = compare;
     const sync = () => {
-      const list = [...snapshot.active, ...snapshot.recent].slice(0, 6);
-      // A live game always precedes history. Keep active lanes stable between updates.
-      const live = snapshot.active.map(trialKey);
-      order = order.filter(id => live.includes(id))
-        .concat(live.filter(id => !order.includes(id)), snapshot.recent.map(trialKey)).slice(0,6);
+      const list = visibleRuns(snapshot.active, snapshot.recent, currentTrials());
       // Reuse the recorded map and frame arrays for a sealed trial. New
       // verification, grades and strategy notes still arrive in liveRow.
       const prior = new Map(entries.map((d) => [d.id, d]));
-      entries = order.map((id) => {
-        const row = list.find((r) => trialKey(r) === id);
-        const old = prior.get(id);
+      entries = list.map((row) => {
+        const old = prior.get(trialKey(row));
         if (row.ended && old?.liveRow.ended === row.ended && old.liveRow.tick === row.tick)
           return { ...old, liveRow: row };
         return convert(row);
@@ -987,6 +983,7 @@
           }
       } else {
         const resize = currentTrials().length !== entries.length;
+        const moved = alignCards(engineCards, entries);
         for (const c of currentTrials()) {
           const next = entries[c.i];
           if (next?.id === c.d.id && !c.held) c.d.liveRow = next.liveRow;
@@ -1000,7 +997,7 @@
               c.endBadge.dataset.outcome = "review";
             }
           }
-        if ((resize || !engineCards[0]?.node?.isConnected) && $("panels")) arrange($("panels"), []);
+        if ((resize || moved || !engineCards[0]?.node?.isConnected) && $("panels")) arrange($("panels"), []);
         drawEngines();
       }
       summary();

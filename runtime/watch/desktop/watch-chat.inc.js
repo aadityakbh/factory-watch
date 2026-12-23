@@ -10,20 +10,48 @@ function gamePosts(data) {
       title: item.title, text: item.body, step: item.step, source: item.source,
     });
   }
-  const finished = data.recent?.[0];
-  if (finished?.ended) {
+  // Keep each engine receipt distinct even when several finish between polls.
+  for (const finished of data.recent || []) {
+    if (!finished?.ended) continue;
+    const id = "engine-" + (finished.trialId || finished.key ||
+      String(finished.name) + "-" + finished.ended);
     const outcome = finished.infrastructure ? "The engine stopped. This trial is unscored." :
       finished.state === "cut" ? stopLabel(finished) + " · " + why(finished) :
       finished.verifiedFromStart ? "Replay verified from the opening." :
-      finished.startTick > 751 ? "Orders completed from a save" : "Orders completed";
+      finished.startTick > 751 ? "Checkpoint test done" : "Orders completed";
     const s = finished.stats || {};
     const report = [inGame(finished.tick), outcome];
-    if (!finished.infrastructure && (s.PurpleMade || s.Yellow || s.Parts)) {
-      if (Number.isInteger(s.Purple)) report.push(s.Purple + " purple used");
-      if (Number.isInteger(s.Yellow)) report.push(s.Yellow + " yellow used");
+    const same = finished.scale?.at(-1);
+    if (!finished.infrastructure && !finished.continuous && finished.type !== "Guest" &&
+        same?.minute > 0 && same.minute * 3600 === finished.tick) {
+      const metric = [["blueUsed", "blue used"], ["greenUsed", "green used"], ["iron", "iron plates"]]
+        .find(([k]) => Number.isSafeInteger(same.us?.[k]) && Number.isSafeInteger(same.zaspar?.[k]) && same.zaspar[k] > 0);
+      if (metric) {
+        const [k, unit] = metric;
+        report.push(unit + " " + amount(same.us[k]) + " vs Zaspar " + amount(same.zaspar[k]));
+      }
+    }
+    if (!finished.infrastructure && (s.PurpleMade || s.Yellow || s.Parts || s.RocketFuel)) {
+      if (finished.research === "rocket-silo" && Number.isFinite(finished.progress) &&
+          finished.progress >= 0 && finished.progress <= 1) {
+        report.push("Silo research " + researchPercent(finished.progress));
+        if (Number.isInteger(s.Yellow)) report.push(s.Yellow + " yellow used");
+      } else if (Number.isSafeInteger(s.RocketFuel) && s.RocketFuel > 0) {
+        report.push(s.RocketFuel + " rocket fuel made");
+      } else if (finished.research === "rocket-fuel" && Number.isFinite(finished.progress) &&
+          finished.progress >= 0 && finished.progress <= 1) {
+        report.push("Fuel research " + researchPercent(finished.progress));
+      } else {
+        if (Number.isInteger(s.Purple)) report.push(s.Purple + " purple used");
+        if (Number.isInteger(s.Yellow)) report.push(s.Yellow + " yellow used");
+      }
       if (Number.isInteger(s.Parts)) report.push(s.Parts + (s.Parts === 1 ? " rocket part" : " rocket parts"));
     }
-    posts.set("last-result", {author: "Watch", at: finished.ended, kind: "Game log",
+    if (!finished.infrastructure && Number.isSafeInteger(data.benchmarkTick) &&
+        finished.tick > data.benchmarkTick && s.Parts === 0 && !finished.launches && !finished.continuous) {
+      report.push(inGame(finished.tick - data.benchmarkTick) + " past target");
+    }
+    posts.set(id, {id, author: "Watch", at: finished.ended, kind: "Game log",
       case: finished.name, text: report.join(" · ")});
   }
   return [...posts.values()].filter(r => Number.isFinite(r.at))
@@ -36,6 +64,30 @@ function chatReplay(id) {
   c.pick.value = String(replayRate(c.d, 150));
   c.pick.onchange();
   c.node.scrollIntoView({ block: "nearest" });
+}
+
+function roomStatus(data, offline) {
+  const last = data.recent[0], first = data.active[0];
+  const waiting = data.queued || 0, name = data.pendingNames?.[0];
+  const held = waiting && data.seats?.cap === 0;
+  const reason = held ? data.seats.reason || "New starts held" : "";
+  const elapsed = Math.floor((data.now - last?.ended) / 60);
+  const ago = elapsed >= 60 ? Math.floor(elapsed / 60) + "h ago" : elapsed > 0 ? elapsed + "m ago" : "";
+  const result = last ? last.infrastructure ? "interrupted" : last.state === "cut" ? stopLabel(last)
+    : last.verifiedFromStart ? "verified" : "orders completed" : "";
+  const detail = last ? ["Last", last.name, result, ago].filter(Boolean).join(" · ") : "Waiting for a result";
+  if (offline) return {lamp: "Offline", current: "Last reading", queue: "", detail};
+  const queued = name ? [name, waiting > 1 ? "+" + (waiting - 1) : ""].filter(Boolean).join(" ")
+    : waiting + " queued";
+  if (first) return {
+    lamp: data.active.length + " live",
+    current: first.name + " · " + (first.tick ? inGame(first.tick) : "Starting"),
+    queue: waiting ? [name ? "Queued · " + queued : queued, reason].filter(Boolean).join(" · ") : "",
+    detail,
+  };
+  if (waiting) return {lamp: "Waiting", current: name ? "Queued · " + queued : queued,
+    queue: reason || "Waiting for a slot", detail};
+  return {lamp: "Idle", current: "No game running · Queue empty", queue: "", detail};
 }
 
 function drawGameChat() {
@@ -70,33 +122,46 @@ function drawGameChat() {
     if (location.hash === "#live-chat")
       requestAnimationFrame(() => room.scrollIntoView({block: "nearest"}));
   }
-  const first = snapshot.active[0], last = snapshot.recent[0];
-  const waiting = snapshot.queued || 0;
-  const held = snapshot.seats?.cap === 0;
-  room.dataset.live = String(Boolean(first && !stale));
-  label(room.lamp, stale ? "Offline" : first ? snapshot.active.length + " live" : waiting ? "Waiting" : "Idle");
-  label(room.current, stale ? "Last reading" :
-    first ? first.name + " · " + (first.tick ? inGame(first.tick) : "Starting") :
-    waiting ? waiting + " queued · " + (held ? "starts held" : "awaiting a slot") : "No game running · Queue empty");
-  const pending = snapshot.pendingNames || [];
-  room.queue.hidden = stale || !waiting || (!first && !pending.length);
-  label(room.queue, (first ? waiting + " queued" + (held ? " · starts held" : "") : "Queued") +
-    (pending.length ? " · " + pending[0] : ""));
-  room.queue.title = pending.join(" · ");
-  const result = last ? last.infrastructure ? "interrupted" :
-    last.state === "cut" ? stopLabel(last) : last.verifiedFromStart ? "verified" : "orders completed" : "";
-  label(room.detail, last ? "Last · " + last.name + " · " + result : "Waiting for a result");
-  const rows = gamePosts(snapshot);
+  const status = roomStatus(snapshot, stale);
+  room.dataset.live = String(!stale && snapshot.active.length > 0);
+  label(room.lamp, status.lamp);
+  label(room.current, status.current);
+  room.queue.hidden = !status.queue;
+  label(room.queue, status.queue);
+  room.queue.title = stale ? "" : (snapshot.pendingNames || []).join(" · ");
+  label(room.detail, status.detail);
+  const current = gamePosts(snapshot);
+  if (!room.results) room.results = new Map();
+  for (const post of current) {
+    if (post.kind === "Game log" && post.id?.startsWith("engine-")) room.results.set(post.id, post);
+  }
+  const keep = [...room.results.values()].sort((a, b) => b.at - a.at).slice(0, 60);
+  room.results = new Map(keep.map(x => [x.id, x]));
+  const rows = current.filter(x => !room.results.has(x.id)).concat(keep)
+    .sort((a,b) => a.at - b.at).slice(-60);
   const key = JSON.stringify(rows);
   if (room.posts !== key) {
     const feed = room.feed;
     const stick = !room.posts || feed.scrollHeight - feed.clientHeight - feed.scrollTop < 35;
+    const anchor = !stick && [...feed.children].find(x => x.offsetTop + x.offsetHeight > feed.scrollTop + feed.offsetTop);
+    const before = anchor && anchor.getBoundingClientRect().top;
     const top = feed.scrollTop;
     room.posts = key;
-    const group = document.createDocumentFragment();
-    if (!rows.length) el(group, "p", "emptyRoom", "Waiting for published game updates.");
+    const previous = new Map([...feed.children].map(x => [x.postId, x]));
+    const items = [];
+    if (!rows.length) items.push(el(feed, "p", "emptyRoom", "Waiting for published game updates."));
     for (const post of rows) {
-      const row = el(group, "div", "roomPost");
+      const postId = [post.author,post.kind,post.id].join("/");
+      const old = previous.get(postId);
+      const value = JSON.stringify(post);
+      if (old && old.postValue === value) {
+        items.push(old);
+        continue;
+      }
+      const row = el(feed, "div", "roomPost");
+      items.push(row);
+      row.postId = postId;
+      row.postValue = value;
       const meta = el(row, "div", "postMeta");
       const by = el(meta, "b", "", post.author);
       by.dataset.role = post.author;
@@ -110,12 +175,18 @@ function drawGameChat() {
         ref.title = post.source || post.case;
       }
     }
-    feed.replaceChildren(group);
-    feed.scrollTop = stick ? feed.scrollHeight : top;
+    const visible = new Set(items);
+    for (const node of [...feed.children]) if (!visible.has(node)) node.remove();
+    items.forEach((node,i) => {
+      if (feed.children[i] !== node) feed.insertBefore(node, feed.children[i] || null);
+    });
+    if (stick) feed.scrollTop = feed.scrollHeight;
+    else if (anchor && visible.has(anchor)) feed.scrollTop += anchor.getBoundingClientRect().top - before;
+    else feed.scrollTop = top;
     room.back.hidden = stick;
     if (stick) requestAnimationFrame(() => { feed.scrollTop = feed.scrollHeight; });
   }
-  const recent = snapshot.recent.slice(0, 3);
+  const recent = entries.map(d => d.liveRow).filter(r => r.ended).slice(0, 3);
   const ids = recent.map(trialKey).join("|");
   if (room.ids !== ids) {
     room.ids = ids;
