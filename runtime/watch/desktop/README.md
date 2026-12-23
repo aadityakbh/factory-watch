@@ -2,6 +2,14 @@
 
 These are the Watch modules used by the installed six-slot desktop display. For a standalone viewer that runs from this checkout, use the [portable monitor](../live/README.md). It includes the 29 recorded trials.
 
+## Watch the current game
+
+Open `/wall#live-chat` on the installed host. Running games appear first in the grid. The header counts queued plans and the sidebar shows a waiting plan above the last result when the scheduler provides its name. The live count excludes queued plans and replays. A hold on new starts still allows games in progress to finish.
+
+**Live chat** shows only notes published for the game by Player, Swarms, Ideas and Watch. **Watch · Game log** is an automatic summary of the last result. It marks interrupted attempts as unscored. The three replay shortcuts open recent recordings. **Latest** catches up after scrolling back.
+
+The host supplies two fields on `/api/live-only`. [board_feed.py](board_feed.py) reads a bounded tail of the public game board into `board`. [idea_feed.py](idea_feed.py) matches each note in `ideas` to an experiment name, saved result and optional action number. Neither reader needs private conversation history. [watch-chat.inc.js](watch-chat.inc.js) combines these with the last game outcome by publication time. Chat has no permission to issue game orders.
+
 ## Read a card
 
 **Split** labels the last comparable action. An early stop reports the resource problem or the game clock limit. A memory cooldown affects new starts. It does not imply a running game has stopped. Linked games can show a scout or the count of shared actions executed.
@@ -11,7 +19,7 @@ These are the Watch modules used by the installed six-slot desktop display. For 
 - The two bars share one scale. A shorter bar means less time. The [score](pace-score.js) divides our time minus Zaspar’s by his time for that same action. It uses the original game clock even for resumed runs. The clocks round to seconds. Green means earlier or even, amber up to 10% later, orange up to 25% later, and coral beyond that. Stopped games have gray comparisons.
 - An **≈** marks the first recorded sample past a production or research threshold. The actual crossing happened between observations. **Order unclear** means the intervals overlap. A missing reference leaves the comparison blank.
 - The five steps show the current task, from drills through launch. Select a step for the reference target. Each step takes a different amount of time.
-- **Now** shows the player's activity. **Last** shows the most recent completed action. An early stop shows its reason. **From save** means the player loaded a save. **Verified from start** means an independent run from the opening matched the recorded logs.
+- **Now** shows the player's activity. **Last** shows the most recent completed action. An early stop shows its reason. Completed late tests show actual packs used, packs made if none have been consumed, or physical rocket parts once production begins. These values come from the latest in-segment observation within one game minute. See the log for the final move. **From save** means the player loaded a save. **Verified from start** means an independent run from the opening matched the recorded logs.
 - Choose a replay speed to review recent observations. The comparison follows the replay cursor. **Follow** returns to the latest sample. Select the comparison or **Log** for the full move, earlier splits and grades.
 
 The card follows drill placements and then green and blue pack use. An early chemical plant can reflect a different build order. **Log** keeps the individual times and measures seconds gained or lost between matching placements. See the [action analysis and controlled tests](../../coordination/continuous/README.md).
@@ -48,8 +56,9 @@ From this directory, use Python 3.10+ and Node.js 18+.
 python3 -B build_pace.py
 node --check pace.next.js
 node --test score-test.cjs header-test.cjs
+python3 -B -m unittest discover
 ```
 
-[build_pace.py](build_pace.py) assembles the [viewer integration](strategy-base.js), [score](pace-score.js), [race summary and phases](pace.inc.js), [cards](pace-card.inc.js), CSS and two reference files. It writes `pace.next.js` and `pace.next.css` here. Running it leaves the installed dashboard unchanged. The tests cover placement timing, approximate observations, missing data, gaps over 100%, replay boundaries, bar lengths and colors.
+[build_pace.py](build_pace.py) assembles the [viewer integration](strategy-base.js), [score](pace-score.js), [race summary and phases](pace.inc.js), [cards](pace-card.inc.js), [chat](watch-chat.inc.js), CSS and two reference files. It writes `pace.next.js` and `pace.next.css` here. Running it leaves the installed dashboard unchanged. The tests cover placement timing, approximate observations, missing data, gaps over 100%, replay boundaries, bar lengths and colors.
 
 The installed host supplies the map renderer, archive, live feed and Swarm tab. The feed separates active and recent runs. A run carries an absolute game tick, a trial ID when known and a time-ordered `splits` array. Each split contains a label and two absolute ticks, `us` and `ref`. Sampled thresholds can also supply `approx`, `usFrom` and `refFrom` to mark the two observation windows. A site records its x and y coordinates, building type and placement step. The log uses the `scale` array for same-minute counts. [record-scale.json](record-scale.json) contains the reference measurements and [verified-studies.json](verified-studies.json) identifies two from-start comparisons. The viewer has no control over game actions or scheduling.

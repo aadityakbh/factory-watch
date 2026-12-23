@@ -104,6 +104,13 @@ function activity(r) {
     if (reason === "missing_item" && item) return "Missing " + compact(item);
     return why(r);
   }
+  if (r.state === "passed") {
+    const s = r.stats || {};
+    if (s.Parts > 0) return amount(s.Parts) + (s.Parts === 1 ? " rocket part" : " rocket parts");
+    if (s.Yellow > 0) return amount(s.Yellow) + " yellow used";
+    if (s.Purple > 0) return amount(s.Purple) + " purple used";
+    if (s.PurpleMade > 0) return amount(s.PurpleMade) + " purple made";
+  }
   if (r.state === "running" && r.phase === "idle") return "Now · Observing production";
   const done = r.phase === "done" || r.state === "passed";
   const move = done ? r.logs?.find((item) => item.event === "done")?.move : r.move;

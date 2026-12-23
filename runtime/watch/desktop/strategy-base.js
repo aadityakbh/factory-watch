@@ -965,12 +965,10 @@
     trialLog = compare;
     const sync = () => {
       const list = [...snapshot.active, ...snapshot.recent].slice(0, 6);
-      const keys = list.map(trialKey),
-        newKeys = keys.filter((x) => !order.includes(x));
-      order = order
-        .map((x) => (keys.includes(x) ? x : newKeys.shift()))
-        .filter(Boolean)
-        .concat(newKeys);
+      // A live game always precedes history. Keep active lanes stable between updates.
+      const live = snapshot.active.map(trialKey);
+      order = order.filter(id => live.includes(id))
+        .concat(live.filter(id => !order.includes(id)), snapshot.recent.map(trialKey)).slice(0,6);
       // Reuse the recorded map and frame arrays for a sealed trial. New
       // verification, grades and strategy notes still arrive in liveRow.
       const prior = new Map(entries.map((d) => [d.id, d]));

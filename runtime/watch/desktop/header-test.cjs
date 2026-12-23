@@ -53,7 +53,7 @@ test("capacity zero holds new starts even while an active game can finish", () =
   const waiting = {queued: 2, seats: {cap: 0, reason: "Rapid swap writes"}};
   assert.equal(header(waiting).status, "New starts held · Rapid swap writes");
   const live = header({...waiting, active: [{}]});
-  assert.equal(live.status, "New starts held · Rapid swap writes");
+  assert.equal(live.status, "1 live · Starts held · Rapid swap writes");
   assert.equal(live.values["Live games"], "1 live · 5 past");
   assert.equal(live.values.Queued, "2 games");
   assert.equal(header({queued: 1}).status, "Waiting to start");
@@ -80,4 +80,34 @@ test("show the verified route separately from a saved-game proposal", () => {
   assert.equal(values["Rocket parts · 240m"], "0 / 100");
   assert.equal(values["Practice wins"], "1 · 84:42:07.17");
   assert.equal(values["Rockets by target"], "0");
+});
+
+test("public game updates keep author context, deduplicate and distinguish an interruption", () => {
+  const script = fs.readFileSync(path.join(__dirname, "watch-chat.inc.js"), "utf8");
+  const room = {inGame: () => "2:00"};
+  vm.runInNewContext(script, room);
+  const plan = {id: "shared", author: "Player", text: "Refill", at: 12};
+  const rows = room.gamePosts({
+    board: [plan, plan],
+    ideas: [{id: "shared", run: "relay", at: 10, body: "Try coal", step: 5}],
+    recent: [{ended: 14, state: "cut", name: "relay", infrastructure: true}],
+  });
+  assert.equal(rows.length, 3);
+  assert.equal(rows[0].author, "Ideas");
+  assert.equal(rows[0].step, 5);
+  assert.equal(rows[1], plan);
+  assert.equal(rows[2].kind, "Game log");
+  assert.match(rows[2].text, /unscored/);
+  const results = room.gamePosts({recent: [{ended: 16, verifiedFromStart: true}]});
+  assert.match(results[0].text, /verified from the opening/);
+});
+
+test("a late result distinguishes packs made from packs used and physical parts", () => {
+  const room = {amount: String, stale: false};
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, "pace-card.inc.js"), "utf8"), room);
+  const result = stats => room.activity({state: "passed", stats});
+  assert.equal(result({PurpleMade: 3, Purple: 0}), "3 purple made");
+  assert.equal(result({PurpleMade: 99, Purple: 69, Parts: 0}), "69 purple used");
+  assert.equal(result({YellowMade: 6, Yellow: 0, Purple: 99}), "99 purple used");
+  assert.equal(result({Yellow: 6, Parts: 1}), "1 rocket part");
 });

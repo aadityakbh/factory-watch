@@ -46,6 +46,7 @@ def main():
     for suite in (
         "watch",
         "watch/live",
+        "watch/desktop",
         "training",
         "records",
         "agent",

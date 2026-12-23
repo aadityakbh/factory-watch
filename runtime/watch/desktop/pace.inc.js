@@ -20,8 +20,8 @@ const five = [
     "Refine oil, make sulfur, engines and advanced circuits. Bring blue science online.",
   ],
   [
-    "Parts",
-    "Rocket materials",
+    "Research",
+    "Research and materials",
     288060,
     "Scale circuits and start a repeatable supply of processing units and low-density structures.",
   ],
@@ -49,8 +49,8 @@ const atHour = (t) =>
 function phaseAt(r, a, t, review) {
   if (r.type === "Guest") return Math.min(4, five.filter((e) => e[2] < t).length);
   const s = review ? {} : r.stats || {};
-  if (s.LDS || s.Processors || s.Yellow || s.PurpleMade || s.Purple || s.Parts) return 4;
-  if (s.Blue || a?.us?.blue) return 3;
+  if (s.Parts > 0 || (!review && r.launches > 0)) return 4;
+  if (s.LDS || s.Processors || s.Yellow || s.PurpleMade || s.Purple || s.Blue || a?.us?.blue) return 3;
   if (s.Green || s.GreenMade || a?.us?.greenUsed) return 2;
   if (s.Installed || r.splits?.some((e) => e.us <= t && e.label === "Electric drill #1")) return 1;
   return !a && !s.Iron && !r.splits?.some((e) => e.us <= t) ? -1 : 0;
@@ -368,6 +368,7 @@ function raceBar() {
     }
   }
   launchLine(snapshot.launchPlan);
+  if (typeof drawGameChat === "function") drawGameChat();
   const hist = snapshot.race || {};
   const kpi = (id, name, value, title, fn = compare) => {
     const b = $("metric-" + id);
@@ -389,7 +390,7 @@ function raceBar() {
       : "Limit " + limit + "/6";
   const past = Math.max(0, entries.length - n);
   const empty = !n && !queued;
-  const msg = limit === 0 ? "New starts held" : n ? "Running" : "Waiting to start";
+  const msg = limit === 0 ? (n ? n + " live · Starts held" : "New starts held") : n ? "Running" : "Waiting to start";
   const activity = empty ? "Queue empty" : msg + (capacity ? " · " + capacity : "");
   label(status, stale ? "Offline · last readings" : activity);
   status.title =
