@@ -52,6 +52,7 @@ def main():
         "evidence",
         "checkpoints",
         "concurrency",
+        "coordination",
     ):
         print(f"Testing {suite}", flush=True)
         run(*python, "-m", "unittest", "discover", "-s", suite)

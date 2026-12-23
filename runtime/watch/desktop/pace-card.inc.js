@@ -44,9 +44,15 @@ function runStatus(r, review) {
   if (review) return "Replay";
   if (r.type === "Guest") return "Reference";
   if (r.infrastructure) return "Unscored";
-  if (r.state === "running") return "Live";
+  const resumed = r.startTick > 751;
+  if (r.state === "running") {
+    if (r.startTick == null) return "Live";
+    return resumed ? "Live · resumed" : "Live · from start";
+  }
   if (r.state === "cut") return "Stopped";
-  return r.verifiedFromStart ? "Verified start" : "Finished";
+  if (r.verifiedFromStart) return "Verified from start";
+  if (r.startTick == null) return "Finished";
+  return resumed ? "Finished · resumed" : "Finished · from start";
 }
 
 // One short explanation on the card. The log retains the complete receipt.
@@ -60,15 +66,25 @@ function activity(r) {
       return (
         compact(item).replace(/^./, (x) => x.toUpperCase()) + " short" + (qty ? " · " + qty : "")
       );
-    if (reason === "approach") return "Stopped on approach";
+    if (reason === "approach") {
+      const goal = scienceLabel(r.move).split(" at (")[0].replace(/^Walking to /i, "");
+      return goal && goal.length <= 22 ? "Stopped · " + goal : "Stopped on approach";
+    }
+    if (reason === "missing_item" && item) return "Missing " + compact(item);
     return why(r);
+  }
+  if (r.state === "running" && r.phase === "idle") return "Now · Observing production";
+  const done = r.phase === "done" || r.state === "passed";
+  const move = done ? r.logs?.find((item) => item.event === "done")?.move : r.move;
+  if (move) {
+    const step = scienceLabel(move)
+      .replace(/ at \(-?[\d.]+, -?[\d.]+\)$/, "")
+      .replace(/^Queue research on /i, "Research ")
+      .replace(/^Walking to /i, "Go to ");
+    if (step && step.length <= 31) return (done ? "Last · " : "Now · ") + step;
   }
   const purple = r.stats?.PurpleMade ?? r.stats?.Purple;
   if (Number.isSafeInteger(purple) && purple > 0) return amount(purple) + " purple made";
-  if (r.state === "running" && r.move && !["done", "idle"].includes(r.phase)) {
-    const step = scienceLabel(r.move).replace(/ at \(-?\d+, -?\d+\)$/, "");
-    if (step.length <= 28) return step;
-  }
   const description = statusLine(r);
   const marker = description.indexOf(" research · ");
   return marker < 0 ? description : "Research · " + description.slice(0, marker);
@@ -79,17 +95,17 @@ function paceCard(c, r, a, t, e) {
   const review = !!c.rate;
   const mode = stale ? "stale" : review ? "replay" : r.state;
   const status = runStatus(r, review);
-  const match = stale || r.type === "Guest" || r.infrastructure ? null : a;
+  const match = stale || r.type === "Guest" || r.infrastructure ? null : e;
   if (c.captionRow !== r || c.captionSplit !== e || c.captionStatus !== status) {
     c.captionSplit = e;
     c.captionStatus = status;
     c.activity = activity(r);
     c.meter.title =
       r.state === "cut"
-        ? why(r)
+        ? [why(r), scienceLabel(r.move)].filter(Boolean).join(" · ")
         : [scienceLabel(r.move), statusLine(r)].filter(Boolean).join(" · ");
     const owner = raceOwner(r);
-    const labelName = r.name.replace(/-start$/, "").replace(/[-_]/g, " ");
+    const labelName = r.name.replace(/[-_]/g, " ");
     const runName = labelName.charAt(0).toUpperCase() + labelName.slice(1);
     label(c.name, runName);
     label(c.state, owner);
@@ -106,35 +122,32 @@ function paceCard(c, r, a, t, e) {
   c.lastScoreSample = match;
   c.lastScoreStatus = status;
   c.lastScoreId = c.d.id;
-  const g = deficit(match);
+  const g = paceScore(match);
   if (!g) {
     if (stale) return clearScore(c, "Feed paused");
     if (r.type === "Guest") return clearScore(c, "Human replay");
     if (r.infrastructure) return clearScore(c, "System stop");
-    if (r.state === "cut" && !review) return clearScore(c, "Stopped early");
-    if (!a && t > 426719) return clearScore(c, "Past Zaspar’s finish");
-    return clearScore(c, a ? "No matching count" : "Awaiting sample");
+    if (r.state === "cut" && !review) return clearScore(c, "Stopped before a shared action");
+    return clearScore(c, review || r.state === "running" ? "Waiting for a shared action" : "No shared action");
   }
-
-  // A stopped trial still has a historical measurement. Only an active or
-  // completed trial gets a colored bar. Never assign a zero to a missing sample.
   const last = r.state === "cut" && !review;
   c.node.dataset.pace = last ? "unknown" : g.tone;
-  label(c.match, metricNames[g.k] + " · " + match.minute + " min");
+  label(c.match, g.label);
   label(c.direction, g.text);
-  label(c.ours.value, amount(g.us));
-  label(c.zaspar.value, amount(g.ref));
+  label(c.ours.value, timing(match, "us"));
+  label(c.zaspar.value, timing(match, "ref"));
   c.ours.ink.style.width = 100 * g.ourWidth + "%";
   c.zaspar.ink.style.width = 100 * g.refWidth + "%";
   c.op.hidden = false;
-  const title =
-    (last ? "Stopped early. " : "") + g.detail + " · " + g.text + ". " + trend(r, match);
+  const title = (last ? "Stopped early. " : "") + g.label + " · " + clocks(match) +
+    " · " + g.text + ". " + hint(match) + " Shorter bars are faster. The percentage uses Zaspar’s time for this action.";
   c.op.title = title;
   c.op.parentNode.title = title;
   c.op.parentNode.setAttribute("aria-label", title + " Open run details.");
 }
-function explainPace(box, r) {
-  const g = r.infrastructure || r.type === "Guest" ? null : deficit(sampleAt(r)),
+function explainPace(box, r, tick) {
+  const mark = split(r, tick);
+  const g = r.infrastructure || r.type === "Guest" ? null : paceScore(mark),
     a = r.grades,
     o = r.outlook;
   const p = el(box, "section", "reviewPanel paceReport");
@@ -159,22 +172,15 @@ function explainPace(box, r) {
     statusLine(r) + " · " + proof(r) + (r.target ? " · Test ends at " + clock(r.target * 60) : ""),
   );
   if (g) {
-    el(p, "b", "", g.detail + " · " + g.text);
-    el(
-      p,
-      "p",
-      "muted",
-      "Ahead or behind refers to our count at the same game minute as Zaspar. Iron measures plates made. Green and blue measure science packs our labs used. The gap cannot predict launch time. Gray shows the last reading before a stop.",
-    );
-  } else if (r.infrastructure || r.type === "Guest") {
-    el(p, "p", "muted", "Excluded from the practice comparison with Zaspar.");
+    el(p, "h3", "", g.label + " · " + g.text);
+    el(p, "b", "", clocks(mark) + " · game time from the start");
+    el(p, "p", "muted", hint(mark) +
+      " Shorter bars mean less time. The percentage is the time difference divided by Zaspar’s time for this action.");
+    if (mark.us <= r.startTick) {
+      el(p, "p", "muted", "This milestone comes from the shared route before this saved game.");
+    }
   } else {
-    el(
-      p,
-      "p",
-      "muted",
-      "No matching count for Zaspar’s game minute. The comparison is unavailable.",
-    );
+    el(p, "p", "muted", "No comparable timed action at this point.");
   }
   if (o && Number.isFinite(o.donePct)) {
     el(p, "h4", "", launchModel(r) + " · " + o.donePct.toFixed(1) + "% of required research");

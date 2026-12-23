@@ -39,6 +39,7 @@ Tests requiring unavailable replay files, archives or local game data report a s
 | Prepare a starting map | [practice/prepare.py](practice/prepare.py) | Converts a supplied source into a local practice start |
 | Start or stop one attempt | [lab.py](lab.py) and [game/](game/README.md) | Launch commands, isolated game runner, saves and stop procedure |
 | Check a saved branch | [Checkpoint mechanics](checkpoints/README.md) | Save and restore hooks, prefix validation and two recorded restart windows |
+| Test one shared next action | [Synchronized decision](coordination/README.md) | Offline examples where recorded players can accept or must reject a proposed action |
 | Change how the agent plays | [agent/route.py](agent/route.py) | Follows an opening and checks whether requested actions succeeded |
 | Compare a strategy | [training/](training/README.md) | Offline tests, assumptions and [earlier experiments](training/earlier-experiments.md) |
 | Review a live run | [evidence/finish.py](evidence/finish.py) | Checks the live adapter’s terminal run directory |

@@ -14,13 +14,13 @@ const five = [
     "Expand smelting and labs. Supply both red and green science while developing oil.",
   ],
   [
-    "Blue",
+    "Oil & blue",
     "Blue science",
     205200,
     "Refine oil, make sulfur, engines and advanced circuits. Bring blue science online.",
   ],
   [
-    "Mixed",
+    "Parts",
     "Rocket materials",
     288060,
     "Scale circuits and start a repeatable supply of processing units and low-density structures.",
@@ -228,7 +228,7 @@ function summarizeRace(box) {
     detail,
     "p",
     "",
-    "The bars compare the same game minute on one shared scale. Green means matched or ahead. Amber, orange and coral mark progressively larger shortfalls. The measure advances from iron plates made to green packs used, then blue packs used.",
+    "Shorter bars mean less time to the named action. Green means even or ahead. Amber, orange and coral show increasing delays. Gray marks stopped or uncertain results. Approximate times come from production samples.",
   );
   el(
     detail,
@@ -301,16 +301,22 @@ function raceBar() {
   const hr = hist.hour || snapshot.lastHour || {};
   const status = $("sync");
   const chats = activeChats();
-  const capacity = /memory/i.test(seats.reason)
-    ? "RAM pressure"
-    : seats.reason && Number.isInteger(seats.cap)
-      ? "Limit " + seats.cap + "/6"
-      : "";
+  const memory = /memory/i.test(seats.reason);
+  const limit = Number.isInteger(seats.cap) ? seats.cap : null;
+  let capacity = "";
+  if (memory) {
+    capacity = limit == null ? "Low RAM" :
+      !limit ? "Low RAM · starts paused" :
+      "Low RAM · ≈" + limit + (limit === 1 ? " slot" : " slots");
+  } else if (seats.reason && limit != null) {
+    capacity = "Limit " + limit + "/6";
+  }
   const past = Math.max(0, entries.length - n);
   const msg = n ? "Running" : queued ? "Waiting to start" : "Queue empty";
   label(status, stale ? "Offline · last readings" : msg + (capacity ? " · " + capacity : ""));
   status.title =
     (seats.reason ? seats.reason + " · " : "") +
+    (memory ? "Estimated capacity for new starts. Existing games can finish. " : "") +
     "Observed " +
     time(snapshot.now) +
     " · " +

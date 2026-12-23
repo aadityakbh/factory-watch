@@ -51,8 +51,12 @@ body.streamWall .engView.paced .engBar {
   gap: 10px;
   background: #102138;
 }
+body.streamWall.gridRace #panels.six article.paced[data-mode="running"] {
+  border-color: #0a886b;
+  box-shadow: 0 0 0 2px #10a77e55;
+}
 body.streamWall .paced[data-mode="running"] .engBar {
-  background: #0d3038;
+  background: #0b393e;
 }
 body.streamWall .paced[data-mode="running"] .slotLetter {
   background: #087362;
@@ -307,6 +311,7 @@ body.streamWall .paced .engBar > div:first-of-type small {
   border-radius: 4px;
 }
 body.streamWall .paced .engBar .trialClocks {
+  min-width: auto;
   flex-shrink: 0;
 }
 body.streamWall .paced .engBar .trialClocks small,
@@ -560,5 +565,20 @@ body.streamWall .paced[data-mode="cut"] .engFoot span {
   }
   body.streamWall .paced .paceScore .distance {
     font-size: 11px;
+  }
+}
+
+@media (max-width: 420px) {
+  body.streamWall.gridRace #panels.six article.engView.paced {
+    grid-template-rows: 38px minmax(0, 1fr) 74px 38px;
+  }
+  body.streamWall .paced .engFoot {
+    gap: 6px;
+    padding-inline: 8px;
+  }
+  body.streamWall .paced .engFoot span {
+    white-space: normal;
+    text-wrap: balance;
+    line-height: 14px;
   }
 }

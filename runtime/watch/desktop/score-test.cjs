@@ -3,59 +3,54 @@ const assert = require("node:assert/strict");
 const vm = require("node:vm");
 const fs = require("node:fs");
 const path = require("node:path");
-const reference = require("./record-scale.json");
 const source = fs.readFileSync(path.join(__dirname, "pace-score.js"), "utf8");
-const score = vm.runInNewContext(source + "\npaceScore");
-const at = (us, minute = 72) => score({ us, minute, zaspar: reference[minute] });
-test("minute 72 uses the reference's cumulative blue consumption", () => {
-  const g = at({ blueUsed: 132, greenUsed: 5000, iron: 180000 });
-  assert.equal(g.ref, 453);
-  assert.equal(g.text, "321 packs behind");
-  assert.equal(g.k, "blueUsed");
-  assert.equal(at({ iron: 54 }, 2).k, "iron");
-  assert.equal(at({ greenUsed: 100 }, 48).k, "greenUsed");
-});
-test("missing measurements do not count as zero or use an easier measure", () => {
-  for (const v of [undefined, NaN, Infinity, -1, null, 0.5, "1"])
-    assert.equal(at({ blueUsed: v, iron: 185000 }), null);
-  assert.equal(at({ blueUsed: 0 }).text, "453 packs behind");
-  assert.equal(score(), null);
-  assert.equal(score({ minute: 0, us: { iron: 10 }, zaspar: { iron: 0 } }), null);
-});
-test("color boundaries and over-target values use unrounded counts", () => {
-  for (const [n, tone] of [
-    [0, "low"],
-    [49, "low"],
-    [50, "behind"],
-    [84, "behind"],
-    [85, "close"],
-    [99, "close"],
-    [100, "good"],
-    [111, "good"],
-  ]) {
-    const g = score({ minute: 4, us: { iron: n }, zaspar: { iron: 100 } });
-    assert.equal(g.tone, tone);
-    assert.equal(Math.max(g.ourWidth, g.refWidth), 1);
-    assert.equal(g.ourWidth, n / Math.max(n, 100));
-    assert.equal(g.refWidth, 100 / Math.max(n, 100));
-    assert.equal(g.diff, n - 100);
-    assert.ok(!g.text.includes("%"));
-  }
-});
-test("a near miss, a tiny lead and a tiny positive count remain distinguishable", () => {
-  const iron = (n) => score({ minute: 4, us: { iron: n }, zaspar: { iron: 10000 } }).text;
-  assert.equal(iron(9999), "1 plate behind");
-  assert.equal(iron(10000), "Even");
-  assert.equal(iron(10001), "1 plate ahead");
-  assert.equal(iron(1), "9,999 plates behind");
-});
+const {paceScore, latestSplit} = vm.runInNewContext(source + "\n({paceScore, latestSplit})");
+const placement = {label: "Electric drill #25", step: 1241, us: 59466, ref: 56470};
+const mark = (us, ref, extra = {}) => ({label: "Use 400 blue packs", us: us*3600, ref: ref*3600, ...extra});
 
-test("green delivery ahead of the reference fits both bars", () => {
-  const g = at({ greenUsed: 213 }, 34);
-  assert.equal(g.k, "greenUsed");
-  assert.equal(g.text, "152 packs ahead");
-  assert.equal(g.us, 213);
-  assert.equal(g.ref, 61);
-  assert.equal(g.ourWidth, 1);
-  assert.equal(g.refWidth, 61 / 213);
+test("a real placement uses Zaspar’s action time as denominator", () => {
+  const s = paceScore(placement);
+  assert.equal(s.label,"Place electric drill #25");
+  assert.equal(s.text,"50s behind (5.3%)");
+  assert.equal(s.ourWidth,1);
+  assert.equal(s.refWidth,56470/59466);
+});
+test("time differences can be early, late, equal or over 100 percent", () => {
+  assert.equal(paceScore(mark(8,10)).text,"2m ahead (20%)");
+  assert.equal(paceScore(mark(12,10)).text,"2m behind (20%)");
+  assert.equal(paceScore(mark(10,10)).text,"Even (0%)");
+  assert.equal(paceScore(mark(240,90)).text,"150m behind (166.7%)");
+  assert.equal(paceScore({...placement,us:56469}).text,"<1s ahead (<0.1%)");
+});
+test("invalid or missing times never fabricate a comparison", () => {
+  for (const x of [undefined,0,null,-1,1.5,NaN,'5',Infinity]) {
+    assert.equal(paceScore({...placement,us:x}),null);
+    assert.equal(paceScore({...placement,ref:x}),null);
+  }
+  assert.equal(paceScore({...placement,ref:426720}),null);
+  assert.equal(paceScore({}),null);
+  assert.equal(paceScore(null),null);
+});
+test("sampled production is labeled, overlapping intervals are unranked", () => {
+  const x = mark(63,58.4,{approx:true,window:true});
+  assert.equal(paceScore(x).text,"≈4m 36s behind (7.9%)");
+  const s = paceScore(mark(71,72,{approx:true,usFrom:70*3600,refFrom:70*3600}));
+  assert.equal(s.text,"Order unclear");
+  assert.equal(s.tone,"unknown");
+  assert.equal(paceScore(mark(70,72,{approx:true,usFrom:69*3600,refFrom:70*3600})).text,"≈2m ahead (2.8%)");
+});
+test("replay only shows actions reached at the cursor", () => {
+  const row={tick:864000,splits:[placement,mark(110,72),mark(180,158)]};
+  assert.equal(latestSplit(row,59465),undefined);
+  assert.equal(latestSplit(row,59466),placement);
+  assert.equal(latestSplit(row).ref,72*3600);
+  assert.equal(latestSplit({tick:1}),undefined);
+});
+test("bars share a scale and shorter is faster",()=>{
+  for (const [n,tone] of [[85,"good"],[100,"good"],[110,"close"],[120,"behind"],[150,"low"]]) {
+    const s=paceScore(mark(n,100));
+    assert.equal(s.tone,tone);
+    assert.equal(s.ourWidth,n/Math.max(n,100));
+    assert.equal(s.refWidth,100/Math.max(n,100));
+  }
 });

@@ -4,13 +4,13 @@ These are the Watch modules used by the installed six-slot desktop display. For 
 
 ## Read a card
 
-**Green packs used · 34 min** compares consumption at that game minute. If we used 213 and Zaspar used 61, the label reads **152 packs ahead**. This describes green packs alone. It cannot establish how soon the rocket will launch.
+**Place electric drill #25** shows when each player placed that drill. If we placed it at 16:31 and Zaspar did at 15:41, the card reads **50s behind (5.3%)**. The gap applies to that action alone. A faster drill placement can still lead to a slower rocket launch.
 
-- The game clock advances with the run. The score uses the latest sampled minute at or before that clock. During playback it follows the replay cursor.
-- [Scoring](pace-score.js) chooses the first positive reference count in this order — blue packs used, green packs used, iron plates made. An absent count leaves the score blank. A recorded zero is valid. Switching metrics can change the score abruptly.
-- Both bars share a scale on each card. The larger count fills the track. Our bar uses green when we match or exceed the reference, amber from 85%, orange from 50% and coral below 50%. These are display thresholds. A gray bar marks the last matched reading of a stopped run. A computer failure gets no score.
-- The five buttons are milestones. Their widths say nothing about duration. Select one to see the recorded target. Select the comparison or **Log** for the run evidence, decisions and move grades.
-- The footer shows a current action, the research in progress or a reason the attempt stopped. Select **Log** to inspect the evidence.
+- The two bars share one scale. A shorter bar means less time. The [score](pace-score.js) divides our time minus Zaspar’s by his time for that same action. It uses the original game clock even for resumed runs. The clocks round to seconds. Green means earlier or even, amber up to 10% later, orange up to 25% later, and coral beyond that. Stopped games have gray comparisons.
+- An **≈** marks the first recorded sample past a production or research threshold. The actual crossing happened between observations. **Order unclear** means the intervals overlap. A missing reference leaves the comparison blank.
+- The five steps show the current task, from drills through launch. Select a step for the reference target. Each step takes a different amount of time.
+- **Now** shows the player's activity. **Last** shows the most recent completed action. An early stop shows its reason. **Resumed** means the player loaded a save. **Verified from start** means an independent run from the opening matched the recorded logs.
+- Choose a replay speed to review recent observations. The comparison follows the replay cursor. **Follow** returns to the latest sample. Select the comparison or **Log** for the full move, earlier splits and grades.
 
 ## Read the header
 
@@ -20,7 +20,9 @@ These are the Watch modules used by the installed six-slot desktop display. For 
 
 **Team review → How the teams share actions** requests the latest verified example of one route extending another from the same save. Running games execute fixed plans. The scheduler can use completed results to reorder queued alternatives. A changed order only establishes which plan ran next when a matching start is recorded.
 
-A card showing **321 packs behind** at minute 72 means that our labs consumed 132 blue packs while Zaspar’s consumed 453. Each gap describes one resource. Practice can continue after Zaspar’s launch. The card labels the last available shared minute, or shows that the run passed Zaspar’s finish if no shared measurement is available.
+**Low RAM** shows an estimated capacity for new starts. Already running games can finish above the estimate. A quiet queue can leave all six cards showing recent results. The active count comes from recorded running processes.
+
+The [synchronized decision demo](../../coordination/README.md) checks one possible next order against two recorded game histories. It runs offline. No live game receives that order.
 
 ## Memory and live updates
 
@@ -40,6 +42,6 @@ node --check pace.next.js
 node --test score-test.cjs
 ```
 
-[build_pace.py](build_pace.py) assembles the [viewer integration](strategy-base.js), [score](pace-score.js), [race summary and phases](pace.inc.js), [cards](pace-card.inc.js), CSS and two reference files. It writes `pace.next.js` and `pace.next.css` here. Running it leaves the installed dashboard unchanged. The tests check the recorded 72-minute reference, missing data, zero, bar lengths, count differences and threshold behavior.
+[build_pace.py](build_pace.py) assembles the [viewer integration](strategy-base.js), [score](pace-score.js), [race summary and phases](pace.inc.js), [cards](pace-card.inc.js), CSS and two reference files. It writes `pace.next.js` and `pace.next.css` here. Running it leaves the installed dashboard unchanged. The tests cover placement timing, approximate observations, missing data, gaps over 100%, replay boundaries, bar lengths and colors.
 
-The native host supplies its existing wall renderer, archive, live feed and Swarm tab. They are separate from these modules. The live feed provides arrays of active and recent runs. Each run has a game tick and a time-ordered `scale` array. Each observation has `minute`, `us` and `zaspar` fields. The two objects hold cumulative counts for the same game time. [record-scale.json](record-scale.json) contains the reference measurements and [verified-studies.json](verified-studies.json) identifies two from-start comparisons. The viewer has no control over game actions or scheduling.
+The installed host supplies the map renderer, archive, live feed and Swarm tab. The feed separates active and recent runs. A run carries an absolute game tick, a trial ID when known and a time-ordered `splits` array. Each split contains a label and two absolute ticks, `us` and `ref`. Sampled thresholds can also supply `approx`, `usFrom` and `refFrom` to mark the two observation windows. A site records its x and y coordinates, building type and placement step. The log uses the `scale` array for same-minute counts. [record-scale.json](record-scale.json) contains the reference measurements and [verified-studies.json](verified-studies.json) identifies two from-start comparisons. The viewer has no control over game actions or scheduling.

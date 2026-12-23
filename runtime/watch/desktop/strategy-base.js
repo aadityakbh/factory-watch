@@ -108,27 +108,18 @@
           ? "Checkpoint test"
           : "From start";
     const tag = (i) => "Game " + String.fromCharCode(65 + i);
-    const split = (r, t = r.tick) => r.splits?.findLast((e) => e.us <= t);
-    const timing = (e, k) => (e ? (e.approx ? "~" : "") + clock(Math.round(e[k] / 60)) : "—");
-    const gap = (e) => {
-      if (!e) return "No split yet";
-      const delta = e.us - e.ref;
-      if (delta === 0) return e.approx ? "Same 2m window" : "Same tick";
-      if (e.window && delta > 3600) return "≥" + clock(Math.floor((delta - 3600) / 60)) + " later";
-      const n = Math.round(Math.abs(delta) / 60);
-      return (e.approx ? "~" : "") + (n ? clock(n) : "<1s") + (delta < 0 ? " earlier" : " later");
-    };
-    const clocks = (e) => "Us " + timing(e, "us") + "   ·   Zaspar " + timing(e, "ref");
+    const split = latestSplit;
+    const timing = (e, k) => (e ? (e.approx ? "≈" : "") + clock(Math.round(e[k] / 60)) : "—");
+    const gap = (e) => paceScore(e)?.text || "No matching action";
+    const clocks = (e) => "Ours " + timing(e, "us") + " · Zaspar " + timing(e, "ref");
     const moves = (r) =>
       r.lastStep != null
         ? amount(r.completed ?? 0) + " / " + amount(r.lastStep + 1) + " moves"
         : "Waiting for moves";
     const hint = (e) =>
-      e?.window
-        ? "The minimum gap uses the start of our one-minute sampling window and the end of Zaspar’s 12-second window. The two clocks show when output was first observed."
-        : e?.approx
-          ? "First recorded production in matching two-minute samples. Actual times inside each window may differ."
-          : "Same building placement in both games. This timing is for that milestone only.";
+      e.approx
+        ? "Approximate. Clocks show the first recorded samples. Overlapping windows cannot establish who was first."
+        : "The split uses the exact placement ticks. Clocks are rounded to seconds.";
 
     const original = {
       sync: syncEngines,
@@ -199,7 +190,7 @@
             line: "3 deliveries",
             short: "2 deliveries",
             reverse: "4 deliveries",
-            fast: "3 trips · fewer circuits",
+            fast: "3 trips · smaller circuit batch",
           }[code.slice(7)] || compact(code.slice(7)))
         );
       if (code === "blue70-start") return "Blue science · From the start";
@@ -334,19 +325,17 @@
       iron: "iron plates made",
     };
     /* WATCH_SCORE */
-    function deficit(a) {
-      const score = paceScore(a);
-      if (!score) return null;
-      const { k, us, ref } = score;
-      const what = nouns[k];
-      return {
-        ...score,
-        what,
-        detail: metricNames[k] + " at " + a.minute + " min · Ours " + amount(us) + " · Zaspar " + amount(ref),
-      };
+    // Output samples stay in the log as supporting evidence. Never convert
+    // a difference in output into an estimate of time to launch.
+    function outputAt(a) {
+      const k = ["blueUsed", "greenUsed", "iron"].find((key) => a?.zaspar?.[key] > 0);
+      if (!k || !Number.isSafeInteger(a.us?.[k]) || a.us[k] < 0) return null;
+      const us = a.us[k], ref = a.zaspar[k];
+      return { k, us, ref, diff: us - ref, what: nouns[k],
+        detail: metricNames[k] + " at " + a.minute + " min · Ours " + amount(us) + " · Zaspar " + amount(ref) };
     }
     function trend(r, a) {
-      const p = deficit(a);
+      const p = outputAt(a);
       if (!p) return "";
       const prior = r.scale?.find((x) => x.minute === a.minute - 2);
       if (!prior || ![prior.us?.[p.k], prior.zaspar?.[p.k]].every(Number.isFinite)) return "";
@@ -513,14 +502,14 @@
     }
     function explain(box, r) {
       const a = sampleAt(r),
-        gap = deficit(a),
+        gap = outputAt(a),
         n = r.strategyNote || {},
         advice = assessment(r);
       const panel = el(box, "section", "reviewPanel");
       el(panel, "h3", "", topic(r));
       if (n.why && r.state !== "running") el(panel, "p", "", n.why);
       if (gap) {
-        el(panel, "b", "", metricNames[gap.k] + " · " + gap.text + " at " + a.minute + " min");
+        el(panel, "b", "", "Output at the same game minute");
         el(panel, "p", "", gap.detail + ". " + trend(r, a));
       } else el(panel, "p", "", "No matched game minute yet.");
       const l = r.labSnapshot,
@@ -602,7 +591,7 @@
         const items = recent.filter((r) => teamName(r) === group);
         const latest = items[0];
         const show = (where, r) => {
-          const g = deficit(r.reading),
+          const g = outputAt(r.reading),
             n = r.strategyNote;
           const status = r.verifiedFromStart
             ? "Verified from start"
@@ -614,7 +603,7 @@
             where,
             "p",
             "muted",
-            status + " · " + r.name + (g ? " · " + g.detail + " · " + g.text : ""),
+            status + " · " + r.name + (g ? " · " + g.detail : ""),
           );
           el(where, "p", "", n.next);
         };
@@ -634,6 +623,10 @@
       }
     }
 
+    function trialKey(r) {
+      const id = r.trialId ? r.group + "/" + r.trialId : r.key;
+      return id + "-" + r.started;
+    }
     function convert(r) {
       const pts = r.points || [],
         tick = r.tick || 0,
@@ -643,7 +636,7 @@
       frames.push([tick, x, y, k, r.phase || r.state]);
       const ops = Object.fromEntries(frames.map((f) => [f[3], [r.action || "observe", "", 0]]));
       const d = {
-        id: r.key + "-" + r.started,
+        id: trialKey(r),
         state: r.state === "running" ? "running" : r.state === "passed" ? "completed" : "blocked",
         liveRow: r,
         receivedAt: performance.now(),
@@ -655,7 +648,8 @@
         afterTick: r.startTick || 0,
         after: r.afterStep ?? -1,
         last: r.lastStep ?? k,
-        build: (r.sites || []).map((s) => [...s, -1]),
+        // Older feeds omit the build step and can only show a final layout.
+        build: (r.sites || []).map(([x, y, kind, step = -1]) => [x, y, kind, step]),
         start: r.started,
         stamp: r.ended || snapshot.now,
       };
@@ -735,6 +729,8 @@
                 ? "Stopped before the test goal"
                 : proof(r) + " · Finished the assigned moves. Only a confirmed rocket wins.";
       label(c.timer, r.tick ? clock((c.rate ? t : r.tick) / 60) : "Starting");
+      const reading = (c.rate ? "Replay time " : "Game time ") + c.timer.textContent;
+      if (c.timer.getAttribute("aria-label") !== reading) c.timer.setAttribute("aria-label", reading);
       if (c.captionRow !== r)
         c.timer.title =
           "Game clock · " + (r.target ? "Test limit " + clock(r.target * 60) : "No fixed limit");
@@ -762,7 +758,7 @@
                   ? "Verified from start · five logs matched"
                   : "Test ended · assigned moves completed",
       );
-      explainPace(box, r);
+      explainPace(box, r, c.rate ? c.t : r.tick);
       explain(box, r);
       el(box, "p", "", r.name + " · " + r.version + " · " + pace(r));
       el(
@@ -814,7 +810,7 @@
           box,
           "p",
           "",
-          "Each gap applies to one step. Approximate times use two-minute production readings. Only the rocket decides a win.",
+          "Times run from the start of the map. The ≈ symbol marks a sampled time. The gap is measured against Zaspar’s time for that action.",
         );
         const t = el(box, "table", "batchTable"),
           header = el(t, "tr");
@@ -873,7 +869,7 @@
         box,
         "p",
         "",
-        "The goal is a rocket launch before Zaspar. Each card compares output at the same game minute. An early placement alone cannot establish a lead.",
+        "Each card times one shared action. The percentage divides the time gap by Zaspar’s game time for that action. Only a rocket launch determines the final result.",
       );
       if (hour)
         el(
@@ -907,13 +903,13 @@
         for (const { r, i } of group) {
           const line = el(box, "section", "reviewPanel"),
             v = assessment(r),
-            g = deficit(sampleAt(r));
+            g = outputAt(sampleAt(r));
           el(line, "b", "", tag(i) + " · " + topic(r));
           el(
             line,
             "p",
             "muted",
-            g ? g.detail + " · " + g.text : "Waiting for a shared measurement",
+            g ? g.detail : "Waiting for a shared measurement",
           );
           el(
             line,
@@ -952,14 +948,22 @@
     trialLog = compare;
     const sync = () => {
       const list = [...snapshot.active, ...snapshot.recent].slice(0, 6);
-      const key = (r) => r.key + "-" + r.started;
-      const keys = list.map(key),
+      const keys = list.map(trialKey),
         newKeys = keys.filter((x) => !order.includes(x));
       order = order
         .map((x) => (keys.includes(x) ? x : newKeys.shift()))
         .filter(Boolean)
         .concat(newKeys);
-      entries = order.map((id) => convert(list.find((r) => key(r) === id)));
+      // Reuse the recorded map and frame arrays for a sealed trial. New
+      // verification, grades and strategy notes still arrive in liveRow.
+      const prior = new Map(entries.map((d) => [d.id, d]));
+      entries = order.map((id) => {
+        const row = list.find((r) => trialKey(r) === id);
+        const old = prior.get(id);
+        if (row.ended && old?.liveRow.ended === row.ended && old.liveRow.tick === row.tick)
+          return { ...old, liveRow: row };
+        return convert(row);
+      });
       if (!entries.length) {
         for (const c of engineCards)
           if (c?.d?.liveRow) {
