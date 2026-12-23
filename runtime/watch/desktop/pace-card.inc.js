@@ -112,6 +112,7 @@ function paceCard(c, r, a, t, e) {
     if (r.type === "Guest") return clearScore(c, "Human replay");
     if (r.infrastructure) return clearScore(c, "System stop");
     if (r.state === "cut" && !review) return clearScore(c, "Stopped early");
+    if (!a && t > 426719) return clearScore(c, "Past Zaspar’s finish");
     return clearScore(c, a ? "No matching count" : "Awaiting sample");
   }
 
@@ -127,7 +128,7 @@ function paceCard(c, r, a, t, e) {
   c.zaspar.ink.style.width = 100 * g.refWidth + "%";
   c.op.hidden = false;
   const title =
-    (last ? "Stopped early. " : "") + g.detail + " · " + g.text + " vs Zaspar. " + trend(r, match);
+    (last ? "Stopped early. " : "") + g.detail + " · " + g.text + ". " + trend(r, match);
   c.op.title = title;
   c.op.parentNode.title = title;
   c.op.parentNode.setAttribute("aria-label", title + " Open run details.");
@@ -158,12 +159,12 @@ function explainPace(box, r) {
     statusLine(r) + " · " + proof(r) + (r.target ? " · Test ends at " + clock(r.target * 60) : ""),
   );
   if (g) {
-    el(p, "b", "", g.detail + " · " + g.text + " vs Zaspar");
+    el(p, "b", "", g.detail + " · " + g.text);
     el(
       p,
       "p",
       "muted",
-      "Both bars compare cumulative counts at the same game minute. Zaspar sets the measure, starting with iron, then green packs used, then blue packs used. Gray shows the last reading before a stop.",
+      "Ahead or behind refers to our count at the same game minute as Zaspar. Iron measures plates made. Green and blue measure science packs our labs used. The gap cannot predict launch time. Gray shows the last reading before a stop.",
     );
   } else if (r.infrastructure || r.type === "Guest") {
     el(p, "p", "muted", "Excluded from the practice comparison with Zaspar.");

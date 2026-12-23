@@ -85,7 +85,10 @@
       };
       return;
     }
-    const sampleAt = (r, t = r.tick) => r.scale?.findLast((p) => p.minute * 3600 <= t);
+    // A long practice run can outlast the recording. Never project a reference
+    // beyond its last observation or compare an old count to the current clock.
+    const sampleAt = (r, t = r.tick) =>
+      r.scale?.findLast((p) => p.minute * 3600 <= t && p.minute * 3600 <= 426719);
     const metricNames = {
       iron: "Iron plates made",
       greenUsed: "Green packs used",
@@ -334,13 +337,12 @@
     function deficit(a) {
       const score = paceScore(a);
       if (!score) return null;
-      const { k, us, ref, diff, text } = score;
+      const { k, us, ref } = score;
       const what = nouns[k];
       return {
         ...score,
         what,
-        short: diff === 0 ? "Equal counts for " + what : text + " " + what,
-        detail: amount(us) + " vs " + amount(ref) + " " + what + " at " + a.minute + " min",
+        detail: metricNames[k] + " at " + a.minute + " min · Ours " + amount(us) + " · Zaspar " + amount(ref),
       };
     }
     function trend(r, a) {
@@ -518,7 +520,7 @@
       el(panel, "h3", "", topic(r));
       if (n.why && r.state !== "running") el(panel, "p", "", n.why);
       if (gap) {
-        el(panel, "b", "", gap.short + " vs Zaspar at " + a.minute + "m");
+        el(panel, "b", "", metricNames[gap.k] + " · " + gap.text + " at " + a.minute + " min");
         el(panel, "p", "", gap.detail + ". " + trend(r, a));
       } else el(panel, "p", "", "No matched game minute yet.");
       const l = r.labSnapshot,
@@ -612,7 +614,7 @@
             where,
             "p",
             "muted",
-            status + " · " + r.name + (g ? " · " + g.detail + " · " + g.text + " vs Zaspar" : ""),
+            status + " · " + r.name + (g ? " · " + g.detail + " · " + g.text : ""),
           );
           el(where, "p", "", n.next);
         };
@@ -864,7 +866,7 @@
     function compare() {
       detail("Team review · Zaspar practice");
       const box = el(m, "section", "engineDetails");
-      const hour = snapshot.lastHour;
+      const hour = snapshot.race?.hour || snapshot.lastHour;
       summarizeRace(box);
       verifiedCases(box);
       el(
@@ -891,8 +893,9 @@
         box,
         "p",
         "muted",
-        "Keep an idea that worked. Revise a failed approach. Archive a version that is no longer worth running. All logs stay available.",
+        "Each game runs a fixed plan. The team can reuse a completed sequence of actions or change the order of waiting tests. The current game keeps its original actions.",
       );
+      showHandoff(box);
       signedDecisions(box);
       const trials = currentTrials()
         .map((c) => ({ i: c.i, r: c.d.liveRow }))
@@ -910,7 +913,7 @@
             line,
             "p",
             "muted",
-            g ? g.detail + " · " + g.text + " vs Zaspar" : "Waiting for a shared measurement",
+            g ? g.detail + " · " + g.text : "Waiting for a shared measurement",
           );
           el(
             line,

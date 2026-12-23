@@ -10,8 +10,12 @@ function paceScore(sample) {
     ref = sample.zaspar[k];
   if (!Number.isSafeInteger(us) || us < 0) return null;
   const diff = us - ref;
-  const text =
-    diff === 0 ? "Even" : Math.abs(diff).toLocaleString("en-US") + (diff > 0 ? " more" : " fewer");
+  const n = Math.abs(diff);
+  const unit = k === "iron" ? "plate" : "pack";
+  const text = diff === 0
+    ? "Even"
+    : n.toLocaleString("en-US") + " " + unit + (n === 1 ? "" : "s") +
+      (diff > 0 ? " ahead" : " behind");
   const ratio = us / ref;
   const tone = ratio >= 1 ? "good" : ratio >= 0.85 ? "close" : ratio >= 0.5 ? "behind" : "low";
   const maximum = Math.max(us, ref);

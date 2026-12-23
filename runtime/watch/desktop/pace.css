@@ -1,10 +1,10 @@
 /* One scoreboard on Watch. Leave archived replay clocks intact. */
-body.streamWall #launchStrip #metric-goal b,
-body.streamWall #launchStrip #metric-wins b {
+body.streamWall #launchStrip #metric-goal b {
   color: #08705d;
 }
+body.streamWall #launchStrip #metric-goal[data-idle="true"] b,
 body.streamWall #launchStrip #metric-parts b {
-  color: #903d2b;
+  color: #465473;
 }
 body.streamWall #launchStrip #metric-clock b {
   color: #3731a8;
@@ -216,7 +216,7 @@ html:has(body[hidden])::after {
   color: #465473;
 }
 body.streamWall #launchStrip {
-  grid-template-columns: 0.62fr 1.16fr 0.64fr 1fr 0.94fr 2.62fr;
+  grid-template-columns: 1.12fr 0.82fr 1.2fr 1.2fr 1.24fr 1fr;
   gap: 0;
 }
 body.streamWall #launchStrip .recordCell small {
@@ -244,32 +244,21 @@ body.streamWall #launchStrip .recordCell b {
   font-variant-numeric: tabular-nums;
   line-height: 1.2;
 }
-body.streamWall #launchStrip #metric-wins {
-  display: grid !important;
-  grid-template-columns: 1fr auto;
-  grid-template-rows: auto auto;
-  align-content: center;
-  column-gap: 10px;
-  row-gap: 2px;
+body.streamWall #launchStrip :is(#metric-parts, #metric-clock) {
+  background: #ecf0f8;
+  padding-block: 4px;
+}
+body.streamWall #launchStrip #metric-parts {
+  grid-column: auto !important;
+  border: 0;
+  border-radius: 8px 0 0 8px;
+}
+body.streamWall #launchStrip #metric-clock {
+  grid-column: auto !important;
+  border-radius: 0 8px 8px 0;
 }
 body.streamWall #launchStrip #metric-wins b {
-  color: #192d49;
-  grid-area: 2/1;
-}
-body.streamWall #launchStrip #metric-wins small {
-  grid-area: 1/1;
-}
-body.streamWall #launchStrip #metric-wins .targetRatio {
-  font-weight: 690;
-  font-size: clamp(14px, 1.15vw, 20px);
-  grid-area: 1/2/3/3;
-  line-height: 1;
-  display: grid;
-  gap: 6px;
-  align-self: center;
-  min-width: 72px;
-  text-align: right;
-  color: var(--target-ink);
+  color: #4a566e;
 }
 body.streamWall.gridRace #panels.six article.engView.paced {
   grid-template-rows: 44px minmax(0, 1fr) 86px 33px;
@@ -289,21 +278,6 @@ body.streamWall.gridRace #panels.six article.paced[data-pace="behind"] {
 }
 body.streamWall .paced[data-pace="unknown"] .readout {
   color: #9eafc6;
-}
-.targetRatio {
-  --target-ink: #5f7088;
-}
-.targetRatio[data-pace="low"] {
-  --target-ink: #b64228;
-}
-.targetRatio[data-pace="behind"] {
-  --target-ink: #a44a05;
-}
-.targetRatio[data-pace="close"] {
-  --target-ink: #8c5a04;
-}
-.targetRatio[data-pace="good"] {
-  --target-ink: #06765b;
 }
 body.streamWall .paced .engBar {
   gap: 9px;
@@ -375,6 +349,9 @@ body.streamWall .paced .engLine.paceScore {
   text-align: left;
   background: #14283f;
 }
+body.streamWall .paced .engLine.paceScore {
+  container-type: inline-size;
+}
 body.streamWall .paced .engLine.paceScore .matchLabel {
   margin: 0;
   gap: 5px;
@@ -395,7 +372,7 @@ body.streamWall .paced .engLine.paceScore .matchName {
   font-weight: 600;
 }
 body.streamWall .paced .paceScore .distance {
-  font-size: clamp(16px, 1.34vw, 22px);
+  font-size: clamp(14px, 1.15vw, 19px);
   color: var(--paceColor);
   font-weight: 720;
   letter-spacing: -0.35px;
@@ -493,128 +470,32 @@ body.streamWall .reviewToggle {
 }
 @media (max-width: 1080px) {
   body.streamWall #launchStrip {
-    grid-template-columns: 0.64fr 1.32fr 0.68fr 0.98fr 0.93fr 2.75fr;
+    grid-template-columns: 1fr .75fr 1.18fr 1.18fr 1.2fr 1fr;
   }
-  body.streamWall #launchStrip .recordCell {
-    padding: 0 6px;
-  }
-  body.streamWall #launchStrip #metric-wins {
-    grid-column: auto;
-    column-gap: 6px;
-  }
-  body.streamWall #launchStrip #metric-wins .targetRatio {
-    min-width: 47px;
-    font-size: 13px;
-  }
-  body.streamWall #launchStrip .recordCell b {
-    font-size: 15px;
-  }
-  body.streamWall #launchStrip .recordCell small {
-    font-size: 11.5px;
-  }
-  body.streamWall .nav {
-    height: auto;
-    white-space: normal;
-    padding-block: 6px;
-  }
-  body.streamWall header {
-    height: auto;
-  }
+  body.streamWall #launchStrip .recordCell { padding: 0 6px; }
+  body.streamWall #launchStrip .recordCell b { font-size: 15px; }
+  body.streamWall #launchStrip .recordCell small { font-size: 11.5px; }
+  body.streamWall .nav { height: auto; white-space: normal; padding-block: 6px; }
+  body.streamWall header { height: auto; }
 }
-@media (max-width: 950px) {
+@media (max-width: 900px) {
   body.streamWall #launchStrip {
-    grid-template-columns: 0.75fr 1.45fr 0.74fr 1.06fr 1fr !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
     height: auto;
     row-gap: 6px;
   }
-  body.streamWall #launchStrip button.recordCell:not(#metric-wins) {
-    grid-column: auto !important;
-  }
-  body.streamWall #launchStrip #metric-wins {
-    grid-column: 1/-1;
-    grid-template-columns: auto 1fr auto;
-    grid-template-rows: auto;
-    column-gap: 12px;
-  }
-  body.streamWall #launchStrip #metric-wins b {
-    grid-area: 1/2;
-    text-align: right;
-  }
-  body.streamWall #launchStrip #metric-wins .targetRatio {
-    grid-area: 1/3;
-    grid-template-columns: auto;
-    align-items: center;
-  }
-  body.streamWall .nav #sync {
-    white-space: normal;
-    font-size: 10.5px;
-  }
-}
-@media (max-width: 620px) {
-  body.streamWall #launchStrip {
-    grid-template-columns: 0.72fr 1.37fr 0.72fr 1.04fr 1fr !important;
-  }
-  body.streamWall #launchStrip .recordCell small {
-    font-size: 10.8px;
-  }
-  body.streamWall #launchStrip .recordCell b {
-    font-size: 13.5px;
-  }
+  body.streamWall .nav #sync { white-space: normal; font-size: 10.5px; }
 }
 @media (max-width: 525px) {
   body.streamWall #launchStrip {
-    grid-template-columns: 0.78fr 1.65fr 0.72fr 1fr 1fr !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   }
-  body.streamWall #launchStrip .recordCell small {
-    white-space: normal;
-    font-size: 10.5px;
-    min-height: 26px;
-  }
-  body.streamWall #launchStrip #metric-wins small {
-    min-height: 0;
-  }
-  body.streamWall #launchStrip #metric-wins {
-    column-gap: 5px;
-  }
-  body.streamWall #launchStrip #metric-wins .targetRatio {
-    font-size: 11.5px;
-    gap: 0;
-  }
+  body.streamWall #launchStrip .recordCell small { font-size: 11px; }
+  body.streamWall #launchStrip button.recordCell:nth-child(odd) { border-left: 0; }
+  body.streamWall #launchStrip .recordCell b { font-size: 14px; }
+  body.streamWall .nav { gap: 5px; }
+  body.streamWall .nav .iterationCount { font-size: 10px; }
 }
-@media (max-width: 480px) {
-  body.streamWall #launchStrip #metric-wins {
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-rows: auto auto;
-  }
-  body.streamWall #launchStrip #metric-wins small {
-    grid-area: 1/1;
-  }
-  body.streamWall #launchStrip #metric-wins b {
-    grid-area: 2/1;
-    text-align: left;
-    font-size: 13px;
-  }
-  body.streamWall #launchStrip #metric-wins .targetRatio {
-    grid-area: 1/2/3/3;
-    font-size: 14px;
-  }
-  body.streamWall #launchStrip .recordCell b {
-    font-size: clamp(10px, 3.05vw, 14px);
-  }
-  body.streamWall #launchStrip .recordCell small {
-    font-size: clamp(10px, 2.9vw, 11px);
-  }
-  body.streamWall #launchStrip .recordCell {
-    padding: 0 4px;
-  }
-  body.streamWall .nav {
-    gap: 5px;
-  }
-  body.streamWall .nav .iterationCount {
-    font-size: 10px;
-  }
-}
-
 body.feedUnavailable #launchStrip,
 body.feedUnavailable #panels {
   visibility: hidden;
@@ -661,15 +542,23 @@ body.analyticsOnly #sync {
   color: #586b85;
   margin-left: auto;
 }
-body.streamWall #launchStrip #metric-endings b {
-  color: #1b405c;
-}
-body.streamWall #launchStrip #metric-endings small {
-  white-space: normal;
-}
-body.streamWall #launchStrip .targetRatio span {
-  white-space: nowrap;
-}
 body.streamWall .paced[data-mode="cut"] .engFoot span {
   color: #ffc6b5;
+}
+
+@container (max-width: 350px) {
+  body.streamWall .paced .engLine.paceScore .matchName {
+    font-size: 11px;
+  }
+  body.streamWall .paced .paceScore .distance {
+    font-size: 13px;
+  }
+}
+@container (max-width: 295px) {
+  body.streamWall .paced .engLine.paceScore .matchName {
+    font-size: 10px;
+  }
+  body.streamWall .paced .paceScore .distance {
+    font-size: 11px;
+  }
 }

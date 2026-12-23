@@ -114,7 +114,7 @@ function summarizeRace(box) {
     archive = stats.archive || {},
     hour = stats.hour || snapshot.lastHour || {},
     progress = stats.improvement;
-  const tick = snapshot.finishTick,
+  const tick = stats.finishTick,
     ref = snapshot.benchmarkTick;
   const field = el(box, "section", "reviewPanel raceSummary");
   el(
@@ -122,7 +122,7 @@ function summarizeRace(box) {
     "h3",
     "",
     tick && ref
-      ? inGame(tick - ref) + " behind Zaspar on the best full game"
+      ? inGame(tick - ref) + " behind Zaspar in the earlier practice game"
       : "Waiting for full-game evidence",
   );
   if (tick && ref)
@@ -130,7 +130,7 @@ function summarizeRace(box) {
       field,
       "p",
       "",
-      "Our best practice win took " +
+      "The earlier full practice game took " +
         inGame(tick) +
         " in game time. Zaspar’s recording reached victory at " +
         inGame(ref) +
@@ -141,7 +141,7 @@ function summarizeRace(box) {
       field,
       "p",
       "",
-      "Both checkpoint batches began with 99 of the 100 rocket parts built. " +
+      "A checkpoint is a saved game. Both launch tests resumed from the same save with 99 of the 100 rocket parts built. " +
         amount(stats.watchEndings) +
         " of " +
         amount(stats.watchTrials) +
@@ -180,7 +180,7 @@ function summarizeRace(box) {
         (progress.basis === "hour" ? " versus an hour ago" : " since the earliest comparable test") +
         ". Zaspar had used " +
         amount(scaleData[72].blueUsed) +
-        ". Only matching verified replays count toward this comparison.",
+        ". Blue science packs let labs research new technology. Only verified runs from the opening count here. The difference is a count of packs at the same game minute. It cannot predict launch time.",
     );
   }
   el(
@@ -221,7 +221,7 @@ function summarizeRace(box) {
       "p",
       "",
       /memory/i.test(snapshot.seats.reason)
-        ? "At a memory warning the scheduler admits up to four games when swap traffic is low. Heavy swapping cuts new starts to one and critical pressure pauses them. Normal capacity recovers gradually to six."
+        ? "When memory runs low, the scheduler limits new starts or pauses them entirely. Running games can finish. Watch fills the remaining cards with recent results."
         : snapshot.seats.reason + " limits this batch to " + snapshot.seats.cap + " games.",
     );
   el(
@@ -247,20 +247,47 @@ function summarizeRace(box) {
         ". Helpers are excluded.",
     );
 }
+// Fetch the evidence only on request. Watch never polls the analytics feed.
+function showHandoff(box) {
+  const details = el(box, "details", "reviewPanel");
+  el(details, "summary", "", "How the teams share actions");
+  const result = el(details, "p", "muted");
+  details.addEventListener("toggle", async () => {
+    if (!details.open || result.textContent) return;
+    label(result, "Checking shared runs…");
+    try {
+      const response = await fetch("/api/swarm", {
+        cache: "no-store",
+        signal: AbortSignal.timeout(5000),
+      });
+      if (!response.ok) throw Error("Missing transfer evidence");
+      const { transfers } = await response.json();
+      const last = transfers?.latest;
+      if (!last || !Number.isSafeInteger(last.actions) || !Number.isSafeInteger(last.added)) {
+        label(result, "No verified cross-team continuation in this reading.");
+        return;
+      }
+      label(result, last.targetName + " repeated " + amount(last.actions) +
+        " actions from " + last.sourceName + " on the same save, then added " +
+        amount(last.added) + " actions. Swarm analytics shows the other experiments.");
+    } catch {
+      label(result, "Shared action history is unavailable.");
+    }
+  });
+}
 function raceBar() {
   if (!snapshot) return;
   if (!$("launchStrip")) {
     const strip = el(document.querySelector(".mission"), "div", "launchStrip");
     strip.id = "launchStrip";
-    for (const key of ["goal", "endings", "save", "parts", "clock", "wins"]) {
+    for (const key of ["goal", "endings", "save", "wins", "parts", "clock"]) {
       const cell = btn(strip, "recordCell", "", compare);
       cell.id = "metric-" + key;
       el(cell, "small");
       el(cell, "b");
     }
   }
-  const hist = snapshot.race || {},
-    imp = hist.improvement;
+  const hist = snapshot.race || {};
   const kpi = (id, name, value, title, fn = compare) => {
     const b = $("metric-" + id);
     label(b.firstChild, name);
@@ -279,8 +306,9 @@ function raceBar() {
     : seats.reason && Number.isInteger(seats.cap)
       ? "Limit " + seats.cap + "/6"
       : "";
-  const msg = n + " live · " + queued + " queued" + (capacity ? " · " + capacity : "");
-  label(status, stale ? "Offline · last readings" : msg);
+  const past = Math.max(0, entries.length - n);
+  const msg = n ? "Running" : queued ? "Waiting to start" : "Queue empty";
+  label(status, stale ? "Offline · last readings" : msg + (capacity ? " · " + capacity : ""));
   status.title =
     (seats.reason ? seats.reason + " · " : "") +
     "Observed " +
@@ -297,72 +325,52 @@ function raceBar() {
   }
   label(review, "Team review ↗");
   review.title = chats ? chats.length + " active Factorio chats" : "Game evidence and decisions";
-  const full = hist.finishTick || snapshot.finishTick,
-    ref = snapshot.benchmarkTick;
+  // The host retains the original metric IDs for its Archive controls.
+  const full = hist.finishTick;
+  const ref = snapshot.benchmarkTick;
+  const tests = (value) =>
+    Number.isInteger(value) ? amount(value) + (value === 1 ? " test" : " tests") : "—";
+  const games = (value) => amount(value) + (value === 1 ? " game" : " games");
   kpi(
     "goal",
-    "Full wins",
-    amount(hist.wins ?? (full ? 1 : null)),
-    "The verified full practice run started at the opening. Checkpoint launches are counted separately.",
-    () => link.click(),
+    "On screen",
+    stale ? "Last reading" : n + " live · " + past + " past",
+    "Only Live cards are playing now. The others show recent results.",
   );
-  const endingBatch = (won, total) =>
-    Number.isFinite(won) && Number.isFinite(total) ? amount(won) + "/" + amount(total) : "—";
+  $("metric-goal").dataset.idle = String(stale || n === 0);
   kpi(
     "endings",
-    "Checkpoint launches",
-    endingBatch(hist.watchEndings, hist.watchTrials) +
-      " → " +
-      endingBatch(hist.endings, hist.endingTrials),
-    "Two test batches started with 99 of 100 rocket parts. The second includes repeat attempts. Open the breakdown.",
+    "Queued",
+    stale ? "—" : games(queued),
+    "Games waiting to start. Memory pressure can delay a start.",
   );
   kpi(
     "save",
-    "Trials",
-    Number.isFinite(hist.archive?.total)
-      ? (hist.archive.partial ? "≥ " : "") + amount(hist.archive.total)
-      : "—",
-    "Scored engine tests across the monitored queues. Includes stopped tests.",
+    "Finished · last hour",
+    tests(hr.passed),
+    "Tests that finished their planned actions, including short experiments. Open the archive for grades.",
     archiveGrades,
   );
-  kpi("parts", "Best game time", inGame(full), "Fastest verified full practice victory.", () =>
-    link.click(),
+  kpi(
+    "wins",
+    "Stopped · last hour",
+    tests(hr.cut),
+    "Tests that stopped early. Computer interruptions are counted separately.",
+    archiveGrades,
+  );
+  kpi(
+    "parts",
+    "Earlier practice win",
+    full ? inGame(full) : "—",
+    "Historical full game from the opening to a rocket launch. Open its replay evidence.",
+    () => link.click(),
   );
   kpi(
     "clock",
-    "Zaspar’s time",
-    inGame(ref),
-    "Engine victory on the original recording. The published real time is 1:59:01.",
+    "Zaspar’s win",
+    ref ? inGame(ref) : "—",
+    "The time to beat on the in-game clock. Both finish times use hours, minutes and seconds.",
   );
-  const target = scaleData[72].blueUsed;
-  const score =
-    imp && !imp.partial && imp.minute === 72 && imp.metric === "blueUsed"
-      ? paceScore({ minute: 72, us: { blueUsed: imp.current }, zaspar: { blueUsed: target } })
-      : null;
-  const cell = $("metric-wins");
-  if (!cell.querySelector(".targetRatio")) {
-    const badge = el(cell, "span", "targetRatio");
-    el(badge, "span");
-  }
-  label(cell.querySelector("small"), "Blue packs used by 72 min");
-  label(
-    cell.querySelector("b"),
-    score ? "Best " + amount(score.us) + " vs Zaspar " + amount(target) : "—",
-  );
-  const badge = cell.querySelector(".targetRatio");
-  label(badge.firstChild, score ? score.text : "No sample");
-  badge.dataset.pace = score?.tone || "unknown";
-  cell.title =
-    "Best verified blue packs used by minute 72 vs Zaspar." +
-    (Number.isFinite(imp?.delta)
-      ? " Previous best " +
-        amount(imp.previous) +
-        " (" +
-        (imp.delta > 0 ? "+" : "") +
-        imp.delta +
-        ")."
-      : "");
-  cell.onclick = compare;
   let count = $("iterationCount");
   if (!count) {
     count = btn(status.parentElement, "iterationCount", "", compare);
