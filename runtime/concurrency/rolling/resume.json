@@ -1,0 +1,55 @@
+{
+  "source": "checkpoint-7zqinhkf",
+  "cut": "checkpoint-iny85lk0",
+  "continuation": "checkpoint-xscyd0e7",
+  "step": 10959,
+  "cutTick": 607815,
+  "measuredTick": 640800,
+  "sourceSeconds": 31.26,
+  "resumedSeconds": 9.629,
+  "planSHA256": "17a42f5d52b2669866143fb87e01f949256f298012bd9faf6d334f098a226cdc",
+  "files": {
+    "decision.txt": {
+      "originalRows": 143064,
+      "savedRows": 110080,
+      "resumedRows": 32984,
+      "originalAndJoinedSHA256": "b67b8bdfcc969a014124c8666614a38c4f15e6f014242149192ff9f23e8e8b2e"
+    },
+    "route.jsonl": {
+      "originalRows": 2896,
+      "savedRows": 2277,
+      "resumedRows": 619,
+      "originalAndJoinedSHA256": "f6d5bfd685b0c696737494ab5d6e37b35ba3e14192fa4a2893582f406e22ae93"
+    },
+    "gates.jsonl": {
+      "originalRows": 40,
+      "savedRows": 30,
+      "resumedRows": 10,
+      "originalAndJoinedSHA256": "0500a8033353bfe5f979c0c6d66b7b7b690638438b409f1a177aae93ec77cf43"
+    },
+    "supply.jsonl": {
+      "originalRows": 40,
+      "savedRows": 30,
+      "resumedRows": 10,
+      "originalAndJoinedSHA256": "49e423c0183f023d43abad71bd150710c9a6d1e8ded5e45886b6ae9736ee055f"
+    },
+    "machines.jsonl": {
+      "originalRows": 40,
+      "savedRows": 30,
+      "resumedRows": 10,
+      "originalAndJoinedSHA256": "c9104319a35aa887d9d4e6103b19bc2867e598b89b52baf21e0901dab6288dbb"
+    },
+    "progress-items.jsonl": {
+      "originalRows": 40,
+      "savedRows": 30,
+      "resumedRows": 10,
+      "originalAndJoinedSHA256": "af6b87af92b17e60222d9b5f428d385310522fdbd5cef1338845640bf0e93a48"
+    },
+    "flows.jsonl": {
+      "originalRows": 2896,
+      "savedRows": 2277,
+      "resumedRows": 619,
+      "originalAndJoinedSHA256": "65a4048068645f57eb9265b09ded976a1f38077fb7e48ba607f6663b4d5917d9"
+    }
+  }
+}

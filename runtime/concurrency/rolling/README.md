@@ -16,6 +16,12 @@ The [first 30 results](results.json) include 18 early trials and 12 late timing 
 
 In an eight-minute sample on the 24 GiB Mac, four Factorio processes overlapped in 11 of 448 observations. At 21:18:36 the four measured footprints totaled 745 MiB. All 51 readings with no game running still had a pending plan. There were 43 intervals with at least 32 MiB/s of host swap writes. Other applications contribute to that total. This sample shows intermittent four-game capacity. It spans the initial rollout and cannot establish sustained throughput or the effect of any one change.
 
+## Reusing a verified opening
+
+Both late searches share the same actions through step 10,959. For matching plans, the local supervisor can start from the save taken there, just after the first processor. It still submits the whole plan and scores the same minute 178. A changed opening runs from the earlier save if that opening passes the original checks.
+
+In one comparison the same plan took 31.260 seconds from step 8,906 and 9.629 seconds from step 10,959. This excludes queue time and the one-time cost of making the save. The new run executed 32,984 decisions. Appending them to the 110,080 saved decisions reproduced all 143,064 in the earlier run. All seven joined logs matched byte for byte. The [comparison record](resume.json) lists their row counts and digests. This measures one late segment. Both versions made four processors and used 870 blue packs without launching a rocket.
+
 ## How the next move is chosen
 
 [The supervisor](rolling.py) takes a batch of proposed variations, checks for duplicate plans, and submits the batch through the shared scheduler. It verifies the plan digest, receipt and comparison time before scoring. A strict improvement supplies the parent for the next batch. Ties keep the current parent. A blocked action cannot win the comparison. An infrastructure failure gets one retry. Other games already in progress keep their orders.
@@ -37,6 +43,8 @@ A live run requires the original local scheduler, controller, Factorio installat
 ```sh
 python3 -Bu rolling.py "$SPRINT" "$SEARCH" "$CONTROLS"
 ```
+
+The live host can append `--resume-178 "$SEARCH/../fastpath/common178.py"` to load its trusted local verifier at startup. That Python file, the game saves and the raw logs are host dependencies outside this archive. Without the flag or if verification fails, the original save remains in use. A missing or replaced save also disables the shortcut for subsequent proposals.
 
 The arguments identify the original strategy folder, the late search folder and the isolated control-checks folder. Under the control folder, `rolling/early.json`, `rolling/blue.json` and `rolling/extra.json` show the current batch. The corresponding JSONL files preserve measured comparisons. The scheduler records starts and terminal evidence in `supply-history.jsonl`. The Watch header counts running processes separately from queued work. A queue can reach zero while all plans in a batch are playing.
 

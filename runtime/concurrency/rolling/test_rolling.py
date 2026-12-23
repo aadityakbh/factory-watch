@@ -169,5 +169,60 @@ class Rolling(unittest.TestCase):
         self.assertFalse(self.log.exists())
 
 
+class LateResume(unittest.TestCase):
+    def setUp(self):
+        tmp = TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.search = Path(tmp.name)
+        self.cut = self.search / "experiments/checkpoint-iny85lk0"
+        self.replay = self.search / "experiments/checkpoint-xscyd0e7"
+        self.cut.mkdir(parents=True)
+        self.replay.mkdir()
+        (self.cut / "start.zip").write_bytes(b"save")
+        (self.cut / "checkpoint.json").touch()
+        (self.replay / "supply-result.json").touch()
+        self.original = dict(name="late", cp=self.search / "old", plan=[{"step": 1}])
+
+    def choose(self, factory):
+        with (
+            patch.object(
+                rolling.runpy, "run_path", return_value={"verified_adapter": factory}
+            ),
+            patch.object(rolling, "print", create=True),
+        ):
+            return rolling.late_resume(self.search, "fixture.py")
+
+    def test_validate_once_and_keep_actions_intact(self):
+        calls = []
+
+        def factory(cut, replay):
+            calls.append((cut, replay))
+            return lambda item: dict(item, cp=cut, name="changed", plan=[])
+
+        choose = self.choose(factory)
+        for _ in range(3):
+            proposal = choose(self.original)
+            self.assertEqual(proposal, dict(self.original, cp=self.cut))
+            self.assertIs(proposal["plan"], self.original["plan"])
+        self.assertEqual(calls, [(self.cut, self.replay)])
+
+    def test_rejected_or_missing_evidence_keeps_old_save(self):
+        def reject(*args):
+            raise ValueError("trace mismatch")
+
+        self.assertIsNone(self.choose(reject))
+        (self.replay / "supply-result.json").unlink()
+        self.assertIsNone(self.choose(lambda *args: self.fail("missing replay")))
+
+    def test_unmatched_plan_or_replaced_save_falls_back(self):
+        choose = self.choose(lambda cut, replay: lambda item: item)
+        self.assertIs(choose(self.original), self.original)
+        choose = self.choose(lambda cut, replay: lambda item: dict(item, cp=cut))
+        (self.cut / "start.zip").write_bytes(b"another save")
+        self.assertIs(choose(self.original), self.original)
+        (self.cut / "start.zip").unlink()
+        self.assertIs(choose(self.original), self.original)
+
+
 if __name__ == "__main__":
     unittest.main()

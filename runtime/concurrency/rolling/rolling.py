@@ -7,6 +7,7 @@ import hashlib
 import importlib.util
 import json
 import os
+import runpy
 from pathlib import Path
 import shutil
 import sys
@@ -86,7 +87,54 @@ def improvement(track, before, after, minute):
     )
 
 
-def serve(track, source, root, state, q, *, search=None):
+def late_resume(search, verifier):
+    """Validate the optional late save once, before either search starts."""
+    folder = search / "experiments"
+    cut = folder / "checkpoint-iny85lk0"
+    replay = folder / "checkpoint-xscyd0e7"
+    evidence = (
+        cut / "start.zip",
+        cut / "checkpoint.json",
+        replay / "supply-result.json",
+    )
+
+    def stamp():
+        return tuple(
+            (s.st_ino, s.st_size, s.st_mtime_ns) for s in map(Path.stat, evidence)
+        )
+
+    try:
+        before = stamp()
+        adapt = runpy.run_path(str(verifier))["verified_adapter"](cut, replay)
+        if not callable(adapt) or stamp() != before:
+            raise ValueError("changed evidence or invalid adapter")
+    except (
+        OSError,
+        ValueError,
+        KeyError,
+        TypeError,
+        IndexError,
+        StopIteration,
+        ImportError,
+        SyntaxError,
+    ) as exc:
+        print("Using original late save:", exc, flush=True)
+        return None
+
+    def choose(item):
+        # Only the starting save may change. The full plan and its digest
+        # still go to the scheduler, which checks the save and plan prefix.
+        try:
+            if stamp() == before and adapt(item)["cp"] == cut:
+                return dict(item, cp=cut)
+        except (OSError, ValueError, KeyError, TypeError, IndexError):
+            pass
+        return item
+
+    return choose
+
+
+def serve(track, source, root, state, q, *, search=None, resume=None):
     record = state / (track + ".jsonl")
     status = state / (track + ".json")
     retry = set()
@@ -171,11 +219,8 @@ def serve(track, source, root, state, q, *, search=None):
             batch_size = 4 if track == "early" else 3
             for item in mod["candidates"](source, parent=plan, **kw):
                 name = item["name"]
-                cp = item["cp"].resolve()
                 if item["minutes"] != minute:
                     raise ValueError("control clock differs")
-                if batch_cp is not None and cp != batch_cp:
-                    continue
                 if attempts[name] >= 2:
                     continue
                 if attempts[name] == 1 and name not in retry:
@@ -183,6 +228,11 @@ def serve(track, source, root, state, q, *, search=None):
                 digest = hashlib.sha256(q.encode(item["plan"])).hexdigest()
                 key = f"{minute}/{digest}"
                 if key in seen or key in keys:
+                    continue
+                if resume is not None and track in ("blue", "extra") and minute == 178:
+                    item = resume(item)
+                cp = item["cp"].resolve()
+                if batch_cp is not None and cp != batch_cp:
                     continue
                 keys.add(key)
                 batch_cp = cp
@@ -305,6 +355,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("sprint", "search", "controls"):
         parser.add_argument(name, type=lambda s: Path(s).resolve())
+    parser.add_argument(
+        "--resume-178",
+        type=Path,
+        metavar="VERIFIER",
+        help="Trusted local common178.py for the validated late-game checkpoint.",
+    )
     args = parser.parse_args()
     root = args.controls
     if root.name != "control-checks" or not (root / "experiments").is_dir():
@@ -330,6 +386,7 @@ def main():
     q.HERE = save_probe.HERE = root
     # Use the shared planning service. Each proposal still requires its own outcome.
     print("Supervisor", os.getpid(), q.__file__, team_frontier.POOL, flush=True)
+    resume = late_resume(args.search, args.resume_178) if args.resume_178 else None
     threads = []
     for track, src in (
         ("early", args.sprint),
@@ -339,7 +396,7 @@ def main():
         t = threading.Thread(
             target=serve,
             args=(track, src, root, state, q),
-            kwargs={"search": args.search},
+            kwargs={"search": args.search, "resume": resume},
             name=track,
         )
         t.start()
