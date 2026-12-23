@@ -434,10 +434,12 @@ function raceBar() {
     stale ? "—" : games(queued),
     "Games waiting to start." + (queued && seats.reason ? " " + seats.reason + "." : ""),
   );
-  const v = snapshot.launchPlan?.verified;
+  const pair = !stale && snapshot.agentView && comparedReplays(snapshot.agentView);
+  const v = pair ? pair[0] : snapshot.launchPlan?.verified;
   if (v && Number.isSafeInteger(v.parts) && v.parts >= 0 && v.parts <= 100) {
     kpi("save", "Rocket parts · " + v.minutes + "m", v.parts + " / 100",
-        "Last verified full route · " + v.name + ". Open the current plan and assignments.");
+        (pair ? "Verified game at minute 102 · " : "Last verified full route · ") + v.name +
+        (pair ? ". Compare both verified games under Team." : ". Open the current plan and assignments."));
   } else kpi(
     "save",
     "Finished · last hour",

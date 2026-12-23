@@ -3,7 +3,8 @@ const assert = require("node:assert/strict");
 const vm = require("node:vm");
 const fs = require("node:fs");
 const path = require("node:path");
-const source = fs.readFileSync(path.join(__dirname, "pace.inc.js"), "utf8");
+const source = fs.readFileSync(path.join(__dirname, "pace.inc.js"), "utf8") +
+  "\n" + fs.readFileSync(path.join(__dirname, "team-view.inc.js"), "utf8");
 
 // Exercise the actual header renderer with a fresh feed and a minimal DOM.
 function header(changes = {}, stale = false) {
@@ -262,4 +263,13 @@ test("saving or checking a game explains a gap without inflating the live count"
   assert.equal(reading.status, saveActivity);
   assert.equal(header({saveActivity, active: [{}]}).status, "Running");
   assert.equal(header({saveActivity}, true).status, "Offline · last readings");
+});
+
+test("the parts counter uses the selected 102m replay when two clocks are verified", () => {
+  const r = {name:"west",plan:"a",minutes:102,through:155,decisions:557249,parts:0,
+    blueUsed:432,iron:100425,copper:20197,redCircuits:796,mining:44};
+  const view = {paceSource:"east",clock102:[r,{...r,name:"east",plan:"b",parts:1}]};
+  const feed = {agentView:view,launchPlan:{verified:{...r,minutes:155}}};
+  assert.equal(header(feed).values["Rocket parts · 102m"],"1 / 100");
+  assert.equal(header(feed,true).values["Rocket parts · 155m"],"0 / 100");
 });

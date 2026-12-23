@@ -103,6 +103,61 @@ function teamDetail(detail, row, data) {
   }
 }
 
+// Only compare full replays observed at the same game tick. The fastest
+// blue-science route may have fewer operating mines and less material.
+function comparedReplays(view) {
+  if (!Array.isArray(view?.clock102) || !view.paceSource) return null;
+  const rows = view.clock102.filter(r => r && typeof r.name === "string" &&
+    r.minutes === 102 && r.through >= r.minutes && r.decisions > 0 &&
+    ["parts","blueUsed","iron","copper","mining","redCircuits"].every(k =>
+      Number.isSafeInteger(r[k]) && r[k] >= 0));
+  const a = rows.find(r => r.name === view.paceSource);
+  const b = rows.find(r => r.name !== view.paceSource && r.plan && r.plan !== a?.plan);
+  return a?.plan && b ? [a,b] : null;
+}
+
+function replayComparison(intro, room, view) {
+  const rows = comparedReplays(view);
+  if (!rows) return;
+  const [a,b] = rows;
+  const titles = a.name.startsWith("east") && b.name.startsWith("steel")
+    ? ["East","Steel"] : ["Run 1","Run 2"];
+  const block = el(intro,"div","replayCompare");
+  const toggle = btn(block, "compareButton", "", () => {
+    room.compare102 = !room.compare102;
+    setOpen();
+  });
+  const content = el(block,"div","compareBody");
+  content.id = "comparison102";
+  toggle.setAttribute("aria-controls",content.id);
+  function setOpen() {
+    content.hidden = !room.compare102;
+    toggle.setAttribute("aria-expanded",String(!content.hidden));
+    label(toggle, (content.hidden ? "+ " : "− ") + "Compare replays at 102 min");
+  }
+  setOpen();
+  const table = el(content,"table");
+  table.setAttribute("aria-label","Verified games at minute 102");
+  const headers = el(el(table,"thead"),"tr");
+  for (const text of ["From start",...titles]) el(headers,"th","",text).scope="col";
+  const body = el(table,"tbody");
+  for (const [caption,field] of [
+    ["Rocket parts","parts"],["Blue used","blueUsed"],["Iron plates","iron"],
+    ["Copper plates","copper"],["Advanced circuits","redCircuits"],["Drills mining","mining"]
+  ]) {
+    const row = el(body,"tr");
+    el(row,"th","",caption).scope = "row";
+    for (const run of rows) {
+      const cell = el(row,"td","",amount(run[field]));
+      if (run[field] > Math.min(a[field],b[field])) cell.className = "higher";
+    }
+  }
+  for (const [letter,run] of [[titles[0],a],[titles[1],b]]) {
+    const note = el(content,"small","",letter + " · " + run.name);
+    note.title = run.checkpoint + " · " + amount(run.decisions) + " decisions";
+  }
+}
+
 function drawTeam(room, data, offline) {
   const rows = teamRows(data, offline);
   const open = !!room.openTeam;
@@ -145,6 +200,7 @@ function drawTeam(room, data, offline) {
   }
   el(intro, "b", "", view.summary || "JeHor · 1:42:41 real time");
   if (view.pace) el(intro, "p", "", view.pace);
+  replayComparison(intro, room, view);
   const h = view.hour;
   if (teamRate(h?.gameRate)) {
     const speed = teamRate(h.gameRate);
@@ -172,8 +228,10 @@ function drawTeam(room, data, offline) {
     }
     return card;
   });
+  const keepCompare = panel.querySelector(".compareButton") === document.activeElement;
   const hadFocus = panel.contains(document.activeElement) ? document.activeElement : null;
   panel.replaceChildren(intro, ...cards);
+  if (keepCompare) intro.querySelector(".compareButton")?.focus({preventScroll:true});
   if (hadFocus?.isConnected) hadFocus.focus({preventScroll:true});
   panel.scrollTop = scroll;
 }

@@ -58,3 +58,14 @@ test("science uses the first completed JeHor interval and labels uncertainty", (
     assert.equal(scienceClock(other,samples),other);
   }
 });
+test("same-clock comparison needs two distinct complete replay reports", () => {
+  const compare = vm.runInNewContext(read("team-view.inc.js") + "\ncomparedReplays");
+  const a = {name:"first",plan:"a",minutes:102,through:102,decisions:366449,parts:0,blueUsed:544,
+    iron:60523,copper:14298,mining:0,redCircuits:838};
+  const b = {...a,name:"prior",through:155,plan:"b",blueUsed:432};
+  const view = {paceSource:"first",clock102:[b,a]};
+  assert.equal(compare(view)[0],a);
+  for(const change of [{minutes:100},{through:101},{decisions:0},{blueUsed:null},{plan:"a"}])
+    assert.equal(compare({...view,clock102:[a,{...b,...change}]}),null);
+  assert.equal(compare({...view,paceSource:"missing"}),null);
+});
