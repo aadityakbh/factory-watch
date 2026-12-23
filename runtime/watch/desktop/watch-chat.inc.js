@@ -13,9 +13,9 @@ function gamePosts(data) {
   const finished = data.recent?.[0];
   if (finished?.ended) {
     const outcome = finished.infrastructure ? "The engine stopped. This trial is unscored." :
-      finished.state === "cut" ? "Stopped · " + (finished.reason || "unfinished action") :
+      finished.state === "cut" ? stopLabel(finished) + " · " + why(finished) :
       finished.verifiedFromStart ? "Replay verified from the opening." :
-      finished.startTick > 751 ? "Completed the orders from a saved game." : "Completed the assigned orders.";
+      finished.startTick > 751 ? "Orders completed from a save" : "Orders completed";
     const s = finished.stats || {};
     const report = [inGame(finished.tick), outcome];
     if (!finished.infrastructure && (s.PurpleMade || s.Yellow || s.Parts)) {

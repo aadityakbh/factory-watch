@@ -84,7 +84,8 @@ test("show the verified route separately from a saved-game proposal", () => {
 
 test("public game updates keep author context, deduplicate and distinguish an interruption", () => {
   const script = fs.readFileSync(path.join(__dirname, "watch-chat.inc.js"), "utf8");
-  const room = {inGame: () => "2:00"};
+  const room = {inGame: () => "2:00", stopLabel: () => "Action blocked",
+    why: () => "No iron plate to collect"};
   vm.runInNewContext(script, room);
   const plan = {id: "shared", author: "Player", text: "Refill", at: 12};
   const rows = room.gamePosts({
@@ -100,6 +101,10 @@ test("public game updates keep author context, deduplicate and distinguish an in
   assert.match(rows[2].text, /unscored/);
   const results = room.gamePosts({recent: [{ended: 16, verifiedFromStart: true}]});
   assert.match(results[0].text, /verified from the opening/);
+  const [cut] = room.gamePosts({recent: [{ended: 18, state: "cut", reason: "source_empty:iron-plate",
+    stats: {PurpleMade: 129, Purple: 125, Yellow: 0, Parts: 0}}]});
+  assert.match(cut.text, /No iron plate to collect · 125 purple used · 0 yellow used · 0 rocket parts/);
+  assert.doesNotMatch(cut.text, /source_empty/);
 });
 
 test("a late result distinguishes packs made from packs used and physical parts", () => {
