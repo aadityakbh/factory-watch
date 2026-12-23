@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "save": "208617e37927094d1dec7f86ec541afdb990ae01e93b23535da7ea47115c6505",
+    "route_source": "d7f7cbf15ee919808ee1d85d08061ad1e0c6f3d89d77bc55fd235f92ca762d6b",
+    "last": 1596,
+    "mode": "checkpoint practice",
+    "name": "jr-watch-reserve",
+    "probe": false,
+    "sparse": false,
+    "parent": "checkpoint-k9gwyynk",
+    "checkpoint": "c6f0130928c14852003789a68b21b621bdec7a75254584f68fe9e8a2af40bef5",
+    "after_step": 783,
+    "after_tick": 39629,
+    "practice": "JeHor",
+    "record_eligible": false,
+    "origin": "208617e37927094d1dec7f86ec541afdb990ae01e93b23535da7ea47115c6505",
+    "driver": "e58138edb9758d0822f98e544d851d884bb2648e6186b64dcf40e273d4247610"
+  },
+  "result": {
+    "id": "checkpoint-559ugbng",
+    "checkpoint": "checkpoint-k9gwyynk",
+    "start": 1798054644.136846,
+    "seconds": 8.425,
+    "state": "passed",
+    "reason": "",
+    "minute": 26,
+    "step": 1596,
+    "last_tick": 93079,
+    "measured": {
+      "tick": 93600,
+      "step": 1597,
+      "iron": 10754,
+      "copper": 1091,
+      "red": 293,
+      "coal": 3864,
+      "drills": 44,
+      "fuel": 10,
+      "installed": 40,
+      "mining": 0,
+      "powered": 40,
+      "gears": 1073,
+      "wire": 1416,
+      "circuits": 383,
+      "steel": true,
+      "research": "engine",
+      "progress": 0.8031297030713261,
+      "steam": 4
+    },
+    "decision": "b09efb61f3fb95808c163e14c8358c506db1d589dc8c4c67575f8be96eb84a23",
+    "protected": true
+  },
+  "checkpoint": {
+    "parent": "checkpoint-kuuqxjio",
+    "after_step": 783,
+    "raw_tick": 39629,
+    "start_sha": "208617e37927094d1dec7f86ec541afdb990ae01e93b23535da7ea47115c6505",
+    "checkpoint": "c6f0130928c14852003789a68b21b621bdec7a75254584f68fe9e8a2af40bef5",
+    "identical_ticks": 38879,
+    "seed_snapshot": "426c690b506738c9faf2fa39c1dcd4029b3bbdbf1691409e815f5b6dfd914708",
+    "source": "208617e37927094d1dec7f86ec541afdb990ae01e93b23535da7ea47115c6505",
+    "initial_tick": 2,
+    "jehor_origin": "208617e37927094d1dec7f86ec541afdb990ae01e93b23535da7ea47115c6505",
+    "record_eligible": false,
+    "source_name": "jr-weave"
+  },
+  "initial": {
+    "tick": 751,
+    "base": "2.1.28",
+    "seed": 1063559207,
+    "width": 433,
+    "height": 641,
+    "speed": 1,
+    "peaceful": false,
+    "pollution": false,
+    "price": 1,
+    "bag": [
+      {
+        "name": "burner-mining-drill",
+        "quality": "normal",
+        "count": 1
+      },
+      {
+        "name": "stone-furnace",
+        "quality": "normal",
+        "count": 1
+      },
+      {
+        "name": "wood",
+        "quality": "normal",
+        "count": 1
+      }
+    ],
+    "ammo": 2,
+    "pistol": 1,
+    "cheat": false,
+    "reach": 10,
+    "destructible": true
+  },
+  "parent_prefix_sha256": "1663dfaac478e72915de08efc3df04715dc969973a32d95c17bb4b53a62e0e39",
+  "reference_sha256": "433e35b0c50d3b241bdcb6fc32094797c13ecf8b172368e3835a45b3e46a53cd",
+  "decisions": {
+    "checkpoint-k9gwyynk": {
+      "lines": 38879,
+      "sha256": "7c64b167eb03234f5ac3bc4e3d468f0bb85cb1a5d571933dcbca2b4d70633bf9"
+    },
+    "checkpoint-559ugbng": {
+      "lines": 53970,
+      "sha256": "b09efb61f3fb95808c163e14c8358c506db1d589dc8c4c67575f8be96eb84a23"
+    }
+  },
+  "files": {
+    "plan.jsonl.gz": "d7f7cbf15ee919808ee1d85d08061ad1e0c6f3d89d77bc55fd235f92ca762d6b",
+    "prefix-route.jsonl.gz": "571cfd82bd52ef6efbf4be609683dd38073adfc7fb9371e473abbaaba96e6f23",
+    "route.jsonl.gz": "62b15aea7c550ac69b014a86ea56f3fa5a07e0ca63ef9d6929d6d63aea42bf61",
+    "machines.jsonl.gz": "324820f4916e86f9bfd067383f4618b7e5e19506a33a9d90c6f8c394b7ad5fe5",
+    "supply.jsonl": "4d42e3509b5d5342c45b4362e995b4517aa8ca6ce5bc17ada00ad9ed53515233",
+    "gates.jsonl": "d5b6026feea01a54490101480ab646eed144fdcb092b9575dc7bf53a669785e1",
+    "power-gap.txt": "4efded65147ec7c3f28af7ad620642d170ddccf86f353f4bab1e2ae935b3838f"
+  }
+}

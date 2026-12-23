@@ -1,42 +1,33 @@
 // Measured production pace, not an inference from an early placement.
 const scaleData = RECORD_DATA;
 // Published Any% real time and the observed victory-save tick are independent.
-const jehor = Object.freeze({time: "01:42:41", victorySave: 369616});
+const jehor = Object.freeze({time: "01:42:41", launchRequest: 368453, victorySave: 369616});
+const inGame = (t) => (Number.isFinite(t) ? clock(Math.round(t / 60)) : "—");
+// A first positive two-minute sample is an upper bound, not an exact event tick.
+function measuredPhase(short, name, metric, task) {
+  const minute = Object.keys(scaleData).find(m => scaleData[m][metric] > 0);
+  const tick = minute ? Number(minute) * 3600 : null;
+  const reading = minute ? scaleData[minute][metric] + " by " + inGame(tick) : "no sample";
+  return { short, tick, title: name + " · " + reading, task };
+}
 const five = [
-  [
-    "Drills",
-    "Miner unlock",
-    37530,
-    "Salvage, run coal and iron burners, power the first lab and unlock electric drills.",
-  ],
-  [
-    "Labs",
-    "Expand labs",
-    113100,
-    "Expand smelting and labs. Supply both red and green science while developing oil.",
-  ],
-  [
-    "Oil & blue",
-    "Blue science",
-    205200,
-    "Refine oil, make sulfur, engines and advanced circuits. Bring blue science online.",
-  ],
-  [
-    "Research",
-    "Research and materials",
-    288060,
-    "Scale circuits and start a repeatable supply of processing units and low-density structures.",
-  ],
-  [
-    "Launch",
-    "Win",
-    426719,
-    "Supply purple and yellow packs, research the silo and assemble 100 rocket parts. A launch must be confirmed by Factorio.",
-  ],
+  measuredPhase("Drills", "Electric drills made", "drills",
+    "Power electric mining and keep the smelters supplied. The reference counts drills made, including any waiting to be placed."),
+  measuredPhase("Green", "Green packs used", "greenUsed",
+    "Supply labs with red and green science. A pack counts here when a lab uses it."),
+  measuredPhase("Blue", "Blue packs made", "blue",
+    "Supply engines, advanced circuits and sulfur. These packs count when the factory makes them, before delivery to a lab."),
+  measuredPhase("Chips", "Processing units made", "processors",
+    "Feed advanced circuits, electronic circuits and sulfuric acid to a processing unit assembler."),
+  {
+    short: "Launch", tick: jehor.victorySave,
+    title: "Victory save · " + finishClock(jehor.victorySave) + " game time",
+    task: "Research the silo, assemble 100 rocket parts and launch. The game must confirm victory.",
+  },
 ];
 const raceOwner = (r) =>
   (activeChats() && snapshot?.staff?.assignments?.[r.name]?.owner) ||
-  { combine: "Ideas", search: "Swarms", "zaspar-sprint": "Player", "control-checks": "Watch" }[
+  { combine: "Ideas", search: "Swarms", "zaspar-sprint": "Player", "control-checks": "Watch", "jehor-sprint": "JeHor map" }[
     r.group
   ] ||
   r.group ||
@@ -45,16 +36,15 @@ const activeChats = () =>
   snapshot?.staff?.asOf && Date.now() / 1000 - snapshot.staff.asOf < 90
     ? snapshot.staff.roles.filter((x) => x.status === "active")
     : null;
-const inGame = (t) => (Number.isFinite(t) ? clock(Math.round(t / 60)) : "—");
 const atHour = (t) =>
   Math.floor(t / 3600) + "h " + String(Math.floor((t % 3600) / 60)).padStart(2, "0") + "m";
 function phaseAt(r, a, t, review) {
-  if (r.type === "Guest") return Math.min(4, five.filter((e) => e[2] < t).length);
+  if (r.type === "Guest") return Math.min(4, five.filter((e) => e.tick && e.tick < t).length);
   const s = review ? {} : r.stats || {};
-  if (s.Parts > 0 || (!review && r.launches > 0)) return 4;
-  if (s.LDS || s.Processors || s.Yellow || s.PurpleMade || s.Purple || s.Blue || a?.us?.blue) return 3;
-  if (s.Green || s.GreenMade || a?.us?.greenUsed) return 2;
-  if (s.Installed || r.splits?.some((e) => e.us <= t && e.label === "Electric drill #1")) return 1;
+  if (s.Processors || a?.us?.processors || s.Parts > 0 || (!review && r.launches > 0)) return 4;
+  if (s.LDS || s.Yellow || s.PurpleMade || s.Purple || s.Blue || a?.us?.blue) return 3;
+  if (s.Green || a?.us?.greenUsed) return 2;
+  if (s.Installed || a?.us?.drills || r.splits?.some((e) => e.us <= t && e.label === "Electric drill #1")) return 1;
   return !a && !s.Iron && !r.splits?.some((e) => e.us <= t) ? -1 : 0;
 }
 function chapter(c, r, a, t) {
@@ -63,26 +53,31 @@ function chapter(c, r, a, t) {
     const wrap = el(host, "div", "speedSteps fastChapters paceChapters");
     const rail = el(wrap, "div", "stepRail");
     const bar = (c.phaseStrip = { buttons: [], index: -2 });
-    for (const [i, [short, name, end, task]] of five.entries()) {
+    for (const [i, {short, title, task}] of five.entries()) {
       const b = btn(rail, "speedStep", short, () => {
-        detail("Zaspar · Phase " + (i + 1) + " of 5");
+        detail("JeHor · Phase " + (i + 1) + " of 5");
         const box = el(m, "section", "engineDetails");
-        el(box, "h3", "", name + " · " + inGame(end) + " game time");
+        el(box, "h3", "", title);
         el(box, "p", "", task);
         el(
           box,
           "p",
           "muted",
-          "The five phase targets follow the recording. Watch estimates our current task using first electric drill placement, green science, blue production and late materials. The five sections do not represent equal portions of the game.",
+          "The first four times are the earliest two-minute readings that show each item. " +
+            "On each card, the highlighted phase estimates our next task. JeHor’s recorded real time was " + jehor.time + ".",
         );
-        for (const [j, x] of five.entries())
-          el(box, j === i ? "b" : "p", "", inGame(x[2]) + "   " + x[1]);
-        btn(box, "textbutton", "Open graded log ↗", () => {
+        for (const [j, x] of five.entries()) {
+          const line = el(box, "p");
+          if (j === i) el(line, "b", "", x.title);
+          else line.textContent = x.title;
+        }
+        btn(box, "textbutton", "Open run details ↗", () => {
           dialog.close();
           inspectEngine(c);
         });
       });
-      b.setAttribute("aria-label", name + " · Zaspar by " + inGame(end));
+      b.title = "JeHor · " + title + (i === 4 ? " · " + jehor.time + " real time" : " game time");
+      b.setAttribute("aria-label", b.title);
       bar.buttons.push(b);
     }
   }
@@ -108,7 +103,7 @@ function launchModel(r) {
     if (s.effectiveLabs === 0 || /idle|No recent/.test(s.basis)) return "Research stalled";
     return "Research " + s.donePct.toFixed(1) + "%";
   }
-  const seconds = s.siloTick / 60 + s.partsBaseSeconds + (426719 - 425557) / 60;
+  const seconds = s.siloTick / 60 + s.partsBaseSeconds + (jehor.victorySave - jehor.launchRequest) / 60;
   return "Launch if sustained ≈ " + atHour(seconds);
 }
 // The history service reports a confirmed full game separately from checkpoint launches.
@@ -439,7 +434,7 @@ function raceBar() {
   if (v && Number.isSafeInteger(v.parts) && v.parts >= 0 && v.parts <= 100) {
     kpi("save", "Rocket parts · " + v.minutes + "m", v.parts + " / 100",
         (pair ? "Verified game at minute 102 · " : "Last verified full route · ") + v.name +
-        (pair ? ". Compare both verified games under Team." : ". Open the current plan and assignments."));
+        (pair ? ". Compare both verified games in Live chat." : ". Open the current plan and assignments."));
   } else kpi(
     "save",
     "Finished · last hour",

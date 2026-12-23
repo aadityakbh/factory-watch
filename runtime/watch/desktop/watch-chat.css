@@ -29,7 +29,6 @@ body.streamWall #watchRoom {
 #watchRoom .postMeta b[data-role=Ideas] {color:#9b3e6a}
 #watchRoom .postMeta b[data-role=Swarms] {color:#007655}
 #watchRoom .roomPost p {margin:0 0 4px; line-height:1.45}
-#watchRoom .roomLatest:not([hidden]) {position:absolute; bottom:113px; right:14px; padding:6px 10px; border-radius:10px; background:#4637bb; color:white}
 #watchRoom .roomReplays {border-top:1px solid #dbe3ef; padding:8px 14px 10px; display:grid; grid-template-columns:minmax(0,1fr); gap:3px}
 #watchRoom .roomReplays small {font-weight:640; font-size:11px; color:#52667c}
 #watchRoom .roomReplay {width:100%; font-size:12px; color:#3b36a5; padding:2px 0; text-align:left}

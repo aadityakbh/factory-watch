@@ -2,15 +2,6 @@
 #watchRoom .roomHead > span {margin-left:auto}
 #watchRoom .roomTab {border:0; border-bottom:2px solid transparent; background:none; padding:10px 0 8px; border-radius:0; color:#566b84; font:inherit; font-weight:650; cursor:pointer}
 #watchRoom .roomTab[aria-pressed=true] {color:#3730a3; border-color:#5345c5}
-#watchRoom [hidden], #watchRoom[data-team=true] :is(.roomFeed,.roomLatest,.roomReplays) {display:none !important}
-#watchRoom .teamQuick {display:grid; grid-template-columns:minmax(0,1fr); padding-top:5px; margin-top:4px; border-top:1px solid #d6e1ef}
-#watchRoom .laneQuick {display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:baseline; text-align:left; background:none; color:#304767; gap:7px; padding:3px 0; font:inherit; font-size:11.5px; border:0; cursor:pointer}
-#watchRoom .laneQuick:hover b, #watchRoom .roomTab:hover {color:#4034b2; text-decoration:underline}
-#watchRoom .laneQuick em {font-style:normal; white-space:nowrap; text-overflow:ellipsis; overflow:hidden}
-#watchRoom :is(.teamReport,.laneQuick) small {font-size:11.5px; color:#516780}
-#watchRoom :is([data-state=Live] .teamBar, .laneQuick[data-state=Live],.laneGame[data-state=Live]) small {color:#006b50; font-weight:700}
-#watchRoom :is([data-state=Queued] .teamBar,.laneQuick[data-state=Queued],.laneGame[data-state=Queued]) small, #watchRoom .holdNote {color:#965408}
-#watchRoom .teamReport {overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin; min-height:0; padding:0 14px 16px; position:relative; grid-row:3 / -1; font-variant-numeric:tabular-nums}
 #watchRoom .teamIntro, #watchRoom .teamReport details {border-bottom:1px solid #dce4ef}
 #watchRoom .teamIntro {padding:11px 0}
 #watchRoom .teamIntro small {display:block}
@@ -22,14 +13,12 @@
 #watchRoom .teamBar:after {content:"+"; color:#5044ae; font-size:15px; font-weight:700}
 #watchRoom details[open] .teamBar:after {content:"−"}
 #watchRoom .teamName {margin-top:2px; color:#475f7d; font-size:12px}
-#watchRoom .teamResult {font-weight:650; margin:4px 0 1px; letter-spacing:-.01em}
 #watchRoom .teamMeaning {font-size:12px; color:#445971}
 #watchRoom .teamDetails {background:#f3f6fc; margin:0 -6px 12px; padding:6px 9px; border-radius:8px; font-size:12px}
 #watchRoom .laneGame {border-top:1px solid #dce4ef; margin-top:7px; padding:6px 0 1px}
 #watchRoom .laneGame small {display:block}
 @media (max-height:700px), (max-width:1059px) {
   #watchRoom .roomStatus {padding:7px 12px}
-  #watchRoom .teamQuick .laneQuick {padding:1px 0}
 }
 #watchRoom .compareButton {background:none; border:none; font:inherit; font-size:12px; font-weight:600; color:#453abb; padding:3px 0 6px; text-align:left}
 #watchRoom .compareButton:hover {text-decoration:underline}
@@ -39,3 +28,65 @@
 #watchRoom .replayCompare th:first-child {text-align:left}
 #watchRoom .replayCompare tbody th {font-weight:400}
 #watchRoom .replayCompare .higher {font-weight:700; color:#123256}
+
+/* Chat and Team share the sidebar. Only the selected view scrolls. */
+body.streamWall #watchRoom {grid-template-rows:auto minmax(0,1fr) auto}
+#watchRoom [hidden] {display:none!important}
+#watchRoom .roomHead {gap:12px;font-size:13px;white-space:nowrap}
+#watchRoom .roomTab:hover,#watchRoom summary:hover {color:#4338b6}
+#watchRoom :is(.discussion,.teamReport) {overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;min-height:0;position:relative;grid-row:2;font-variant-numeric:tabular-nums}
+#watchRoom .roomFeed {overflow:visible}
+#watchRoom .roomFeed .emptyRoom {font-size:12px;color:#556882}
+#watchRoom .roomPost p {margin-bottom:0}
+#watchRoom .recentShelf {border-top:1px solid #dbe3ef;grid-row:3}
+#watchRoom .recentShelf summary {padding:9px 14px;font-size:12px;color:#4238b2;font-weight:650;cursor:pointer}
+#watchRoom .recentShelf .roomReplays {border:0;padding-top:0}
+#watchRoom .strategyBrief {padding:12px 14px 6px;background:#f1f5fc;border-bottom:1px solid #dbe4f0}
+#watchRoom :is(.strategyHeading,.strategyScore,.blueTrend,.blueSteps,.activityLegend) {display:flex;align-items:baseline;gap:7px}
+#watchRoom :is(.strategyHeading,.blueTrend,.activityLegend) {justify-content:space-between;color:#455e7f;font-size:12px}
+#watchRoom .strategyHeading {color:#205d61;font-weight:650}
+#watchRoom .strategyVerdict {font-size:14px;line-height:1.34;font-weight:650;margin:5px 0;color:#152945}
+#watchRoom .strategyScore {margin:5px 0;border-top:1px solid #d6e1f0;padding-top:5px}
+#watchRoom .strategyScore strong {margin-left:auto;color:#9c3f26;font-size:17px}
+#watchRoom .strategyScore span {color:#455e7f;font-size:12px}
+#watchRoom .blueSteps {color:#627693;margin:1px 0 4px}
+#watchRoom .blueSteps b {font-size:15px;color:#3f5370}
+#watchRoom .blueSteps b:last-child {color:#4039b5}
+#watchRoom :is(.researchTrack,.activityBar) {display:flex;background:#d7dfeb;height:7px;border-radius:5px;overflow:hidden}
+#watchRoom .researchTrack i {background:#8781dd}
+#watchRoom .researchTrack i+i {background:#3932a8}
+#watchRoom .gapClosed {display:block;font-size:12px;font-weight:600;color:#4137a1;margin-top:4px}
+#watchRoom .strategyDecision {margin:8px 0 3px}
+#watchRoom .strategyDecision b {color:#193b67}
+#watchRoom .teamReport {padding:0 14px 16px}
+#watchRoom .teamReport small,#watchRoom .compareBody small {display:block;font-size:11.5px;color:#516780}
+#watchRoom [data-state=Live] .teamBar small,#watchRoom .laneGame[data-state=Live] small {color:#006b50;font-weight:700}
+#watchRoom [data-state=Queued] .teamBar small,#watchRoom .laneGame[data-state=Queued] small,#watchRoom .holdNote {color:#91500b}
+#watchRoom .nowTotals {display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0 -4px 8px}
+#watchRoom .nowTotals>div {background:#edf2fa;border-radius:6px;padding:6px;text-align:center}
+#watchRoom .nowTotals b {font-size:19px;line-height:1.15;color:#20395c}
+#watchRoom[data-live=true] .nowTotals>div:first-child {background:#e3f5ee}
+#watchRoom[data-live=true] .nowTotals>div:first-child b {color:#076653}
+#watchRoom .sectionTitle {font-size:12px;font-weight:650;margin-top:11px;padding-top:9px;border-top:1px solid #dde4ef}
+#watchRoom .activityBar {margin:10px 0 5px}
+#watchRoom .activityBar i:first-child,#watchRoom .activityLegend span:first-child:before {background:#00795e}
+#watchRoom .activityBar i:nth-child(2),#watchRoom .activityLegend span:nth-child(2):before {background:#746ad2}
+#watchRoom .activityLegend {gap:3px;font-size:11px;flex-wrap:wrap}
+#watchRoom .activityLegend span:before {content:"";display:inline-block;width:7px;height:7px;border-radius:2px;background:#d7dfeb;margin-right:4px}
+#watchRoom .teamReport .runSummary {border:0}
+#watchRoom .runSummary summary {color:#4039ac;font-size:12px;font-weight:600;padding:6px 0 2px}
+#watchRoom .runSummary summary:before {content:"+ ";font-weight:700}
+#watchRoom .runSummary[open] summary:before {content:"− "}
+#watchRoom .teamMeaning {font-size:12.5px;color:#374c66;margin-top:3px}
+#watchRoom .teamSpeed {margin-top:3px}
+#watchRoom .teamVolume {font-weight:650}
+#watchRoom .teamBreakdown {margin:3px 0}
+@media(min-width:1060px) and (max-width:1350px),(max-width:400px) {
+  #watchRoom .roomHead {font-size:12px;gap:9px;padding-inline:10px}
+  #watchRoom .roomHead span {font-size:11px}
+  #watchRoom .strategyBrief,#watchRoom .roomFeed,#watchRoom .teamReport {padding-inline:10px}
+}
+@media(max-width:1059px) {body.streamWall #watchRoom {height:clamp(480px,75vh,720px)}}
+#watchRoom .tradeoff {font-size:12.5px;border-top:1px solid #d8e3f0;padding-top:6px;margin-top:8px}
+#watchRoom .tradeoff small {font-size:11.5px;color:#475d78}
+#watchRoom .tradeoff div {font-weight:600}

@@ -31,6 +31,51 @@ function makeScore(c) {
   c.node.querySelector(".engFoot button:last-of-type").title = "Run details, grades and decisions";
 }
 
+// The JeHor map reports production every two minutes. Comparing these
+// counters with placement times from a different map would invent a split.
+const openingMetrics = [
+  ["iron", "Iron", "iron plates made"],
+  ["gears", "Gears", "gears made"],
+  ["redUsed", "Red used", "red science packs used"],
+];
+function openingSummary(a) {
+  const counts = openingMetrics.map(([key, , name]) =>
+    name + " " + amount(a.us?.[key]) + " vs " + amount(scaleData[a.minute]?.[key]));
+  return "Game minute " + a.minute + " · Ours vs JeHor · " + counts.join(" · ") +
+    ". Counts are cumulative. A dash means no reading.";
+}
+function openingCard(c, a, status) {
+  if (c.lastScoreSample === a && c.lastScoreStatus === status &&
+      c.lastScoreId === c.d.id && c.node.dataset.pace === "opening") return;
+  c.lastScoreSample = a;
+  c.lastScoreStatus = status;
+  c.lastScoreId = c.d.id;
+  const host = c.op.parentNode;
+  if (!c.opening) {
+    const table = el(host, "span", "openingTable");
+    const minute = el(table, "span", "openingMinute");
+    for (const [, name] of openingMetrics) el(table, "span", "openingMetric", name);
+    const row = name => {
+      el(table, "span", "openingRunner", name);
+      return openingMetrics.map(() => el(table, "span", "openingValue"));
+    };
+    c.opening = {minute, ours: row("Ours"), ref: row("JeHor")};
+  }
+  c.node.dataset.pace = "opening";
+  c.op.hidden = true;
+  const {minute, ours, ref} = c.opening;
+  label(minute, a.minute + " min");
+  for (const [i, [key]] of openingMetrics.entries()) {
+    const us = a.us?.[key], them = scaleData[a.minute]?.[key];
+    label(ours[i], amount(us));
+    label(ref[i], amount(them));
+    ours[i].dataset.delta = !Number.isFinite(us) || !Number.isFinite(them) || us === them
+      ? "neutral" : us > them ? "more" : "less";
+  }
+  host.title = openingSummary(a);
+  host.setAttribute("aria-label", host.title + " Open run details.");
+}
+
 function clearScore(c, reason) {
   c.node.dataset.pace = "unknown";
   label(c.match, reason);
@@ -158,7 +203,7 @@ function researchReading(r) {
   const second = ratio("Labs active", lab?.working, lab?.total);
   const explanation = title + " · " + first.name + " " + first.text + "." + detail +
     " " + pack + " across the game. " + second.name + " " + second.text +
-    ". Open the log for the last timed comparison with Zaspar.";
+    ". Open the log for the last measured comparison.";
   return {title, pack, first, second, explanation};
 }
 
@@ -301,7 +346,9 @@ function paceCard(c, r, a, t, e) {
     const runName = labelName.charAt(0).toUpperCase() + labelName.slice(1);
     label(c.name, r.continuous && r.name === "launch-practice" ? "84h win replay" : runName);
     label(c.state, owner);
-    c.state.title = [owner, r.name, shared?.detail, statusLine(r), e ? subtitle(e) + " · " + gap(e) : ""]
+    const mark = r.group === "jehor-sprint" ? null : scienceClock(match, scaleData);
+    c.state.title = [owner, r.name, shared?.detail, statusLine(r),
+      mark ? subtitle(mark) + " vs " + (mark.runner || "Zaspar") + " · " + gap(mark) : ""]
       .filter(Boolean)
       .join(" · ");
   }
@@ -318,6 +365,15 @@ function paceCard(c, r, a, t, e) {
     return;
   }
   c.drawnResearch = null;
+  if (r.group === "jehor-sprint" && !stale && !r.infrastructure && r.type !== "Guest") {
+    if (a) return openingCard(c, a, status);
+    c.lastScoreId = null;
+    // A restored game can start between samples. Never borrow a later reading.
+    const next = 2 * (Math.floor(Math.max(t || 0, r.startTick || 0) / 7200) + 1);
+    const limit = review ? r.tick / 3600 : r.state === "running" ? r.target || Infinity : 0;
+    return clearScore(c, next <= limit && scaleData[next]
+      ? "Next comparison · " + next + " min" : "No matching game minute");
+  }
   label(c.ours.keyLabel, "Ours");
   if (c.lastScoreSample === match && c.lastScoreStatus === status && c.lastScoreId === c.d.id)
     return;
@@ -350,7 +406,8 @@ function paceCard(c, r, a, t, e) {
   c.op.parentNode.setAttribute("aria-label", title + " Open run details.");
 }
 function explainPace(box, r, tick) {
-  const mark = split(r, tick);
+  const opening = r.group === "jehor-sprint";
+  const mark = opening ? null : scienceClock(split(r, tick), scaleData);
   const g = r.infrastructure || r.type === "Guest" ? null : paceScore(mark),
     a = r.grades,
     o = r.outlook;
@@ -403,6 +460,23 @@ function explainPace(box, r, tick) {
     }
     el(p, "h3", "", "Launch practice · " + moves(r));
     el(p, "p", "", "This game starts at the opening and continues past the sprint deadline. One hundred parts and a confirmed rocket launch are required for a win.");
+  } else if (opening && !r.infrastructure) {
+    const sample = sampleAt(r, tick);
+    if (sample) {
+      el(p, "h3", "", "Opening · game minute " + sample.minute);
+      const table = el(p, "table", "openingDetails");
+      const header = el(table, "tr");
+      for (const name of ["Total by this minute", "Ours", "JeHor"]) el(header, "th", "", name);
+      for (const [key, , name] of openingMetrics) {
+        const row = el(table, "tr");
+        el(row, "td", "", name[0].toUpperCase() + name.slice(1));
+        el(row, "td", "", amount(sample.us?.[key]));
+        el(row, "td", "", amount(scaleData[sample.minute]?.[key]));
+      }
+      el(p, "p", "muted", "A dash means no reading. The counts show production and lab use at the same game minute.");
+    } else el(p, "p", "muted", "No shared game minute recorded at this point.");
+    el(p, "p", "muted", "JeHor’s victory save shows " + finishClock(jehor.victorySave) +
+      " in game. The recorded real time was " + jehor.time + ".");
   } else if (g) {
     const change = intervalChange(r, mark);
     if (change) {
@@ -413,7 +487,8 @@ function explainPace(box, r, tick) {
     el(p, "h3", "", "Split · " + g.label + " · " + g.text);
     el(p, "b", "", clocks(mark) + " · game time from the start");
     el(p, "p", "muted", hint(mark) +
-      " Shorter bars mean less time. The percentage is the time difference divided by Zaspar’s time for this action.");
+      " Shorter bars mean less time. The percentage is the time difference divided by " +
+      (mark.runner || "Zaspar") + "’s time for this action.");
     if (splitFamily(mark)) {
       el(p, "p", "muted", "Drill placement and pack use have separate clocks. Other builds stay in the milestone log.");
     }
@@ -434,7 +509,7 @@ function explainPace(box, r, tick) {
   if (o && Number.isFinite(o.donePct)) {
     el(p, "h4", "", launchModel(r) + " · " + o.donePct.toFixed(1) + "% of required research");
     const more =
-      Number.isFinite(o.minLabs) && o.minLabs > 0
+      !opening && Number.isFinite(o.minLabs) && o.minLabs > 0
         ? amount(o.minLabs) +
           " continuously active base labs needed to finish research by Zaspar’s victory, even before assembly."
         : "";

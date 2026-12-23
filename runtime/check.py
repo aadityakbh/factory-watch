@@ -39,6 +39,8 @@ def main():
     python = (sys.executable, "-B")
     for path in (
         "checkpoints/verify.py",
+        "../runs/replays/east/verify.py",
+        "../runs/replays/jehor/verify.py",
         "../runs/replays/zaspar/verify.py",
         "../runs/replays/zaspar/search/check_flow.py",
     ):
@@ -61,7 +63,8 @@ def main():
         print(f"Testing {suite}", flush=True)
         run(*python, "-m", "unittest", "discover", "-s", suite)
     if shutil.which("node"):
-        run("node", "--test", "watch/desktop/score-test.cjs", "watch/desktop/header-test.cjs")
+        run("node", "--test", "watch/desktop/score-test.cjs", "watch/desktop/header-test.cjs",
+            "watch/desktop/team-test.cjs")
     else:
         print("Skipped desktop card tests because Node.js is unavailable.")
     if args.prepared:

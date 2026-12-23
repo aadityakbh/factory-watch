@@ -19,28 +19,16 @@ function teamRows(data, offline) {
 }
 
 function mountTeam(room, head) {
-  room.chatButton = btn(head, "roomTab", "Live chat", () => chooseTeam(room, false));
-  room.teamButton = btn(head, "roomTab", "Team", () => chooseTeam(room, true));
-  room.teamButton.setAttribute("aria-controls", "teamReport");
-  room.openTeam = location.hash === "#team";
-}
-
-function chooseTeam(room, open, lane) {
-  room.openTeam = open;
-  if (lane) room.lane = lane;
-  drawTeam(room, snapshot, stale);
-  if (open) {
-    const target = [...room.report.querySelectorAll("details")].find(d => d.lane === lane);
-    if (target) {
-      target.open = true;
-      room.report.scrollTop = target.offsetTop;
-      target.querySelector("summary").focus({preventScroll:true});
-    }
-  } else {
-    room.chatButton.focus({preventScroll:true});
-    if (!room.back.hidden) return;
-    room.feed.scrollTop = room.feed.scrollHeight;
+  room.tabs = new Map();
+  for (const [key,title] of [["chat","Live chat"],["team","Team"],["log","Game log"]]) {
+    const button = btn(head, "roomTab", title, () => {
+      room.mode = key;
+      drawGameChat();
+    });
+    button.setAttribute("aria-controls", key === "team" ? "teamReport" : "discussion");
+    room.tabs.set(key, button);
   }
+  room.mode = location.hash === "#team" ? "team" : "chat";
 }
 
 function teamRate(n) {
@@ -52,29 +40,29 @@ function recentComparison(row) {
   return best?.case && best.result && best.case !== row.case ? best : null;
 }
 
-function teamDetail(detail, row, data) {
+function teamDetail(detail, row, data, lane) {
   const summary = el(detail, "summary");
   const bar = el(summary, "div", "teamBar");
   el(bar, "b", "", row.role + " · " + row.lane);
-  el(bar, "small", "", row.state + (row.live.length > 1 ? " ×" + row.live.length : ""));
-  detail.dataset.state = row.state;
+  const status = row.state === "Last" ? "Idle" : row.state;
+  el(bar, "small", "", status + (row.live.length > 1 ? " ×" + row.live.length : ""));
+  detail.dataset.state = status;
+  if (row.current) el(summary, "div", "teamName", (row.state === "Last" ? "Last · " : "") + row.current);
+  if (lane?.note && !((row.live.length || row.waiting.length) && lane.note.startsWith("No game queued.")))
+    el(summary, "div", "teamMeaning", lane.note);
+  else if (row.goal) el(summary, "div", "teamMeaning", row.goal);
+  const body = el(detail, "div", "teamDetails");
+  if (lane) runTotals(body, lane);
   const best = recentComparison(row);
   const mark = best || row;
-  const last = !row.live.length && !row.waiting.length;
-  if (row.current) el(summary, "div", "teamName", row.current);
-  if (mark.result) {
-    el(summary, "div", "teamResult", (best ? "Best · " : !last ? "Last · " : "") + mark.result);
-    if (!last || best) el(summary, "small", "teamNote", mark.case);
-  }
-  if (mark.interpretation) el(summary, "div", "teamMeaning", mark.interpretation);
-  const body = el(detail, "div", "teamDetails");
   function line(labelText, value) {
     if (!value || typeof value !== "string") return;
     const line = el(body, "p");
     el(line, "b", "", labelText + " ");
     el(line, "span", "", value);
   }
-  if (best) line("Latest", [row.case, row.result].filter(Boolean).join(" · "));
+  line("Latest", [row.case, row.result].filter(Boolean).join(" · "));
+  if (best) line("Best recent", [best.case,best.result].join(" · "));
   line("Goal", row.goal);
   line("Next", row.next);
   line("Compared with", [mark.baseline, mark.reference].filter(Boolean).join(" · "));
@@ -112,7 +100,11 @@ function comparedReplays(view) {
     ["parts","blueUsed","iron","copper","mining","redCircuits"].every(k =>
       Number.isSafeInteger(r[k]) && r[k] >= 0));
   const a = rows.find(r => r.name === view.paceSource);
-  const b = rows.find(r => r.name !== view.paceSource && r.plan && r.plan !== a?.plan);
+  const list = Array.isArray(view.strategy?.series) ? view.strategy.series : [];
+  const prior = list.filter(r => r?.proof === "replay" && Number.isFinite(r.at))
+    .sort((x,y) => y.at - x.at);
+  const other = rows.filter(r => r.name !== view.paceSource && r.plan && r.plan !== a?.plan);
+  const b = prior.map(p => other.find(r => r.name === p.case)).find(Boolean) || other[0];
   return a?.plan && b ? [a,b] : null;
 }
 
@@ -120,8 +112,7 @@ function replayComparison(intro, room, view) {
   const rows = comparedReplays(view);
   if (!rows) return;
   const [a,b] = rows;
-  const titles = a.name.startsWith("east") && b.name.startsWith("steel")
-    ? ["East","Steel"] : ["Run 1","Run 2"];
+  const titles = ["Current","Earlier"];
   const block = el(intro,"div","replayCompare");
   const toggle = btn(block, "compareButton", "", () => {
     room.compare102 = !room.compare102;
@@ -158,80 +149,123 @@ function replayComparison(intro, room, view) {
   }
 }
 
+function runTotals(parent, counts) {
+  const whole = n => Number.isSafeInteger(n) && n >= 0;
+  const list = pairs => pairs.filter(([key]) => whole(counts[key]))
+    .map(([key, unit]) => amount(counts[key]) + " " + unit).join(" · ");
+  const first = list([["starts","started"],["completed","ended"]]);
+  const mix = list([["restores","from saves"],["replays","from start"]]);
+  const outcomes = list([["passed","finished plan"],["cut","cut short"],["infra","interrupted"]]);
+  if (first) el(parent,"div","teamVolume",first);
+  if (mix) el(parent,"div","teamMix",mix);
+  if (outcomes) el(parent,"small","teamBreakdown",outcomes);
+  if (Number.isFinite(counts.medianSeconds) && counts.medianSeconds > 0)
+    el(parent,"small","teamBreakdown",Number(counts.medianSeconds.toFixed(1)) + "s median runtime");
+}
+
+function renderOperations(intro, view, data) {
+  const running = data.active.length, waiting = data.queued || 0;
+  const limit = data.seats?.cap;
+  const totals = el(intro,"div","nowTotals");
+  for (const [value,caption] of [[running,"Running"],[waiting,"Queued"],[
+    Number.isInteger(limit) ? limit : "—","Start limit"]]) {
+    const box = el(totals,"div");
+    el(box,"b","",String(value));
+    el(box,"small","",caption);
+  }
+  if (data.saveActivity) el(intro,"p","",data.saveActivity);
+  if ((waiting || running) && data.seats?.reason && Number.isInteger(limit) && limit < 6) {
+    el(intro,"p","holdNote",data.seats.reason + " · " + (limit === 0
+      ? "New starts paused. Active games can finish."
+      : limit === 1 ? "One game at a time." : "At most " + limit + " games at a time."));
+  }
+  if (!running && !waiting && !data.saveActivity) el(intro,"p","","No games waiting to start.");
+  const op = view.operations;
+  if (op?.minutes > 0) {
+    el(intro,"div","sectionTitle","Last " + op.minutes + " real minutes");
+    if (op.note) el(intro,"p","",op.note);
+    const samples = [op.activeSeconds,op.parallelSeconds];
+    if (samples.every(Number.isFinite) && op.activeSeconds >= op.parallelSeconds &&
+        op.parallelSeconds >= 0 && op.activeSeconds <= op.minutes * 60 + 1) {
+      const duration = op.minutes * 60;
+      const parallel = Math.min(op.parallelSeconds,duration);
+      const solo = Math.min(op.activeSeconds,duration) - parallel;
+      const segments = [[parallel,"2+ games"],[solo,"1 game"],[duration-parallel-solo,"Idle"]];
+      const bar = el(intro,"div","activityBar");
+      const legend = el(intro,"div","activityLegend");
+      let cumulative = 0;
+      for (const [seconds,name] of segments) {
+        const pct = 100 * seconds / duration;
+        el(bar,"i").style.width = pct + "%";
+        const rounded = Math.round(cumulative + pct) - Math.round(cumulative);
+        cumulative += pct;
+        const item = el(legend,"span","",name + " " + rounded + "%");
+        item.title = Math.round(seconds) + " real seconds";
+      }
+    }
+    const summary = el(intro,"details","runSummary");
+    const label = el(summary,"summary");
+    el(label,"span","",op.starts + " starts · " + op.completed + " ended · peak " + op.peak);
+    runTotals(summary,op);
+    el(summary,"small","","Finishing a plan can mean reaching a test limit. Only a rocket launch counts as a win.");
+  }
+  const rate = teamRate(view.hour?.gameRate);
+  if (rate) {
+    const speed = el(intro,"small","teamSpeed",rate + " median sim speed · last hour");
+    speed.title = "Game seconds per real second on completed plans, excluding queue time and skipped play before a save.";
+  }
+}
+
 function drawTeam(room, data, offline) {
-  const rows = teamRows(data, offline);
-  const open = !!room.openTeam;
-  room.dataset.team = String(open);
-  room.chatButton.setAttribute("aria-pressed", String(!open));
-  room.teamButton.setAttribute("aria-pressed", String(open));
-  room.roster.hidden = open || !rows.length;
+  const open = room.mode === "team";
+  for (const [key,button] of room.tabs) button.setAttribute("aria-pressed", String(room.mode === key));
   room.report.hidden = !open;
+  room.discussion.hidden = open;
+  room.replays.hidden = open;
+  room.status.hidden = room.mode !== "log";
+  room.story.hidden = room.mode !== "chat";
+  if (!open) return;
+  const rows = teamRows(data, offline);
   const view = data.agentView;
-  const key = JSON.stringify([open, rows, open && view?.updatedAt, data.seats?.reason, data.seats?.cap, data.queued]);
+  const key = JSON.stringify([rows, rows.length && view?.operations, view?.hour?.gameRate,
+    data.seats, data.active.map(g => [g.name,Math.floor(g.tick / 360)]), data.queued, data.saveActivity]);
   if (key === room.teamKey) return;
   room.teamKey = key;
-  const roster = room.roster;
-  if (!open) {
-    while (roster.children.length > rows.length) roster.lastChild.remove();
-    rows.forEach((row,i) => {
-      let b = roster.children[i];
-      if (!b) {
-        b = btn(roster, "laneQuick", "", () => chooseTeam(room, true, b.lane));
-        el(b,"b"); el(b,"em"); el(b,"small");
-      }
-      b.lane = row.role + "/" + row.lane;
-      b.dataset.state = row.state;
-      label(b.children[0], row.role + " · " + row.lane);
-      label(b.children[1], row.current || "—");
-      label(b.children[2], row.state + (row.live.length > 1 ? " " + row.live.length : ""));
-      b.title = [row.goal, row.current, row.result].filter(Boolean).join(" · ");
-    });
-    return;
-  }
   const panel = room.report;
-  const panels = new Map([...panel.querySelectorAll("details")].map(d => [d.lane, d]));
   const scroll = panel.scrollTop;
   const intro = document.createElement("div");
   intro.className = "teamIntro";
   if (!rows.length) {
-    el(intro, "p", "", "Waiting for a fresh team update. Live chat and game cards use separate readings.");
+    el(intro,"p","","Waiting for a fresh team update. Game cards use a separate feed.");
     panel.replaceChildren(intro);
     return;
   }
-  el(intro, "b", "", view.summary || "JeHor · 1:42:41 real time");
-  if (view.pace) el(intro, "p", "", view.pace);
-  replayComparison(intro, room, view);
-  const h = view.hour;
-  if (teamRate(h?.gameRate)) {
-    const speed = teamRate(h.gameRate);
-    const note = el(intro, "small", "", speed + " median sim speed · last hour");
-    note.title = "Game seconds per real second on completed plans, excluding queue time and skipped play before a save.";
-  }
-  const limit = data.seats?.cap;
-  if ((data.queued || data.active.length) && data.seats?.reason && Number.isInteger(limit)) {
-    el(intro,"p","holdNote",data.seats.reason + " · " + (limit === 0
-      ? "New starts paused. Games in progress can finish."
-      : "Starts limited to " + limit + " at a time."));
-  }
-
+  renderOperations(intro,view,data);
+  const current = panel.querySelector(".runSummary");
+  const next = intro.querySelector(".runSummary");
+  if (next && current?.open) next.open = true;
+  const focusedSummary = current?.querySelector("summary") === document.activeElement;
+  const panels = new Map([...panel.querySelectorAll(".teamLane")].map(d => [d.lane,d]));
+  const lanes = Array.isArray(view.operations?.lanes) ? view.operations.lanes : [];
   const cards = rows.map(row => {
     const lane = row.role + "/" + row.lane;
+    const stats = lanes.find(r => r?.role === row.role && r.lane === row.lane);
     const card = panels.get(lane) || document.createElement("details");
+    card.className = "teamLane";
     card.lane = lane;
-    const stamp = JSON.stringify(row);
+    const stamp = JSON.stringify([row,stats,row.live.map(n => Math.floor(data.active.find(g => g.name === n)?.tick / 360))]);
     if (card.stamp !== stamp) {
       card.stamp = stamp;
       const focused = card.contains(document.activeElement);
       card.replaceChildren();
-      teamDetail(card, row, data);
+      teamDetail(card,row,data,stats);
       if (focused) card.querySelector("summary").focus({preventScroll:true});
     }
     return card;
   });
-  const keepCompare = panel.querySelector(".compareButton") === document.activeElement;
-  const hadFocus = panel.contains(document.activeElement) ? document.activeElement : null;
-  panel.replaceChildren(intro, ...cards);
-  if (keepCompare) intro.querySelector(".compareButton")?.focus({preventScroll:true});
+  const hadFocus = panel.contains(document.activeElement) && document.activeElement;
+  panel.replaceChildren(intro,...cards);
+  if (focusedSummary) next?.querySelector("summary").focus({preventScroll:true});
   if (hadFocus?.isConnected) hadFocus.focus({preventScroll:true});
   panel.scrollTop = scroll;
 }

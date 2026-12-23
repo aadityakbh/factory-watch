@@ -2,358 +2,613 @@
   "2": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 0,
+    "gears": 12,
     "greenUsed": 0,
     "iron": 61,
-    "ironPerMinute": 30.5
+    "ironPerMinute": 30.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 0
   },
   "4": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 0,
+    "gears": 72,
     "greenUsed": 0,
     "iron": 361,
-    "ironPerMinute": 150.0
+    "ironPerMinute": 150.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 0
   },
   "6": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 0,
+    "gears": 144,
     "greenUsed": 0,
     "iron": 777,
-    "ironPerMinute": 208.0
+    "ironPerMinute": 208.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 0
   },
   "8": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 0,
+    "gears": 199,
     "greenUsed": 0,
     "iron": 1199,
-    "ironPerMinute": 211.0
+    "ironPerMinute": 211.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 10
   },
   "10": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 0,
+    "gears": 423,
     "greenUsed": 0,
     "iron": 1613,
-    "ironPerMinute": 207.0
+    "ironPerMinute": 207.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 27
   },
   "12": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 23,
+    "gears": 558,
     "greenUsed": 0,
     "iron": 2319,
-    "ironPerMinute": 353.0
+    "ironPerMinute": 353.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 54
   },
   "14": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 23,
+    "gears": 803,
     "greenUsed": 0,
     "iron": 3630,
-    "ironPerMinute": 655.5
+    "ironPerMinute": 655.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 78
   },
   "16": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 37,
+    "gears": 1180,
     "greenUsed": 0,
     "iron": 4941,
-    "ironPerMinute": 655.5
+    "ironPerMinute": 655.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 120
   },
   "18": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 65,
+    "gears": 1587,
     "greenUsed": 0,
     "iron": 6799,
-    "ironPerMinute": 929.0
+    "ironPerMinute": 929.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 156
   },
   "20": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 86,
+    "gears": 2127,
     "greenUsed": 0,
     "iron": 9319,
-    "ironPerMinute": 1260.0
+    "ironPerMinute": 1260.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 192
   },
   "22": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 94,
+    "gears": 2879,
     "greenUsed": 0,
     "iron": 12505,
-    "ironPerMinute": 1593.0
+    "ironPerMinute": 1593.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 217
   },
   "24": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 114,
+    "gears": 3658,
     "greenUsed": 0,
     "iron": 16215,
-    "ironPerMinute": 1855.0
+    "ironPerMinute": 1855.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 229
   },
   "26": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 142,
+    "gears": 4496,
     "greenUsed": 54,
     "iron": 19956,
-    "ironPerMinute": 1870.5
+    "ironPerMinute": 1870.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 284
   },
   "28": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 172,
+    "gears": 5620,
     "greenUsed": 190,
     "iron": 23914,
-    "ironPerMinute": 1979.0
+    "ironPerMinute": 1979.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 417
   },
   "30": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 202,
+    "gears": 6534,
     "greenUsed": 289,
     "iron": 28929,
-    "ironPerMinute": 2507.5
+    "ironPerMinute": 2507.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 517
   },
   "32": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 230,
+    "gears": 7403,
     "greenUsed": 402,
     "iron": 34185,
-    "ironPerMinute": 2628.0
+    "ironPerMinute": 2628.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 629
   },
   "34": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 247,
+    "gears": 8497,
     "greenUsed": 540,
     "iron": 39263,
-    "ironPerMinute": 2539.0
+    "ironPerMinute": 2539.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 767
   },
   "36": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 264,
+    "gears": 9440,
     "greenUsed": 712,
     "iron": 44657,
-    "ironPerMinute": 2697.0
+    "ironPerMinute": 2697.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 941
   },
   "38": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 284,
+    "gears": 10561,
     "greenUsed": 941,
     "iron": 50789,
-    "ironPerMinute": 3066.0
+    "ironPerMinute": 3066.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 1167
   },
   "40": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 315,
+    "gears": 11883,
     "greenUsed": 1141,
     "iron": 58807,
-    "ironPerMinute": 4009.0
+    "ironPerMinute": 4009.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 1368
   },
   "42": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 359,
+    "gears": 13123,
     "greenUsed": 1302,
     "iron": 67310,
-    "ironPerMinute": 4251.5
+    "ironPerMinute": 4251.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 1526
   },
   "44": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 402,
+    "gears": 14431,
     "greenUsed": 1491,
     "iron": 77001,
-    "ironPerMinute": 4845.5
+    "ironPerMinute": 4845.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 1713
   },
   "46": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 445,
+    "gears": 16195,
     "greenUsed": 1683,
     "iron": 87774,
-    "ironPerMinute": 5386.5
+    "ironPerMinute": 5386.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 1905
   },
   "48": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 488,
+    "gears": 17928,
     "greenUsed": 1875,
     "iron": 98513,
-    "ironPerMinute": 5369.5
+    "ironPerMinute": 5369.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 2097
   },
   "50": {
     "blue": 0,
     "blueUsed": 0,
+    "drills": 502,
+    "gears": 19675,
     "greenUsed": 2055,
     "iron": 109276,
-    "ironPerMinute": 5381.5
+    "ironPerMinute": 5381.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 2277
   },
   "52": {
     "blue": 8,
     "blueUsed": 0,
+    "drills": 502,
+    "gears": 21429,
     "greenUsed": 2241,
     "iron": 120029,
-    "ironPerMinute": 5376.5
+    "ironPerMinute": 5376.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 2465
   },
   "54": {
     "blue": 128,
     "blueUsed": 0,
+    "drills": 502,
+    "gears": 23155,
     "greenUsed": 2429,
     "iron": 130722,
-    "ironPerMinute": 5346.5
+    "ironPerMinute": 5346.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 2653
   },
   "56": {
     "blue": 312,
     "blueUsed": 160,
+    "drills": 502,
+    "gears": 24791,
     "greenUsed": 2615,
     "iron": 141172,
-    "ironPerMinute": 5225.0
+    "ironPerMinute": 5225.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 2839
   },
   "58": {
     "blue": 500,
     "blueUsed": 351,
+    "drills": 502,
+    "gears": 26448,
     "greenUsed": 2806,
     "iron": 151562,
-    "ironPerMinute": 5195.0
+    "ironPerMinute": 5195.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 3029
   },
   "60": {
     "blue": 674,
     "blueUsed": 503,
+    "drills": 502,
+    "gears": 27934,
     "greenUsed": 2966,
     "iron": 162095,
-    "ironPerMinute": 5266.5
+    "ironPerMinute": 5266.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 3188
   },
   "62": {
     "blue": 844,
     "blueUsed": 695,
+    "drills": 525,
+    "gears": 29491,
     "greenUsed": 3156,
     "iron": 172620,
-    "ironPerMinute": 5262.5
+    "ironPerMinute": 5262.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 3380
   },
   "64": {
     "blue": 998,
     "blueUsed": 853,
+    "drills": 568,
+    "gears": 31264,
     "greenUsed": 3315,
     "iron": 183049,
-    "ironPerMinute": 5214.5
+    "ironPerMinute": 5214.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 3534
   },
   "66": {
     "blue": 1144,
     "blueUsed": 981,
+    "drills": 612,
+    "gears": 33042,
     "greenUsed": 3443,
     "iron": 193706,
-    "ironPerMinute": 5328.5
+    "ironPerMinute": 5328.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 3662
   },
   "68": {
     "blue": 1296,
     "blueUsed": 1084,
+    "drills": 655,
+    "gears": 34828,
     "greenUsed": 3582,
     "iron": 204398,
-    "ironPerMinute": 5346.0
+    "ironPerMinute": 5346.0,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 3805
   },
   "70": {
     "blue": 1450,
     "blueUsed": 1114,
+    "drills": 698,
+    "gears": 36755,
     "greenUsed": 3774,
     "iron": 215857,
-    "ironPerMinute": 5729.5
+    "ironPerMinute": 5729.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 3997
   },
   "72": {
     "blue": 1614,
     "blueUsed": 1306,
+    "drills": 742,
+    "gears": 38970,
     "greenUsed": 3966,
     "iron": 228336,
-    "ironPerMinute": 6239.5
+    "ironPerMinute": 6239.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 4189
   },
   "74": {
     "blue": 1798,
     "blueUsed": 1428,
+    "drills": 786,
+    "gears": 41100,
     "greenUsed": 4158,
     "iron": 246039,
-    "ironPerMinute": 8851.5
+    "ironPerMinute": 8851.5,
+    "parts": 0,
+    "processors": 0,
+    "redUsed": 4381
   },
   "76": {
     "blue": 1976,
     "blueUsed": 1566,
+    "drills": 829,
+    "gears": 43228,
     "greenUsed": 4305,
     "iron": 265585,
-    "ironPerMinute": 9773.0
+    "ironPerMinute": 9773.0,
+    "parts": 0,
+    "processors": 11,
+    "redUsed": 4527
   },
   "78": {
     "blue": 2150,
     "blueUsed": 1694,
+    "drills": 872,
+    "gears": 45251,
     "greenUsed": 4433,
     "iron": 283567,
-    "ironPerMinute": 8991.0
+    "ironPerMinute": 8991.0,
+    "parts": 0,
+    "processors": 48,
+    "redUsed": 4655
   },
   "80": {
     "blue": 2334,
     "blueUsed": 1822,
+    "drills": 928,
+    "gears": 47195,
     "greenUsed": 4561,
     "iron": 302693,
-    "ironPerMinute": 9563.0
+    "ironPerMinute": 9563.0,
+    "parts": 0,
+    "processors": 144,
+    "redUsed": 4783
   },
   "82": {
     "blue": 2518,
     "blueUsed": 1980,
+    "drills": 984,
+    "gears": 48969,
     "greenUsed": 4718,
     "iron": 323480,
-    "ironPerMinute": 10393.5
+    "ironPerMinute": 10393.5,
+    "parts": 0,
+    "processors": 269,
+    "redUsed": 4939
   },
   "84": {
     "blue": 2696,
     "blueUsed": 1980,
+    "drills": 1042,
+    "gears": 50590,
     "greenUsed": 4718,
     "iron": 348228,
-    "ironPerMinute": 12374.0
+    "ironPerMinute": 12374.0,
+    "parts": 0,
+    "processors": 417,
+    "redUsed": 4939
   },
   "86": {
     "blue": 2870,
     "blueUsed": 1981,
+    "drills": 1096,
+    "gears": 51985,
     "greenUsed": 4718,
     "iron": 373783,
-    "ironPerMinute": 12777.5
+    "ironPerMinute": 12777.5,
+    "parts": 0,
+    "processors": 578,
+    "redUsed": 4939
   },
   "88": {
     "blue": 3052,
     "blueUsed": 2057,
+    "drills": 1140,
+    "gears": 53307,
     "greenUsed": 4796,
     "iron": 398866,
-    "ironPerMinute": 12541.5
+    "ironPerMinute": 12541.5,
+    "parts": 0,
+    "processors": 736,
+    "redUsed": 5015
   },
   "90": {
     "blue": 3238,
     "blueUsed": 2168,
+    "drills": 1170,
+    "gears": 54583,
     "greenUsed": 4904,
     "iron": 423301,
-    "ironPerMinute": 12217.5
+    "ironPerMinute": 12217.5,
+    "parts": 0,
+    "processors": 887,
+    "redUsed": 5122
   },
   "92": {
     "blue": 3412,
     "blueUsed": 2312,
+    "drills": 1170,
+    "gears": 55682,
     "greenUsed": 5041,
     "iron": 447430,
-    "ironPerMinute": 12064.5
+    "ironPerMinute": 12064.5,
+    "parts": 0,
+    "processors": 1075,
+    "redUsed": 5261
   },
   "94": {
     "blue": 3590,
     "blueUsed": 2472,
+    "drills": 1170,
+    "gears": 56840,
     "greenUsed": 5214,
     "iron": 470961,
-    "ironPerMinute": 11765.5
+    "ironPerMinute": 11765.5,
+    "parts": 0,
+    "processors": 1265,
+    "redUsed": 5432
   },
   "96": {
     "blue": 3772,
     "blueUsed": 2632,
+    "drills": 1170,
+    "gears": 57985,
     "greenUsed": 5390,
     "iron": 494113,
-    "ironPerMinute": 11576.0
+    "ironPerMinute": 11576.0,
+    "parts": 0,
+    "processors": 1463,
+    "redUsed": 5597
   },
   "98": {
     "blue": 3958,
     "blueUsed": 2777,
+    "drills": 1170,
+    "gears": 59182,
     "greenUsed": 5545,
     "iron": 516876,
-    "ironPerMinute": 11381.5
+    "ironPerMinute": 11381.5,
+    "parts": 0,
+    "processors": 1656,
+    "redUsed": 5733
   },
   "100": {
     "blue": 4132,
     "blueUsed": 2946,
+    "drills": 1170,
+    "gears": 60415,
     "greenUsed": 5723,
     "iron": 539620,
-    "ironPerMinute": 11372.0
+    "ironPerMinute": 11372.0,
+    "parts": 0,
+    "processors": 1846,
+    "redUsed": 5895
   },
   "102": {
     "blue": 4310,
     "blueUsed": 2987,
+    "drills": 1170,
+    "gears": 61685,
     "greenUsed": 5765,
     "iron": 562402,
-    "ironPerMinute": 11391.0
+    "ironPerMinute": 11391.0,
+    "parts": 91,
+    "processors": 2037,
+    "redUsed": 5932
   }
 }

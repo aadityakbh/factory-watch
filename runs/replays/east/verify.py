@@ -10,8 +10,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 REFERENCE = HERE.parents[2] / "runtime/watch/desktop/jehor-scale.json"
 REF_FIELDS = {"jehor_iron_plates": "iron", "jehor_green_used": "greenUsed",
-              "jehor_blue_made": "blue", "jehor_blue_used": "blueUsed"}
-FIRST = {"green_used": 20, "blue_made": 50, "blue_used": 65,
+              "jehor_blue_made": "blue", "jehor_blue_used": "blueUsed",
+              "jehor_rocket_parts": "parts"}
+FIRST = {"green_used": 20, "blue_made": 50, "blue_used": 65, "rocket_parts": 60,
          "drills_blocked": 11, "furnaces_out_of_fuel": 11, "furnaces": 11,
          "labs_working": 11, "labs_missing_packs": 11, "labs": 11}
 TOTALS = ("iron_plates", "copper_plates", "blue_made", "blue_used", "green_used", "commands")
@@ -22,13 +23,26 @@ def require(ok, message):
         raise ValueError(message)
 
 
-def check(data, reference, proof):
+def check(data, reference, proof, progress):
     require(sha256(data).hexdigest() == proof["minutes_sha256"], "CSV checksum changed")
     require(sha256(reference).hexdigest() == proof["jehor_sha256"], "Reference checksum changed")
     ref = json.loads(reference)
     rows = list(csv.DictReader(StringIO(data.decode("utf-8"))))
     require(len(rows) == proof["minutes"] == 102, "Expected 102 game minutes")
     require(set(ref) == {str(n) for n in range(2, 103, 2)}, "Incomplete JeHor archive")
+    # The extra item log comes from the uninterrupted replay alone. Keep it
+    # separate from the five logs compared byte for byte across save points.
+    require(sha256(progress).hexdigest() == proof["supplemental_progress_sha256"],
+            "Supplemental observations changed")
+    items = list(map(json.loads, progress.splitlines()))
+    first = FIRST["rocket_parts"]
+    require(len(items) == len(rows) - first + 1, "Incomplete rocket part observations")
+    for minute, item in enumerate(items, first):
+        row = rows[minute - 1]
+        require(item["tick"] == 3600 * minute, f"Item observation missing at {minute}")
+        require(row["rocket_parts"] == str(item["rocket_parts"]), f"Parts mismatch at {minute}")
+        if row["blue_used"]:
+            require(row["blue_used"] == str(item["blueUsed"]), f"Science mismatch at {minute}")
     previous = {}
     last_gain = {}
     for minute, row in enumerate(rows, 1):
@@ -70,23 +84,24 @@ def check(data, reference, proof):
 
 def main():
     reference = REFERENCE.read_bytes()
-    first = None
-    for prefix in ("", "combined-"):
+    maps, plans = set(), set()
+    for prefix in ("", "combined-", "sustained-"):
         proof = json.loads((HERE / (prefix + "proof.json")).read_bytes())
         data = (HERE / (prefix + "minutes.csv")).read_bytes()
-        end, gain = check(data, reference, proof)
-        if first is None:
-            first = proof
-        else:
-            require(first["map_sha256"] == proof["map_sha256"], "Starting maps differ")
-            require(first["plan_sha256"] != proof["plan_sha256"], "Duplicate route")
+        progress = (HERE / (prefix + "progress-items.jsonl")).read_bytes()
+        end, gain = check(data, reference, proof, progress)
+        maps.add(proof["map_sha256"])
+        require(len(maps) == 1, "Starting maps differ")
+        require(proof["plan_sha256"] not in plans, "Duplicate route")
+        plans.add(proof["plan_sha256"])
         print(f"{proof['route']} · {proof['minutes']} game minutes and 51 JeHor samples checked")
         print(f"Iron last increased at minute {gain['iron_plates']}, copper at "
               f"{gain['copper_plates']}, blue made at {gain['blue_made']} "
               f"and blue used at {gain['blue_used']}.")
         print(f"At minute 102 the labs had used {int(end['blue_used']):,} blue packs "
               f"versus JeHor’s {int(end['jehor_blue_used']):,}. "
-              f"{end['labs_working']}/{end['labs']} labs were working.")
+              f"{end['labs_working']}/{end['labs']} labs were working. "
+              f"Rocket parts built {end['rocket_parts']} vs {end['jehor_rocket_parts']}.")
 
 
 if __name__ == "__main__":

@@ -69,3 +69,25 @@ test("same-clock comparison needs two distinct complete replay reports", () => {
     assert.equal(compare({...view,clock102:[a,{...b,...change}]}),null);
   assert.equal(compare({...view,paceSource:"missing"}),null);
 });
+const strategy = vm.runInNewContext(read("watch-chat.inc.js") + "\n({strategyPosts,strategyRace})",
+    {scaleData:JSON.parse(read("jehor-scale.json"))});
+test("only authored race posts appear, newest first, separated from the game log", () => {
+  const a = {author:"Watch",kind:"race",at:2,text:"Timing changed."};
+  const feed = {strategy:{messages:[a,{...a,at:3},{...a,kind:"move"},a,null]}};
+  assert.equal(strategy.strategyPosts(feed).map(x => x.at).join(","),"3,2");
+  assert.equal(strategy.strategyPosts({}).length,0);
+});
+test("the closed share measures the original blue deficit, excluding unconfirmed and shorter runs", () => {
+  const run = (name,blueUsed) => ({name,blueUsed,minutes:102,through:102,plan:name,decisions:366449,parts:0});
+  const clock102=[run("first",432),run("latest",640),{...run("cut",720),through:89}];
+  const series=clock102.map((r,i) => ({case:r.name,blue:r.blueUsed,parts:0,at:i,proof:"replay"}));
+  const view={clock102,paceSource:"latest",strategy:{clock:102,series:[...series].reverse()}};
+  const result=strategy.strategyRace(view);
+  assert.equal(result.series.length,2);
+  assert.equal(result.parts,91);
+  assert.equal(result.target,2987);
+  assert.equal(result.change,8.1);
+  assert.equal(strategy.strategyRace({...view,paceSource:"cut"}),null);
+  series[1].proof="checkpoint";
+  assert.equal(strategy.strategyRace(view),null);
+});

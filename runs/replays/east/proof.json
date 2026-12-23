@@ -30,12 +30,14 @@
       "sha256": "1bd93b9aed49f25a7c489c7c500f2c4dc1a65331fe608a0886164cb22a416a3c"
     }
   },
-  "minutes_sha256": "e8f1a8f9f1162b8988c913d24576d17adfa62d2ff81f9bb257746d1c43c64fb8",
-  "jehor_sha256": "b1b58b0680c8e8a585c7b085b7f257a38c19300ea6d8e1a00844ceba7c695c92",
+  "supplemental_progress_sha256": "d8d4ca3492c43678cc4b6a0c3b12d96ea405a831bc25c2519c17fdcf436bf9f7",
+  "minutes_sha256": "23bcbf3ca5211dda0e25b7ddc265b4b5ba93960986bc92ea2a5b6a04f36414b7",
+  "jehor_sha256": "433e35b0c50d3b241bdcb6fc32094797c13ecf8b172368e3835a45b3e46a53cd",
   "samples": {
     "green_used": 83,
     "blue_made": 53,
     "blue_used": 38,
+    "rocket_parts": 43,
     "drills_blocked": 92,
     "furnaces_out_of_fuel": 92,
     "furnaces": 92,
@@ -45,7 +47,8 @@
     "jehor_iron_plates": 51,
     "jehor_green_used": 51,
     "jehor_blue_made": 51,
-    "jehor_blue_used": 51
+    "jehor_blue_used": 51,
+    "jehor_rocket_parts": 51
   },
   "last_increase_minute": {
     "iron_plates": 78,

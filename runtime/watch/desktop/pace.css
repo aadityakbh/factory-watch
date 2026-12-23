@@ -678,3 +678,64 @@ body.streamWall .paced[data-pace="research"] .paceScore .matchName {
   text-overflow: ellipsis;
   min-width: 0;
 }
+
+/* The opening table occupies the existing score area on JeHor's map. */
+body.streamWall .paced .paceScore .openingTable,
+body.streamWall .paced[data-pace="opening"] .engLine.paceScore .matchLabel {
+  display: none !important;
+}
+body.streamWall .paced[data-pace="opening"] .engLine.paceScore {
+  grid-template-rows: 1fr;
+}
+body.streamWall .paced[data-pace="opening"] .paceScore .openingTable {
+  display: grid !important;
+  grid-template-columns: max-content repeat(3, minmax(0, 1fr));
+  align-items: baseline;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+  white-space: nowrap;
+  color: #bed0e5;
+  font-size: clamp(12px, 4.2cqw, 16px);
+  font-weight: 560;
+  gap: 3px 6px;
+}
+body.streamWall .openingTable .openingRunner,
+body.streamWall .openingTable .openingMinute {
+  text-align: left;
+}
+body.streamWall .openingTable .openingMinute,
+body.streamWall .openingTable .openingMetric {
+  font-size: clamp(11px, 3.7cqw, 14px);
+  font-weight: 520;
+  color: #adc2dc;
+}
+body.streamWall .openingTable .openingMinute {
+  color: #eaf2ff;
+  font-weight: 680;
+}
+body.streamWall .openingTable [data-delta] { font-weight: 710; color: #f3f8ff; }
+body.streamWall .openingTable [data-delta="more"] { color: #69e3b8; }
+body.streamWall .openingTable [data-delta="less"] { color: #ffb38b; }
+@media (max-height: 805px), (max-width: 1260px) {
+  body.streamWall .paced[data-pace="opening"] .paceScore .openingTable {
+    font-size: clamp(11px, 4cqw, 14px);
+    gap: 2px 4px;
+  }
+}
+#media .openingDetails {
+  width: min(100%, 460px);
+  border-collapse: collapse;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+#media .openingDetails :is(th, td) {
+  padding: 5px 8px;
+  border-bottom: 1px solid #d8e1ee;
+  text-align: right;
+}
+#media .openingDetails :is(th, td):first-child {
+  padding-left: 0;
+  text-align: left;
+}

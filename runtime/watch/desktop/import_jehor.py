@@ -5,6 +5,11 @@ from pathlib import Path
 import sys
 
 KEYS = {("produced","iron-plate"): "iron",
+        ("produced","iron-gear-wheel"): "gears",
+        ("consumed","automation-science-pack"): "redUsed",
+        ("produced","electric-mining-drill"): "drills",
+        ("produced","processing-unit"): "processors",
+        ("produced","rocket-part"): "parts",
         ("consumed","logistic-science-pack"): "greenUsed",
         ("produced","chemical-science-pack"): "blue",
         ("consumed","chemical-science-pack"): "blueUsed"}
@@ -26,7 +31,7 @@ def load(path):
             target[key] = int(row["cumulative"])
             if key == "iron":
                 target["ironPerMinute"] = int(row["count"]) / 2
-    if set(samples) != set(range(2,103,2)) or any(len(row) != 5 for row in samples.values()):
+    if set(samples) != set(range(2,103,2)) or any(len(row) != len(KEYS) + 1 for row in samples.values()):
         raise ValueError("Incomplete snapshot of JeHor's production")
     return samples
 

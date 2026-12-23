@@ -1,0 +1,61 @@
+{
+  "route": "grid66-deep-start",
+  "factorio_version": "2.1.28",
+  "minutes": 102,
+  "commands": 6463,
+  "last_command_tick": 363637,
+  "checkpoint_count": 8,
+  "map_sha256": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+  "plan_sha256": "00650e0d4b92ddd32dd5298930ca6b3787bf33cb43713bf43cf692e6901483c2",
+  "matches_sha256": "6bd054945782708074f655277c8df0fa2d7a9409960f72a5cae850634acd6922",
+  "logs": {
+    "decision.txt": {
+      "lines": 366449,
+      "sha256": "214ba3835f420fd5a16174959cb6a70e8494b67ee9e6767d3af12f4f9fdd79dd"
+    },
+    "route.jsonl": {
+      "lines": 6896,
+      "sha256": "703b4094af42d8dfaa4509c8b8bc9e5e2f1bb0a3647cc62ec6d1d457a2b8defb"
+    },
+    "gates.jsonl": {
+      "lines": 83,
+      "sha256": "65128652d99298130ef1c30cc5539111dc419e0c7f9715e1beac3772d0716890"
+    },
+    "supply.jsonl": {
+      "lines": 102,
+      "sha256": "709a17d5792ebc2f762e6a679031d881230b3c4e2f2cf24918d231ae8dd1cda9"
+    },
+    "machines.jsonl": {
+      "lines": 102,
+      "sha256": "7da3fa3937354c85485ae18d5ece7572254cf2936d166f7b6a876c4f9915c9ba"
+    }
+  },
+  "supplemental_progress_sha256": "cf67283411b842e7da0715504347918e91ca7131fde517571406c0515c31935a",
+  "minutes_sha256": "16a7866228d72b333ceb6f230023ae7dd42bfa3808124771a3a8ea99e08f5524",
+  "jehor_sha256": "433e35b0c50d3b241bdcb6fc32094797c13ecf8b172368e3835a45b3e46a53cd",
+  "samples": {
+    "green_used": 83,
+    "blue_made": 53,
+    "blue_used": 38,
+    "rocket_parts": 43,
+    "drills_blocked": 92,
+    "furnaces_out_of_fuel": 92,
+    "furnaces": 92,
+    "labs_working": 92,
+    "labs_missing_packs": 92,
+    "labs": 92,
+    "jehor_iron_plates": 51,
+    "jehor_green_used": 51,
+    "jehor_blue_made": 51,
+    "jehor_blue_used": 51,
+    "jehor_rocket_parts": 51
+  },
+  "last_increase_minute": {
+    "iron_plates": 102,
+    "copper_plates": 92,
+    "blue_made": 101,
+    "blue_used": 102,
+    "green_used": 102,
+    "commands": 102
+  }
+}

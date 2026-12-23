@@ -4,6 +4,10 @@ The scheduler on the original Mac can start six isolated games under normal cond
 
 See [the rolling queue](rolling/README.md) for the current experiment loop, its measured improvements and why an idle screen can still have work waiting.
 
+## JeHor opening experiments
+
+[Compare independent trials and map rendering costs](measurements/README.md). In the measured 20-minute sample, successful pairs advanced 53% more total game time per real second than solo trials. Higher concurrency sometimes slowed the group. The evidence supports pairing independent experiments when ready and keeping the maps visible.
+
 ## Measured behavior
 
 Four groups replayed the same four distinct routes from a saved factory to minute 64 on a 24 GiB Mac. The first pair used an isolated candidate scheduler. The last pair used the installed scheduler. The checks used one game process per plan. They did not contribute to the practice score.

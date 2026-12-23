@@ -1,36 +1,45 @@
 # Eastern routes through minute 102
 
-**The combined route used 624 blue science packs by minute 102**, up 80 from the earlier eastern route. [JeHor’s Any% run](https://www.speedrun.com/factorio/runs/y8ovjjwm) used 2,987. Both automated replays started on the same Factorio 2.1.28 practice map. JeHor played 2.0.28 on a different map. The comparison uses game minutes. Neither automated route built a rocket part.
+**The best of these three runs used 640 blue science packs and built no rocket parts.** At the same game minute [JeHor’s Any% run](https://www.speedrun.com/factorio/runs/y8ovjjwm) had used 2,987 packs and built 91 parts. The best route still needed 2,347 more packs to match that research volume.
 
-| Cumulative output or activity at minute 102 | Earlier | Combined | Change |
+All three replays began on the same Factorio 2.1.28 practice map. JeHor played 2.0.28 on a different map. Separate practice games using JeHor’s starting map are outside this comparison. The figures below use game time. They establish neither record eligibility nor a projected launch time.
+
+| At minute 102 | Earlier | Combined | Sustained mining |
 | --- | ---: | ---: | ---: |
-| Iron plates | 60,523 | 64,680 | +4,157 |
-| Copper plates | 14,298 | 14,122 | −176 |
-| Green packs used | 1,640 | 1,715 | +75 |
-| Blue packs used | 544 | 624 | +80 |
-| Labs working | 0 | 8 | +8 |
-| Drills mining | 0 | 0 | 0 |
+| Rocket parts built | 0 | 0 | 0 |
+| Blue packs used | 544 | 624 | 640 |
+| Green packs used | 1,640 | 1,715 | 1,733 |
+| Iron plates made | 60,523 | 64,680 | 81,883 |
+| Copper plates made | 14,298 | 14,122 | 14,122 |
+| Labs working | 0 | 8 | 8 |
+| Drills mining | 0 | 0 | 32 |
 
-## When the extra production reached the labs
+## What changed
 
-The combined plan increased coal deliveries to three chests, supplied more plastic and distributed the last science packs across additional labs. Several orders changed together. These two full replays cannot isolate the effect of coal alone.
+The combined plan supplied three coal chests, increased plastic production and distributed science to more labs. The third plan retained its first 4,762 orders, added a turret at the western coal field and sent more coal and science to the factory. Several changes ran together, so these replays cannot isolate the effect of the turret or fuel alone.
 
-| Game minute | Earlier blue used | Combined blue used | JeHor blue used |
-| ---: | ---: | ---: | ---: |
-| 78 | 216 | 216 | 1,694 |
-| 86 | 368 | 360 | 1,981 |
-| 90 | 432 | 432 | 2,168 |
-| 94 | 456 | 456 | 2,472 |
-| 96 | 496 | 512 | 2,632 |
-| 100 | 544 | 584 | 2,946 |
-| 102 | 544 | 624 | 2,987 |
+**Iron recovered before research did.** By minute 94, the third factory had made 72,684 iron plates. The combined factory had stopped at 64,680. Both had used 456 blue packs. The third factory pulled ahead in science by minute 100 and finished the test with 17,203 more iron plates and 16 more packs used. Copper output stopped increasing at minute 92 in both. At 102, 101 of the third factory’s 151 stone furnaces had no fuel and 73 of 113 drills were blocked.
 
-At minute 86 the combined route trailed by eight packs. The routes were level at 90 and 94. By minute 102 the combined route had used 80 more packs. Iron stopped increasing at minute 82 on the combined route, four minutes later than before. Copper stopped at 92. By 102, 92 drills were blocked and 128 of 151 stone furnaces had no fuel.
+| Game minute | Earlier blue used | Combined blue used | Sustained mining blue used | JeHor blue used |
+| ---: | ---: | ---: | ---: | ---: |
+| 78 | 216 | 216 | 216 | 1,694 |
+| 86 | 368 | 360 | 360 | 1,981 |
+| 90 | 432 | 432 | 432 | 2,168 |
+| 94 | 456 | 456 | 456 | 2,472 |
+| 96 | 496 | 512 | 512 | 2,632 |
+| 100 | 544 | 584 | 600 | 2,946 |
+| 102 | 544 | 624 | 640 | 2,987 |
 
-## Read or check the data
+## Check the evidence
 
-The [earlier CSV](minutes.csv) and [combined CSV](combined-minutes.csv) contain one row per minute. Plates, packs and completed commands are cumulative. Machine counts describe that instant. Blank cells indicate missing observations. The [JeHor archive](../../../runtime/watch/desktop/jehor-scale.json) has one sample every two minutes.
+Run `python3 -B runs/replays/east/verify.py` from the repository root. The standard-library checker validates the CSV files and their checksums, the common starting map digest, distinct plans, reference values, sample coverage and supplemental item counts.
 
-Run `python3 -B runs/replays/east/verify.py` from the repository root. The standard-library checker validates both exports, their checksums, the common starting map digest, the reference values and the sample coverage.
+| Replay | Commands | Minute samples | Replay receipt | Supplemental observations |
+| --- | ---: | --- | --- | --- |
+| Earlier · `east66-chip544-start` | 6,138 | [CSV](minutes.csv) | [JSON](proof.json) | [Items](progress-items.jsonl) |
+| Combined · `east56-fuel624-start` | 6,397 | [CSV](combined-minutes.csv) | [JSON](combined-proof.json) | [Items](combined-progress-items.jsonl) |
+| Sustained mining · `grid66-deep-start` | 6,463 | [CSV](sustained-minutes.csv) | [JSON](sustained-proof.json) | [Items](sustained-progress-items.jsonl) |
 
-The [earlier receipt](proof.json) records 6,138 completed commands. The [combined receipt](combined-proof.json) records 6,397. Each original-map replay matched five logs from its saved segments, including all 366,449 decisions. A byte-for-byte replay check requires the original game logs. This folder contains their digests and the minute samples.
+Plate, pack, command and rocket part counts are cumulative. Machine counts describe that instant. Blank cells mark missing observations. The [JeHor archive](../../../runtime/watch/desktop/jehor-scale.json) records complete two-minute intervals.
+
+Each uninterrupted replay matched five logs from the corresponding saved segments, including all 366,449 decisions. The portable receipts include the digests. Repeating the byte comparison requires the original game logs. The supplemental item files record rocket parts at minutes 60–102 from each uninterrupted replay. They are separate from the five matched logs. The checker compares their blue science counts with the matched science samples wherever both exist.
