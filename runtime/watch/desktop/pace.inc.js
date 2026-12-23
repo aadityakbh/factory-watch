@@ -391,7 +391,8 @@ function raceBar() {
   const past = Math.max(0, entries.length - n);
   const empty = !n && !queued;
   const msg = limit === 0 ? (n ? n + " live · Starts held" : "New starts held") : n ? "Running" : "Waiting to start";
-  const activity = empty ? "Queue empty" : msg + (capacity ? " · " + capacity : "");
+  const activity = !n && snapshot.saveActivity ? snapshot.saveActivity :
+    empty ? "Queue empty" : msg + (capacity ? " · " + capacity : "");
   label(status, stale ? "Offline · last readings" : activity);
   status.title =
     (seats.reason ? seats.reason + " · " : "") +

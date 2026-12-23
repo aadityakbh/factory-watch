@@ -34,7 +34,7 @@ If a full replay is active, its card shows the game clock, real elapsed time, av
 
 ## Read the header
 
-**Live games** separates running games from recent results. Watch fills the remaining slots with past runs. The circular arrow replays recorded actions. Pausing a view only freezes its display. **Queued** counts requested games that have yet to start. **New starts held** gives the reason the scheduler is waiting. **Queue empty** means there are no running games and no queued plans.
+**Live games** separates running games from recent results. Watch fills the remaining slots with past runs. The circular arrow replays recorded actions. Pausing a view only freezes its display. **Queued** counts requested games that have yet to start. **New starts held** gives the reason the scheduler is waiting. **Queue empty** means there are no running games and no queued plans. Between games the header and chat also show when a saved game is being written or checked, or a save is waiting for a slot or memory. Those operations are counted separately from games.
 
 **Rocket parts** shows the latest verified count from the original map at the indicated game minute. The plan row shows the next objective and its owners. Open that row for the working route, the parent that has been replayed from the start, and the current obstacle. A newly submitted idea or a test from a save cannot raise the verified count. Without plan data the cell shows completed tests in the last hour.
 
@@ -48,7 +48,7 @@ The [synchronized decision demo](../../coordination/README.md) checks one possib
 
 ## Memory and live updates
 
-[queue_reports.py](queue_reports.py) reads waiting names, counts and capacity from the same scheduler reports. Reports expire after 12 seconds. A surviving file from an old process cannot indefinitely keep the queue active. The [Swarm endpoint](swarm_hook.py) applies the same time window to its list of waiting games. It uses one count for that list and the summary, excluding games already running.
+[queue_reports.py](queue_reports.py) reads waiting names, counts and capacity from the same scheduler reports. Reports expire after 12 seconds. A surviving file from an old process cannot indefinitely keep the queue active. A save process reports on state changes. Watch checks the process ID and expires its report after 30 minutes. The [Swarm endpoint](swarm_hook.py) applies the same time window to its list of waiting games. It uses one count for that list and the summary, excluding games already running.
 
 [cast_summary.py](cast_summary.py) retains the counters needed by Watch until the source file changes. When multiple Swarm requests arrive within 450 milliseconds, the viewer shares the encoded response from the first request. The next request outside that window gets a new reading. The installed server passes the Swarm source directory to `swarm_hook.serve(request, key, root)`. The offline tests use temporary files.
 

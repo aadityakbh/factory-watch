@@ -13,21 +13,21 @@ def is_recent(age):
     return -2 <= age < 12
 
 
-def fresh_reports(root, now):
-    """Return (age, report) pairs from recent writers with a live PID.
+def _reports(folder, now, recent):
+    """Return (file stem, age, report) triples from recent writers with a live PID.
 
     Reports are replaced atomically. Use the timestamp and bytes from the
     same file descriptor. A reused PID alone cannot keep an old batch alive.
     """
     reports = []
-    for path in (root / "pending").glob("*.json"):
+    for path in folder.glob("*.json"):
         try:
             if path.resolve(strict=True) != path or not path.is_file():
                 continue
             with path.open("rb") as stream:
                 info = os.fstat(stream.fileno())
                 age = now - info.st_mtime
-                if not is_recent(age) or not stat.S_ISREG(info.st_mode):
+                if not recent(age) or not stat.S_ISREG(info.st_mode):
                     continue
                 if info.st_size > MAX_BYTES:
                     continue
@@ -41,8 +41,32 @@ def fresh_reports(root, now):
             os.kill(pid, 0)
         except (OSError, ValueError, RuntimeError):
             continue
-        reports.append((age, obj))
+        reports.append((path.stem, age, obj))
     return reports
+
+
+def fresh_reports(root, now):
+    return [(age, row) for _, age, row in _reports(root / "pending", now, is_recent)]
+
+
+def save_activity(root, now):
+    """A save has a separate process and writes only on state transitions."""
+    messages = {
+        "saving": "Saving game progress",
+        "checking": "Checking a saved game",
+        "hold": "Save waiting for memory",
+        "waiting": "Save waiting for a slot",
+    }
+    # Unlike the queue heartbeat, the writer removes its PID file on exit.
+    # Match the half-hour expiry used by Swarm for a long save or slot wait.
+    writers = root / "pending" / "writers"
+    states = set()
+    for key, _, row in _reports(writers, now, lambda age: -2 <= age < 1800):
+        stamp = row.get("updated")
+        if (key == str(row["pid"]) and isinstance(row.get("state"), str)
+                and type(stamp) in (int, float) and -2 <= now - stamp < 1800):
+            states.add(row["state"])
+    return next((text for state, text in messages.items() if state in states), None)
 
 
 def pending(reports):

@@ -85,6 +85,8 @@ function roomStatus(data, offline) {
     queue: waiting ? [name ? "Queued · " + queued : queued, reason].filter(Boolean).join(" · ") : "",
     detail,
   };
+  if (data.saveActivity) return {lamp: "Save", current: data.saveActivity,
+    queue: waiting ? (name ? "Queued · " + queued : queued) : "", detail};
   if (waiting) return {lamp: "Waiting", current: name ? "Queued · " + queued : queued,
     queue: reason || "Waiting for a slot", detail};
   return {lamp: "Idle", current: "No game running · Queue empty", queue: "", detail};

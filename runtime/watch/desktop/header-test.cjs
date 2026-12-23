@@ -190,6 +190,11 @@ test("waiting, playing and offline are distinct even with a memory hold", () => 
   assert.equal(delayed.queue, data.seats.reason);
   assert.match(delayed.detail, /mine · orders completed · 3m ago/);
   assert.equal(room.roomStatus({...data, queued: 0}, false).lamp, "Idle");
+  data.saveActivity = "Saving game progress";
+  const saving = room.roomStatus(data, false);
+  assert.equal(saving.current, "Saving game progress");
+  assert.equal(saving.queue, "Queued · waves +1");
+  assert.equal(saving.lamp, "Save");
   data.active = [{name: "drills", tick: 3900}];
   const playing = room.roomStatus(data, false);
   assert.equal(playing.lamp, "1 live");
@@ -247,4 +252,14 @@ test("silo research shows measured progress and yellow consumption even when fue
   run.stats.Yellow = 0;
   assert.equal(room.researchReading(run).pack, "0 yellow used");
   assert.equal(room.researchReading(run).first.text, "1.2%");
+});
+
+test("saving or checking a game explains a gap without inflating the live count", () => {
+  const saveActivity = "Checking a saved game";
+  const reading = header({saveActivity});
+  assert.equal(reading.values["Live games"], "0 live · 6 past");
+  assert.equal(reading.values.Queued, "0 games");
+  assert.equal(reading.status, saveActivity);
+  assert.equal(header({saveActivity, active: [{}]}).status, "Running");
+  assert.equal(header({saveActivity}, true).status, "Offline · last readings");
 });

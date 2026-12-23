@@ -55,3 +55,25 @@ class Reports(unittest.TestCase):
         saved = self.report("source").rename(self.root / "other.json")
         (self.directory / "link.json").symlink_to(saved)
         self.assertEqual(self.read(), [])
+
+    def test_writer_is_distinct_from_games_and_expires_even_after_a_copy(self):
+        from queue_reports import save_activity
+        folder = self.directory / "writers"
+        folder.mkdir()
+        file = folder / f"{os.getpid()}.json"
+        for state, expected in [
+            ("saving", "Saving game progress"), ("checking", "Checking a saved game"),
+            ("waiting", "Save waiting for a slot"), ("hold", "Save waiting for memory"),
+            ("unknown", None),
+        ]:
+            file.write_text(json.dumps(dict(pid=os.getpid(), updated=self.now - 25, state=state)))
+            os.utime(file, (self.now - 25,) * 2)
+            self.assertEqual(save_activity(self.root, self.now), expected)
+            self.assertEqual(pending(self.read()), (0, []))
+        file.write_text(json.dumps(dict(pid=os.getpid(), updated=self.now - 1800, state="saving")))
+        os.utime(file, (self.now,) * 2)
+        self.assertIsNone(save_activity(self.root, self.now))
+        file.write_text(json.dumps(dict(pid=os.getpid(), updated=self.now, state="saving")))
+        os.utime(file, (self.now,) * 2)
+        file.rename(folder / "wrong.json")
+        self.assertIsNone(save_activity(self.root, self.now))
