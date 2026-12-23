@@ -17,6 +17,7 @@ The first command checks 4,478 recorded events and reproduces all 12 route selec
 | Understand what counts as a win | [Objectives and rules](docs/objectives.md) · [one continuous practice win](runs/wins/README.md) |
 | Run the game or watch a recording | [Setup and commands](docs/running.md) · [versions and settings](docs/settings.md) |
 | Strategy and route selection | [What persists across runs](factorio_search/README.md) · [algorithm and scoring](docs/method.md) |
+| Explain a pace change or reuse a partial run | [Action comparisons and proposed experiments](runtime/coordination/continuous/README.md) |
 | Inspect a particular run | [Trial index](runs/README.md) · [failures](runs/failures/README.md) · [replays](runs/replays/README.md) |
 | Analyze the swarm | [Interactive report](analysis/swarm/index.html) · [findings and CSV files](analysis/swarm/README.md) |
 | Check source boundaries | [File structure](docs/structure.md) · [runtime internals](runtime/FILES.md) |

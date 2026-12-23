@@ -1,0 +1,345 @@
+{
+  "control": {
+    "id": "checkpoint-6onluasw",
+    "drillTicks": {
+      "25": 51456,
+      "50": 70838
+    },
+    "minutes": {
+      "20": {
+        "iron": 6216,
+        "powered": 53,
+        "mining": 41,
+        "installed": 53,
+        "copper": 2260,
+        "circuits": 562,
+        "greenUsed": 0
+      },
+      "22": {
+        "iron": 8105,
+        "powered": 53,
+        "mining": 43,
+        "installed": 53,
+        "copper": 2761,
+        "circuits": 616,
+        "greenUsed": 21
+      },
+      "24": {
+        "iron": 9819,
+        "powered": 59,
+        "mining": 48,
+        "installed": 59,
+        "copper": 3203,
+        "circuits": 798,
+        "greenUsed": 45
+      }
+    },
+    "waitToDoneTicks": {
+      "coal": 0,
+      "iron-plate": 0,
+      "copper-plate": 0
+    },
+    "deposits": [
+      {
+        "step": 1123,
+        "y": 37,
+        "moved": 33,
+        "tick": 52567
+      },
+      {
+        "step": 1124,
+        "y": 41,
+        "moved": 33,
+        "tick": 52600
+      },
+      {
+        "step": 1167,
+        "y": 41,
+        "moved": 41,
+        "tick": 56027
+      },
+      {
+        "step": 1168,
+        "y": 37,
+        "moved": 41,
+        "tick": 56068
+      }
+    ],
+    "powerGapSamples": 0
+  },
+  "variants": {
+    "coal50-direct132": {
+      "state": "passed",
+      "reason": "",
+      "id": "checkpoint-a6u9g4ef",
+      "drillTicks": {
+        "25": 51456,
+        "50": 72732
+      },
+      "minutes": {
+        "20": {
+          "iron": 5981,
+          "powered": 45,
+          "mining": 31,
+          "installed": 45,
+          "copper": 2165,
+          "circuits": 519,
+          "greenUsed": 0
+        },
+        "22": {
+          "iron": 7676,
+          "powered": 53,
+          "mining": 43,
+          "installed": 53,
+          "copper": 2611,
+          "circuits": 563,
+          "greenUsed": 15
+        },
+        "24": {
+          "iron": 9198,
+          "powered": 59,
+          "mining": 46,
+          "installed": 59,
+          "copper": 3133,
+          "circuits": 737,
+          "greenUsed": 39
+        }
+      },
+      "waitToDoneTicks": {
+        "coal": 66,
+        "iron-plate": 892,
+        "copper-plate": 2518
+      },
+      "deposits": [
+        {
+          "step": 1165,
+          "y": 41,
+          "moved": 74,
+          "tick": 55857
+        },
+        {
+          "step": 1166,
+          "y": 37,
+          "moved": 74,
+          "tick": 55882
+        }
+      ],
+      "powerGapSamples": 0,
+      "savedTicks": -1894,
+      "delta": {
+        "20": {
+          "iron": -235,
+          "powered": -8,
+          "mining": -10,
+          "installed": -8,
+          "copper": -95,
+          "circuits": -43,
+          "greenUsed": 0
+        },
+        "22": {
+          "iron": -429,
+          "powered": 0,
+          "mining": 0,
+          "installed": 0,
+          "copper": -150,
+          "circuits": -53,
+          "greenUsed": -6
+        },
+        "24": {
+          "iron": -621,
+          "powered": 0,
+          "mining": -2,
+          "installed": 0,
+          "copper": -70,
+          "circuits": -61,
+          "greenUsed": -6
+        }
+      },
+      "noRegression": false
+    },
+    "coal50-stone156": {
+      "state": "passed",
+      "reason": "",
+      "id": "checkpoint-h11_ytbm",
+      "drillTicks": {
+        "25": 51456,
+        "50": 71320
+      },
+      "minutes": {
+        "20": {
+          "iron": 6115,
+          "powered": 53,
+          "mining": 35,
+          "installed": 53,
+          "copper": 2239,
+          "circuits": 535,
+          "greenUsed": 0
+        },
+        "22": {
+          "iron": 7996,
+          "powered": 53,
+          "mining": 46,
+          "installed": 53,
+          "copper": 2722,
+          "circuits": 579,
+          "greenUsed": 20
+        },
+        "24": {
+          "iron": 9666,
+          "powered": 59,
+          "mining": 47,
+          "installed": 59,
+          "copper": 3182,
+          "circuits": 767,
+          "greenUsed": 44
+        }
+      },
+      "waitToDoneTicks": {
+        "coal": 244,
+        "iron-plate": 0,
+        "copper-plate": 1326
+      },
+      "deposits": [
+        {
+          "step": 1165,
+          "y": 41,
+          "moved": 74,
+          "tick": 55923
+        },
+        {
+          "step": 1166,
+          "y": 37,
+          "moved": 74,
+          "tick": 55948
+        }
+      ],
+      "powerGapSamples": 0,
+      "savedTicks": -482,
+      "delta": {
+        "20": {
+          "iron": -101,
+          "powered": 0,
+          "mining": -6,
+          "installed": 0,
+          "copper": -21,
+          "circuits": -27,
+          "greenUsed": 0
+        },
+        "22": {
+          "iron": -109,
+          "powered": 0,
+          "mining": 3,
+          "installed": 0,
+          "copper": -39,
+          "circuits": -37,
+          "greenUsed": -1
+        },
+        "24": {
+          "iron": -153,
+          "powered": 0,
+          "mining": -1,
+          "installed": 0,
+          "copper": -21,
+          "circuits": -31,
+          "greenUsed": -1
+        }
+      },
+      "noRegression": false
+    },
+    "coal50-capped150": {
+      "state": "passed",
+      "reason": "",
+      "id": "checkpoint-amliq9db",
+      "drillTicks": {
+        "25": 51456,
+        "50": 70681
+      },
+      "minutes": {
+        "20": {
+          "iron": 6236,
+          "powered": 53,
+          "mining": 39,
+          "installed": 53,
+          "copper": 2264,
+          "circuits": 531,
+          "greenUsed": 0
+        },
+        "22": {
+          "iron": 8135,
+          "powered": 53,
+          "mining": 43,
+          "installed": 53,
+          "copper": 2769,
+          "circuits": 591,
+          "greenUsed": 21
+        },
+        "24": {
+          "iron": 9847,
+          "powered": 59,
+          "mining": 41,
+          "installed": 59,
+          "copper": 3207,
+          "circuits": 769,
+          "greenUsed": 45
+        }
+      },
+      "waitToDoneTicks": {
+        "coal": 1041,
+        "iron-plate": 0,
+        "copper-plate": 0
+      },
+      "deposits": [
+        {
+          "step": 1165,
+          "y": 41,
+          "moved": 74,
+          "tick": 55857
+        },
+        {
+          "step": 1166,
+          "y": 37,
+          "moved": 74,
+          "tick": 55882
+        }
+      ],
+      "powerGapSamples": 0,
+      "savedTicks": 157,
+      "delta": {
+        "20": {
+          "iron": 20,
+          "powered": 0,
+          "mining": -2,
+          "installed": 0,
+          "copper": 4,
+          "circuits": -31,
+          "greenUsed": 0
+        },
+        "22": {
+          "iron": 30,
+          "powered": 0,
+          "mining": 0,
+          "installed": 0,
+          "copper": 8,
+          "circuits": -25,
+          "greenUsed": 0
+        },
+        "24": {
+          "iron": 28,
+          "powered": 0,
+          "mining": -7,
+          "installed": 0,
+          "copper": 4,
+          "circuits": -29,
+          "greenUsed": 0
+        }
+      },
+      "noRegression": false
+    }
+  },
+  "checkpoint": "checkpoint-pafbzfzf",
+  "promotion": false,
+  "sharedThroughStep": 1122,
+  "sharedThroughTick": 51464,
+  "matchedDecisionTicks": 8206,
+  "matchedActionEvents": 237
+}

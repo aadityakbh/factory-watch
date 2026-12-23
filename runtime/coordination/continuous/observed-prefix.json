@@ -1,0 +1,262 @@
+{
+  "id": "checkpoint-9oq8ubh0",
+  "status": "stopped",
+  "verifiedDecisions": 4461312,
+  "verifiedThroughTick": 4462062,
+  "lastObservedTick": 4462025,
+  "completedActions": 29810,
+  "milestones": {
+    "blue": {
+      "tick": 412666,
+      "step": 3358,
+      "value": 2
+    },
+    "blue_used": {
+      "tick": 412840,
+      "step": 3365,
+      "value": 1
+    },
+    "advanced_oil": {
+      "tick": 541253,
+      "step": 3809,
+      "value": true
+    },
+    "acid": {
+      "tick": 600832,
+      "step": 4260,
+      "value": 50
+    },
+    "battery": {
+      "tick": 600832,
+      "step": 4260,
+      "value": 1
+    },
+    "lubricant_tech": {
+      "tick": 694018,
+      "step": 4684,
+      "value": true
+    },
+    "lubricant": {
+      "tick": 694174,
+      "step": 4685,
+      "value": 20
+    },
+    "electric_engine": {
+      "tick": 786029,
+      "step": 5059,
+      "value": true
+    },
+    "robotics": {
+      "tick": 933942,
+      "step": 5574,
+      "value": true
+    },
+    "processing_unit": {
+      "tick": 1353087,
+      "step": 8035,
+      "value": true
+    },
+    "cpu_made": {
+      "tick": 1409852,
+      "step": 8378,
+      "value": 1
+    },
+    "lds": {
+      "tick": 1785895,
+      "step": 10707,
+      "value": true
+    },
+    "utility_tech": {
+      "tick": 1917983,
+      "step": 11531,
+      "value": true
+    },
+    "electric_units": {
+      "tick": 2000425,
+      "step": 12002,
+      "value": 1
+    },
+    "frames": {
+      "tick": 2004683,
+      "step": 12019,
+      "value": 1
+    },
+    "structures": {
+      "tick": 2006784,
+      "step": 12021,
+      "value": 1
+    },
+    "yellow": {
+      "tick": 2011105,
+      "step": 12023,
+      "value": 3
+    },
+    "production_tech": {
+      "tick": 2545251,
+      "step": 15639,
+      "value": true
+    },
+    "purple": {
+      "tick": 2631365,
+      "step": 16205,
+      "value": 3
+    },
+    "solid": {
+      "tick": 2979578,
+      "step": 19073,
+      "value": 1
+    },
+    "fuel": {
+      "tick": 2982633,
+      "step": 19082,
+      "value": 1
+    },
+    "purple_used": {
+      "tick": 3350481,
+      "step": 21511,
+      "value": 3
+    }
+  },
+  "counts": {
+    "silo": false,
+    "frames": 2,
+    "lubricant": 590,
+    "cpu_made": 4,
+    "utility_tech": true,
+    "lds": true,
+    "robotics": true,
+    "processing_unit": true,
+    "yellow_used": 0,
+    "lubricant_tech": true,
+    "rocket_parts": 0,
+    "electric_units": 2,
+    "purple": 348,
+    "launched": 0,
+    "yellow": 6,
+    "acid": 250,
+    "structures": 6,
+    "battery": 4,
+    "electric_engine": true,
+    "blue": 2148,
+    "blue_used": 2100,
+    "fuel": 112,
+    "purple_used": 348,
+    "solid": 1209,
+    "advanced_oil": true,
+    "production_tech": true
+  },
+  "launch": null,
+  "comparison": {
+    "id": "checkpoint-iokjj5ta",
+    "scope": "checkpoint",
+    "tick": 261323,
+    "step": 5325,
+    "counts": {
+      "silo": false,
+      "frames": 0,
+      "lubricant": 0,
+      "cpu_made": 0,
+      "utility_tech": false,
+      "lds": false,
+      "robotics": false,
+      "processing_unit": false,
+      "yellow_used": 0,
+      "lubricant_tech": true,
+      "rocket_parts": 0,
+      "electric_units": 0,
+      "purple": 0,
+      "launched": 0,
+      "yellow": 0,
+      "acid": 0,
+      "structures": 0,
+      "battery": 0,
+      "electric_engine": false,
+      "blue": 132,
+      "blue_used": 132,
+      "fuel": 0,
+      "purple_used": 0,
+      "solid": 0,
+      "advanced_oil": true,
+      "production_tech": false
+    }
+  },
+  "suggestions": [
+    {
+      "status": "untested",
+      "test": "Supply a second blue batch before the labs exhaust the first. Compare packs used.",
+      "metric": "blue_used",
+      "baseline": 132,
+      "compareAtTick": 261323,
+      "sourceStep": 3365,
+      "sourceTick": 412840,
+      "dependencies": [
+        "blue"
+      ],
+      "unseenOnBranch": []
+    },
+    {
+      "status": "untested",
+      "test": "Give one battery plant acid, iron and copper while chip production continues. Compare batteries and chips made.",
+      "metric": "battery",
+      "baseline": 0,
+      "compareAtTick": 261323,
+      "sourceStep": 4260,
+      "sourceTick": 600832,
+      "dependencies": [
+        "acid"
+      ],
+      "unseenOnBranch": [
+        "acid"
+      ]
+    },
+    {
+      "status": "untested",
+      "test": "Reserve copper, plastic and steel for a first low-density structure.",
+      "metric": "structures",
+      "baseline": 0,
+      "compareAtTick": 261323,
+      "sourceStep": 12021,
+      "sourceTick": 2006784,
+      "dependencies": [
+        "lds"
+      ],
+      "unseenOnBranch": [
+        "lds"
+      ]
+    },
+    {
+      "status": "untested",
+      "test": "Supply a powered lab with all required colors and select research that consumes purple.",
+      "metric": "purple_used",
+      "baseline": 0,
+      "compareAtTick": 261323,
+      "sourceStep": 21511,
+      "sourceTick": 3350481,
+      "dependencies": [
+        "purple"
+      ],
+      "unseenOnBranch": [
+        "purple"
+      ]
+    },
+    {
+      "status": "untested",
+      "test": "Supply engines and circuits alongside lubricant. Measure electric engines made.",
+      "metric": "electric_units",
+      "baseline": 0,
+      "compareAtTick": 261323,
+      "sourceStep": 12002,
+      "sourceTick": 2000425,
+      "dependencies": [
+        "lubricant",
+        "electric_engine"
+      ],
+      "unseenOnBranch": [
+        "lubricant",
+        "electric_engine"
+      ]
+    }
+  ],
+  "requestedStop": true,
+  "decisionSHA256": "2c654f996ecdc431e2bbb19930d8cbaf130a353b667969b398e175b4eb766740"
+}

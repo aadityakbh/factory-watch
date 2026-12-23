@@ -46,3 +46,49 @@ function paceScore(e) {
     ourWidth: us / max, refWidth: ref / max,
   };
 }
+
+// Choose a series independently of which player is ahead. Once the game starts
+// consuming a new science color, an unrelated build cannot replace that clock.
+function splitFamily(e) {
+  const m = /^(Burner drill|Electric drill) #([0-9]+)$/.exec(e.label);
+  if (m) return m[1] === "Burner drill" ? 1 : 2;
+  const s = /^Use [\d,]+ (green|blue)(?: packs)?$/.exec(e.label);
+  return s ? (s[1] === "green" ? 3 : 4) : 0;
+}
+
+function paceAnchor(row, tick = row.tick) {
+  let choice;
+  for (const mark of row.splits || []) {
+    if (!usableSplit(mark) || !(mark.us <= tick) || !splitFamily(mark)) continue;
+    if (!choice || splitFamily(mark) > splitFamily(choice) ||
+        (splitFamily(mark) === splitFamily(choice) && mark.us >= choice.us && mark.ref >= choice.ref))
+      choice = mark;
+  }
+  return choice || latestSplit(row, tick);
+}
+
+function intervalChange(row, mark) {
+  // Only compare elapsed durations between the same two exact placements.
+  if (!mark || mark.approx || !splitFamily(mark)) return null;
+  let prev;
+  for (const item of row.splits || []) {
+    if (!usableSplit(item) || item.approx || item.us >= mark.us || item.ref >= mark.ref ||
+        splitFamily(item) !== splitFamily(mark)) continue;
+    if (!prev || item.us > prev.us) prev = item;
+  }
+  if (!prev) return null;
+  const us = mark.us - prev.us, ref = mark.ref - prev.ref;
+  return {from: prev.label, to: mark.label, us, ref, loss: us - ref};
+}
+
+// Compare native simulation ticks to elapsed wall time. The viewer's own
+// review speed never changes the game clock or the measured average.
+function practicePlayback(r, now) {
+  if (!r.continuous || r.name !== "launch-practice") return null;
+  const end = r.state === "running" ? now : r.ended;
+  const seconds = end - r.started;
+  if (!Number.isFinite(end) || !Number.isFinite(r.started) || !(seconds > 0)) return null;
+  const ticks = r.tick - (r.startTick ?? 751) + 1;
+  const speed = Number.isFinite(ticks) && ticks > 0 ? ticks / (60 * seconds) : 0;
+  return {seconds: Math.floor(seconds), speed: speed >= 1 ? Math.round(speed) + "× avg" : ""};
+}

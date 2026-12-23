@@ -1,0 +1,2199 @@
+{
+  "basis": "The same original save, 60 ticks per second. Pairs of counts show practice first and Zaspar second. A positive lead means earlier. A positive extra duration means slower.",
+  "method": [
+    "Use Watch build receipts and counter windows. Lead estimates for sampled packs use observation endpoints. Bounds account for both sampling windows. No elapsed loss is assigned across a change of objective.",
+    "A decision tick belongs to one requested action. Coal time includes travel for pickups and deliveries. Approach time overlaps it. A new trial is needed to measure potential savings.",
+    "Build events include replacements. Watch uses distinct local placement sites. The record comparison counts non-ghost build events. Neither is a count of operating machines.",
+    "Equal decision hashes identify repeated intervals. Different routes can still share most of the same actions. The selected examples are not independent trials.",
+    "The 34 to 44 minute window includes idle time after the last instruction. Activity in sampled intervals covers the time between observations. The precise crossing ticks are unknown."
+  ],
+  "summary": {
+    "fromStart": 7,
+    "distinctBurnerIntervals": 1,
+    "distinctElectricIntervals": 6,
+    "electricExtraSeconds": [
+      144.6,
+      351.02
+    ],
+    "coalSeconds": [
+      156.73,
+      279.07
+    ]
+  },
+  "recommendations": [
+    "Rank routes on the same counter at the same map minute. Show a separate placement comparison and the age of the observation.",
+    "Test queuing burner drills before the eighth placement. Compare the sixteenth placement and iron at minute 12.",
+    "Test fewer long coal runs and earlier belts. Check fuel, power, electric drill 50, iron at minute 20 and green packs used at minute 44.",
+    "Compare sustained science use after the first plant. Track empty blue pack pickups separately from lab consumption."
+  ],
+  "runs": [
+    {
+      "id": "checkpoint-6onluasw",
+      "name": "relay138-overlap-start",
+      "minutes": 178,
+      "intervals": {
+        "burners": {
+          "labels": [
+            "Burner drill #8",
+            "Burner drill #16"
+          ],
+          "category": "same objective",
+          "us": [
+            7376,
+            12146
+          ],
+          "record": [
+            9302,
+            11311
+          ],
+          "leadSeconds": [
+            32.1,
+            -13.92
+          ],
+          "ourSeconds": 79.5,
+          "recordSeconds": 33.48,
+          "extraSeconds": 46.02,
+          "actions": {
+            "decisions": "d05db412abcfbe5e2b9599d4434483c842486cf760000201b6afdd764189fd97",
+            "seconds": {
+              "coal": 1.78,
+              "approach": 39.92,
+              "missingBurner": 18.77
+            },
+            "longest": [
+              {
+                "step": 76,
+                "action": "mine",
+                "item": null,
+                "seconds": 12.42
+              },
+              {
+                "step": 228,
+                "action": "build",
+                "item": "burner-mining-drill",
+                "seconds": 10.3
+              },
+              {
+                "step": 80,
+                "action": "extract",
+                "item": "iron-plate",
+                "seconds": 9.37,
+                "target": {
+                  "x": 26,
+                  "y": -75
+                },
+                "moved": 2
+              }
+            ]
+          }
+        },
+        "switchToDrills": {
+          "labels": [
+            "Assembler #8",
+            "Electric drill #1"
+          ],
+          "category": "changed objective",
+          "us": [
+            36936,
+            41795
+          ],
+          "record": [
+            43242,
+            38223
+          ],
+          "leadSeconds": [
+            105.1,
+            -59.53
+          ],
+          "recordReversed": true,
+          "actions": {
+            "decisions": "bc2a74e42acabf190375adaa8cdb1ac8f1b7e219d289373e82085e9dd5e3b44c",
+            "seconds": {
+              "approach": 59.33,
+              "coal": 25.53
+            },
+            "longest": [
+              {
+                "step": 749,
+                "action": "move",
+                "item": null,
+                "seconds": 18.72
+              },
+              {
+                "step": 757,
+                "action": "extract",
+                "item": "iron-gear-wheel",
+                "seconds": 14.75,
+                "target": {
+                  "x": 14,
+                  "y": -53
+                },
+                "moved": 27
+              },
+              {
+                "step": 739,
+                "action": "extract",
+                "item": "coal",
+                "seconds": 12.62,
+                "target": {
+                  "x": -64,
+                  "y": -85
+                },
+                "moved": 21
+              }
+            ]
+          }
+        },
+        "electric": {
+          "labels": [
+            "Electric drill #25",
+            "Electric drill #50"
+          ],
+          "category": "same objective",
+          "us": [
+            51456,
+            70838
+          ],
+          "record": [
+            56470,
+            67176
+          ],
+          "leadSeconds": [
+            83.57,
+            -61.03
+          ],
+          "ourSeconds": 323.03,
+          "recordSeconds": 178.43,
+          "extraSeconds": 144.6,
+          "actions": {
+            "decisions": "ceae2f74985d83c913ad20ff5945e797ff729e8db2dd08685e846ded4e0080a0",
+            "seconds": {
+              "coal": 156.73,
+              "approach": 264.27
+            },
+            "longest": [
+              {
+                "step": 1428,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 24.05,
+                "target": {
+                  "x": -26,
+                  "y": 41
+                },
+                "moved": 60
+              },
+              {
+                "step": 1167,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 22.97,
+                "target": {
+                  "x": -26,
+                  "y": 41
+                },
+                "moved": 41
+              },
+              {
+                "step": 1123,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 18.38,
+                "target": {
+                  "x": -26,
+                  "y": 37
+                },
+                "moved": 33
+              }
+            ]
+          },
+          "builds": {
+            "electric-mining-drill": [
+              25,
+              25
+            ],
+            "transport-belt": [
+              32,
+              168
+            ],
+            "inserter": [
+              8,
+              59
+            ],
+            "steel-furnace": [
+              0,
+              0
+            ]
+          }
+        },
+        "switchToGreen": {
+          "labels": [
+            "Chemical plant #1",
+            "Use 500 green packs"
+          ],
+          "category": "changed objective",
+          "us": [
+            142964,
+            154800
+          ],
+          "record": [
+            188545,
+            151200
+          ],
+          "leadSeconds": [
+            759.68,
+            -60.0
+          ],
+          "leadBoundsSeconds": [
+            [
+              759.68,
+              759.68
+            ],
+            [
+              -180.0,
+              0.0
+            ]
+          ],
+          "recordReversed": true,
+          "actions": {
+            "decisions": "91ae77117777e39ef8ed0a0ab96a203d760ab29b6a7e46e7e3eeb122e0ef26c5",
+            "seconds": {
+              "approach": 153.58,
+              "coal": 100.37
+            },
+            "longest": [
+              {
+                "step": 3683,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 24.78,
+                "target": {
+                  "x": -26,
+                  "y": 41
+                },
+                "moved": 104
+              },
+              {
+                "step": 3688,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 17.85,
+                "target": {
+                  "x": 37,
+                  "y": -79
+                },
+                "moved": 5
+              },
+              {
+                "step": 3671,
+                "action": "extract",
+                "item": "coal",
+                "seconds": 15.37,
+                "target": {
+                  "x": -64,
+                  "y": -85
+                },
+                "moved": 50
+              }
+            ]
+          }
+        },
+        "green": {
+          "labels": [
+            "Use 100 green packs",
+            "Use 500 green packs"
+          ],
+          "category": "same objective",
+          "us": [
+            104400,
+            154800
+          ],
+          "record": [
+            129600,
+            151200
+          ],
+          "leadSeconds": [
+            420.0,
+            -60.0
+          ],
+          "leadBoundsSeconds": [
+            [
+              300.0,
+              480.0
+            ],
+            [
+              -180.0,
+              0.0
+            ]
+          ],
+          "extraBoundsSeconds": [
+            300.0,
+            660.0
+          ]
+        },
+        "blue": {
+          "labels": [
+            "Use 100 blue packs",
+            "Use 200 blue packs"
+          ],
+          "category": "same objective",
+          "us": [
+            252000,
+            295200
+          ],
+          "record": [
+            230400,
+            237600
+          ],
+          "leadSeconds": [
+            -360.0,
+            -960.0
+          ],
+          "leadBoundsSeconds": [
+            [
+              -480.0,
+              -300.0
+            ],
+            [
+              -1080.0,
+              -900.0
+            ]
+          ],
+          "extraBoundsSeconds": [
+            420.0,
+            780.0
+          ],
+          "actions": {
+            "decisions": "f9d0fe629b1b8f56cb93830daff7c369ebcb80d4ccd7d8c2c0791aaca76ee24d",
+            "seconds": {
+              "approach": 394.47,
+              "coal": 165.68,
+              "blueSupplyWait": 62.7
+            },
+            "longest": [
+              {
+                "step": 5613,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 25.48,
+                "target": {
+                  "x": -26,
+                  "y": 41
+                },
+                "moved": 100
+              },
+              {
+                "step": 5688,
+                "action": "insert",
+                "item": "pipe",
+                "seconds": 24.0,
+                "target": {
+                  "x": 11,
+                  "y": -56
+                },
+                "moved": 48
+              },
+              {
+                "step": 5874,
+                "action": "extract",
+                "item": "chemical-science-pack",
+                "seconds": 23.97,
+                "target": {
+                  "x": 4,
+                  "y": -58
+                },
+                "moved": 2
+              }
+            ]
+          }
+        }
+      },
+      "samples": {
+        "12": {
+          "iron": [
+            2528,
+            2463
+          ]
+        },
+        "20": {
+          "iron": [
+            6216,
+            9198
+          ],
+          "greenUsed": [
+            0,
+            0
+          ]
+        },
+        "34": {
+          "iron": [
+            20236,
+            32581
+          ],
+          "greenUsed": [
+            213,
+            61
+          ]
+        },
+        "40": {
+          "iron": [
+            25316,
+            45385
+          ],
+          "greenUsed": [
+            394,
+            401
+          ]
+        },
+        "44": {
+          "iron": [
+            28861,
+            56023
+          ],
+          "greenUsed": [
+            535,
+            639
+          ]
+        },
+        "70": {
+          "iron": [
+            46005,
+            166308
+          ],
+          "greenUsed": [
+            1256,
+            2616
+          ],
+          "blueUsed": [
+            116,
+            453
+          ]
+        },
+        "82": {
+          "iron": [
+            50924,
+            219702
+          ],
+          "greenUsed": [
+            1343,
+            3469
+          ],
+          "blueUsed": [
+            200,
+            1126
+          ]
+        },
+        "118": {
+          "iron": [
+            61768,
+            485143
+          ],
+          "greenUsed": [
+            1903,
+            6032
+          ],
+          "blueUsed": [
+            482,
+            2840
+          ]
+        }
+      },
+      "at44": {
+        "lastSplit": "Use 500 green packs",
+        "leadSeconds": -60.0,
+        "sampled": true,
+        "greenUsed": 535,
+        "record": 639,
+        "addedSince34": 322,
+        "recordAddedSince34": 578
+      },
+      "minutes34to44": {
+        "actions": {
+          "decisions": "af198994e023d7a37ddeb3de610badd18af328fb639a8d14a0be25a2ddbbe1ef",
+          "seconds": {
+            "approach": 430.53,
+            "coal": 234.12
+          },
+          "longest": [
+            {
+              "step": 3238,
+              "action": "insert",
+              "item": "coal",
+              "seconds": 25.75,
+              "target": {
+                "x": -26,
+                "y": 41
+              },
+              "moved": 81
+            },
+            {
+              "step": 3683,
+              "action": "insert",
+              "item": "coal",
+              "seconds": 24.78,
+              "target": {
+                "x": -26,
+                "y": 41
+              },
+              "moved": 104
+            },
+            {
+              "step": 3688,
+              "action": "insert",
+              "item": "coal",
+              "seconds": 17.85,
+              "target": {
+                "x": 37,
+                "y": -79
+              },
+              "moved": 5
+            }
+          ]
+        },
+        "builds": {
+          "electric-mining-drill": [
+            0,
+            113
+          ],
+          "transport-belt": [
+            0,
+            1187
+          ],
+          "inserter": [
+            28,
+            123
+          ],
+          "steel-furnace": [
+            0,
+            104
+          ]
+        }
+      }
+    },
+    {
+      "id": "checkpoint-xrx1m24e",
+      "name": "quicker44-start",
+      "minutes": 44,
+      "intervals": {
+        "burners": {
+          "labels": [
+            "Burner drill #8",
+            "Burner drill #16"
+          ],
+          "category": "same objective",
+          "us": [
+            7376,
+            12146
+          ],
+          "record": [
+            9302,
+            11311
+          ],
+          "leadSeconds": [
+            32.1,
+            -13.92
+          ],
+          "ourSeconds": 79.5,
+          "recordSeconds": 33.48,
+          "extraSeconds": 46.02,
+          "actions": {
+            "decisions": "d05db412abcfbe5e2b9599d4434483c842486cf760000201b6afdd764189fd97",
+            "seconds": {
+              "coal": 1.78,
+              "approach": 39.92,
+              "missingBurner": 18.77
+            },
+            "longest": [
+              {
+                "step": 76,
+                "action": "mine",
+                "item": null,
+                "seconds": 12.42
+              },
+              {
+                "step": 228,
+                "action": "build",
+                "item": "burner-mining-drill",
+                "seconds": 10.3
+              },
+              {
+                "step": 80,
+                "action": "extract",
+                "item": "iron-plate",
+                "seconds": 9.37,
+                "target": {
+                  "x": 26,
+                  "y": -75
+                },
+                "moved": 2
+              }
+            ]
+          }
+        },
+        "switchToDrills": {
+          "labels": [
+            "Assembler #8",
+            "Electric drill #1"
+          ],
+          "category": "changed objective",
+          "us": [
+            36936,
+            41795
+          ],
+          "record": [
+            43242,
+            38223
+          ],
+          "leadSeconds": [
+            105.1,
+            -59.53
+          ],
+          "recordReversed": true,
+          "actions": {
+            "decisions": "bc2a74e42acabf190375adaa8cdb1ac8f1b7e219d289373e82085e9dd5e3b44c",
+            "seconds": {
+              "approach": 59.33,
+              "coal": 25.53
+            },
+            "longest": [
+              {
+                "step": 749,
+                "action": "move",
+                "item": null,
+                "seconds": 18.72
+              },
+              {
+                "step": 757,
+                "action": "extract",
+                "item": "iron-gear-wheel",
+                "seconds": 14.75,
+                "target": {
+                  "x": 14,
+                  "y": -53
+                },
+                "moved": 27
+              },
+              {
+                "step": 739,
+                "action": "extract",
+                "item": "coal",
+                "seconds": 12.62,
+                "target": {
+                  "x": -64,
+                  "y": -85
+                },
+                "moved": 21
+              }
+            ]
+          }
+        },
+        "electric": {
+          "labels": [
+            "Electric drill #25",
+            "Electric drill #50"
+          ],
+          "category": "same objective",
+          "us": [
+            51441,
+            81897
+          ],
+          "record": [
+            56470,
+            67176
+          ],
+          "leadSeconds": [
+            83.82,
+            -245.35
+          ],
+          "ourSeconds": 507.6,
+          "recordSeconds": 178.43,
+          "extraSeconds": 329.17,
+          "actions": {
+            "decisions": "4def74d70f5f596c9a13c700d4f31763526a9881d735d9a531fdb42f57bcd977",
+            "seconds": {
+              "coal": 275.28,
+              "approach": 396.87
+            },
+            "longest": [
+              {
+                "step": 1142,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 22.97,
+                "target": {
+                  "x": -26,
+                  "y": 41
+                },
+                "moved": 41
+              },
+              {
+                "step": 1396,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 22.6,
+                "target": {
+                  "x": -26,
+                  "y": 41
+                },
+                "moved": 60
+              },
+              {
+                "step": 1108,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 18.38,
+                "target": {
+                  "x": -26,
+                  "y": 37
+                },
+                "moved": 33
+              }
+            ]
+          },
+          "builds": {
+            "electric-mining-drill": [
+              25,
+              25
+            ],
+            "transport-belt": [
+              45,
+              168
+            ],
+            "inserter": [
+              21,
+              59
+            ],
+            "steel-furnace": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "samples": {
+        "12": {
+          "iron": [
+            2528,
+            2463
+          ]
+        },
+        "20": {
+          "iron": [
+            6188,
+            9198
+          ],
+          "greenUsed": [
+            0,
+            0
+          ]
+        },
+        "34": {
+          "iron": [
+            18329,
+            32581
+          ],
+          "greenUsed": [
+            166,
+            61
+          ]
+        },
+        "40": {
+          "iron": [
+            22067,
+            45385
+          ],
+          "greenUsed": [
+            291,
+            401
+          ]
+        },
+        "44": {
+          "iron": [
+            23390,
+            56023
+          ],
+          "greenUsed": [
+            336,
+            639
+          ]
+        }
+      },
+      "at44": {
+        "lastSplit": "Chemical plant #1",
+        "leadSeconds": 680.6,
+        "sampled": false,
+        "greenUsed": 336,
+        "record": 639,
+        "addedSince34": 170,
+        "recordAddedSince34": 578
+      },
+      "minutes34to44": {
+        "actions": {
+          "decisions": "9f25ef2c9694f4a8b621e5d9b2cf0802cec97f3933642402f099768e224f1a41",
+          "seconds": {
+            "approach": 200.85,
+            "coal": 87.62,
+            "idle": 178.17
+          },
+          "longest": [
+            {
+              "step": 3040,
+              "action": "build",
+              "item": "pipe-to-ground",
+              "seconds": 52.57
+            },
+            {
+              "step": 3016,
+              "action": "insert",
+              "item": "iron-gear-wheel",
+              "seconds": 38.23,
+              "target": {
+                "x": 25,
+                "y": -40
+              },
+              "moved": 12
+            },
+            {
+              "step": 2814,
+              "action": "insert",
+              "item": "coal",
+              "seconds": 23.67,
+              "target": {
+                "x": -26,
+                "y": 41
+              },
+              "moved": 58
+            }
+          ]
+        },
+        "builds": {
+          "electric-mining-drill": [
+            0,
+            113
+          ],
+          "transport-belt": [
+            0,
+            1187
+          ],
+          "inserter": [
+            16,
+            123
+          ],
+          "steel-furnace": [
+            0,
+            104
+          ]
+        }
+      }
+    },
+    {
+      "id": "checkpoint-r6g1ll0x",
+      "name": "refuel-full-start",
+      "minutes": 44,
+      "intervals": {
+        "burners": {
+          "labels": [
+            "Burner drill #8",
+            "Burner drill #16"
+          ],
+          "category": "same objective",
+          "us": [
+            7376,
+            12146
+          ],
+          "record": [
+            9302,
+            11311
+          ],
+          "leadSeconds": [
+            32.1,
+            -13.92
+          ],
+          "ourSeconds": 79.5,
+          "recordSeconds": 33.48,
+          "extraSeconds": 46.02,
+          "actions": {
+            "decisions": "d05db412abcfbe5e2b9599d4434483c842486cf760000201b6afdd764189fd97",
+            "seconds": {
+              "coal": 1.78,
+              "approach": 39.92,
+              "missingBurner": 18.77
+            },
+            "longest": [
+              {
+                "step": 76,
+                "action": "mine",
+                "item": null,
+                "seconds": 12.42
+              },
+              {
+                "step": 228,
+                "action": "build",
+                "item": "burner-mining-drill",
+                "seconds": 10.3
+              },
+              {
+                "step": 80,
+                "action": "extract",
+                "item": "iron-plate",
+                "seconds": 9.37,
+                "target": {
+                  "x": 26,
+                  "y": -75
+                },
+                "moved": 2
+              }
+            ]
+          }
+        },
+        "switchToDrills": {
+          "labels": [
+            "Assembler #8",
+            "Electric drill #1"
+          ],
+          "category": "changed objective",
+          "us": [
+            36143,
+            41163
+          ],
+          "record": [
+            43242,
+            38223
+          ],
+          "leadSeconds": [
+            118.32,
+            -49.0
+          ],
+          "recordReversed": true,
+          "actions": {
+            "decisions": "30d801d2b43bc98be963a268cbed0c89251fbb24003129c5c9e07bc822362f83",
+            "seconds": {
+              "approach": 59.33,
+              "coal": 24.2
+            },
+            "longest": [
+              {
+                "step": 750,
+                "action": "move",
+                "item": null,
+                "seconds": 18.72
+              },
+              {
+                "step": 758,
+                "action": "extract",
+                "item": "iron-gear-wheel",
+                "seconds": 14.75,
+                "target": {
+                  "x": 14,
+                  "y": -53
+                },
+                "moved": 27
+              },
+              {
+                "step": 740,
+                "action": "extract",
+                "item": "coal",
+                "seconds": 12.62,
+                "target": {
+                  "x": -64,
+                  "y": -85
+                },
+                "moved": 21
+              }
+            ]
+          }
+        },
+        "electric": {
+          "labels": [
+            "Electric drill #25",
+            "Electric drill #50"
+          ],
+          "category": "same objective",
+          "us": [
+            50855,
+            81538
+          ],
+          "record": [
+            56470,
+            67176
+          ],
+          "leadSeconds": [
+            93.58,
+            -239.37
+          ],
+          "ourSeconds": 511.38,
+          "recordSeconds": 178.43,
+          "extraSeconds": 332.95,
+          "actions": {
+            "decisions": "370baad59df9bf42851c47c44db3f8814081c77283e87d07741366a6d62f0068",
+            "seconds": {
+              "coal": 279.07,
+              "approach": 396.87
+            },
+            "longest": [
+              {
+                "step": 1143,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 22.97,
+                "target": {
+                  "x": -26,
+                  "y": 41
+                },
+                "moved": 41
+              },
+              {
+                "step": 1397,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 22.6,
+                "target": {
+                  "x": -26,
+                  "y": 41
+                },
+                "moved": 60
+              },
+              {
+                "step": 1109,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 18.38,
+                "target": {
+                  "x": -26,
+                  "y": 37
+                },
+                "moved": 33
+              }
+            ]
+          },
+          "builds": {
+            "electric-mining-drill": [
+              25,
+              25
+            ],
+            "transport-belt": [
+              45,
+              168
+            ],
+            "inserter": [
+              21,
+              59
+            ],
+            "steel-furnace": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "samples": {
+        "12": {
+          "iron": [
+            2543,
+            2463
+          ]
+        },
+        "20": {
+          "iron": [
+            6232,
+            9198
+          ],
+          "greenUsed": [
+            0,
+            0
+          ]
+        },
+        "34": {
+          "iron": [
+            18228,
+            32581
+          ],
+          "greenUsed": [
+            192,
+            61
+          ]
+        },
+        "40": {
+          "iron": [
+            21548,
+            45385
+          ],
+          "greenUsed": [
+            295,
+            401
+          ]
+        },
+        "44": {
+          "iron": [
+            24818,
+            56023
+          ],
+          "greenUsed": [
+            353,
+            639
+          ]
+        }
+      },
+      "at44": {
+        "lastSplit": "Chemical plant #1",
+        "leadSeconds": 660.12,
+        "sampled": false,
+        "greenUsed": 353,
+        "record": 639,
+        "addedSince34": 161,
+        "recordAddedSince34": 578
+      },
+      "minutes34to44": {
+        "actions": {
+          "decisions": "32038c9b5892ffb060ed845ba368e62ceb25c5b9421b86dc0451ac070f8d9df0",
+          "seconds": {
+            "coal": 141.62,
+            "approach": 249.62,
+            "idle": 46.67
+          },
+          "longest": [
+            {
+              "step": 3034,
+              "action": "insert",
+              "item": "iron-gear-wheel",
+              "seconds": 38.23,
+              "target": {
+                "x": 25,
+                "y": -40
+              },
+              "moved": 12
+            },
+            {
+              "step": 3065,
+              "action": "build",
+              "item": "pipe-to-ground",
+              "seconds": 37.37
+            },
+            {
+              "step": 3249,
+              "action": "insert",
+              "item": "logistic-science-pack",
+              "seconds": 23.58,
+              "target": {
+                "x": 19,
+                "y": -59
+              },
+              "moved": 4
+            }
+          ]
+        },
+        "builds": {
+          "electric-mining-drill": [
+            0,
+            113
+          ],
+          "transport-belt": [
+            0,
+            1187
+          ],
+          "inserter": [
+            16,
+            123
+          ],
+          "steel-furnace": [
+            0,
+            104
+          ]
+        }
+      }
+    },
+    {
+      "id": "checkpoint-bjc4ihjy",
+      "name": "scale12-flow-start",
+      "minutes": 44,
+      "intervals": {
+        "burners": {
+          "labels": [
+            "Burner drill #8",
+            "Burner drill #16"
+          ],
+          "category": "same objective",
+          "us": [
+            7376,
+            12146
+          ],
+          "record": [
+            9302,
+            11311
+          ],
+          "leadSeconds": [
+            32.1,
+            -13.92
+          ],
+          "ourSeconds": 79.5,
+          "recordSeconds": 33.48,
+          "extraSeconds": 46.02,
+          "actions": {
+            "decisions": "d05db412abcfbe5e2b9599d4434483c842486cf760000201b6afdd764189fd97",
+            "seconds": {
+              "coal": 1.78,
+              "approach": 39.92,
+              "missingBurner": 18.77
+            },
+            "longest": [
+              {
+                "step": 76,
+                "action": "mine",
+                "item": null,
+                "seconds": 12.42
+              },
+              {
+                "step": 228,
+                "action": "build",
+                "item": "burner-mining-drill",
+                "seconds": 10.3
+              },
+              {
+                "step": 80,
+                "action": "extract",
+                "item": "iron-plate",
+                "seconds": 9.37,
+                "target": {
+                  "x": 26,
+                  "y": -75
+                },
+                "moved": 2
+              }
+            ]
+          }
+        },
+        "switchToDrills": {
+          "labels": [
+            "Assembler #8",
+            "Electric drill #1"
+          ],
+          "category": "changed objective",
+          "us": [
+            36936,
+            41795
+          ],
+          "record": [
+            43242,
+            38223
+          ],
+          "leadSeconds": [
+            105.1,
+            -59.53
+          ],
+          "recordReversed": true,
+          "actions": {
+            "decisions": "bc2a74e42acabf190375adaa8cdb1ac8f1b7e219d289373e82085e9dd5e3b44c",
+            "seconds": {
+              "approach": 59.33,
+              "coal": 25.53
+            },
+            "longest": [
+              {
+                "step": 749,
+                "action": "move",
+                "item": null,
+                "seconds": 18.72
+              },
+              {
+                "step": 757,
+                "action": "extract",
+                "item": "iron-gear-wheel",
+                "seconds": 14.75,
+                "target": {
+                  "x": 14,
+                  "y": -53
+                },
+                "moved": 27
+              },
+              {
+                "step": 739,
+                "action": "extract",
+                "item": "coal",
+                "seconds": 12.62,
+                "target": {
+                  "x": -64,
+                  "y": -85
+                },
+                "moved": 21
+              }
+            ]
+          }
+        },
+        "electric": {
+          "labels": [
+            "Electric drill #25",
+            "Electric drill #50"
+          ],
+          "category": "same objective",
+          "us": [
+            51456,
+            81993
+          ],
+          "record": [
+            56470,
+            67176
+          ],
+          "leadSeconds": [
+            83.57,
+            -246.95
+          ],
+          "ourSeconds": 508.95,
+          "recordSeconds": 178.43,
+          "extraSeconds": 330.52,
+          "actions": {
+            "decisions": "7aea57ee1593a357bdb2803d8c256f579a6b64b1569de96c18dbd4f7202c5e81",
+            "seconds": {
+              "coal": 276.57,
+              "approach": 398.72
+            },
+            "longest": [
+              {
+                "step": 1424,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 24.05,
+                "target": {
+                  "x": -26,
+                  "y": 41
+                },
+                "moved": 60
+              },
+              {
+                "step": 1167,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 22.97,
+                "target": {
+                  "x": -26,
+                  "y": 41
+                },
+                "moved": 41
+              },
+              {
+                "step": 1123,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 18.38,
+                "target": {
+                  "x": -26,
+                  "y": 37
+                },
+                "moved": 33
+              }
+            ]
+          },
+          "builds": {
+            "electric-mining-drill": [
+              25,
+              25
+            ],
+            "transport-belt": [
+              45,
+              168
+            ],
+            "inserter": [
+              25,
+              59
+            ],
+            "steel-furnace": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "samples": {
+        "12": {
+          "iron": [
+            2528,
+            2463
+          ]
+        },
+        "20": {
+          "iron": [
+            6191,
+            9198
+          ],
+          "greenUsed": [
+            0,
+            0
+          ]
+        },
+        "34": {
+          "iron": [
+            18406,
+            32581
+          ],
+          "greenUsed": [
+            166,
+            61
+          ]
+        },
+        "40": {
+          "iron": [
+            22095,
+            45385
+          ],
+          "greenUsed": [
+            296,
+            401
+          ]
+        },
+        "44": {
+          "iron": [
+            23686,
+            56023
+          ],
+          "greenUsed": [
+            354,
+            639
+          ]
+        }
+      },
+      "at44": {
+        "lastSplit": "Chemical plant #1",
+        "leadSeconds": 691.57,
+        "sampled": false,
+        "greenUsed": 354,
+        "record": 639,
+        "addedSince34": 188,
+        "recordAddedSince34": 578
+      },
+      "minutes34to44": {
+        "actions": {
+          "decisions": "a0b00434c9f605b7f0f2b182e4f06333f4cd0d12ea86c4d0d1d7b47b55f47e97",
+          "seconds": {
+            "approach": 208.33,
+            "coal": 95.47,
+            "idle": 53.85
+          },
+          "longest": [
+            {
+              "step": 3090,
+              "action": "build",
+              "item": "pipe-to-ground",
+              "seconds": 52.57
+            },
+            {
+              "step": 3066,
+              "action": "insert",
+              "item": "iron-gear-wheel",
+              "seconds": 38.23,
+              "target": {
+                "x": 25,
+                "y": -40
+              },
+              "moved": 12
+            },
+            {
+              "step": 3193,
+              "action": "insert",
+              "item": "inserter",
+              "seconds": 27.15,
+              "target": {
+                "x": 23,
+                "y": -63
+              },
+              "moved": 10
+            }
+          ]
+        },
+        "builds": {
+          "electric-mining-drill": [
+            0,
+            113
+          ],
+          "transport-belt": [
+            0,
+            1187
+          ],
+          "inserter": [
+            10,
+            123
+          ],
+          "steel-furnace": [
+            0,
+            104
+          ]
+        }
+      }
+    },
+    {
+      "id": "checkpoint-v930uudj",
+      "name": "tour24-short-start",
+      "minutes": 30,
+      "intervals": {
+        "burners": {
+          "labels": [
+            "Burner drill #8",
+            "Burner drill #16"
+          ],
+          "category": "same objective",
+          "us": [
+            7376,
+            12146
+          ],
+          "record": [
+            9302,
+            11311
+          ],
+          "leadSeconds": [
+            32.1,
+            -13.92
+          ],
+          "ourSeconds": 79.5,
+          "recordSeconds": 33.48,
+          "extraSeconds": 46.02,
+          "actions": {
+            "decisions": "d05db412abcfbe5e2b9599d4434483c842486cf760000201b6afdd764189fd97",
+            "seconds": {
+              "coal": 1.78,
+              "approach": 39.92,
+              "missingBurner": 18.77
+            },
+            "longest": [
+              {
+                "step": 76,
+                "action": "mine",
+                "item": null,
+                "seconds": 12.42
+              },
+              {
+                "step": 228,
+                "action": "build",
+                "item": "burner-mining-drill",
+                "seconds": 10.3
+              },
+              {
+                "step": 80,
+                "action": "extract",
+                "item": "iron-plate",
+                "seconds": 9.37,
+                "target": {
+                  "x": 26,
+                  "y": -75
+                },
+                "moved": 2
+              }
+            ]
+          }
+        },
+        "switchToDrills": {
+          "labels": [
+            "Assembler #8",
+            "Electric drill #1"
+          ],
+          "category": "changed objective",
+          "us": [
+            36936,
+            41795
+          ],
+          "record": [
+            43242,
+            38223
+          ],
+          "leadSeconds": [
+            105.1,
+            -59.53
+          ],
+          "recordReversed": true,
+          "actions": {
+            "decisions": "bc2a74e42acabf190375adaa8cdb1ac8f1b7e219d289373e82085e9dd5e3b44c",
+            "seconds": {
+              "approach": 59.33,
+              "coal": 25.53
+            },
+            "longest": [
+              {
+                "step": 749,
+                "action": "move",
+                "item": null,
+                "seconds": 18.72
+              },
+              {
+                "step": 757,
+                "action": "extract",
+                "item": "iron-gear-wheel",
+                "seconds": 14.75,
+                "target": {
+                  "x": 14,
+                  "y": -53
+                },
+                "moved": 27
+              },
+              {
+                "step": 739,
+                "action": "extract",
+                "item": "coal",
+                "seconds": 12.62,
+                "target": {
+                  "x": -64,
+                  "y": -85
+                },
+                "moved": 21
+              }
+            ]
+          }
+        },
+        "electric": {
+          "labels": [
+            "Electric drill #25",
+            "Electric drill #50"
+          ],
+          "category": "same objective",
+          "us": [
+            59466,
+            91233
+          ],
+          "record": [
+            56470,
+            67176
+          ],
+          "leadSeconds": [
+            -49.93,
+            -400.95
+          ],
+          "ourSeconds": 529.45,
+          "recordSeconds": 178.43,
+          "extraSeconds": 351.02,
+          "actions": {
+            "decisions": "bf88f12c3c5ca4f134c24f5b874b5b89fd04d946972a758da39eb551ccf88664",
+            "seconds": {
+              "coal": 186.63,
+              "approach": 291.6
+            },
+            "longest": [
+              {
+                "step": 1479,
+                "action": "extract",
+                "item": "transport-belt",
+                "seconds": 49.0,
+                "target": {
+                  "x": 52,
+                  "y": -48
+                },
+                "moved": 61
+              },
+              {
+                "step": 1712,
+                "action": "extract",
+                "item": "inserter",
+                "seconds": 47.85,
+                "target": {
+                  "x": 27,
+                  "y": -26
+                },
+                "moved": 40
+              },
+              {
+                "step": 1700,
+                "action": "extract",
+                "item": "inserter",
+                "seconds": 41.73,
+                "target": {
+                  "x": 27,
+                  "y": -26
+                },
+                "moved": 40
+              }
+            ]
+          },
+          "builds": {
+            "electric-mining-drill": [
+              25,
+              25
+            ],
+            "transport-belt": [
+              172,
+              168
+            ],
+            "inserter": [
+              41,
+              59
+            ],
+            "steel-furnace": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "samples": {
+        "12": {
+          "iron": [
+            2528,
+            2463
+          ]
+        },
+        "20": {
+          "iron": [
+            5045,
+            9198
+          ],
+          "greenUsed": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "checkpoint-66ebnr2j",
+      "name": "rush26-17-start",
+      "minutes": 34,
+      "intervals": {
+        "burners": {
+          "labels": [
+            "Burner drill #8",
+            "Burner drill #16"
+          ],
+          "category": "same objective",
+          "us": [
+            7376,
+            12146
+          ],
+          "record": [
+            9302,
+            11311
+          ],
+          "leadSeconds": [
+            32.1,
+            -13.92
+          ],
+          "ourSeconds": 79.5,
+          "recordSeconds": 33.48,
+          "extraSeconds": 46.02,
+          "actions": {
+            "decisions": "d05db412abcfbe5e2b9599d4434483c842486cf760000201b6afdd764189fd97",
+            "seconds": {
+              "coal": 1.78,
+              "approach": 39.92,
+              "missingBurner": 18.77
+            },
+            "longest": [
+              {
+                "step": 76,
+                "action": "mine",
+                "item": null,
+                "seconds": 12.42
+              },
+              {
+                "step": 228,
+                "action": "build",
+                "item": "burner-mining-drill",
+                "seconds": 10.3
+              },
+              {
+                "step": 80,
+                "action": "extract",
+                "item": "iron-plate",
+                "seconds": 9.37,
+                "target": {
+                  "x": 26,
+                  "y": -75
+                },
+                "moved": 2
+              }
+            ]
+          }
+        },
+        "switchToDrills": {
+          "labels": [
+            "Assembler #8",
+            "Electric drill #1"
+          ],
+          "category": "changed objective",
+          "us": [
+            36936,
+            41795
+          ],
+          "record": [
+            43242,
+            38223
+          ],
+          "leadSeconds": [
+            105.1,
+            -59.53
+          ],
+          "recordReversed": true,
+          "actions": {
+            "decisions": "bc2a74e42acabf190375adaa8cdb1ac8f1b7e219d289373e82085e9dd5e3b44c",
+            "seconds": {
+              "approach": 59.33,
+              "coal": 25.53
+            },
+            "longest": [
+              {
+                "step": 749,
+                "action": "move",
+                "item": null,
+                "seconds": 18.72
+              },
+              {
+                "step": 757,
+                "action": "extract",
+                "item": "iron-gear-wheel",
+                "seconds": 14.75,
+                "target": {
+                  "x": 14,
+                  "y": -53
+                },
+                "moved": 27
+              },
+              {
+                "step": 739,
+                "action": "extract",
+                "item": "coal",
+                "seconds": 12.62,
+                "target": {
+                  "x": -64,
+                  "y": -85
+                },
+                "moved": 21
+              }
+            ]
+          }
+        },
+        "electric": {
+          "labels": [
+            "Electric drill #25",
+            "Electric drill #50"
+          ],
+          "category": "same objective",
+          "us": [
+            51456,
+            70838
+          ],
+          "record": [
+            56470,
+            67176
+          ],
+          "leadSeconds": [
+            83.57,
+            -61.03
+          ],
+          "ourSeconds": 323.03,
+          "recordSeconds": 178.43,
+          "extraSeconds": 144.6,
+          "actions": {
+            "decisions": "ceae2f74985d83c913ad20ff5945e797ff729e8db2dd08685e846ded4e0080a0",
+            "seconds": {
+              "coal": 156.73,
+              "approach": 264.27
+            },
+            "longest": [
+              {
+                "step": 1428,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 24.05,
+                "target": {
+                  "x": -26,
+                  "y": 41
+                },
+                "moved": 60
+              },
+              {
+                "step": 1167,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 22.97,
+                "target": {
+                  "x": -26,
+                  "y": 41
+                },
+                "moved": 41
+              },
+              {
+                "step": 1123,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 18.38,
+                "target": {
+                  "x": -26,
+                  "y": 37
+                },
+                "moved": 33
+              }
+            ]
+          },
+          "builds": {
+            "electric-mining-drill": [
+              25,
+              25
+            ],
+            "transport-belt": [
+              32,
+              168
+            ],
+            "inserter": [
+              8,
+              59
+            ],
+            "steel-furnace": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "samples": {
+        "12": {
+          "iron": [
+            2528,
+            2463
+          ]
+        },
+        "20": {
+          "iron": [
+            6216,
+            9198
+          ],
+          "greenUsed": [
+            0,
+            0
+          ]
+        },
+        "34": {
+          "iron": [
+            20236,
+            32581
+          ],
+          "greenUsed": [
+            213,
+            61
+          ]
+        }
+      }
+    },
+    {
+      "id": "checkpoint-st2rw2q0",
+      "name": "boost-extra-proof",
+      "minutes": 34,
+      "intervals": {
+        "burners": {
+          "labels": [
+            "Burner drill #8",
+            "Burner drill #16"
+          ],
+          "category": "same objective",
+          "us": [
+            7376,
+            12146
+          ],
+          "record": [
+            9302,
+            11311
+          ],
+          "leadSeconds": [
+            32.1,
+            -13.92
+          ],
+          "ourSeconds": 79.5,
+          "recordSeconds": 33.48,
+          "extraSeconds": 46.02,
+          "actions": {
+            "decisions": "d05db412abcfbe5e2b9599d4434483c842486cf760000201b6afdd764189fd97",
+            "seconds": {
+              "coal": 1.78,
+              "approach": 39.92,
+              "missingBurner": 18.77
+            },
+            "longest": [
+              {
+                "step": 76,
+                "action": "mine",
+                "item": null,
+                "seconds": 12.42
+              },
+              {
+                "step": 228,
+                "action": "build",
+                "item": "burner-mining-drill",
+                "seconds": 10.3
+              },
+              {
+                "step": 80,
+                "action": "extract",
+                "item": "iron-plate",
+                "seconds": 9.37,
+                "target": {
+                  "x": 26,
+                  "y": -75
+                },
+                "moved": 2
+              }
+            ]
+          }
+        },
+        "switchToDrills": {
+          "labels": [
+            "Assembler #8",
+            "Electric drill #1"
+          ],
+          "category": "changed objective",
+          "us": [
+            36144,
+            40933
+          ],
+          "record": [
+            43242,
+            38223
+          ],
+          "leadSeconds": [
+            118.3,
+            -45.17
+          ],
+          "recordReversed": true,
+          "actions": {
+            "decisions": "07b200919f91c6af06f3ccd26025e5fc37413c9e7dc527f7386a8d0ed713fc9f",
+            "seconds": {
+              "approach": 59.33,
+              "coal": 24.27
+            },
+            "longest": [
+              {
+                "step": 752,
+                "action": "move",
+                "item": null,
+                "seconds": 18.72
+              },
+              {
+                "step": 760,
+                "action": "extract",
+                "item": "iron-gear-wheel",
+                "seconds": 14.75,
+                "target": {
+                  "x": 14,
+                  "y": -53
+                },
+                "moved": 27
+              },
+              {
+                "step": 742,
+                "action": "extract",
+                "item": "coal",
+                "seconds": 12.28,
+                "target": {
+                  "x": -64,
+                  "y": -85
+                },
+                "moved": 21
+              }
+            ]
+          }
+        },
+        "electric": {
+          "labels": [
+            "Electric drill #25",
+            "Electric drill #50"
+          ],
+          "category": "same objective",
+          "us": [
+            50856,
+            81469
+          ],
+          "record": [
+            56470,
+            67176
+          ],
+          "leadSeconds": [
+            93.57,
+            -238.22
+          ],
+          "ourSeconds": 510.22,
+          "recordSeconds": 178.43,
+          "extraSeconds": 331.78,
+          "actions": {
+            "decisions": "ea6b4efc92f43ca7444e7c883d83612950e59f45d945434cc18b99ce941d866d",
+            "seconds": {
+              "coal": 279.05,
+              "approach": 396.87
+            },
+            "longest": [
+              {
+                "step": 1150,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 22.97,
+                "target": {
+                  "x": -26,
+                  "y": 41
+                },
+                "moved": 41
+              },
+              {
+                "step": 1404,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 22.6,
+                "target": {
+                  "x": -26,
+                  "y": 41
+                },
+                "moved": 60
+              },
+              {
+                "step": 1116,
+                "action": "insert",
+                "item": "coal",
+                "seconds": 18.38,
+                "target": {
+                  "x": -26,
+                  "y": 37
+                },
+                "moved": 33
+              }
+            ]
+          },
+          "builds": {
+            "electric-mining-drill": [
+              25,
+              25
+            ],
+            "transport-belt": [
+              45,
+              168
+            ],
+            "inserter": [
+              21,
+              59
+            ],
+            "steel-furnace": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "samples": {
+        "12": {
+          "iron": [
+            2557,
+            2463
+          ]
+        },
+        "20": {
+          "iron": [
+            6260,
+            9198
+          ],
+          "greenUsed": [
+            0,
+            0
+          ]
+        },
+        "34": {
+          "iron": [
+            18364,
+            32581
+          ],
+          "greenUsed": [
+            190,
+            61
+          ]
+        }
+      }
+    }
+  ]
+}

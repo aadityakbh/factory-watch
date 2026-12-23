@@ -1,5 +1,6 @@
 /* One scoreboard on Watch. Leave archived replay clocks intact. */
-body.streamWall #launchStrip #metric-goal b {
+body.streamWall #launchStrip #metric-goal b,
+body.streamWall #launchStrip #metric-parts[data-verified="true"] b {
   color: #08705d;
 }
 body.streamWall #launchStrip #metric-goal[data-idle="true"] b,

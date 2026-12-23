@@ -54,6 +54,7 @@ def main():
         "concurrency",
         "coordination",
         "coordination/live",
+        "coordination/continuous",
     ):
         print(f"Testing {suite}", flush=True)
         run(*python, "-m", "unittest", "discover", "-s", suite)

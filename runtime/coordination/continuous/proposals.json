@@ -1,0 +1,32 @@
+[
+  {
+    "status": "untested",
+    "metric": "blue_used",
+    "baseline": 132,
+    "title": "Sustain blue research",
+    "reason": "This route used 132 of 132 blue packs.",
+    "test": "Start the next batch earlier with two engines, three red circuits and one sulfur.",
+    "success": "Use more than 132 blue packs by the same game tick.",
+    "guard": "same_tick",
+    "sourceId": "checkpoint-9oq8ubh0",
+    "sourceStep": 3365,
+    "sourceTick": 412840,
+    "targetId": "checkpoint-iokjj5ta",
+    "compareAtTick": 261323
+  },
+  {
+    "status": "untested",
+    "metric": "battery",
+    "baseline": 0,
+    "title": "Supply Battery research first",
+    "reason": "Battery needs 150 red and green pairs. Even redirecting the final research slot leaves a shortfall.",
+    "test": "After processor research, queue Battery before low-density structures. Deliver at least 19 extra red packs and 23 extra green packs to the same powered labs.",
+    "success": "Finish Battery research and make at least 4 processors. Record the change in low-density research progress.",
+    "guard": "science_shortfall",
+    "sourceId": "checkpoint-9oq8ubh0",
+    "sourceStep": 4260,
+    "sourceTick": 600832,
+    "targetId": "checkpoint-7zqinhkf",
+    "compareAtTick": 640694
+  }
+]

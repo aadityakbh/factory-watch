@@ -102,13 +102,14 @@
         : "No sample";
     const subtitle = (e) => (e?.step != null ? e.label + " placed" : splitName(e?.label || ""));
     const proof = (r) =>
+      r.continuous && r.launches === 1 ? "Full game won" :
       r.verifiedFromStart
         ? "Verified from start"
         : r.startTick > 751
           ? "Checkpoint test"
           : r.startTick === 751 ? "From start" : "Start unknown";
     const tag = (i) => "Game " + String.fromCharCode(65 + i);
-    const split = latestSplit;
+    const split = paceAnchor;
     const timing = (e, k) => {
       if (!e) return "—";
       const seconds = Math.round(e[k] / 60);
@@ -375,6 +376,8 @@
       );
     }
     function statusLine(r) {
+      if (r.continuous && !r.research) return Number.isInteger(r.parts)
+        ? amount(r.parts) + " of 100 rocket parts" : "Replaying the earlier win";
       const raw = r.research;
       if (!raw || raw === "-" || !Number.isFinite(r.progress))
         return (
@@ -395,6 +398,7 @@
       return text + " research · " + Math.floor(100 * r.progress) + "%";
     }
     const topic = (r) =>
+      r.continuous && r.name === "launch-practice" ? "84h win replay · new ending" :
       r.strategyNote?.title ||
       (r.type === "Guest"
         ? "Zaspar’s recorded route"
@@ -742,7 +746,7 @@
       if (c.timer.getAttribute("aria-label") !== reading) c.timer.setAttribute("aria-label", reading);
       if (c.captionRow !== r)
         c.timer.title =
-          "Game clock · " + (r.target ? "Test limit " + clock(r.target * 60) : "No fixed limit");
+          r.continuous ? "Game time · the replay card shows real time and average speed below" : "Game clock · " + (r.target ? "Test limit " + clock(r.target * 60) : "No fixed limit");
       paceCard(c, r, a, displayTick, e);
       c.captionRow = r;
     };
@@ -763,6 +767,8 @@
               ? stopLabel(r) + " · Unscored"
               : r.state === "cut"
                 ? stopLabel(r) + " · " + why(r)
+                : r.continuous && r.launches === 1
+                  ? "Verified full win · rocket launch confirmed"
                 : r.verifiedFromStart
                   ? "Verified from start · five logs matched"
                   : "Test ended · assigned moves completed",
@@ -800,6 +806,7 @@
           h = el(t, "tr");
         for (const col of ["Minute", ...Object.values(metricNames)]) el(h, "th", "", col);
         for (const a of [...r.scale].reverse()) {
+          if (c.rate && a.minute * 3600 > c.t) continue;
           const tr = el(t, "tr");
           el(tr, "td", "", a.minute + "m");
           for (const key of Object.keys(metricNames))
@@ -819,12 +826,13 @@
           box,
           "p",
           "",
-          "Times run from the start of the map. The ≈ symbol marks a sampled time. The gap is measured against Zaspar’s time for that action.",
+          "Cards follow drills, then green and blue research. This table includes every timed action. When players do tasks in a different order, the difference between two gaps need not be time lost.",
         );
         const t = el(box, "table", "batchTable"),
           header = el(t, "tr");
         for (const key of ["Step", "Us", "Zaspar", "Gap"]) el(header, "th", "", key);
         for (const e of [...r.splits].reverse()) {
+          if (e.us > (c.rate ? c.t ?? r.tick : r.tick)) continue;
           const tr = el(t, "tr");
           for (const k of [subtitle(e), timing(e, "us"), timing(e, "ref"), gap(e)])
             el(tr, "td", "", k);

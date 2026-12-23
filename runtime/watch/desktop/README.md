@@ -14,11 +14,15 @@ These are the Watch modules used by the installed six-slot desktop display. For 
 - **Now** shows the player's activity. **Last** shows the most recent completed action. An early stop shows its reason. **Resumed** means the player loaded a save. **Verified from start** means an independent run from the opening matched the recorded logs.
 - Choose a replay speed to review recent observations. The comparison follows the replay cursor. **Follow** returns to the latest sample. Select the comparison or **Log** for the full move, earlier splits and grades.
 
+The card follows drill placements and then green and blue pack use. An early chemical plant can reflect a different build order. **Log** keeps the individual times and measures seconds gained or lost between matching placements. See the [action analysis and controlled tests](../../coordination/continuous/README.md).
+
+If a full replay is active, its card shows the game clock, real elapsed time, average simulation speed, moves and physical rocket parts. Playback controls affect the viewer only. A deliberately retired replay leaves the grid and keeps its matched observations in Team Review.
+
 ## Read the header
 
 **On screen** counts live games and recent results separately. Watch can show six cards even when the queue is empty. **Queued** counts plans still waiting for a start. The two hourly totals count tests that reached their assigned goal or stopped early. A successful short test can end long before a rocket launch.
 
-**Earlier practice win** shows the verified continuous game in hours, minutes and seconds. Its clock is separate from the live experiments. **Zaspar’s win** is the launch target. Both use the in-game clock. A checkpoint is a saved game that allows multiple attempts at the same section. The launch tests in **Team review** began with 99 of 100 rocket parts. [See the receipts](../../../runs/wins/README.md).
+**Full practice wins** counts distinct verified games that began at the opening. **Best** gives the fastest confirmed victory in hours, minutes and seconds. Savings in a short trial do not count as another win. **Zaspar’s win** is the launch target. Both use the in-game clock. A checkpoint is a saved game that allows multiple attempts at the same section. The launch tests in **Team review** began with 99 of 100 rocket parts. [See the receipts](../../../runs/wins/README.md).
 
 **Team review → How the teams share actions** requests the latest verified example of one route extending another from the same save. Running games execute fixed plans. The scheduler can use completed results to reorder queued alternatives. A changed order only establishes which plan ran next when a matching start is recorded.
 

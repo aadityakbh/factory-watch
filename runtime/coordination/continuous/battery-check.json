@@ -1,0 +1,62 @@
+{
+  "source": "checkpoint-7zqinhkf",
+  "verifiedFromStart": "checkpoint-5iwyx5te",
+  "atTick": 640694,
+  "step": 11478,
+  "acidMade": 50,
+  "processorResearchObserved": 606949,
+  "processors": 4,
+  "batteries": 0,
+  "onHand": {
+    "iron-plate": 3916,
+    "copper-plate": 1603,
+    "steel-plate": 363,
+    "chemical-plant": 0
+  },
+  "acidHeader": [
+    {
+      "x": -32,
+      "y": -95
+    },
+    {
+      "x": -31,
+      "y": -95
+    },
+    {
+      "x": -30,
+      "y": -95
+    },
+    {
+      "x": -29,
+      "y": -95
+    },
+    {
+      "x": -28,
+      "y": -95
+    },
+    {
+      "x": -27,
+      "y": -95
+    }
+  ],
+  "acidAfterProcessorsUpperBound": 30,
+  "batteryInputs": {
+    "sulfuric-acid": 20,
+    "iron-plate": 1,
+    "copper-plate": 1
+  },
+  "batteryResearchPairs": 150,
+  "optimisticPacks": {
+    "red": 131,
+    "green": 127
+  },
+  "minimumAdditionalPacks": {
+    "red": 19,
+    "green": 23
+  },
+  "labs": 19,
+  "missingPacks": 15,
+  "status": "needs more science",
+  "assumption": "Use every pack remaining after processor research, redirect the final research slot at step 8918 and keep existing production totals. The green total allows the last 106 ticks beyond the comparison. Actual delivery may be lower.",
+  "nextTest": "Supply more paired red and green packs, then verify Battery research and all four processors by the same tick before attempting a plant on the acid line."
+}

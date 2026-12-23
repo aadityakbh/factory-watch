@@ -109,33 +109,47 @@ function launchModel(r) {
   const seconds = s.siloTick / 60 + s.partsBaseSeconds + (426719 - 425557) / 60;
   return "Launch if sustained ≈ " + atHour(seconds);
 }
+// The history service reports a confirmed full game separately from checkpoint launches.
+function verifiedPractice({ wins, finishTick }) {
+  if (!Number.isSafeInteger(wins) || wins < 1 ||
+      !Number.isSafeInteger(finishTick) || finishTick < 1) return null;
+  return { count: amount(wins) + (wins === 1 ? " full win" : " full wins"), tick: finishTick };
+}
 function summarizeRace(box) {
   const stats = snapshot.race || {},
     archive = stats.archive || {},
     hour = stats.hour || snapshot.lastHour || {},
     progress = stats.improvement;
-  const tick = stats.finishTick,
+  const earlier = verifiedPractice(stats),
     ref = snapshot.benchmarkTick;
   const field = el(box, "section", "reviewPanel raceSummary");
   el(
     field,
     "h3",
     "",
-    tick && ref
-      ? inGame(tick - ref) + " behind Zaspar in the earlier practice game"
-      : "Waiting for full-game evidence",
+    earlier ? "Earlier practice · " + earlier.count : "Waiting for full-game evidence",
   );
-  if (tick && ref)
+  if (earlier) {
+    const gap = earlier.tick - ref;
+    const comparison = ref
+      ? " Zaspar finished in " + inGame(ref) +
+        (gap ? ", " + inGame(Math.abs(gap)) + (gap > 0 ? " faster." : " slower.") : ", a tie.")
+      : "";
     el(
       field,
       "p",
       "",
-      "The earlier full practice game took " +
-        inGame(tick) +
-        " in game time. Zaspar’s recording reached victory at " +
-        inGame(ref) +
-        ". Accelerated playback changes real waiting time. It earns no credit on the game clock.",
+      "Best game time " + inGame(earlier.tick) + "." + comparison +
+        " The practice run began at the opening. Factorio reported victory and the rocket counter confirmed the launch. Playback speed does not change game time.",
     );
+  }
+  for (const idea of snapshot.lesson?.options || []) {
+    el(field, "h4", "", idea.title + " · untested");
+    el(field, "p", "", idea.reason + " " + idea.test);
+    el(field, "p", "muted", "Compare at " + inGame(idea.compareAtTick) + " · " + idea.success);
+    el(field, "p", "muted", "Replay evidence at " + inGame(idea.sourceTick) +
+      " · move " + amount(idea.sourceStep + 1) + " · target " + idea.targetId);
+  }
   if (Number.isFinite(stats.watchEndings) && Number.isFinite(stats.endings))
     el(
       field,
@@ -303,7 +317,9 @@ function raceBar() {
   const chats = activeChats();
   const limit = Number.isInteger(seats.cap) ? seats.cap : null;
   const capacity = !seats.reason || limit == null ? "" :
-    limit === 0 ? seats.reason : "Limit " + limit + "/6";
+    limit === 0 ? seats.reason : seats.reason === "Memory pressure"
+      ? (queued ? "Low RAM · limit " + limit : "Low RAM")
+      : "Limit " + limit + "/6";
   const past = Math.max(0, entries.length - n);
   const msg = n ? "Running" : queued ? (limit === 0 ? "Starts paused" : "Waiting to start") : "Queue empty";
   label(status, stale ? "Offline · last readings" : msg + (capacity ? " · " + capacity : ""));
@@ -325,7 +341,7 @@ function raceBar() {
   label(review, "Team review ↗");
   review.title = chats ? chats.length + " active Factorio chat" + (chats.length === 1 ? "" : "s") : "Game evidence and decisions";
   // The host retains the original metric IDs for its Archive controls.
-  const full = hist.finishTick;
+  const earlier = verifiedPractice(hist);
   const ref = snapshot.benchmarkTick;
   const tests = (value) =>
     Number.isInteger(value) ? amount(value) + (value === 1 ? " test" : " tests") : "—";
@@ -334,7 +350,8 @@ function raceBar() {
     "goal",
     "On screen",
     stale ? "Last reading" : n + " live · " + past + " past",
-    "Only Live cards are playing now. The others show recent results.",
+    "Only Live cards are playing now. The others show recent results." +
+      (snapshot.active.some((r) => r.continuous) ? " One live engine is replaying the earlier win with a different ending." : ""),
   );
   $("metric-goal").dataset.idle = String(stale || n === 0);
   kpi(
@@ -359,11 +376,13 @@ function raceBar() {
   );
   kpi(
     "parts",
-    "Earlier practice win",
-    full ? inGame(full) : "—",
-    "Historical full game from the opening to a rocket launch. Open its replay evidence.",
-    () => link.click(),
+    "Full practice wins",
+    earlier ? amount(hist.wins) + " · Best " + inGame(earlier.tick) : "—",
+    earlier
+      ? "Best verified game time from the opening to a launch. Open the evidence and separate checkpoint results."
+      : "No verified full game in this reading.",
   );
+  $("metric-parts").dataset.verified = String(!!earlier);
   kpi(
     "clock",
     "Zaspar’s win",

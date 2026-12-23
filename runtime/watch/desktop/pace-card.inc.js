@@ -19,12 +19,12 @@ function makeScore(c) {
   c.op.classList.add("countBars");
   function series(name, key) {
     const line = el(c.op, "span", "countRow " + key);
-    el(line, "span", "seriesName", name);
+    const keyLabel = el(line, "span", "seriesName", name);
     const gauge = el(line, "span", "gauge");
     gauge.setAttribute("aria-hidden", "true");
     const ink = el(gauge, "span", "ink");
     const value = el(line, "span", "readout");
-    return { ink, value };
+    return { ink, value, keyLabel };
   }
   c.ours = series("Ours", "ours");
   c.zaspar = series("Zaspar", "zaspar");
@@ -76,6 +76,7 @@ function runStatus(r, review) {
   const resumed = r.startTick > 751;
   const knownStart = resumed || r.startTick === 751;
   if (r.state === "running") {
+    if (r.continuous) return "Live · practice";
     if (!knownStart) return "Live";
     return resumed ? "Live · resumed" : "Live · from start";
   }
@@ -120,6 +121,32 @@ function activity(r) {
   return marker < 0 ? description : "Research · " + description.slice(0, marker);
 }
 
+function launchCard(c, r) {
+  const total = Number.isSafeInteger(r.lastStep) ? r.lastStep + 1 : 0;
+  const done = Math.min(r.completed || 0, total);
+  const parts = Number.isSafeInteger(r.parts) ? r.parts : null;
+  c.node.dataset.pace = r.launches === 1 ? "good" : "unknown";
+  const playback = practicePlayback(r, snapshot.now);
+  label(c.match, playback ? clock(playback.seconds) + " real" : "Full game");
+  label(c.direction, r.launches === 1 ? "Victory confirmed" :
+    r.state === "running" ? playback?.speed || "To launch" : "Stopped");
+  label(c.ours.keyLabel, "Moves");
+  label(c.zaspar.keyLabel, "Parts");
+  label(c.ours.value, total ? amount(done) : "—");
+  label(c.zaspar.value, parts == null ? "—" : amount(parts) + " / 100");
+  c.ours.ink.style.width = (total ? done / total * 100 : 0) + "%";
+  c.zaspar.ink.style.width = (parts == null ? 0 : Math.min(100, parts)) + "%";
+  const title = (playback
+    ? "Replaying our 84h practice win from the opening with a different ending. Speed compares game time with real elapsed time. "
+    : "Continuous practice from the opening. ") + moves(r) +
+    ". Moves track planned actions, not predicted time remaining. Parts count physical rocket parts.";
+  c.op.hidden = false;
+  c.op.title = c.op.parentNode.title = title;
+  c.op.parentNode.setAttribute("aria-label", title + " Open run details.");
+  c.lastScoreSample = null;
+  c.lastScoreId = null;
+}
+
 function paceCard(c, r, a, t, e) {
   if (!c.ours) makeScore(c);
   const review = !!c.rate;
@@ -138,7 +165,7 @@ function paceCard(c, r, a, t, e) {
     const owner = raceOwner(r);
     const labelName = r.name.replace(/[-_]/g, " ");
     const runName = labelName.charAt(0).toUpperCase() + labelName.slice(1);
-    label(c.name, runName);
+    label(c.name, r.continuous && r.name === "launch-practice" ? "84h win replay" : runName);
     label(c.state, owner);
     c.state.title = [owner, r.name, shared?.detail, statusLine(r), e ? subtitle(e) + " · " + gap(e) : ""]
       .filter(Boolean)
@@ -148,6 +175,9 @@ function paceCard(c, r, a, t, e) {
   label(c.meter, review ? "Replay · " + c.rate + "×" : c.activity);
   if (c.node.dataset.mode !== mode) c.node.dataset.mode = mode;
   chapter(c, r, a, t);
+  if (r.continuous && !stale && !review) return launchCard(c, r);
+  label(c.ours.keyLabel, "Ours");
+  label(c.zaspar.keyLabel, "Zaspar");
   if (c.lastScoreSample === match && c.lastScoreStatus === status && c.lastScoreId === c.d.id)
     return;
   c.lastScoreSample = match;
@@ -202,18 +232,45 @@ function explainPace(box, r, tick) {
     p,
     "p",
     "",
-    statusLine(r) + " · " + proof(r) + (r.target ? " · Test ends at " + clock(r.target * 60) : ""),
+    statusLine(r) + " · " + proof(r) + (r.continuous ? " · Full practice" : r.target ? " · Test ends at " + clock(r.target * 60) : ""),
   );
-  if (g) {
+  if (r.continuous && tick >= r.tick) {
+    const playback = practicePlayback(r, snapshot.now);
+    if (playback) {
+      el(p, "h3", "", "84h win replay · new ending");
+      el(p, "p", "", clock(r.tick / 60) + " in game · " + clock(playback.seconds) + " real" +
+        (playback.speed ? " · " + playback.speed : ""));
+      el(p, "p", "muted", "This one-off run repeats the earlier win from the original map and tests a shorter final circuit delivery. The other live trials are exploring faster routes.");
+    }
+    el(p, "h3", "", "Launch practice · " + moves(r));
+    el(p, "p", "", "This game starts at the opening and continues past the sprint deadline. One hundred parts and a confirmed rocket launch are required for a win.");
+  } else if (g) {
+    const change = intervalChange(r, mark);
+    if (change) {
+      const interval = clock(Math.round(change.us / 60)) + " vs " + clock(Math.round(change.ref / 60));
+      el(p, "p", "", change.from + " to " + change.to + " · " + interval +
+        (change.loss ? " · " + Math.abs(change.loss / 60).toFixed(1) + "s " + (change.loss > 0 ? "lost" : "gained") : " · equal"));
+    }
     el(p, "h3", "", "Split · " + g.label + " · " + g.text);
     el(p, "b", "", clocks(mark) + " · game time from the start");
     el(p, "p", "muted", hint(mark) +
       " Shorter bars mean less time. The percentage is the time difference divided by Zaspar’s time for this action.");
+    if (splitFamily(mark)) {
+      el(p, "p", "muted", "Drill placement and pack use have separate clocks. Other builds stay in the milestone log.");
+    }
     if (mark.us <= r.startTick) {
       el(p, "p", "muted", "This milestone comes from the shared route before this saved game.");
     }
   } else {
     el(p, "p", "muted", "No comparable timed action at this point.");
+  }
+  if (tick >= r.tick) {
+    for (const idea of snapshot?.lesson?.options || []) {
+      if (r.trialId !== idea.targetId && r.trialId !== idea.sourceId) continue;
+      el(p, "h4", "", idea.title + " · untested");
+      el(p, "p", "", idea.test);
+      el(p, "p", "muted", "Compare at " + inGame(idea.compareAtTick) + " · " + idea.success);
+    }
   }
   if (o && Number.isFinite(o.donePct)) {
     el(p, "h4", "", launchModel(r) + " · " + o.donePct.toFixed(1) + "% of required research");
