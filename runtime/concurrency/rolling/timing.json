@@ -1,0 +1,146 @@
+{
+  "checkpoint": "checkpoint-iny85lk0",
+  "step": 10959,
+  "tick": 607815,
+  "measurementTick": 640800,
+  "trials": [
+    {
+      "id": "checkpoint-p5v_npze",
+      "name": "loop-labs178-n2-s0",
+      "parent": "loop-extra178-8-split-n-east",
+      "planSHA256": "7a6861c74080e0ab557c847d21a05270fe2a24a495413e6d87f805565941aa40",
+      "decisionSHA256": "f7c9200ee5f45e879e1292a5af4ecb2281cd8ad4bbe7381681f3e62d0bd69274",
+      "processors": 4,
+      "blueUsed": 878,
+      "blueMade": 882,
+      "lastTick": 638904,
+      "iron": 87828,
+      "lastEightLabs": [
+        {
+          "x": 13,
+          "y": -40
+        },
+        {
+          "x": 17,
+          "y": -40
+        },
+        {
+          "x": 9,
+          "y": -40
+        },
+        {
+          "x": 21,
+          "y": -40
+        },
+        {
+          "x": 13,
+          "y": -36
+        },
+        {
+          "x": 17,
+          "y": -36
+        },
+        {
+          "x": 21,
+          "y": -20
+        },
+        {
+          "x": 33,
+          "y": -20
+        }
+      ]
+    },
+    {
+      "id": "checkpoint-n1zu0rqb",
+      "name": "loop-labtime178-2301-d0",
+      "parent": "loop-labs178-n2-s0",
+      "planSHA256": "57356c481ef91edef7e068f492ac01e634ca6c21bc26aef7f89c6e61e466861d",
+      "decisionSHA256": "4f98866db4e7e7c5417dcced9bbc080e6fdca917cbd994b4b8666d678137d9fd",
+      "processors": 4,
+      "blueUsed": 878,
+      "blueMade": 882,
+      "lastTick": 638400,
+      "iron": 87902,
+      "lastEightLabs": [
+        {
+          "x": 13,
+          "y": -40
+        },
+        {
+          "x": 17,
+          "y": -40
+        },
+        {
+          "x": 9,
+          "y": -40
+        },
+        {
+          "x": 21,
+          "y": -40
+        },
+        {
+          "x": 13,
+          "y": -36
+        },
+        {
+          "x": 17,
+          "y": -36
+        },
+        {
+          "x": 21,
+          "y": -20
+        },
+        {
+          "x": 33,
+          "y": -20
+        }
+      ]
+    },
+    {
+      "id": "checkpoint-6qzp1mef",
+      "name": "loop-labtime178-2301-d4",
+      "parent": "loop-labtime178-2301-d0",
+      "planSHA256": "41855506fc7989c85c035fd54d9c7e70c261e005cd9aeb4edc19c477dcc9e9bf",
+      "decisionSHA256": "1833f9cc1fb17cc9fe7783ecf72185c2b0bc39917822ba9faba298041ed6a54b",
+      "processors": 4,
+      "blueUsed": 879,
+      "blueMade": 882,
+      "lastTick": 638400,
+      "iron": 87902,
+      "lastEightLabs": [
+        {
+          "x": 13,
+          "y": -40
+        },
+        {
+          "x": 9,
+          "y": -40
+        },
+        {
+          "x": 21,
+          "y": -40
+        },
+        {
+          "x": 13,
+          "y": -36
+        },
+        {
+          "x": 17,
+          "y": -36
+        },
+        {
+          "x": 21,
+          "y": -20
+        },
+        {
+          "x": 33,
+          "y": -20
+        },
+        {
+          "x": 29,
+          "y": -16
+        }
+      ]
+    }
+  ]
+}

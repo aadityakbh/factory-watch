@@ -33,6 +33,10 @@ The [proposal filter](stopped.py) considers one furnace alternative at a time. I
 
 Of 40 production trials, 27 completed their orders and 13 reached the time limit mid-action. The best completed plan made four processors and used 878 of 882 blue packs. The follow-up tests the 15 nonzero combinations of zero to three red and green pairs at each of two labs. Each pickup follows an existing visit. The lab status identified a shortage without specifying the missing color, so the score compares actual consumption across all labs.
 
+All 15 supply trials used 878 blue packs. The strongest tie used one more green pack. From there, the generator varies either the order of four machine refills or the destinations of the final eight blue packs. The immediate choices are 23 alternative refill orders and nine lab distributions. Each improvement becomes the starting point for another round. The queue ignores plans it has tried already.
+
+The [three measured plans](timing.json) share a save and a minute-178 deadline. Refilling the wire machines before supplying the circuit assemblers brought the last action forward by 504 ticks (8.4 game seconds). Redistributing one blue pack on that faster route raised consumption from 878 to 879. The three plans each produced 882 blue packs and four processors. This is a local gain with no launch or full-game time estimate.
+
 ## How the next move is chosen
 
 [The supervisor](rolling.py) takes a batch of proposed variations, checks for duplicate plans, and submits the batch through the shared scheduler. It verifies the plan digest, receipt and comparison time before scoring. A strict improvement supplies the parent for the next batch. Ties keep the current parent. A blocked action cannot win the comparison. An infrastructure failure gets one retry. Other games already in progress keep their orders.
