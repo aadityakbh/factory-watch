@@ -30,7 +30,8 @@ factory-watch/
 │   ├── game/                      Game adapter and lifecycle
 │   ├── checkpoints/               Save hooks, branch checks and restart verification
 │   ├── watch/                     Single-game viewer
-│   │   └── live/                  Six-game viewer, data feed and swarm tab
+│   │   ├── live/                  Portable six-game viewer, feed and swarm tab
+│   │   └── desktop/               Native Watch card sources, scoring and build
 │   ├── training/                  Earlier strategy tests
 │   └── evidence/                  Live attempt validators and fixtures
 ├── runs/

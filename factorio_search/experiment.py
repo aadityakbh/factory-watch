@@ -60,6 +60,13 @@ def _advance(tree: Search, batch: tuple[Route, ...], scores: tuple[float, ...] |
     tree.run(FOLLOW_UP_VISITS)
 
 
+def _next_batch(
+    tree: Search, first: tuple[Route, ...], scores: tuple[float, ...] | None
+) -> tuple[Route, ...]:
+    _advance(tree, first, scores)
+    return select_batch(tree, BATCH_SIZE, exclude=first)
+
+
 def propose(positions: dict, scores: tuple[float, ...] | None) -> tuple[Route, ...]:
     """Select batch two with six scores in batch-one order, or omit the updates."""
     if scores is not None:
@@ -68,8 +75,7 @@ def propose(positions: dict, scores: tuple[float, ...] | None) -> tuple[Route, .
         if any(not 0 <= score <= 1 for score in scores):
             raise ValueError("Feedback scores must be finite numbers between 0 and 1")
     tree, first = _start(travel_estimator(positions))
-    _advance(tree, first, scores)
-    return select_batch(tree, BATCH_SIZE, exclude=first)
+    return _next_batch(tree, first, scores)
 
 
 def _validate_batch(batch, rows, estimate) -> tuple[float, ...]:
@@ -100,8 +106,12 @@ def replay(positions: dict, trials: list[dict]) -> Replay:
         row["research_pct"] / 100 if row["state"] == "passed" else 0.0
         for row in rows[:BATCH_SIZE]
     )
-    _advance(tree, first, scores)
-    second = select_batch(tree, BATCH_SIZE, exclude=first)
+    # Each control starts just before feedback. Keep only its selected routes
+    # so at most one copy of the initial tree is live alongside the original.
+    no_updates = _next_batch(tree.fork(), first, None)
+    equal_scores = _next_batch(tree.fork(), first, (mean(scores),) * BATCH_SIZE)
+    research_routes = _next_batch(tree.fork(), first, research_scores)
+    second = _next_batch(tree, first, scores)
     final_scores = _validate_batch(second, rows[BATCH_SIZE:], estimate)
     # These final visits reproduce the archived search state. No third batch ran.
     _advance(tree, second, final_scores)
@@ -109,10 +119,10 @@ def replay(positions: dict, trials: list[dict]) -> Replay:
         first=first,
         scores=scores,
         second=second,
-        no_updates=propose(positions, None),
-        equal_scores=propose(positions, (mean(scores),) * BATCH_SIZE),
+        no_updates=no_updates,
+        equal_scores=equal_scores,
         research_scores=research_scores,
-        research_routes=propose(positions, research_scores),
+        research_routes=research_routes,
         visits=tree.visits,
         distinct_routes=tree.distinct_routes,
     )

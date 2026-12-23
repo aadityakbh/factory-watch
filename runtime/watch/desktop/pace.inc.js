@@ -1,0 +1,464 @@
+// Measured production pace, not an inference from an early placement.
+const scaleData = RECORD_DATA;
+const five = [
+  [
+    "Drills",
+    "Miner unlock",
+    37530,
+    "Salvage, run coal and iron burners, power the first lab and unlock electric drills.",
+  ],
+  [
+    "Labs",
+    "Expand labs",
+    113100,
+    "Expand smelting and labs. Supply both red and green science while developing oil.",
+  ],
+  [
+    "Blue",
+    "Blue science",
+    205200,
+    "Refine oil, make sulfur, engines and advanced circuits. Bring blue science online.",
+  ],
+  [
+    "Mixed",
+    "Rocket materials",
+    288060,
+    "Scale circuits and start a repeatable supply of processing units and low-density structures.",
+  ],
+  [
+    "Launch",
+    "Win",
+    426719,
+    "Supply purple and yellow packs, research the silo and assemble 100 rocket parts. A launch must be confirmed by Factorio.",
+  ],
+];
+const raceOwner = (r) =>
+  (activeChats() && snapshot?.staff?.assignments?.[r.name]?.owner) ||
+  { combine: "Ideas", search: "Swarms", "zaspar-sprint": "Player", "control-checks": "Control" }[
+    r.group
+  ] ||
+  r.group ||
+  "Practice";
+const activeChats = () =>
+  snapshot?.staff?.asOf && Date.now() / 1000 - snapshot.staff.asOf < 90
+    ? snapshot.staff.roles.filter((x) => x.status === "active")
+    : null;
+const inGame = (t) => (Number.isFinite(t) ? clock(Math.round(t / 60)) : "—");
+const atHour = (t) =>
+  Math.floor(t / 3600) + "h " + String(Math.floor((t % 3600) / 60)).padStart(2, "0") + "m";
+function phaseAt(r, a, t, review) {
+  if (r.type === "Guest") return Math.min(4, five.filter((e) => e[2] < t).length);
+  const s = review ? {} : r.stats || {};
+  if (s.LDS || s.Processors || s.Yellow || s.Purple || s.Parts) return 4;
+  if (s.Blue || a?.us?.blue) return 3;
+  if (s.Green || s.GreenMade || a?.us?.greenUsed) return 2;
+  if (s.Installed || r.splits?.some((e) => e.us <= t && e.label === "Electric drill #1")) return 1;
+  return !a && !s.Iron && !r.splits?.some((e) => e.us <= t) ? -1 : 0;
+}
+function chapter(c, r, a, t) {
+  const host = c.canvas.parentNode;
+  if (!c.phaseStrip) {
+    const wrap = el(host, "div", "speedSteps fastChapters paceChapters");
+    const rail = el(wrap, "div", "stepRail");
+    const bar = (c.phaseStrip = { buttons: [], index: -2 });
+    for (const [i, [short, name, end, task]] of five.entries()) {
+      const b = btn(rail, "speedStep", short, () => {
+        detail("Zaspar · Phase " + (i + 1) + " of 5");
+        const box = el(m, "section", "engineDetails");
+        el(box, "h3", "", name + " · " + inGame(end) + " game time");
+        el(box, "p", "", task);
+        el(
+          box,
+          "p",
+          "muted",
+          "The five phase targets follow the recording. Watch estimates our current task using first electric drill placement, green science, blue production and late materials. The five sections do not represent equal portions of the game.",
+        );
+        for (const [j, x] of five.entries())
+          el(box, j === i ? "b" : "p", "", inGame(x[2]) + "   " + x[1]);
+        btn(box, "textbutton", "Open graded log ↗", () => {
+          dialog.close();
+          inspectEngine(c);
+        });
+      });
+      b.setAttribute("aria-label", name + " · Zaspar by " + inGame(end));
+      bar.buttons.push(b);
+    }
+  }
+  const v = c.phaseStrip,
+    k = phaseAt(r, a, t, !!c.rate);
+  if (v.index !== k) {
+    v.index = k;
+    v.buttons.forEach((b, i) => {
+      b.classList.toggle("past", i < k);
+      b.classList.toggle("now", i === k);
+      if (i === k) b.setAttribute("aria-current", "step");
+      else b.removeAttribute("aria-current");
+    });
+  }
+}
+function launchModel(r) {
+  const s = r.outlook;
+  if (r.type === "Guest") return "Recorded inputs";
+  if (r.infrastructure) return "Unscored";
+  if (!s || !Number.isFinite(s.sampleTick)) return "Launch · awaiting data";
+  if (!Number.isFinite(s.siloTick)) {
+    if (s.minLabs === 0) return "Research complete";
+    if (s.effectiveLabs === 0 || /idle|No recent/.test(s.basis)) return "Research stalled";
+    return "Research " + s.donePct.toFixed(1) + "%";
+  }
+  const seconds = s.siloTick / 60 + s.partsBaseSeconds + (426719 - 425557) / 60;
+  return "Launch if sustained ≈ " + atHour(seconds);
+}
+function summarizeRace(box) {
+  const stats = snapshot.race || {},
+    archive = stats.archive || {},
+    hour = stats.hour || snapshot.lastHour || {},
+    progress = stats.improvement;
+  const tick = snapshot.finishTick,
+    ref = snapshot.benchmarkTick;
+  const field = el(box, "section", "reviewPanel raceSummary");
+  el(
+    field,
+    "h3",
+    "",
+    tick && ref
+      ? inGame(tick - ref) + " behind Zaspar on the best full game"
+      : "Waiting for full-game evidence",
+  );
+  if (tick && ref)
+    el(
+      field,
+      "p",
+      "",
+      "Our best practice win took " +
+        inGame(tick) +
+        " in game time. Zaspar’s recording reached victory at " +
+        inGame(ref) +
+        ". Accelerated playback changes real waiting time. It earns no credit on the game clock.",
+    );
+  if (Number.isFinite(stats.endings))
+    el(
+      field,
+      "p",
+      "muted",
+      amount(stats.endings) +
+        " checkpoint endings launched out of " +
+        amount(stats.endingTrials) +
+        " attempts. These restart near the end and are excluded from full wins.",
+    );
+  if (Number.isFinite(progress?.delta)) {
+    el(
+      field,
+      "b",
+      "",
+      progress.delta === 0
+        ? "No gain at minute 72"
+        : amount(progress.delta) + " more blue packs used by minute 72",
+    );
+    el(
+      field,
+      "p",
+      "",
+      amount(progress.previous) +
+        " → " +
+        amount(progress.current) +
+        (progress.basis === "hour" ? " versus an hour ago" : " since the earliest comparable test") +
+        ". Zaspar had used " +
+        amount(scaleData[72].blueUsed) +
+        ". Only matching verified replays count toward this comparison.",
+    );
+  }
+  el(
+    field,
+    "p",
+    "",
+    "Record date · Not enough full finishes for a trend. Improving blue science alone cannot predict a launch date.",
+  );
+  el(
+    field,
+    "small",
+    "",
+    amount(archive.total) +
+      " archived practice tests · " +
+      amount(hour.total) +
+      " tests in the last hour" +
+      (Number.isFinite(hour.distinct)
+        ? " · " + amount(hour.distinct) + " distinct decision logs"
+        : "") +
+      ". Computer interruptions are excluded.",
+  );
+  const chats = activeChats();
+  const detail = el(field, "details"),
+    n = snapshot.active.length;
+  el(
+    detail,
+    "summary",
+    "",
+    n +
+      " games live · " +
+      (snapshot.queued || 0) +
+      " queued · " +
+      (chats ? chats.length + " active Codex chats" : "Chat count unavailable"),
+  );
+  if (snapshot.seats?.reason)
+    el(
+      detail,
+      "p",
+      "",
+      snapshot.seats.reason +
+        " limits concurrency to " +
+        snapshot.seats.cap +
+        " of 6. The scheduler increases capacity as the Mac recovers.",
+    );
+  el(
+    detail,
+    "p",
+    "",
+    "Pace compares counts at the same game minute. Zaspar sets the reference at 100%. Green means matched or ahead. Amber starts at 85%, orange at 50%, and coral is below 50%. The measure advances from iron plates to green packs used, then blue packs used. A score is not a win probability.",
+  );
+  el(
+    detail,
+    "p",
+    "",
+    "Each practice game has one automated player. Codex chats design, test and review routes. They share the checkpoint evidence.",
+  );
+  if (chats) for (const chat of chats) el(detail, "p", "muted", chat.role);
+  if (chats)
+    el(
+      detail,
+      "small",
+      "",
+      "Visible Factorio chats only, sampled at " +
+        time(snapshot.staff.asOf) +
+        ". Helpers are excluded.",
+    );
+}
+function raceBar() {
+  if (!snapshot) return;
+  if (!$("launchStrip")) {
+    const strip = el(document.querySelector(".mission"), "div", "launchStrip");
+    strip.id = "launchStrip";
+    for (const key of ["goal", "save", "parts", "clock", "wins"]) {
+      const cell = btn(strip, "recordCell", "", compare);
+      cell.id = "metric-" + key;
+      el(cell, "small");
+      el(cell, "b");
+    }
+  }
+  const hist = snapshot.race || {},
+    imp = hist.improvement;
+  const kpi = (id, name, value, title, fn = compare) => {
+    const b = $("metric-" + id);
+    label(b.firstChild, name);
+    label(b.lastChild, value);
+    b.title = title;
+    b.onclick = fn;
+  };
+  const n = snapshot.active.length,
+    queued = snapshot.queued || 0,
+    seats = snapshot.seats || {};
+  const hr = hist.hour || snapshot.lastHour || {};
+  const status = $("sync");
+  const chats = activeChats();
+  const msg =
+    n + " live · " + queued + " queued" + (seats.reason ? " · " + seats.cap + "/6 slots" : "");
+  label(status, stale ? "Offline · last readings" : msg);
+  status.title =
+    (seats.reason ? seats.reason + " · " : "") +
+    "Observed " +
+    time(snapshot.now) +
+    " · " +
+    Math.max(0, entries.length - n) +
+    " past cards. One automated player per game.";
+  status.classList.toggle("quiet", !n && !stale);
+  status.classList.toggle("waiting", stale);
+  let review = $("reviewToggle");
+  if (!review) {
+    review = btn(status.parentElement, "reviewToggle", "", compare);
+    review.id = "reviewToggle";
+  }
+  label(review, "Team review ↗");
+  review.title = chats ? chats.length + " active Factorio chats" : "Game evidence and decisions";
+  const full = hist.finishTick || snapshot.finishTick,
+    ref = snapshot.benchmarkTick;
+  kpi(
+    "goal",
+    "Wins",
+    amount(hist.wins ?? (full ? 1 : null)),
+    "Only wins from the original start count. Open verified replays.",
+    () => link.click(),
+  );
+  kpi(
+    "save",
+    "Trials",
+    Number.isFinite(hist.archive?.total)
+      ? (hist.archive.partial ? "≥ " : "") + amount(hist.archive.total)
+      : "—",
+    "Scored engine tests across the monitored queues. Includes stopped tests.",
+    archiveGrades,
+  );
+  kpi("parts", "Best finish", inGame(full), "Fastest verified full practice victory.", () =>
+    link.click(),
+  );
+  kpi(
+    "clock",
+    "Zaspar",
+    inGame(ref),
+    "Engine victory on the original recording. The published real time is 1:59:01.",
+  );
+  const target = scaleData[72].blueUsed;
+  const score =
+    imp && !imp.partial && imp.minute === 72 && imp.metric === "blueUsed"
+      ? paceScore({ minute: 72, us: { blueUsed: imp.current }, zaspar: { blueUsed: target } })
+      : null;
+  const cell = $("metric-wins");
+  if (!cell.querySelector(".targetRatio")) {
+    const badge = el(cell, "span", "targetRatio");
+    el(badge, "span");
+    el(badge, "i");
+  }
+  label(cell.querySelector("small"), "Best blue used · 72m");
+  label(cell.querySelector("b"), score ? amount(score.us) + " vs " + amount(target) : "—");
+  const badge = cell.querySelector(".targetRatio");
+  label(badge.firstChild, score?.text || "—");
+  badge.style.setProperty("--score", Math.min(100, score?.percent || 0) + "%");
+  badge.dataset.pace = score?.tone || "unknown";
+  cell.title =
+    "Best verified blue packs used by minute 72 vs Zaspar." +
+    (Number.isFinite(imp?.delta)
+      ? " Previous best " +
+        amount(imp.previous) +
+        " (" +
+        (imp.delta > 0 ? "+" : "") +
+        imp.delta +
+        ")."
+      : "");
+  cell.onclick = compare;
+  let count = $("iterationCount");
+  if (!count) {
+    count = btn(status.parentElement, "iterationCount", "", compare);
+    count.id = "iterationCount";
+    status.before(count);
+  }
+  label(count, amount(hr.total) + " tests/h" + (chats ? " · " + chats.length + " chats" : ""));
+  count.title =
+    "Tests completed or stopped in the last hour. " +
+    (chats ? "Active Codex chats are separate from the in-game player." : "");
+}
+function archiveGrades() {
+  detail("Archive · scored practice tests");
+  const box = el(m, "section", "engineDetails");
+  const a = snapshot.race?.archive || {},
+    score = snapshot.moveArchive;
+  el(box, "h3", "", amount(a.total) + " tests · " + amount(a.distinct) + " distinct decision logs");
+  el(
+    box,
+    "p",
+    "",
+    amount(a.passed) +
+      " finished their assigned orders. " +
+      amount(a.cut) +
+      " stopped. " +
+      amount(a.infra) +
+      " computer interruptions were excluded.",
+  );
+  if (score?.counts) {
+    const p = el(box, "section", "reviewPanel");
+    el(
+      p,
+      "b",
+      "",
+      amount(score.scored) +
+        " sessions with move receipts · " +
+        amount(score.empty) +
+        " without usable moves",
+    );
+    const grades = el(p, "div", "gradeTable");
+    score.counts.forEach((n, i) => {
+      const block = el(grades, "span");
+      block.dataset.tone = i >= 4 ? "good" : i ? "behind" : "neutral";
+      el(block, "b", "", amount(n));
+      el(block, "small", "", gradeTitle[i]);
+    });
+    el(
+      p,
+      "p",
+      "muted",
+      "Grades apply to local actions since the save. Repeated trials can include the same moves. A completed test is a win only if Factorio confirms a launch from the start.",
+    );
+    const list = el(box, "table", "batchTable");
+    for (const key of ["Latest tests", "Goal", "Result", "Moves", "Graded", "Kinda", "Super", "GOD"])
+      el(list, "th", "", key);
+    for (const r of score.recent) {
+      const row = el(list, "tr");
+      for (const field of [
+        r.name,
+        r.minute + "m",
+        r.state === "cut" ? "Stopped" : "Finished",
+        amount(r.total),
+        amount(r.evaluated),
+        ...r.counts.slice(4).map(amount),
+      ])
+        el(row, "td", "", field);
+    }
+  } else el(box, "p", "", "Move archive is loading.");
+  btn(box, "textbutton", "Full wins and replay evidence ↗", () => link.click());
+}
+function verifiedCases(box) {
+  const tests = PINNED_CASES;
+  const late = tests[1];
+  if (!late) return;
+  const report = el(box, "section", "reviewPanel pinnedReplay");
+  el(report, "h3", "", "Why the factory stalls after blue science");
+  el(
+    report,
+    "p",
+    "",
+    "The 118-minute route stopped building at " +
+      inGame(late.lastBuilding) +
+      ". After minute 68, " +
+      amount(late.transfers) +
+      " of " +
+      amount(late.after68) +
+      " moves were transfers. The bot built " +
+      late.builds +
+      " new machines in that time.",
+  );
+  el(report, "b", "", "Keep the lab timing. Replace hand delivery with continuous supply.");
+  el(
+    report,
+    "p",
+    "",
+    "The next test must increase blue science use while keeping steel, copper and circuit production growing. Adding labs alone leaves more machines waiting for packs.",
+  );
+  const table = el(report, "table", "batchTable"),
+    h = el(table, "tr");
+  for (const title of ["Verified plan", "Blue made", "Blue used", "Iron made"])
+    el(h, "th", "", title);
+  for (const x of tests) {
+    const tr = el(table, "tr");
+    tr.title =
+      x.name + " · " + amount(x.orders) + " moves · " + amount(x.decisions) + " decisions · " + x.id;
+    el(tr, "td", "", x.minute + "m · " + x.name.replace("-start", ""));
+    for (const [a, b] of [
+      [x.blueMade, x.targetMade],
+      [x.blueUsed, x.targetUsed],
+      [x.iron, x.targetIron],
+    ])
+      el(tr, "td", "", amount(a) + " / " + amount(b));
+  }
+  el(
+    report,
+    "small",
+    "",
+    "Us / Zaspar at the same game minute. Two different routes. Each matched five logs from the original practice save. Neither launched.",
+  );
+}
+// Archive retains the original nine chapters. Only active Watch uses five.
+const archiveChapters = speedChaptersBar;
+speedChaptersBar = function (q, fast) {
+  if (!fast || !q.d?.liveRow) return archiveChapters(q, fast);
+  const r = q.d.liveRow,
+    t = q.rate && Number.isFinite(q.t) ? q.t : r.tick;
+  chapter(q, r, sampleAt(r, t), t);
+};

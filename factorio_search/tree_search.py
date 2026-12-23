@@ -66,6 +66,36 @@ class Search:
         self._nodes = {self.prefix: self._root}
         self._terminals = {}
 
+    def fork(self) -> "Search":
+        """Continue independently from this visit and tie-breaking state.
+
+        Paths and actions are shared, as are the deterministic callbacks.
+        Keep them immutable or free of side effects across branches.
+        """
+        branch = Search(
+            self.prefix,
+            self._choices,
+            self._evaluate,
+            seed=0,
+            exploration=self._exploration,
+        )
+        branch.visits = self.visits
+        branch._rng.setstate(self._rng.getstate())
+        nodes = {
+            path: _Node(path, node.prior, node.weight, node.total)
+            for path, node in self._nodes.items()
+        }
+        for path, node in self._nodes.items():
+            if node.children is not None:
+                nodes[path].children = {
+                    action: nodes[child.path] for action, child in node.children.items()
+                }
+        branch._root = nodes[self.prefix]
+        branch._nodes = nodes
+        # Terminal discovery order breaks ranking ties and can differ from node order.
+        branch._terminals = {path: nodes[path] for path in self._terminals}
+        return branch
+
     def _expand(self, node):
         if node.children is not None:
             return node.children

@@ -14,10 +14,11 @@
 | Replay a search | [replay.py](../replay.py) and [experiment.py](../factorio_search/experiment.py) | Regenerate the selected routes from geometry, seed and measured feedback |
 | Verify a win | [verify.py](../runs/replays/zaspar/verify.py) and [check_launch_zip.py](../runs/replays/zaspar/check_launch_zip.py) | Check one uninterrupted launch, including the victory event and rocket counter |
 
-## The two Factory Watch viewers
+## Factory Watch
 
 - [Single-game viewer](../runtime/watch/README.md) reads a sample or a live adapter run. [serve.py](../runtime/watch/serve.py) serves the data. [watch.js](../runtime/watch/watch.js) handles the timeline, playback and job details.
 - [Six-game monitor](../runtime/watch/live/README.md) can play the 29 recorded trial segments in groups. [monitor.py](../runtime/watch/live/monitor.py) serves the display, [stream_data.py](../runtime/watch/live/stream_data.py) reads samples and [current.js](../runtime/watch/live/current.js) renders each card. The trails connect recorded positions. They cannot recover every step between samples.
+- [Desktop cards](../runtime/watch/desktop/README.md) run inside the original operator app. [Pace scoring](../runtime/watch/desktop/pace-score.js) compares counts at the same game minute. Use the six-game monitor above to view the recorded trials on a new machine.
 - [Swarm tab](../runtime/watch/live/swarm/swarm.js) reads the scheduler feed when configured. [The offline report](../analysis/swarm/index.html) embeds a frozen capture so anyone with the report sees the same comparison. Its [builder](../analysis/swarm/build.py) checks the time of capture and regenerates search results before inserting the data.
 
 The full operator app on the original machine has additional archived games and private feeds. This checkout includes the portable monitor and its adapters. The viewer has no command for controlling or resuming a game.

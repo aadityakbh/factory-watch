@@ -10,6 +10,8 @@ Open [the wall](http://127.0.0.1:8766/). Pick a group and press **Play** to star
 
 The default view reads [29 recorded traces](../../../runs/data/traces/) in five groups. Each group compares up to six plans. The runs can have different real start times. Step numbers match the zero-based logs. Trails connect observed positions and can skip movement between actions. The seven stopped routes freeze at their last action. Earlier samples from those runs cannot give a minute 68 score. A pass means the assigned actions finished.
 
+The bar compares green science packs consumed at tick 244,800 with [Zaspar’s reference replay](https://www.speedrun.com/factorio/runs/yvk04e8m) at the same minute. The reference count is 2,570. Gray means there is no matched sample. The percentage covers green packs alone.
+
 **Swarm archive** opens the separate [historical report](../../../analysis/swarm/README.md) at [`/swarm`](http://127.0.0.1:8766/swarm). This page always uses the saved study.
 
 ## Watch your own logs
@@ -35,3 +37,14 @@ python3 -B runtime/watch/live/monitor.py \
 ```sh
 python3 -B -m unittest discover -s runtime/watch/live
 ```
+
+## Repeated requests
+
+The viewer shares one serialized recording across readers. Each request checks file identities, sizes and timestamps for the manifests and traces. An edit during assembly triggers a retryable 503. The scheduler still scans the current history on every poll and rechecks active logs and checkpoint metadata. It reuses parsed fields for up to 8,192 identical input lines. Rotating or truncating the log drops old entries on the next poll.
+
+| Local HTTP GET | First request before → after | Repeat requests before → after |
+| --- | ---: | ---: |
+| 29 recordings | 55.99 → 66.82 ms | 52.85 → 1.62 ms |
+| 1,000 completed trials and six fresh logs, synthetic | 16.44 → 15.35 ms | 14.23 → 4.51 ms |
+
+Run `python3 -B runtime/watch/live/bench_watch.py` from the repository root. For the baseline, run the same script against the earlier viewer in revision `9201fb0`. Each run times the first GET and takes the median of 21 more GETs. The table reports the median of three runs per version on macOS arm64 with Python 3.14.3. Measurements include loopback connections and response transfer. Browser rendering and simulation speed are outside this test. The wall loads once per page, so the benefit applies to reloads and additional viewers.

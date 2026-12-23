@@ -1,0 +1,38 @@
+[
+  {
+    "name": "blue53-expand-start",
+    "id": "checkpoint-286av5g7",
+    "minute": 72,
+    "blueMade": 132,
+    "blueUsed": 132,
+    "steel": 834,
+    "iron": 46347,
+    "targetMade": 924,
+    "targetUsed": 453,
+    "targetIron": 175250,
+    "orders": 5258,
+    "lastBuilding": 253542,
+    "after68": 221,
+    "builds": 1,
+    "transfers": 220,
+    "decisions": 258449
+  },
+  {
+    "name": "press118-copper-start",
+    "id": "checkpoint-ivb83o1y",
+    "minute": 118,
+    "blueMade": 430,
+    "blueUsed": 411,
+    "steel": 525,
+    "iron": 65173,
+    "targetMade": 4022,
+    "targetUsed": 2840,
+    "targetIron": 485143,
+    "orders": 7121,
+    "lastBuilding": 241751,
+    "after68": 2514,
+    "builds": 0,
+    "transfers": 2424,
+    "decisions": 424049
+  }
+]

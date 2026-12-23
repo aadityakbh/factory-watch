@@ -11,3 +11,7 @@ __pycache__/
 !runs/replays/packets/*.zip
 runs/local/
 runs/replays/zaspar/archives/
+
+# Generated desktop viewer assets
+runtime/watch/desktop/pace.next.js
+runtime/watch/desktop/pace.next.css

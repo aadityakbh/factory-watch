@@ -1,0 +1,282 @@
+.endBadge[data-outcome="live"] {
+  background: #106450 !important;
+  color: #f1fffa !important;
+  letter-spacing: 0.04em;
+}
+.endBadge[data-outcome="reached"] {
+  background: #214569 !important;
+  color: #e2f1ff !important;
+}
+body.trialsOnly .engLine b,
+body.trialsOnly .engLine small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+body.trialsOnly .engLine small[data-result="running"] {
+  color: #92e4d1 !important;
+}
+body.trialsOnly #sync {
+  white-space: nowrap;
+}
+body.trialsOnly .engBar > div:first-child {
+  min-width: 0;
+}
+body.trialsOnly .engBar > div:first-child small {
+  display: block;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+body.trialsOnly #launchStrip button {
+  min-width: 0;
+}
+header nav :is(#allLive, #traceSwitch, #gridSwitch, #archived, #how, #rules, #strategy) {
+  display: none !important;
+}
+body.streamWall .engView .engScene {
+  position: relative;
+}
+body.streamWall .engView .engBar small {
+  color: #e4eaf1 !important;
+  font-variant-numeric: tabular-nums;
+}
+body.streamWall .engLine {
+  height: 47px;
+  font-variant-numeric: tabular-nums;
+}
+body.streamWall .trialClocks,
+body.streamWall #launchStrip {
+  font-variant-numeric: tabular-nums;
+}
+body.streamWall #sync.quiet:before {
+  background: #94a3b8;
+  box-shadow: none;
+}
+body.streamWall .engBar .slotLetter {
+  align-self: center;
+  flex: 0 0 27px;
+  height: 27px;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  color: #e8ebff;
+  font-weight: 720;
+  font-size: 14px;
+  background: #2a3952;
+  box-shadow: inset 0 0 0 1px #a8c9fe25;
+}
+body.streamWall.gridRace #panels.six article.engView {
+  border: 1px solid #243954;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px #24365b12;
+  grid-template-rows: 53px minmax(0, 1fr) 49px 33px;
+}
+body.streamWall .engView .engBar {
+  gap: 10px;
+  min-height: 0;
+  background: linear-gradient(100deg, #14253a, #101e32);
+  padding: 0 12px;
+}
+body.streamWall .engBar > div:first-of-type {
+  flex: 1;
+  min-width: 0;
+}
+body.streamWall .engBar > div:first-of-type b {
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -0.15px;
+  font-weight: 660;
+}
+body.streamWall .engView .engBar > div:first-of-type small {
+  font-size: 11.5px !important;
+  line-height: 16px;
+  color: #b5c7dc !important;
+  letter-spacing: -0.04px;
+  font-weight: 500;
+}
+body.streamWall .engView .trialClocks {
+  min-width: 90px;
+}
+body.streamWall .engView .trialClocks b {
+  font-size: 17px;
+  line-height: 19px;
+  letter-spacing: -0.25px;
+  font-weight: 650;
+  color: #f6fbff;
+}
+body.streamWall .engView .trialClocks .engTime:after {
+  content: "";
+}
+body.streamWall .engScene .endBadge,
+body.streamWall .engScene .engSpeed {
+  top: 10px;
+  padding: 4px 8px;
+  margin: 0;
+  border: 1px solid #ffffff18;
+  border-radius: 6px;
+  font-size: 11.5px;
+  line-height: 15px;
+  font-weight: 600;
+  box-shadow: 0 1px 5px #05132532;
+}
+body.streamWall .engScene .endBadge {
+  right: 10px;
+}
+body.streamWall .engScene .endBadge[data-outcome="stopped"] {
+  color: #ffd4c7;
+  background: #522c29eb;
+  border-color: #e96e585e;
+}
+body.streamWall .engView .engLine {
+  height: 100%;
+  padding: 5px 12px;
+  background: #16283e;
+}
+body.streamWall .engView .engLine:is(:hover, :focus-visible) {
+  background: #233d59;
+}
+body.streamWall .engView .engFoot {
+  padding: 0 10px;
+  gap: 8px;
+  background: #111f32;
+}
+body.streamWall .engView .engFoot span {
+  font-size: 11.5px;
+  text-align: center;
+  color: #c2cfe1;
+}
+body.streamWall .engFoot button,
+body.streamWall .engFoot select {
+  line-height: 18px;
+  font-weight: 520;
+  background: #213651;
+}
+body.streamWall .engFoot button:hover {
+  background: #314b6d;
+}
+@media (max-width: 1320px) {
+  body.streamWall .engBar .slotLetter {
+    height: 22px;
+    flex-basis: 22px;
+    font-size: 12px;
+  }
+  body.streamWall .engView .engBar {
+    padding: 0 8px;
+    gap: 6px;
+  }
+  body.streamWall .engBar > div:first-of-type b,
+  body.streamWall .engView .engLine b {
+    font-size: 13px;
+  }
+  body.streamWall .engView .engBar > div:first-of-type small {
+    font-size: 10.8px !important;
+  }
+  body.streamWall .engView .trialClocks {
+    min-width: 80px;
+  }
+  body.streamWall .engView .trialClocks b {
+    font-size: 15px;
+  }
+}
+@media (max-width: 1100px) {
+  body.streamWall .engView .engFoot {
+    padding: 0 6px;
+    gap: 5px;
+  }
+  body.streamWall .engView .engFoot span {
+    font-size: 10px;
+  }
+}
+body.streamWall .engScene .endBadge[data-outcome="reached"],
+body.streamWall .engScene .endBadge[data-outcome="review"] {
+  background: #162942f2 !important;
+  color: #d4e3f8 !important;
+  border-color: #6f849f5c;
+}
+body.streamWall .engScene {
+  container-type: size;
+}
+body.streamWall .engView .engLine.reflection {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  gap: 5px;
+  padding: 6px 12px;
+  background: #172b42;
+  color: #f7faff;
+}
+body.streamWall .engView .engLine.reflection:is(:hover, :focus-visible) {
+  background: #203951;
+}
+body.streamWall .engLine.reflection b {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 5px;
+  font-size: clamp(12px, 1vw, 15px);
+  letter-spacing: -0.12px;
+  line-height: 18px;
+}
+body.streamWall .readout {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+body.streamWall .distance {
+  font-variant-numeric: tabular-nums;
+  color: #ceddf5;
+  font-size: 0.94em;
+  flex: none;
+  font-weight: 620;
+}
+#media .engineDetails .reviewPanel {
+  margin: 12px 0;
+  padding: 15px 17px;
+  background: #f0f4fa;
+  border-radius: 12px;
+  color: #24364d;
+  font-size: 14px;
+}
+#media .engineDetails .reviewPanel h3 {
+  margin-top: 0;
+}
+#media .engineDetails .reviewPanel h4 {
+  font-size: 14px;
+  color: #194e48;
+  margin: 15px 0 2px;
+}
+#media .engineDetails .reviewPanel p {
+  margin: 5px 0 10px;
+  line-height: 1.45;
+}
+#media .engineDetails .reviewPanel small {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #50627a;
+}
+#media .engineDetails .teamDecision h4 {
+  margin: 0 0 6px;
+  color: #4337a0;
+}
+#media .engineDetails .teamDecision summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: #4337a0;
+}
+#media .engineDetails .teamDecision .olderDecision {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #d9e2f1;
+}
+body.streamWall .advice[data-kind="Revise"] {
+  background: #4b3a2b;
+  color: #ffdab0;
+}
+body.streamWall .advice[data-kind="Verify"] {
+  background: #372f67;
+  color: #e0dcff;
+}

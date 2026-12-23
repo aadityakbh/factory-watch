@@ -2,13 +2,34 @@
 
 import argparse
 import json
+from functools import lru_cache
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from threading import Lock
 
 import watch_now
 from swarm import data as swarm
 
 HERE = Path(__file__).resolve().parent
+_recording_lock = Lock()
+
+
+def encode(payload):
+    return json.dumps(payload, allow_nan=False, separators=(",", ":")).encode()
+
+
+@lru_cache(maxsize=1)
+def _recording(stamp):
+    body = encode(watch_now.recorded())
+    if stamp != watch_now.recording_stamp():
+        raise OSError("recording changed during load")
+    return body
+
+
+def recording_body():
+    # Concurrent cold requests should build one immutable response between them.
+    with _recording_lock:
+        return _recording(watch_now.recording_stamp())
 
 
 def handler(folders=(), scheduler=None):
@@ -33,18 +54,14 @@ def handler(folders=(), scheduler=None):
             file, kind = files[path]
             return file.read_bytes(), kind
         if path == "/api/live-only":
-            result = (
-                watch_now.snapshot(folders)
-                if folders or scheduler
-                else watch_now.recorded()
-            )
+            if not folders and not scheduler:
+                return recording_body(), "application/json"
+            result = watch_now.snapshot(folders)
         elif path == "/api/swarm" and scheduler:
             result = swarm.snapshot(scheduler)
         else:
             return None
-        return json.dumps(
-            result, allow_nan=False, separators=(",", ":")
-        ).encode(), "application/json"
+        return encode(result), "application/json"
 
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):

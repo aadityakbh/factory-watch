@@ -270,3 +270,49 @@ header.fwNow {
     font-size: 14px;
   }
 }
+
+.fwPace {
+  --pace: #98a9bd;
+  margin: 12px 0;
+  color: #a8b9cf;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.fwPace[data-band="aqua"] {
+  --pace: #54e5d4;
+}
+.fwPace[data-band="amber"] {
+  --pace: #f6cf69;
+}
+.fwPace[data-band="orange"] {
+  --pace: #ffa25b;
+}
+.fwPace[data-band="coral"] {
+  --pace: #ff8986;
+}
+.fwPaceLine {
+  display: flex;
+  gap: 4px 10px;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+.fwPaceLine span:first-child {
+  margin-right: auto;
+}
+.fwPaceLine span + span {
+  color: #eef3f9;
+}
+.fwPaceLine b {
+  color: var(--pace);
+}
+.fwTrack {
+  height: 5px;
+  margin-top: 6px;
+  background: #354357;
+  border-radius: 5px;
+}
+.fwTrack div {
+  height: 100%;
+  background: var(--pace);
+  border-radius: inherit;
+}

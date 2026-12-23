@@ -48,9 +48,9 @@
       state: ended ? (measured ? "Passed" : "Stopped") : "Replay",
       trail: history.map((e) => e.coords),
       action: row?.action || "Restored checkpoint",
+      greenUsed: measured ? supply.green_used : null,
       stats: measured
         ? {
-            "Green used": supply.green_used,
             Iron: supply.iron,
             Engines: supply.engines,
           }
@@ -59,6 +59,46 @@
       progress: measured ? supply.research_progress : null,
       sample: measured ? supply.tick : null,
     };
+  }
+
+  // Cumulative green science consumption in the reference replay, at minute 68.
+  const zaspar = { tick: 68 * 3600, greenUsed: 2570 };
+  function greenComparison(r) {
+    const count = r.greenUsed;
+    const paired =
+      r.sample === zaspar.tick && Number.isFinite(count) && count >= 0;
+    const pace = el("div", "fwPace");
+    const track = el("div", "fwTrack");
+    if (!paired)
+      return put(
+        pace,
+        el("span", "", "Green packs · No minute 68 comparison"),
+        track,
+      );
+
+    const ratio = count / zaspar.greenUsed;
+    pace.dataset.band =
+      ratio >= 1
+        ? "aqua"
+        : ratio >= 0.85
+          ? "amber"
+          : ratio >= 0.5
+            ? "orange"
+            : "coral";
+    const bar = el("div");
+    bar.style.width = Math.min(100, 100 * ratio) + "%";
+    const pct = el("b", "", (100 * ratio).toFixed(2) + "%");
+    const label = el("span", "", "Green used vs Zaspar · 68 min");
+    const totals = el(
+      "span",
+      "",
+      num(count) + " / " + num(zaspar.greenUsed) + " ",
+    );
+    return put(
+      pace,
+      put(el("div", "fwPaceLine"), label, put(totals, pct)),
+      put(track, bar),
+    );
   }
 
   function card(r) {
@@ -154,9 +194,11 @@
       node.append(map);
     }
     const stats = el("section", "fwStats");
-    for (const [k, v] of Object.entries(r.stats || {}))
+    for (const [k, v] of Object.entries(r.stats || {})) {
       stats.append(put(el("div"), el("span", "", k), el("b", "", num(v))));
+    }
     if (stats.childElementCount) node.append(stats);
+    if (data.mode === "recorded") node.append(greenComparison(r));
 
     const parts = [];
     if (r.research && r.research !== "-" && r.progress != null)

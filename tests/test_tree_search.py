@@ -78,6 +78,40 @@ class TreeTest(unittest.TestCase):
         self.assertEqual(play(12, 160), play(12, 47))
         self.assertNotEqual(play(12, 160), play(13, 160))
 
+    def test_fork_preserves_discovery_order_and_random_ties(self):
+        trace = []
+
+        def evaluate(path):
+            trace.append(path)
+            return 0.25
+
+        tree = solve(("start",), choices, evaluate, 12, 4, exploration=0.4)
+        fork = tree.fork()
+        self.assertEqual(len(trace), 12)
+        self.assertEqual(fork.top(4), tree.top(4))
+        self.assertEqual(fork.visits, tree.visits)
+        fork.run(31)
+        self.assertEqual(tree.visits, 12)
+        tree.run(31)
+        self.assertEqual(trace[12:43], trace[43:])
+        self.assertEqual(fork.top(4), tree.top(4))
+        self.assertEqual(fork.stats(), tree.stats())
+
+    def test_fork_isolates_expansion_and_measurements(self):
+        tree = solve(("start",), choices, self.fail, 0, 8)
+        left, right = ("start", 0, 1), ("start", 1, 0)
+        tree.update(left, 0.5, weight=2)
+        fork = tree.fork()
+        fork.update(left, 1, weight=2).update(right, 1)
+        self.assertEqual(tree.stats(), (2, 0.5))
+        self.assertEqual(tree.top(4), [(left, 0.5)])
+        with self.assertRaises(KeyError):
+            tree.stats(right)
+        tree.update(right, 0)
+        self.assertEqual(fork.stats(left), (4, 0.75))
+        self.assertEqual(fork.top(4), [(right, 1), (left, 0.75)])
+        self.assertEqual(tree.stats(right), (1, 0))
+
     def test_priors_and_zero_weight_fallback(self):
         def run(w):
             return solve(

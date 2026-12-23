@@ -10,6 +10,28 @@ ROOT = Path(__file__).resolve().parents[3]
 DATA = ROOT / "runs/data"
 
 
+def recording_stamp():
+    """Invalidate on edits, omissions, or file replacements, including renames."""
+    paths = [
+        DATA / name for name in ("checkpoint.json", "trials.json", "controls.json")
+    ]
+    paths.extend(sorted((DATA / "traces").glob("*.jsonl")))
+    stamp = []
+    for path in paths:
+        info = path.stat()
+        stamp.append(
+            (
+                path,
+                info.st_dev,
+                info.st_ino,
+                info.st_size,
+                info.st_mtime_ns,
+                info.st_ctime_ns,
+            )
+        )
+    return tuple(stamp)
+
+
 def recorded():
     """Load the 68-minute comparison. A cut can have an earlier supply measurement."""
     checkpoint = json.loads((DATA / "checkpoint.json").read_bytes())

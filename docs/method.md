@@ -52,6 +52,38 @@ The alternative batches were generated before collecting the additional game out
 
 A route can appear in more than one batch. The report looks up the entire ordered route, never just its rank or score. Completion uses all six attempts. Means use only trials with an observed minute 68 sample. A batch with more timeouts can look better on the surviving trials, so read the completion column first. The comparisons share observations from one map and seed. They cannot establish a general advantage, a faster rocket launch or performance on unseen factories.
 
+## Offline replay time
+
+[`replay()`](../factorio_search/experiment.py) runs the first 36,000 visits once. Before applying feedback it uses [`Search.fork()`](../factorio_search/tree_search.py) to give each control an independent copy of the tree and random generator state. Each control runs 12,000 more visits and releases its copy. The original search still reports **60,000 visits**. Total work across the original and three controls fell from 204,000 to 96,000 visits. Standalone `propose()` still starts fresh.
+
+On CPython 3.14.3, median wall time fell from **2.53 s to 0.98 s**. Both versions ran in one process with inputs preloaded, one warm-up each and six timed pairs alternating which version ran first. Every result matched. Timing depends on hardware and load. This measures only offline search replay and excludes file loading, trace verification and Factorio.
+
+To benchmark a revision, run this from its project root.
+
+```sh
+python3 -B - <<'PY'
+import gc
+import json
+from pathlib import Path
+from statistics import median
+from time import perf_counter
+from factorio_search.experiment import replay
+
+data = Path("runs/data")
+positions = json.loads((data / "stops.json").read_bytes())
+trials = json.loads((data / "trials.json").read_bytes())
+expected = replay(positions, trials)
+times = []
+for _ in range(6):
+    gc.collect()
+    start = perf_counter()
+    result = replay(positions, trials)
+    times.append(perf_counter() - start)
+    assert result == expected
+print(f"Median replay time {median(times):.3f} s")
+PY
+```
+
 ## Reproduce the selection without reading the answers
 
 From the project root, the following code regenerates the second batch using only map positions and six scores. It never loads the selected routes or trial results.

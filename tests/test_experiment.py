@@ -1,8 +1,9 @@
 """Replay checks and controls that do not depend on the CLI report."""
 
 import json
-from pathlib import Path
 import unittest
+from pathlib import Path
+from statistics import mean
 
 from factorio_search.experiment import Replay, propose, replay, reward
 from factorio_search.results import compare, summarize
@@ -36,9 +37,16 @@ class ExperimentTests(unittest.TestCase):
         self.assertEqual(reward(self.search[0] | {"engines": 27}), 0)
         self.assertAlmostEqual(reward(self.search[-1]), 0.7162486363636362)
 
-    def test_second_batch_needs_only_geometry_and_first_round_scores(self):
-        proposed = propose(self.positions, self.result.scores)
-        self.assertEqual(proposed, self.result.second)
+    def test_forked_batches_match_fresh_searches_from_geometry_and_feedback(self):
+        result = self.result
+        for scores, expected in (
+            (result.scores, result.second),
+            (None, result.no_updates),
+            ((mean(result.scores),) * 6, result.equal_scores),
+            (result.research_scores, result.research_routes),
+        ):
+            with self.subTest(scores=scores):
+                self.assertEqual(propose(self.positions, scores), expected)
 
     def test_controls_exclude_tried_routes_and_preserve_diversity(self):
         for batch, expected in [

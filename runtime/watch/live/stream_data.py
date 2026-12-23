@@ -131,9 +131,9 @@ def move(plan, receipt):
     return (verb + " " + amount + what).strip() + where
 
 
-def read_frames(path):
+def read_frames(path, size=98304):
     frames = []
-    lines = tail(path, 98304).splitlines()
+    lines = tail(path, size).splitlines()
     stride = max(1, len(lines) // 140)
     for line in lines[:-1:stride] + lines[-1:]:
         try:
