@@ -15,6 +15,11 @@ import threading
 import time
 import traceback
 
+if __package__:
+    from . import stopped
+else:
+    import stopped
+
 HERE = Path(__file__).resolve().parent
 MUTEX = threading.Lock()
 DISK_FLOOR = 12.5 * 1024**3
@@ -135,6 +140,8 @@ def late_resume(search, verifier):
 
 
 def serve(track, source, root, state, q, *, search=None, resume=None):
+    cuts = {}
+    omitted = set()
     record = state / (track + ".jsonl")
     status = state / (track + ".json")
     retry = set()
@@ -158,13 +165,14 @@ def serve(track, source, root, state, q, *, search=None, resume=None):
                         (
                             r["id"],
                             r["label"],
-                            (search if track == "extra" else source)
+                            (search if track in ("extra", "labs") else source)
                             / "experiments"
                             / r["checkpoint"],
                         )
                     )
     failures = 0
     last_issue = ""
+    exhausted = None
 
     def report(phase, **info):
         put(
@@ -188,12 +196,24 @@ def serve(track, source, root, state, q, *, search=None, resume=None):
                 report("waiting for generator")
                 time.sleep(4)
                 continue
+            # Exhausted tracks only check for a new generator. Rebuilding
+            # every numbered plan in a polling loop wastes CPU and memory.
+            source_stat = (HERE / (track + ".py")).stat()
+            version = source_stat.st_ino, source_stat.st_mtime_ns
+            if exhausted and exhausted[0] == version:
+                report("frontier exhausted", leader=exhausted[1], score=exhausted[2])
+                time.sleep(15)
+                continue
             if shutil.disk_usage(root).free < DISK_FLOOR:
                 report("low disk")
                 time.sleep(12)
                 continue
             mod = load(track)
             base = mod["control"](source)
+            if track == "labs" and not (base / "supply-result.json").is_file():
+                report("waiting for production control")
+                time.sleep(15)
+                continue
             meta = read(base / "metadata.json")
             proof = read(base / "supply-result.json")
             minute = proof["minute"]
@@ -214,6 +234,8 @@ def serve(track, source, root, state, q, *, search=None, resume=None):
             batch_cp = None
             keys = set()
             kw = {"search": search} if track == "extra" else {}
+            if track == "labs":
+                kw = {"search": search, "resume": resume}
             # Keep samples small enough to yield to exclusive save writers.
             # All families still compete for the same physical six seats.
             batch_size = 4 if track == "early" else 3
@@ -234,13 +256,35 @@ def serve(track, source, root, state, q, *, search=None, resume=None):
                 cp = item["cp"].resolve()
                 if batch_cp is not None and cp != batch_cp:
                     continue
+                pair = None
+                if track == "extra" and resume is not None and not attempts[name]:
+                    pair = stopped.identity(item, q.B)
+                    if pair is not None:
+                        # Resolve at most one of each short/long pair at once.
+                        if any(p["identity"] == pair for p in proposals.values()):
+                            continue
+                        evidence = cuts.get(pair)
+                        if stopped.duplicate(item["plan"], evidence, q.encode):
+                            if (pair, key) not in omitted:
+                                print(
+                                    "Omitted unsubmitted suffix",
+                                    name,
+                                    "cut at",
+                                    evidence[0],
+                                    "in",
+                                    evidence[2],
+                                    flush=True,
+                                )
+                                omitted.add((pair, key))
+                            continue
                 keys.add(key)
                 batch_cp = cp
                 public = "loop-" + name + ("-again" if attempts[name] else "")
-                proposals[public] = dict(item, key=key, digest=digest)
+                proposals[public] = dict(item, key=key, digest=digest, identity=pair)
                 if len(proposals) >= batch_size:
                     break
             if not proposals:
+                exhausted = (version, label, best)
                 report("frontier exhausted", leader=label, score=best)
                 time.sleep(15)
                 continue
@@ -293,6 +337,10 @@ def serve(track, source, root, state, q, *, search=None, resume=None):
                 p = proposals[n]
                 reason = r.get("reason", "")
                 outcome = "infrastructure" if r.get("infrastructure") else r["state"]
+                if p["identity"] is not None and outcome == "cut":
+                    marker = stopped.cut(p, r, root / "experiments" / r["id"], q)
+                    if marker:
+                        cuts[p["identity"]] = marker
                 attempts[p["name"]] += 1
                 if outcome == "infrastructure" and attempts[p["name"]] < 2:
                     retry.add(p["name"])
@@ -392,6 +440,7 @@ def main():
         ("early", args.sprint),
         ("blue", args.search),
         ("extra", args.controls),
+        ("labs", args.controls),
     ):
         t = threading.Thread(
             target=serve,

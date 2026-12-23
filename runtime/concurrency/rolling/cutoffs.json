@@ -1,0 +1,46 @@
+{
+  "minute": 178,
+  "checkpoint": "checkpoint-iny85lk0",
+  "pairs": [
+    {
+      "earlier": "loop-extra178-10-joint-n-east",
+      "earlierID": "checkpoint-z5rilasq",
+      "later": "loop-extra178-10-joint-n-all",
+      "laterID": "checkpoint-zhtjg0dy",
+      "stoppedAt": 11473,
+      "firstDifferentOrder": 11485,
+      "rawTick": 640800,
+      "laterSeconds": 7.21,
+      "matchedPrefixSHA256": "861b010fc15aafd37102a5d29a9dcb40d48b94cea488ac0135b89c46cbc80733",
+      "identicalLogsSHA256": {
+        "decision.txt": "721057f126caf5894fd740528e5464e330f4b49aba80cc7796050cda6d77267f",
+        "route.jsonl": "3270c1a7dc62930f74bdf8de120fb4817ceba81c3f2f237919e357cbda9048ed",
+        "gates.jsonl": "88bcd065a95895a86e78a16e3ec6630f0af0d8923962a262922da09eb5637d2c",
+        "supply.jsonl": "06fdf60d96dc2d07e210275c0cc9c8c6f43b8ce14fa76ac8a5e86acad50ae5be",
+        "progress-items.jsonl": "42273ba0344412de9fda618bfb95cedf31968b4bb629001c6fc39019f3867935",
+        "machines.jsonl": "36d99d3b27395946cc7ffe89f3ec2a0549fc09a2a603fe6312a084d02136d32a",
+        "flows.jsonl": "0a5687f0f12045e9b575599fda9496e357ef1e062538c6a24a9f8d5e012b1348"
+      }
+    },
+    {
+      "earlier": "loop-extra178-10-joint-s-east",
+      "earlierID": "checkpoint-jrvz7lgo",
+      "later": "loop-extra178-10-joint-s-all",
+      "laterID": "checkpoint-25y95l49",
+      "stoppedAt": 11473,
+      "firstDifferentOrder": 11485,
+      "rawTick": 640800,
+      "laterSeconds": 6.873,
+      "matchedPrefixSHA256": "5ffa02bed48e5b8f839ea28fb7aaeb322dca657139c376ec2de1afc3fb0b685c",
+      "identicalLogsSHA256": {
+        "decision.txt": "45d20022f039c8a450a626efdec343017ec3ed601be539e15033c30458907235",
+        "route.jsonl": "bf11e6c68cf883b9766bc80bca5d84998b9cabbaa48b44770bf32bcddd178f01",
+        "gates.jsonl": "88bcd065a95895a86e78a16e3ec6630f0af0d8923962a262922da09eb5637d2c",
+        "supply.jsonl": "f0c9f1737daef72c36cf78772490abd38ef5c8f2162421e2c3c98f32c72172cd",
+        "progress-items.jsonl": "42273ba0344412de9fda618bfb95cedf31968b4bb629001c6fc39019f3867935",
+        "machines.jsonl": "f5f83ff63d37851f1bb23598344ca890f2a7f9a672a6e1bb0373c9bf827e9913",
+        "flows.jsonl": "ddcb34ed86fde02856c7ed4a7d4f9ab60499a71300e65d09bbd6ef1ba9f81d41"
+      }
+    }
+  ]
+}

@@ -1,14 +1,15 @@
 # How the queue refills
 
-One process runs three searches. Each search compares completed games at a fixed game minute. A pending plan has no score. A game can finish every assigned move without launching a rocket.
+One process manages four searches. Each search compares completed games at a fixed game minute. A pending plan has no score. A game can finish every assigned move without launching a rocket.
 
 | Search | What changes | What earns the next batch |
 | --- | --- | --- |
 | [Early production](early.py) | Belt supply, circuit ingredients and science deliveries | More green packs used by minute 38. Ties consider circuits, steel, iron, copper, powered drills, active drills and gears in order. |
 | [Late timing](blue.py) | Which supplies the player delivers while processors and circuits are being made | More processors by minute 178, then more blue packs used, then more made. |
 | [Late production](extra.py) | A larger final science batch with different pickup and lab schedules | The same minute-178 comparison. The starting plan already made four processors and used 872 blue packs. |
+| [Lab supply](labs.py) | Up to three extra pairs of red and green packs per lab, using nearby machines | The same minute-178 comparison, starting from the best completed late production run. |
 
-For late ties, the next measures are electric engines, purple packs made, green packs used, iron, copper and working drills. Results from different searches stay separate. A new checkpoint must reproduce the exact order prefix. Every proposed change still needs a real game.
+For late ties, the next measures are electric engines, purple packs made, green packs used, iron, copper and working drills. Results from different searches stay separate. A new checkpoint must reproduce the exact order prefix. Only a recorded game can earn a score.
 
 ## Measured results
 
@@ -18,15 +19,25 @@ In an eight-minute sample on the 24 GiB Mac, four Factorio processes overlapped 
 
 ## Reusing a verified opening
 
-Both late searches share the same actions through step 10,959. For matching plans, the local supervisor can start from the save taken there, just after the first processor. It still submits the whole plan and scores the same minute 178. A changed opening runs from the earlier save if that opening passes the original checks.
+The three late searches share the same actions through step 10,959. For matching plans, the local supervisor can start from the save taken there, just after the first processor. It still submits the whole plan and scores the same minute 178. A changed opening runs from the earlier save if that opening passes the original checks.
 
 In one comparison the same plan took 31.260 seconds from step 8,906 and 9.629 seconds from step 10,959. This excludes queue time and the one-time cost of making the save. The new run executed 32,984 decisions. Appending them to the 110,080 saved decisions reproduced all 143,064 in the earlier run. All seven joined logs matched byte for byte. The [comparison record](resume.json) lists their row counts and digests. This measures one late segment. Both versions made four processors and used 870 blue packs without launching a rocket.
+
+## Unreachable furnace visits
+
+In two [recorded pairs](cutoffs.json), both plans were still picking up iron at order 11,473 when the experiment ended. They first differed at order 11,485. All seven logs matched within each pair. The two later runs took a combined 14.083 seconds. They both actually ran and remain in the history.
+
+The [proposal filter](stopped.py) considers one furnace alternative at a time. It only omits an unsubmitted alternative if a cut observed in this process establishes the same starting save, engine identity, minute 178 and identical ordered actions through the interrupted action. It checks the save digest and file identities, the recorded plan, the controller and the decision log. Missing evidence lets the trial proceed. Only the late production generator uses this filter. The scheduler, retries, verification runs, longer experiments and launch attempts keep their original rules. Omitted ideas never count as attempts or wins.
+
+## Lab supply experiment
+
+Of 40 production trials, 27 completed their orders and 13 reached the time limit mid-action. The best completed plan made four processors and used 878 of 882 blue packs. The follow-up tests the 15 nonzero combinations of zero to three red and green pairs at each of two labs. Each pickup follows an existing visit. The lab status identified a shortage without specifying the missing color, so the score compares actual consumption across all labs.
 
 ## How the next move is chosen
 
 [The supervisor](rolling.py) takes a batch of proposed variations, checks for duplicate plans, and submits the batch through the shared scheduler. It verifies the plan digest, receipt and comparison time before scoring. A strict improvement supplies the parent for the next batch. Ties keep the current parent. A blocked action cannot win the comparison. An infrastructure failure gets one retry. Other games already in progress keep their orders.
 
-A single file lock prevents two supervisors from issuing the same work. Each batch releases its shared save lock before the next batch, so checkpoint writers get a turn. The supervisor submits up to four early, three timing and three production plans across the three searches. The [shared memory budget](../README.md) controls how many can actually start. The supervisor pauses new batches below 12.5 GiB of disk space. When it exhausts a search it waits for new proposals and avoids repeating identical tests.
+A single file lock prevents two supervisors from issuing the same work. Each batch releases its shared save lock before the next batch, so checkpoint writers get a turn. The supervisor submits up to four early plans and up to three per late search. The [shared memory budget](../README.md) controls how many can actually start. The supervisor pauses new batches below 12.5 GiB of disk space. When it exhausts a search it checks for a changed generator every 15 seconds without rebuilding the same plans.
 
 [Storage](storage.py) keeps promoted routes and recent trials in their working format. For older, unpromoted loop trials it verifies each compressed copy byte for byte by digest before retiring the bulky original. Small receipts and minute counters stay readable. On APFS a matching starting save can share storage with its source while remaining independently editable.
 
@@ -46,6 +57,6 @@ python3 -Bu rolling.py "$SPRINT" "$SEARCH" "$CONTROLS"
 
 The live host can append `--resume-178 "$SEARCH/../fastpath/common178.py"` to load its trusted local verifier at startup. That Python file, the game saves and the raw logs are host dependencies outside this archive. Without the flag or if verification fails, the original save remains in use. A missing or replaced save also disables the shortcut for subsequent proposals.
 
-The arguments identify the original strategy folder, the late search folder and the isolated control-checks folder. Under the control folder, `rolling/early.json`, `rolling/blue.json` and `rolling/extra.json` show the current batch. The corresponding JSONL files preserve measured comparisons. The scheduler records starts and terminal evidence in `supply-history.jsonl`. The Watch header counts running processes separately from queued work. A queue can reach zero while all plans in a batch are playing.
+The arguments identify the original strategy folder, the late search folder and the isolated control-checks folder. Under the control folder, `rolling/early.json`, `rolling/blue.json` `rolling/extra.json` and `rolling/labs.json` show the current batch. The corresponding JSONL files preserve measured comparisons. The scheduler records starts and terminal evidence in `supply-history.jsonl`. The Watch header counts running processes separately from queued work. A queue can reach zero while all plans in a batch are playing.
 
 Create `rolling/STOP` under the control folder to let admitted batches finish and prevent another batch. To pause just one search, create `rolling/PAUSE-early`, `rolling/PAUSE-blue` or `rolling/PAUSE-extra` there. Removing a per-search pause lets the running supervisor continue. After a full stop, remove the stop marker before starting the supervisor again.
