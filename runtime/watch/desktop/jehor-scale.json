@@ -1,0 +1,359 @@
+{
+  "2": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 0,
+    "iron": 61,
+    "ironPerMinute": 30.5
+  },
+  "4": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 0,
+    "iron": 361,
+    "ironPerMinute": 150.0
+  },
+  "6": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 0,
+    "iron": 777,
+    "ironPerMinute": 208.0
+  },
+  "8": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 0,
+    "iron": 1199,
+    "ironPerMinute": 211.0
+  },
+  "10": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 0,
+    "iron": 1613,
+    "ironPerMinute": 207.0
+  },
+  "12": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 0,
+    "iron": 2319,
+    "ironPerMinute": 353.0
+  },
+  "14": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 0,
+    "iron": 3630,
+    "ironPerMinute": 655.5
+  },
+  "16": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 0,
+    "iron": 4941,
+    "ironPerMinute": 655.5
+  },
+  "18": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 0,
+    "iron": 6799,
+    "ironPerMinute": 929.0
+  },
+  "20": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 0,
+    "iron": 9319,
+    "ironPerMinute": 1260.0
+  },
+  "22": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 0,
+    "iron": 12505,
+    "ironPerMinute": 1593.0
+  },
+  "24": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 0,
+    "iron": 16215,
+    "ironPerMinute": 1855.0
+  },
+  "26": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 54,
+    "iron": 19956,
+    "ironPerMinute": 1870.5
+  },
+  "28": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 190,
+    "iron": 23914,
+    "ironPerMinute": 1979.0
+  },
+  "30": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 289,
+    "iron": 28929,
+    "ironPerMinute": 2507.5
+  },
+  "32": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 402,
+    "iron": 34185,
+    "ironPerMinute": 2628.0
+  },
+  "34": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 540,
+    "iron": 39263,
+    "ironPerMinute": 2539.0
+  },
+  "36": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 712,
+    "iron": 44657,
+    "ironPerMinute": 2697.0
+  },
+  "38": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 941,
+    "iron": 50789,
+    "ironPerMinute": 3066.0
+  },
+  "40": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 1141,
+    "iron": 58807,
+    "ironPerMinute": 4009.0
+  },
+  "42": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 1302,
+    "iron": 67310,
+    "ironPerMinute": 4251.5
+  },
+  "44": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 1491,
+    "iron": 77001,
+    "ironPerMinute": 4845.5
+  },
+  "46": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 1683,
+    "iron": 87774,
+    "ironPerMinute": 5386.5
+  },
+  "48": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 1875,
+    "iron": 98513,
+    "ironPerMinute": 5369.5
+  },
+  "50": {
+    "blue": 0,
+    "blueUsed": 0,
+    "greenUsed": 2055,
+    "iron": 109276,
+    "ironPerMinute": 5381.5
+  },
+  "52": {
+    "blue": 8,
+    "blueUsed": 0,
+    "greenUsed": 2241,
+    "iron": 120029,
+    "ironPerMinute": 5376.5
+  },
+  "54": {
+    "blue": 128,
+    "blueUsed": 0,
+    "greenUsed": 2429,
+    "iron": 130722,
+    "ironPerMinute": 5346.5
+  },
+  "56": {
+    "blue": 312,
+    "blueUsed": 160,
+    "greenUsed": 2615,
+    "iron": 141172,
+    "ironPerMinute": 5225.0
+  },
+  "58": {
+    "blue": 500,
+    "blueUsed": 351,
+    "greenUsed": 2806,
+    "iron": 151562,
+    "ironPerMinute": 5195.0
+  },
+  "60": {
+    "blue": 674,
+    "blueUsed": 503,
+    "greenUsed": 2966,
+    "iron": 162095,
+    "ironPerMinute": 5266.5
+  },
+  "62": {
+    "blue": 844,
+    "blueUsed": 695,
+    "greenUsed": 3156,
+    "iron": 172620,
+    "ironPerMinute": 5262.5
+  },
+  "64": {
+    "blue": 998,
+    "blueUsed": 853,
+    "greenUsed": 3315,
+    "iron": 183049,
+    "ironPerMinute": 5214.5
+  },
+  "66": {
+    "blue": 1144,
+    "blueUsed": 981,
+    "greenUsed": 3443,
+    "iron": 193706,
+    "ironPerMinute": 5328.5
+  },
+  "68": {
+    "blue": 1296,
+    "blueUsed": 1084,
+    "greenUsed": 3582,
+    "iron": 204398,
+    "ironPerMinute": 5346.0
+  },
+  "70": {
+    "blue": 1450,
+    "blueUsed": 1114,
+    "greenUsed": 3774,
+    "iron": 215857,
+    "ironPerMinute": 5729.5
+  },
+  "72": {
+    "blue": 1614,
+    "blueUsed": 1306,
+    "greenUsed": 3966,
+    "iron": 228336,
+    "ironPerMinute": 6239.5
+  },
+  "74": {
+    "blue": 1798,
+    "blueUsed": 1428,
+    "greenUsed": 4158,
+    "iron": 246039,
+    "ironPerMinute": 8851.5
+  },
+  "76": {
+    "blue": 1976,
+    "blueUsed": 1566,
+    "greenUsed": 4305,
+    "iron": 265585,
+    "ironPerMinute": 9773.0
+  },
+  "78": {
+    "blue": 2150,
+    "blueUsed": 1694,
+    "greenUsed": 4433,
+    "iron": 283567,
+    "ironPerMinute": 8991.0
+  },
+  "80": {
+    "blue": 2334,
+    "blueUsed": 1822,
+    "greenUsed": 4561,
+    "iron": 302693,
+    "ironPerMinute": 9563.0
+  },
+  "82": {
+    "blue": 2518,
+    "blueUsed": 1980,
+    "greenUsed": 4718,
+    "iron": 323480,
+    "ironPerMinute": 10393.5
+  },
+  "84": {
+    "blue": 2696,
+    "blueUsed": 1980,
+    "greenUsed": 4718,
+    "iron": 348228,
+    "ironPerMinute": 12374.0
+  },
+  "86": {
+    "blue": 2870,
+    "blueUsed": 1981,
+    "greenUsed": 4718,
+    "iron": 373783,
+    "ironPerMinute": 12777.5
+  },
+  "88": {
+    "blue": 3052,
+    "blueUsed": 2057,
+    "greenUsed": 4796,
+    "iron": 398866,
+    "ironPerMinute": 12541.5
+  },
+  "90": {
+    "blue": 3238,
+    "blueUsed": 2168,
+    "greenUsed": 4904,
+    "iron": 423301,
+    "ironPerMinute": 12217.5
+  },
+  "92": {
+    "blue": 3412,
+    "blueUsed": 2312,
+    "greenUsed": 5041,
+    "iron": 447430,
+    "ironPerMinute": 12064.5
+  },
+  "94": {
+    "blue": 3590,
+    "blueUsed": 2472,
+    "greenUsed": 5214,
+    "iron": 470961,
+    "ironPerMinute": 11765.5
+  },
+  "96": {
+    "blue": 3772,
+    "blueUsed": 2632,
+    "greenUsed": 5390,
+    "iron": 494113,
+    "ironPerMinute": 11576.0
+  },
+  "98": {
+    "blue": 3958,
+    "blueUsed": 2777,
+    "greenUsed": 5545,
+    "iron": 516876,
+    "ironPerMinute": 11381.5
+  },
+  "100": {
+    "blue": 4132,
+    "blueUsed": 2946,
+    "greenUsed": 5723,
+    "iron": 539620,
+    "ironPerMinute": 11372.0
+  },
+  "102": {
+    "blue": 4310,
+    "blueUsed": 2987,
+    "greenUsed": 5765,
+    "iron": 562402,
+    "ironPerMinute": 11391.0
+  }
+}

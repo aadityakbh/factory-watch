@@ -292,11 +292,6 @@ function paceCard(c, r, a, t, e) {
     const s = r.stats || {};
     c.activity = c.researchScore && r.state === "passed" && s.Installed > 0 && Number.isInteger(s.Drills)
       ? s.Drills + " of " + s.Installed + " drills mining" : activity(r);
-    const target = snapshot.benchmarkTick;
-    if (trackResearch && c.researchScore && r.state === "passed" && !r.launches &&
-        Number.isSafeInteger(target) && target > 0 && r.tick > target && s.Parts === 0) {
-      c.activity = inGame(r.tick - target) + " past target";
-    }
     c.meter.title =
       r.state === "cut"
         ? [why(r), scienceLabel(r.move)].filter(Boolean).join(" · ")
@@ -324,13 +319,14 @@ function paceCard(c, r, a, t, e) {
   }
   c.drawnResearch = null;
   label(c.ours.keyLabel, "Ours");
-  label(c.zaspar.keyLabel, "Zaspar");
   if (c.lastScoreSample === match && c.lastScoreStatus === status && c.lastScoreId === c.d.id)
     return;
   c.lastScoreSample = match;
   c.lastScoreStatus = status;
   c.lastScoreId = c.d.id;
-  const g = paceScore(match);
+  const shown = scienceClock(match, scaleData);
+  label(c.zaspar.keyLabel, shown?.runner || "Zaspar");
+  const g = paceScore(shown);
   if (!g) {
     if (stale) return clearScore(c, "Feed paused");
     if (r.type === "Guest") return clearScore(c, "Human replay");
@@ -342,13 +338,13 @@ function paceCard(c, r, a, t, e) {
   c.node.dataset.pace = last ? "unknown" : g.tone;
   label(c.match, "Split · " + g.label);
   label(c.direction, g.text);
-  label(c.ours.value, timing(match, "us"));
-  label(c.zaspar.value, timing(match, "ref"));
+  label(c.ours.value, timing(shown, "us"));
+  label(c.zaspar.value, timing(shown, "ref"));
   c.ours.ink.style.width = 100 * g.ourWidth + "%";
   c.zaspar.ink.style.width = 100 * g.refWidth + "%";
   c.op.hidden = false;
-  const title = (last ? "Stopped early. " : "") + "Split · " + g.label + " · " + clocks(match) +
-    " · " + g.text + ". " + hint(match) + " Shorter bars are faster. The percentage uses Zaspar’s time for this action.";
+  const title = (last ? "Stopped early. " : "") + "Split · " + g.label + " · " + clocks(shown) +
+    " · " + g.text + ". " + hint(shown) + " Shorter bars are faster. The percentage uses " + (shown.runner || "Zaspar") + "’s time for this action.";
   c.op.title = title;
   c.op.parentNode.title = title;
   c.op.parentNode.setAttribute("aria-label", title + " Open run details.");

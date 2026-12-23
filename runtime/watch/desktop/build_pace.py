@@ -17,9 +17,9 @@ def insert(source, marker, body):
 
 
 def build():
-    pace = read("pace.inc.js") + "\n" + read("watch-chat.inc.js")
+    pace = read("pace.inc.js") + "\n" + read("team-view.inc.js") + "\n" + read("watch-chat.inc.js")
     for name, marker in (
-        ("record-scale.json", "RECORD_DATA"),
+        ("jehor-scale.json", "RECORD_DATA"),
         ("verified-studies.json", "PINNED_CASES"),
     ):
         records = json.loads(read(name))
@@ -29,7 +29,7 @@ def build():
     script = insert(read("strategy-base.js"), "/* WATCH_PACE */", pace)
     script = insert(script, "/* WATCH_SCORE */", read("pace-score.js"))
     script = insert(script, "/* WATCH_CARD */", read("pace-card.inc.js"))
-    styles = read("strategy-base.css") + "\n" + read("pace.css") + "\n" + read("watch-chat.css")
+    styles = read("strategy-base.css") + "\n" + read("pace.css") + "\n" + read("watch-chat.css") + "\n" + read("team-view.css")
     (ROOT / "pace.next.js").write_text(script, encoding="utf-8")
     (ROOT / "pace.next.css").write_text(styles, encoding="utf-8")
 

@@ -25,10 +25,10 @@ function gamePosts(data) {
     if (!finished.infrastructure && !finished.continuous && finished.type !== "Guest" &&
         same?.minute > 0 && same.minute * 3600 === finished.tick) {
       const metric = [["blueUsed", "blue used"], ["greenUsed", "green used"], ["iron", "iron plates"]]
-        .find(([k]) => Number.isSafeInteger(same.us?.[k]) && Number.isSafeInteger(same.zaspar?.[k]) && same.zaspar[k] > 0);
+        .find(([k]) => Number.isSafeInteger(same.us?.[k]) && Number.isSafeInteger(scaleData[same.minute]?.[k]) && scaleData[same.minute][k] > 0);
       if (metric) {
         const [k, unit] = metric;
-        report.push(unit + " " + amount(same.us[k]) + " vs Zaspar " + amount(same.zaspar[k]));
+        report.push(unit + " " + amount(same.us[k]) + " vs JeHor " + amount(scaleData[same.minute][k]));
       }
     }
     if (!finished.infrastructure && (s.PurpleMade || s.Yellow || s.Parts || s.RocketFuel)) {
@@ -46,10 +46,6 @@ function gamePosts(data) {
         if (Number.isInteger(s.Yellow)) report.push(s.Yellow + " yellow used");
       }
       if (Number.isInteger(s.Parts)) report.push(s.Parts + (s.Parts === 1 ? " rocket part" : " rocket parts"));
-    }
-    if (!finished.infrastructure && Number.isSafeInteger(data.benchmarkTick) &&
-        finished.tick > data.benchmarkTick && s.Parts === 0 && !finished.launches && !finished.continuous) {
-      report.push(inGame(finished.tick - data.benchmarkTick) + " past target");
     }
     posts.set(id, {id, author: "Watch", at: finished.ended, kind: "Game log",
       case: finished.name, text: report.join(" · ")});
@@ -101,12 +97,17 @@ function drawGameChat() {
     room.id = "watchRoom";
     room.setAttribute("aria-label", "Live chat");
     const head = el(room, "div", "roomHead");
-    el(head, "strong", "", "Live chat");
+    mountTeam(room, head);
     room.lamp = el(head, "span");
     room.status = el(room, "section", "roomStatus");
     room.current = el(room.status, "b");
     room.queue = el(room.status, "span");
     room.detail = el(room.status, "span");
+    room.roster = el(room.status, "div", "teamQuick");
+    room.report = el(room, "section", "teamReport");
+    room.report.id = "teamReport";
+    room.report.tabIndex = 0;
+    room.report.setAttribute("aria-label", "Team results and games");
     room.feed = el(room, "div", "roomFeed");
     room.feed.tabIndex = 0;
     room.feed.setAttribute("role", "log");
@@ -132,6 +133,7 @@ function drawGameChat() {
   label(room.queue, status.queue);
   room.queue.title = stale ? "" : (snapshot.pendingNames || []).join(" · ");
   label(room.detail, status.detail);
+  drawTeam(room, snapshot, stale);
   const current = gamePosts(snapshot);
   if (!room.results) room.results = new Map();
   for (const post of current) {

@@ -88,7 +88,7 @@
     // A long practice run can outlast the recording. Never project a reference
     // beyond its last observation or compare an old count to the current clock.
     const sampleAt = (r, t = r.tick) =>
-      r.scale?.findLast((p) => p.minute * 3600 <= t && p.minute * 3600 <= 426719);
+      r.scale?.findLast((p) => p.minute * 3600 <= t && scaleData[p.minute]);
     const metricNames = {
       iron: "Iron plates made",
       greenUsed: "Green packs used",
@@ -97,8 +97,8 @@
       ironPerMinute: "Iron/min",
     };
     const pair = (a, k, format = amount) =>
-      Number.isFinite(a?.us?.[k]) && Number.isFinite(a?.zaspar?.[k])
-        ? format(a.us[k]) + " vs " + format(a.zaspar[k])
+      Number.isFinite(a?.us?.[k]) && Number.isFinite(scaleData[a?.minute]?.[k])
+        ? format(a.us[k]) + " vs " + format(scaleData[a.minute][k])
         : "No sample";
     const subtitle = (e) => (e?.step != null ? e.label + " placed" : splitName(e?.label || ""));
     const proof = (r) =>
@@ -118,7 +118,7 @@
       return (e.approx ? "≈" : "") + prefix + clock(seconds);
     };
     const gap = (e) => paceScore(e)?.text || "No matching action";
-    const clocks = (e) => "Ours " + timing(e, "us") + " · Zaspar " + timing(e, "ref");
+    const clocks = (e) => "Ours " + timing(e, "us") + " · " + (e.runner || "Zaspar") + " " + timing(e, "ref");
     const moves = (r) =>
       r.lastStep != null
         ? amount(r.completed ?? 0) + " / " + amount(r.lastStep + 1) + " moves"
@@ -337,21 +337,21 @@
     // Output samples stay in the log as supporting evidence. Never convert
     // a difference in output into an estimate of time to launch.
     function outputAt(a) {
-      const k = ["blueUsed", "greenUsed", "iron"].find((key) => a?.zaspar?.[key] > 0);
+      const k = ["blueUsed", "greenUsed", "iron"].find((key) => scaleData[a?.minute]?.[key] > 0);
       if (!k || !Number.isSafeInteger(a.us?.[k]) || a.us[k] < 0) return null;
-      const us = a.us[k], ref = a.zaspar[k];
+      const us = a.us[k], ref = scaleData[a.minute][k];
       return { k, us, ref, diff: us - ref, what: nouns[k],
-        detail: metricNames[k] + " at " + a.minute + " min · Ours " + amount(us) + " · Zaspar " + amount(ref) };
+        detail: metricNames[k] + " at " + a.minute + " min · Ours " + amount(us) + " · JeHor " + amount(ref) };
     }
     function trend(r, a) {
       const p = outputAt(a);
       if (!p) return "";
       const prior = r.scale?.find((x) => x.minute === a.minute - 2);
-      if (!prior || ![prior.us?.[p.k], prior.zaspar?.[p.k]].every(Number.isFinite)) return "";
+      if (!prior || ![prior.us?.[p.k], scaleData[prior.minute]?.[p.k]].every(Number.isFinite)) return "";
       const ours = p.us - prior.us[p.k],
-        theirs = p.ref - prior.zaspar[p.k];
+        theirs = p.ref - scaleData[prior.minute][p.k];
       if (ours < 0 || theirs < 0) return "";
-      const start = prior.us[p.k] - prior.zaspar[p.k],
+      const start = prior.us[p.k] - scaleData[prior.minute][p.k],
         delta = Math.abs(p.diff) - Math.abs(start);
       const result =
         Math.sign(p.diff) !== Math.sign(start)
@@ -796,7 +796,7 @@
           (r.startTick > 751 ? "From save " + clock(r.startTick / 60) : "From start"),
       );
       if (r.scale?.length) {
-        el(box, "h3", "", "Output at the same game time · Us vs Zaspar");
+        el(box, "h3", "", "Output at the same game time · Us vs JeHor");
         el(
           box,
           "p",
@@ -815,7 +815,7 @@
               tr,
               "td",
               "",
-              Number.isFinite(a.us?.[key])
+              Number.isFinite(a.us?.[key]) && Number.isFinite(scaleData[a.minute]?.[key])
                 ? pair(a, key, (n) => n.toLocaleString("en-US")).replace(" vs ", " / ")
                 : "—",
             );
@@ -878,7 +878,7 @@
       if (!r.logs?.length) el(box, "p", "", "No action receipts in this reading.");
     };
     function compare() {
-      detail("Team review · Zaspar practice");
+      detail("Team review · JeHor Any% target");
       const box = el(m, "section", "engineDetails");
       const hour = snapshot.race?.hour || snapshot.lastHour;
       summarizeRace(box);
@@ -887,7 +887,7 @@
         box,
         "p",
         "",
-        "Each card times one shared action. The percentage divides the time gap by Zaspar’s game time for that action. Only a rocket launch determines the final result.",
+        "The live science bars and production counts use JeHor’s two-minute samples. The placement clocks and detailed action log use Zaspar’s route on this map. A fast split cannot predict a launch.",
       );
       if (hour)
         el(

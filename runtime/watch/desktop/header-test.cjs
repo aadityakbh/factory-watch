@@ -45,7 +45,7 @@ test("idle Watch keeps the full practice win separate from the record clock", ()
   assert.equal(status, "Queue empty");
   assert.deepEqual(values, {
     "Live games": "0 live · 6 past", Queued: "0 games", "Finished · last hour": "16 tests",
-    "Rockets by target": "0", "Practice wins": "1 · 84:42:07.17", "Record target · Zaspar": "01:58:32",
+    "Wins vs JeHor · game": "0", "Practice wins": "1 · 84:42:07.17", "JeHor · real time": "01:42:41",
   });
 });
 
@@ -62,15 +62,15 @@ test("capacity zero holds new starts even while an active game can finish", () =
 });
 
 test("rocket evidence uses exact ticks and never counts checkpoint finishes", () => {
-  const rockets = race => header({race}).values["Rockets by target"];
-  assert.equal(rockets({wins: 1, finishTick: 426719}), "1");
-  assert.equal(rockets({wins: 1, finishTick: 426720}), "0");
-  assert.equal(rockets({wins: 2, finishTick: 426718}), "≥1");
+  const rockets = race => header({race}).values["Wins vs JeHor · game"];
+  assert.equal(rockets({wins: 1, finishTick: 369615}), "1");
+  assert.equal(rockets({wins: 1, finishTick: 369616}), "0");
+  assert.equal(rockets({wins: 2, finishTick: 369614}), "≥1");
   assert.equal(rockets({wins: 0, endings: 17, watchEndings: 4}), "—");
   assert.equal(rockets({wins: 1}), "—");
   const missing = header({benchmarkTick: null}).values;
-  assert.equal(missing["Rockets by target"], "—");
-  assert.equal(missing["Record target · Zaspar"], "—");
+  assert.equal(missing["Wins vs JeHor · game"], "0");
+  assert.equal(missing["JeHor · real time"], "01:42:41");
 });
 
 test("show the verified route separately from a saved-game proposal", () => {
@@ -79,7 +79,7 @@ test("show the verified route separately from a saved-game proposal", () => {
   const {values} = header({launchPlan: plan});
   assert.equal(values["Rocket parts · 240m"], "0 / 100");
   assert.equal(values["Practice wins"], "1 · 84:42:07.17");
-  assert.equal(values["Rockets by target"], "0");
+  assert.equal(values["Wins vs JeHor · game"], "0");
 });
 
 test("public game updates keep author context, deduplicate and distinguish an interruption", () => {
@@ -157,22 +157,22 @@ test("each reported result stays attributed to its own game, even on simultaneou
   assert.equal(rows[0].case,"research");
   assert.match(rows[0].text,/Fuel research 26.5%/);
   assert.equal(rows[1].case,"fuel");
-  assert.match(rows[1].text,/15 rocket fuel made · 0 rocket parts · 150 ticks past target/);
+  assert.match(rows[1].text,/15 rocket fuel made · 0 rocket parts/);
   assert.equal(room.researchReading(a).pack, "2135 blue used");
   assert.equal(room.researchReading(b).pack, "15 rocket fuel");
   assert.equal(room.activity(b),"15 rocket fuel made");
 });
 
 test("the right rail only compares a finish with a matching reference minute", () => {
-  const room={inGame:String, amount:String};
+  const room={inGame:String, amount:String,scaleData:{54:{greenUsed:1490}}};
   vm.runInNewContext(fs.readFileSync(path.join(__dirname,"watch-chat.inc.js"),"utf8"),room);
   const result={ended:177,name:"a",trialId:"a",state:"passed",tick:54*3600,
     scale:[{minute:54, us:{iron:37720,greenUsed:1008}, zaspar:{iron:97754,greenUsed:1441}}]};
   const text=x=>room.gamePosts({recent:[x]})[0].text;
-  assert.match(text(result),/green used 1008 vs Zaspar 1441/);
-  assert.doesNotMatch(text({...result,tick:55*3600}),/Zaspar/);
-  assert.doesNotMatch(text({...result,infrastructure:true}),/Zaspar/);
-  assert.doesNotMatch(text({...result,type:"Guest"}),/Zaspar/);
+  assert.match(text(result),/green used 1008 vs JeHor 1490/);
+  assert.doesNotMatch(text({...result,tick:55*3600}),/JeHor/);
+  assert.doesNotMatch(text({...result,infrastructure:true}),/JeHor/);
+  assert.doesNotMatch(text({...result,type:"Guest"}),/JeHor/);
 });
 
 test("waiting, playing and offline are distinct even with a memory hold", () => {

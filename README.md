@@ -13,6 +13,7 @@ The first command checks 4,478 recorded events and reproduces all 12 route selec
 
 | I want to | Start here |
 | --- | --- |
+| Understand the live games, Team view and reference clocks | [Desktop Watch](runtime/watch/desktop/README.md) |
 | Find the Factory Watch, checkpoint and replay code | [How a run works](docs/mechanics.md) · [repository tree](docs/structure.md) |
 | Understand what counts as a win | [Objectives and rules](docs/objectives.md) · [one continuous practice win](runs/wins/README.md) |
 | Run the game or watch a recording | [Setup and commands](docs/running.md) · [versions and settings](docs/settings.md) |

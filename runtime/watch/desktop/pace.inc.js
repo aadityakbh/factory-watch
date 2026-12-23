@@ -1,5 +1,7 @@
 // Measured production pace, not an inference from an early placement.
 const scaleData = RECORD_DATA;
+// Published Any% real time and the observed victory-save tick are independent.
+const jehor = Object.freeze({time: "01:42:41", victorySave: 369616});
 const five = [
   [
     "Drills",
@@ -34,7 +36,7 @@ const five = [
 ];
 const raceOwner = (r) =>
   (activeChats() && snapshot?.staff?.assignments?.[r.name]?.owner) ||
-  { combine: "Ideas", search: "Swarms", "zaspar-sprint": "Player", "control-checks": "Control" }[
+  { combine: "Ideas", search: "Swarms", "zaspar-sprint": "Player", "control-checks": "Watch" }[
     r.group
   ] ||
   r.group ||
@@ -119,7 +121,7 @@ function verifiedPractice({ wins, finishTick }) {
 // Compare raw ticks before rounding the two clocks for display.
 function rocketsByTarget(best, wins, target) {
   if (!best || !target) return "—";
-  if (best.tick > target) return "0";
+  if (best.tick >= target) return "0";
   return wins === 1 ? "1" : "≥1";
 }
 function finishClock(tick) {
@@ -185,7 +187,7 @@ function summarizeRace(box) {
     hour = stats.hour || snapshot.lastHour || {},
     progress = stats.improvement;
   const earlier = verifiedPractice(stats),
-    ref = snapshot.benchmarkTick;
+    ref = jehor.victorySave;
   const field = el(box, "section", "reviewPanel raceSummary");
   el(
     field,
@@ -196,7 +198,7 @@ function summarizeRace(box) {
   if (earlier) {
     const gap = earlier.tick - ref;
     const comparison = ref
-      ? " Zaspar finished in " + inGame(ref) +
+      ? " JeHor’s victory save reads " + finishClock(ref) +
         (gap ? ", " + inGame(Math.abs(gap)) + (gap > 0 ? " faster." : " slower.") : ", a tie.")
       : "";
     el(
@@ -204,7 +206,8 @@ function summarizeRace(box) {
       "p",
       "",
       "Best game time " + finishClock(earlier.tick) + "." + comparison +
-        " The rocket count includes only full games that launched by Zaspar’s finish tick. " +
+        " Only full games won before that save count in the game-time comparison. The Any% time to beat is " +
+        jehor.time + " in real time. These automated games are practice. " +
         "Factorio confirmed the practice victory and the rocket launch. Playback speed does not change game time.",
     );
   }
@@ -258,7 +261,7 @@ function summarizeRace(box) {
         " → " +
         amount(progress.current) +
         (progress.basis === "hour" ? " versus an hour ago" : " since the earliest comparable test") +
-        ". Zaspar had used " +
+        ". JeHor had used " +
         amount(scaleData[72].blueUsed) +
         ". Blue science packs let labs research new technology. Only verified runs from the opening count here. The difference is a count of packs at the same game minute. It cannot predict launch time.",
     );
@@ -386,7 +389,7 @@ function raceBar() {
   const limit = Number.isInteger(seats.cap) ? seats.cap : null;
   const capacity = !seats.reason || limit == null ? "" :
     limit === 0 ? seats.reason : seats.reason === "Memory pressure"
-      ? (queued ? "Low RAM · limit " + limit : "Low RAM")
+      ? ("Low RAM · limit " + limit)
       : "Limit " + limit + "/6";
   const past = Math.max(0, entries.length - n);
   const empty = !n && !queued;
@@ -413,8 +416,7 @@ function raceBar() {
   review.title = chats ? chats.length + " active Factorio chat" + (chats.length === 1 ? "" : "s") : "Game evidence and decisions";
   // The host retains the original metric IDs for its Archive controls.
   const earlier = verifiedPractice(hist);
-  const ref = Number.isSafeInteger(snapshot.benchmarkTick) && snapshot.benchmarkTick > 0
-    ? snapshot.benchmarkTick : null;
+  const ref = jehor.victorySave;
   const tests = (value) =>
     Number.isInteger(value) ? amount(value) + (value === 1 ? " test" : " tests") : "—";
   const games = (value) => amount(value) + (value === 1 ? " game" : " games");
@@ -445,9 +447,9 @@ function raceBar() {
   );
   kpi(
     "wins",
-    "Rockets by target",
+    "Wins vs JeHor · game",
     rocketsByTarget(earlier, hist.wins, ref),
-    "Verified full-game launches by Zaspar’s finish tick. Checkpoint endings are excluded.",
+    "Full games won before JeHor’s recorded victory save at 1:42:40.27 in game time. Saved endings are excluded.",
   );
   kpi(
     "parts",
@@ -460,9 +462,9 @@ function raceBar() {
   $("metric-parts").dataset.verified = String(!!earlier);
   kpi(
     "clock",
-    "Record target · Zaspar",
-    ref ? inGame(ref) : "—",
-    "The time to beat on the in-game clock. Both finish times use hours, minutes and seconds.",
+    "JeHor · real time",
+    jehor.time,
+    "Solo Any% target on 2.0.28. The simulation speed and the practice game clock are separate measures.",
   );
   let count = $("iterationCount");
   if (!count) {

@@ -92,3 +92,17 @@ function practicePlayback(r, now) {
   const speed = Number.isFinite(ticks) && ticks > 0 ? ticks / (60 * seconds) : 0;
   return {seconds: Math.floor(seconds), speed: speed >= 1 ? Math.round(speed) + "× avg" : ""};
 }
+
+// Only consumption counters match across maps. Placement clocks stay with
+// their original map replay. Keep open/closed bounds for both sample windows.
+function scienceClock(mark, samples) {
+  const parts = /^Use ([\d,]+) (blue|green)(?: packs)?$/.exec(mark?.label);
+  if (!parts) return mark;
+  const n = Number(parts[1].replaceAll(",", ""));
+  const key = parts[2] + "Used";
+  const time = Object.keys(samples).find(min => samples[min][key] >= n);
+  if (!time || !(n > 0)) return mark;
+  return {...mark, runner:"JeHor", approx:true, ref:Number(time)*3600,
+    refFrom:(Number(time)-2)*3600,
+    usFrom:mark.usFrom ?? (mark.us - (mark.window ? 3600 : 7200))};
+}
