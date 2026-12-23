@@ -1,6 +1,6 @@
 # How the queue refills
 
-One process manages four searches. Each search compares completed games at a fixed game minute. A pending plan has no score. A game can finish every assigned move without launching a rocket.
+One supervisor can manage seven independent searches. Each can pause or run out of proposals separately. Each search compares completed games at a fixed game minute. A pending plan has no score. A game can finish every assigned move without launching a rocket.
 
 | Search | What changes | What earns the next batch |
 | --- | --- | --- |
@@ -8,8 +8,20 @@ One process manages four searches. Each search compares completed games at a fix
 | [Late timing](blue.py) | Which supplies the player delivers while processors and circuits are being made | More processors by minute 178, then more blue packs used, then more made. |
 | [Late production](extra.py) | A larger final science batch with different pickup and lab schedules | The same minute-178 comparison. The starting plan already made four processors and used 872 blue packs. |
 | [Lab supply](labs.py) | Up to three extra pairs of red and green packs per lab, using nearby machines | The same minute-178 comparison, starting from the best completed late production run. |
+| [Delivery timing](interval.py) | Move 12 blue packs into a wait for plastic | Keep production at 136 or higher. Prioritize use at minute 68 before earlier splits. |
+| [Solid fuel](fuel.py) | Connect a plant to the light oil tank | Collect solid fuel by minute 240 while preserving the measured science and processor counts. |
+| [Fuel storage](buffer.py) | Place an inserter and chest, then deliver science while the plant runs | Collect 100 solid fuel from storage and serve the most paired red and green packs. |
 
-For late ties, the next measures are electric engines, purple packs made, green packs used, iron, copper and working drills. Results from different searches stay separate. A new checkpoint must reproduce the exact order prefix. Only a recorded game can earn a score.
+For minute-178 ties, the next measures are electric engines, purple packs made, green packs used, iron, copper and working drills. Results from different searches stay separate. A new checkpoint must reproduce the exact order prefix. Only a recorded game can earn a score.
+
+## What changed on the launch route
+
+[Matched trials](launch-trials.json) record the selected save, full plan digest, final action tick and measurements. Each comparison uses one save and one in-game deadline. None of these tests launched a rocket.
+
+- Bringing a lab delivery forward raised blue packs used at minute 63 from 51 to 60. By minute 68 the original route led 129 to 127. The search kept the original route.
+- A single pipe and a chemical plant yielded 10 solid fuel, then 100, then 240 with repeated hand collection. The last pickup left 49 ticks before the time limit. Solid fuel is an ingredient for rocket fuel.
+- The automatic chest let the engineer deliver 12 red and green pairs while 26 solid fuel were produced. It took the same time to collect 100 as the chest test without the trip.
+- The [combined test](joint_fuel.py) refueled 50 furnaces while the chest filled. At minute 240, 42 drills were mining versus 30 if the engineer collected the fuel first. Both trials had 56 working furnaces and 100 solid fuel in hand. Finishing the orders 42.45 seconds earlier added 1,038 iron and 490 copper by the deadline. All 21 labs still lacked science packs. These tests do not certify the result from the opening.
 
 ## Measured results
 
@@ -19,7 +31,7 @@ In an eight-minute sample on the 24 GiB Mac, four Factorio processes overlapped 
 
 ## Reusing a verified opening
 
-The three late searches share the same actions through step 10,959. For matching plans, the local supervisor can start from the save taken there, just after the first processor. It still submits the whole plan and scores the same minute 178. A changed opening runs from the earlier save if that opening passes the original checks.
+The three minute-178 searches share the same actions through step 10,959. For matching plans, the local supervisor can start from the save taken there, just after the first processor. It still submits the whole plan and scores the same minute 178. A changed opening runs from the earlier save if that opening passes the original checks.
 
 In one comparison the same plan took 31.260 seconds from step 8,906 and 9.629 seconds from step 10,959. This excludes queue time and the one-time cost of making the save. The new run executed 32,984 decisions. Appending them to the 110,080 saved decisions reproduced all 143,064 in the earlier run. All seven joined logs matched byte for byte. The [comparison record](resume.json) lists their row counts and digests. This measures one late segment. Both versions made four processors and used 870 blue packs without launching a rocket.
 
@@ -61,6 +73,6 @@ python3 -Bu rolling.py "$SPRINT" "$SEARCH" "$CONTROLS"
 
 The live host can append `--resume-178 "$SEARCH/../fastpath/common178.py"` to load its trusted local verifier at startup. That Python file, the game saves and the raw logs are host dependencies outside this archive. Without the flag or if verification fails, the original save remains in use. A missing or replaced save also disables the shortcut for subsequent proposals.
 
-The arguments identify the original strategy folder, the late search folder and the isolated control-checks folder. Under the control folder, `rolling/early.json`, `rolling/blue.json` `rolling/extra.json` and `rolling/labs.json` show the current batch. The corresponding JSONL files preserve measured comparisons. The scheduler records starts and terminal evidence in `supply-history.jsonl`. The Watch header counts running processes separately from queued work. A queue can reach zero while all plans in a batch are playing.
+The arguments identify the original strategy folder, the late search folder and the isolated control-checks folder. Status is in `rolling/<search>.json`. The matching JSONL records preserve parent scores, plan hashes and promotion decisions. The scheduler records starts and results in `supply-history.jsonl`. A game can be running while the waiting queue is empty.
 
-Create `rolling/STOP` under the control folder to let admitted batches finish and prevent another batch. To pause just one search, create `rolling/PAUSE-early`, `rolling/PAUSE-blue` or `rolling/PAUSE-extra` there. Removing a per-search pause lets the running supervisor continue. After a full stop, remove the stop marker before starting the supervisor again.
+Create `rolling/STOP` to finish admitted batches and prevent any further submission. For a single search, write a reason to `rolling/PAUSE-<search>`, using one of `early`, `blue`, `extra`, `labs`, `interval`, `fuel` or `buffer`. The status reports that reason separately from exhausted proposals or low disk space. Removing the marker resumes the search. It cannot repeat already measured plans. A full stop requires a restart after removing the stop marker.

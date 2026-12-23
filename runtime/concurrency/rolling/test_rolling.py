@@ -162,6 +162,32 @@ class Rolling(unittest.TestCase):
             [promoted(row) for row in rolling.rows(self.log)], [True, False]
         )
 
+    def test_pause_reason_survives_in_status(self):
+        (self.state / "PAUSE-early").write_text("Replaced by new control.\n")
+
+        def inspect(_):
+            status = rolling.read(self.state / "early.json")
+            self.assertEqual(
+                (status["state"], status["reason"]),
+                ("paused", "Replaced by new control."),
+            )
+            self.stop.touch()
+
+        with patch.object(rolling.time, "sleep", side_effect=inspect):
+            rolling.serve("early", self.source, self.root, self.state, None)
+        self.assertFalse(self.log.exists())
+
+    def test_fuel_labels(self):
+        self.assertIn(
+            "0 → 10 solid fuel collected",
+            rolling.improvement(
+                "fuel",
+                [1, 0, 0, 9, 1389, 4, 6, -40],
+                [1, 10, 0, 9, 1389, 4, 6, -80],
+                240,
+            ),
+        )
+
     def test_stop_already_present_submits_nothing(self):
         self.stop.touch()
         self.serve()

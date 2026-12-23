@@ -115,7 +115,71 @@ function verifiedPractice({ wins, finishTick }) {
       !Number.isSafeInteger(finishTick) || finishTick < 1) return null;
   return { count: amount(wins) + (wins === 1 ? " full win" : " full wins"), tick: finishTick };
 }
+// The feed gives the fastest verified full-game launch, not a sprint tally.
+// Compare raw ticks before rounding the two clocks for display.
+function rocketsByTarget(best, wins, target) {
+  if (!best || !target) return "—";
+  if (best.tick > target) return "0";
+  return wins === 1 ? "1" : "≥1";
+}
+function finishClock(tick) {
+  if (!Number.isSafeInteger(tick) || tick <= 0) return "—";
+  const hundredths = Math.round((tick % 60) * 100 / 60);
+  return clock(Math.floor(tick / 60)) + "." + String(hundredths).padStart(2, "0");
+}
+
+function launchLine(plan) {
+  let line = $("launchLine");
+  if (!plan?.next) {
+    if (line) line.hidden = true;
+    return;
+  }
+  if (!line) {
+    line = el($("launchStrip").parentElement, "div", "launchLine");
+    line.id = "launchLine";
+    const open = btn(line, "launchTask", "", compare);
+    line.task = el(open, "span");
+    line.people = el(open, "b");
+  }
+  line.hidden = false;
+  const old = stale || snapshot.now - plan.updatedAt > 900;
+  label(line.task, (old ? "Last plan" : "Next") + " · " + plan.next);
+  label(line.people, Object.keys(plan.owners || {}).join(" · ") + " ↗");
+  line.title = [plan.route, plan.blocker, plan.next].filter(Boolean).join(" · ");
+}
+
+function planDetails(box, plan) {
+  if (!plan) return;
+  const section = el(box, "section", "reviewPanel launchPlan");
+  const v = plan.verified;
+  el(section, "h3", "", "Launch route · " + plan.route);
+  el(section, "p", "muted", [plan.checkpoint, "Plan updated " + time(plan.updatedAt)].filter(Boolean).join(" · "));
+  if (v) {
+    el(section, "p", "", "Verified from the start · " + v.name + " · " + v.minutes +
+        " min · " + v.parts + " of 100 rocket parts · " + v.launches + (v.launches === 1 ? " launch" : " launches"));
+  }
+  if (plan.blocker) el(section, "p", "", plan.blocker);
+  el(section, "p", "", "Next · " + plan.next);
+  for (const [name, task] of Object.entries(plan.owners || {}))
+    el(section, "p", "muted", name + " · " + task);
+  for (const trial of plan.trials || [])
+    el(section, "p", "", trial.name + " · " + trial.state + " · " + trial.why);
+}
+
+function evidenceLinks(field, proof, stats) {
+  if (!proof || proof.id !== stats.archivedTrialId || proof.event?.launch_tick !== stats.archivedFinishTick) return;
+  el(field, "p", "", "Continuous practice · " + finishClock(stats.archivedFinishTick) + " · " + proof.id);
+  const links = el(field, "div", "launchEvidence");
+  for (const [title, value] of [["Victory event", proof.event], ["Launch receipt", proof.receipt], ["Decision audit", proof.audit]]) {
+    if (!value) continue;
+    const view = el(links, "details");
+    el(view, "summary", "", title);
+    el(view, "pre", "", JSON.stringify(value, null, 2));
+  }
+}
+
 function summarizeRace(box) {
+  planDetails(box, snapshot.launchPlan);
   const stats = snapshot.race || {},
     archive = stats.archive || {},
     hour = stats.hour || snapshot.lastHour || {},
@@ -139,11 +203,13 @@ function summarizeRace(box) {
       field,
       "p",
       "",
-      "Best game time " + inGame(earlier.tick) + "." + comparison +
-        " The practice run began at the opening. Factorio reported victory and the rocket counter confirmed the launch. Playback speed does not change game time.",
+      "Best game time " + finishClock(earlier.tick) + "." + comparison +
+        " The rocket count includes only full games that launched by Zaspar’s finish tick. " +
+        "Factorio confirmed the practice victory and the rocket launch. Playback speed does not change game time.",
     );
   }
-  for (const idea of snapshot.lesson?.options || []) {
+  evidenceLinks(field, snapshot.earlierProof, stats);
+  for (const idea of snapshot.launchPlan ? [] : snapshot.lesson?.options || []) {
     el(field, "h4", "", idea.title + " · untested");
     el(field, "p", "", idea.reason + " " + idea.test);
     el(field, "p", "muted", "Compare at " + inGame(idea.compareAtTick) + " · " + idea.success);
@@ -301,6 +367,7 @@ function raceBar() {
       el(cell, "b");
     }
   }
+  launchLine(snapshot.launchPlan);
   const hist = snapshot.race || {};
   const kpi = (id, name, value, title, fn = compare) => {
     const b = $("metric-" + id);
@@ -321,8 +388,10 @@ function raceBar() {
       ? (queued ? "Low RAM · limit " + limit : "Low RAM")
       : "Limit " + limit + "/6";
   const past = Math.max(0, entries.length - n);
-  const msg = n ? "Running" : queued ? (limit === 0 ? "Starts paused" : "Waiting to start") : "Queue empty";
-  label(status, stale ? "Offline · last readings" : msg + (capacity ? " · " + capacity : ""));
+  const empty = !n && !queued;
+  const msg = limit === 0 ? "New starts held" : n ? "Running" : "Waiting to start";
+  const activity = empty ? "Queue empty" : msg + (capacity ? " · " + capacity : "");
+  label(status, stale ? "Offline · last readings" : activity);
   status.title =
     (seats.reason ? seats.reason + " · " : "") +
     (limit != null ? "Estimated capacity for new starts. Existing games can finish. " : "") +
@@ -342,13 +411,14 @@ function raceBar() {
   review.title = chats ? chats.length + " active Factorio chat" + (chats.length === 1 ? "" : "s") : "Game evidence and decisions";
   // The host retains the original metric IDs for its Archive controls.
   const earlier = verifiedPractice(hist);
-  const ref = snapshot.benchmarkTick;
+  const ref = Number.isSafeInteger(snapshot.benchmarkTick) && snapshot.benchmarkTick > 0
+    ? snapshot.benchmarkTick : null;
   const tests = (value) =>
     Number.isInteger(value) ? amount(value) + (value === 1 ? " test" : " tests") : "—";
   const games = (value) => amount(value) + (value === 1 ? " game" : " games");
   kpi(
     "goal",
-    "On screen",
+    "Live games",
     stale ? "Last reading" : n + " live · " + past + " past",
     "Only Live cards are playing now. The others show recent results." +
       (snapshot.active.some((r) => r.continuous) ? " One live engine is replaying the earlier win with a different ending." : ""),
@@ -360,7 +430,11 @@ function raceBar() {
     stale ? "—" : games(queued),
     "Games waiting to start." + (queued && seats.reason ? " " + seats.reason + "." : ""),
   );
-  kpi(
+  const v = snapshot.launchPlan?.verified;
+  if (v && Number.isSafeInteger(v.parts) && v.parts >= 0 && v.parts <= 100) {
+    kpi("save", "Rocket parts · " + v.minutes + "m", v.parts + " / 100",
+        "Last verified full route · " + v.name + ". Open the current plan and assignments.");
+  } else kpi(
     "save",
     "Finished · last hour",
     tests(hr.passed),
@@ -369,15 +443,14 @@ function raceBar() {
   );
   kpi(
     "wins",
-    "Stopped · last hour",
-    tests(hr.cut),
-    "Tests that stopped early. Computer interruptions are counted separately.",
-    archiveGrades,
+    "Rockets by target",
+    rocketsByTarget(earlier, hist.wins, ref),
+    "Verified full-game launches by Zaspar’s finish tick. Checkpoint endings are excluded.",
   );
   kpi(
     "parts",
-    "Full practice wins",
-    earlier ? amount(hist.wins) + " · Best " + inGame(earlier.tick) : "—",
+    "Practice wins",
+    earlier ? amount(hist.wins) + " · " + finishClock(earlier.tick) : "—",
     earlier
       ? "Best verified game time from the opening to a launch. Open the evidence and separate checkpoint results."
       : "No verified full game in this reading.",
@@ -385,7 +458,7 @@ function raceBar() {
   $("metric-parts").dataset.verified = String(!!earlier);
   kpi(
     "clock",
-    "Zaspar’s win",
+    "Record target · Zaspar",
     ref ? inGame(ref) : "—",
     "The time to beat on the in-game clock. Both finish times use hours, minutes and seconds.",
   );

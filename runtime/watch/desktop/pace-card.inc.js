@@ -78,11 +78,11 @@ function runStatus(r, review) {
   if (r.state === "running") {
     if (r.continuous) return "Live · practice";
     if (!knownStart) return "Live";
-    return resumed ? "Live · resumed" : "Live · from start";
+    return resumed ? "Live · from save" : "Live · from start";
   }
   if (r.verifiedFromStart) return "Verified from start";
   if (!knownStart) return "Finished";
-  return resumed ? "Finished · resumed" : "Finished · from start";
+  return resumed ? "Done · from save" : "Finished · from start";
 }
 
 // One short explanation on the card. The log retains the complete receipt.
@@ -147,8 +147,30 @@ function launchCard(c, r) {
   c.lastScoreId = null;
 }
 
+// A finished card is parked on its last observation. Only live views and
+// active replays can be paused. A replay uses the existing speed picker.
+function watchPlayback(c) {
+  if (!c.watchPause) {
+    c.watchPause = c.pause.onclick;
+    c.pause.onclick = function (event) {
+      if (!c.d?.liveRow || c.held || c.rate || c.d.liveRow.state === "running") {
+        c.watchPause.call(this, event);
+      } else {
+        c.pick.value = String(replayRate(c.d, 150));
+        c.pick.onchange();
+      }
+      if (c.d?.liveRow) watchPlayback(c);
+    };
+  }
+  const play = !c.held && !c.rate && c.d.liveRow.state !== "running";
+  label(c.pause, play ? "↻" : c.held ? "▶" : "Ⅱ");
+  const hint = play ? "Replay recorded actions" : c.held ? "Resume this view" : "Pause this view only";
+  if (c.pause.title !== hint) c.pause.title = hint;
+}
+
 function paceCard(c, r, a, t, e) {
   if (!c.ours) makeScore(c);
+  watchPlayback(c);
   const review = !!c.rate;
   const mode = stale ? "stale" : review ? "replay" : r.state;
   const shared = stale || review || r.type === "Guest" ? null : collaboration(r);

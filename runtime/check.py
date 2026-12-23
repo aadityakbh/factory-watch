@@ -60,7 +60,7 @@ def main():
         print(f"Testing {suite}", flush=True)
         run(*python, "-m", "unittest", "discover", "-s", suite)
     if shutil.which("node"):
-        run("node", "--test", "watch/desktop/score-test.cjs")
+        run("node", "--test", "watch/desktop/score-test.cjs", "watch/desktop/header-test.cjs")
     else:
         print("Skipped desktop card tests because Node.js is unavailable.")
     if args.prepared:

@@ -82,9 +82,41 @@ def improvement(track, before, after, minute):
         if track == "early"
         else ("processors", "blue packs used", "blue packs made")
     )
+    if track == "fuel":
+        labels = (
+            "science baseline kept",
+            "solid fuel collected",
+            "rocket fuel made",
+            "purple packs used",
+            "blue packs used",
+            "processors",
+            "yellow packs made",
+        )
+    if track == "buffer":
+        labels = (
+            "science baseline kept",
+            "solid fuel collected",
+            "red and green pairs delivered",
+            "solid fuel from chest",
+        )
+    if track == "interval":
+        labels = (
+            "production baseline kept",
+            "blue packs used",
+            "blue packs made",
+            "blue used at 65 min",
+            "blue used at 63 min",
+            "green packs used",
+            "circuits",
+            "steel",
+            "iron",
+            "copper",
+        )
     changes = [
         f"{a} → {b} {label}" for label, a, b in zip(labels, before, after) if a != b
     ]
+    if track in ("fuel", "buffer") and not changes and after[-1] > before[-1]:
+        return f"Finished the same fuel orders {(after[-1] - before[-1]) / 60:.1f} seconds sooner."
     return (
         f"At minute {minute}, " + ", ".join(changes[:3]) + "."
         if changes
@@ -165,7 +197,7 @@ def serve(track, source, root, state, q, *, search=None, resume=None):
                         (
                             r["id"],
                             r["label"],
-                            (search if track in ("extra", "labs") else source)
+                            (search if track in ("extra", "labs", "buffer") else source)
                             / "experiments"
                             / r["checkpoint"],
                         )
@@ -189,10 +221,12 @@ def serve(track, source, root, state, q, *, search=None, resume=None):
     stop = state / "STOP"
     while not stop.exists():
         try:
-            if (
-                not (HERE / (track + ".py")).is_file()
-                or (state / ("PAUSE-" + track)).exists()
-            ):
+            pause = state / ("PAUSE-" + track)
+            if pause.exists():
+                report("paused", reason=pause.read_text().strip()[:240])
+                time.sleep(4)
+                continue
+            if not (HERE / (track + ".py")).is_file():
                 report("waiting for generator")
                 time.sleep(4)
                 continue
@@ -210,7 +244,7 @@ def serve(track, source, root, state, q, *, search=None, resume=None):
                 continue
             mod = load(track)
             base = mod["control"](source)
-            if track == "labs" and not (base / "supply-result.json").is_file():
+            if not (base / "supply-result.json").is_file():
                 report("waiting for production control")
                 time.sleep(15)
                 continue
@@ -233,7 +267,7 @@ def serve(track, source, root, state, q, *, search=None, resume=None):
             proposals = {}
             batch_cp = None
             keys = set()
-            kw = {"search": search} if track == "extra" else {}
+            kw = {"search": search} if track in ("extra", "buffer") else {}
             if track == "labs":
                 kw = {"search": search, "resume": resume}
             # Keep samples small enough to yield to exclusive save writers.
@@ -290,11 +324,12 @@ def serve(track, source, root, state, q, *, search=None, resume=None):
                 continue
             notes = {
                 n: dict(
-                    title=(
-                        "Green science supply"
-                        if track == "early"
-                        else "Processors and late science"
-                    ),
+                    title={
+                        "early": "Green science supply",
+                        "fuel": "Solid fuel from light oil",
+                        "buffer": "Store fuel during lab deliveries",
+                        "interval": "Feed labs during the plastic wait",
+                    }.get(track, "Processors and late science"),
                     why=p["why"],
                     baseline=label,
                 )
@@ -441,6 +476,9 @@ def main():
         ("blue", args.search),
         ("extra", args.controls),
         ("labs", args.controls),
+        ("fuel", args.search),
+        ("buffer", args.controls),
+        ("interval", args.sprint),
     ):
         t = threading.Thread(
             target=serve,

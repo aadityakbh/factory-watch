@@ -221,7 +221,7 @@ html:has(body[hidden])::after {
   color: #465473;
 }
 body.streamWall #launchStrip {
-  grid-template-columns: 1.12fr 0.82fr 1.2fr 1.2fr 1.24fr 1fr;
+  grid-template-columns: 1.12fr 0.82fr 1.2fr 1.1fr 1.1fr 1.24fr;
   gap: 0;
 }
 body.streamWall #launchStrip .recordCell small {
@@ -476,7 +476,7 @@ body.streamWall .reviewToggle {
 }
 @media (max-width: 1080px) {
   body.streamWall #launchStrip {
-    grid-template-columns: 1fr .75fr 1.18fr 1.18fr 1.2fr 1fr;
+    grid-template-columns: 1fr .75fr 1.18fr 1.08fr 1.1fr 1.2fr;
   }
   body.streamWall #launchStrip .recordCell { padding: 0 6px; }
   body.streamWall #launchStrip .recordCell b { font-size: 15px; }
@@ -630,4 +630,35 @@ body.streamWall .paced .engLine.paceScore {
     line-height: 14px;
     background: transparent;
   }
+}
+
+/* Keep the current objective separate from the six measured counters. */
+body.streamWall.singleRace:has(#launchLine:not([hidden])) { --heading: 86px; }
+body.streamWall #launchLine[hidden] { display: none; }
+body.streamWall #launchLine .launchTask {
+  width: 100%; display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 2px 12px; color: #294661; padding: 4px 10px;
+  background: #e8eff7; border-radius: 5px; line-height: 1.35;
+  font-size: 12px; font-weight: 550; white-space: normal; margin-top: 3px;
+  overflow-wrap: anywhere;
+}
+body.streamWall #launchLine b { color: #453ab6; font-weight: 630; }
+body.streamWall #launchLine button:hover { background: #e0e9f4; }
+body.streamWall .launchEvidence summary { color: #473eb6; cursor: pointer; padding: 5px 0; }
+body.streamWall .launchEvidence pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; }
+body.streamWall #launchStrip #metric-parts b { font-size: clamp(14px, 1.27vw, 22px); }
+@media (max-width: 1059px) {
+  body.streamWall.singleRace .mission:has(#launchLine:not([hidden])) { height: auto; padding: 4px 0; }
+}
+@media (max-width: 480px) {
+  body.streamWall #launchStrip #metric-parts b { font-size: 13px; }
+}
+body.streamWall.singleRace .mission:has(#launchLine:not([hidden])) {
+  height: auto; min-height: var(--heading); padding-bottom: 4px;
+}
+body.streamWall.singleRace .mission #launchLine .launchTask {
+  flex-direction: row; border: none; align-items: center; padding-inline: 10px;
+}
+body.streamWall.singleRace .mission #launchLine b {
+  font-size: 12px; letter-spacing: 0; white-space: normal;
 }

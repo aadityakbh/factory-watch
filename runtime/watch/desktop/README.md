@@ -11,7 +11,7 @@ These are the Watch modules used by the installed six-slot desktop display. For 
 - The two bars share one scale. A shorter bar means less time. The [score](pace-score.js) divides our time minus Zaspar’s by his time for that same action. It uses the original game clock even for resumed runs. The clocks round to seconds. Green means earlier or even, amber up to 10% later, orange up to 25% later, and coral beyond that. Stopped games have gray comparisons.
 - An **≈** marks the first recorded sample past a production or research threshold. The actual crossing happened between observations. **Order unclear** means the intervals overlap. A missing reference leaves the comparison blank.
 - The five steps show the current task, from drills through launch. Select a step for the reference target. Each step takes a different amount of time.
-- **Now** shows the player's activity. **Last** shows the most recent completed action. An early stop shows its reason. **Resumed** means the player loaded a save. **Verified from start** means an independent run from the opening matched the recorded logs.
+- **Now** shows the player's activity. **Last** shows the most recent completed action. An early stop shows its reason. **From save** means the player loaded a save. **Verified from start** means an independent run from the opening matched the recorded logs.
 - Choose a replay speed to review recent observations. The comparison follows the replay cursor. **Follow** returns to the latest sample. Select the comparison or **Log** for the full move, earlier splits and grades.
 
 The card follows drill placements and then green and blue pack use. An early chemical plant can reflect a different build order. **Log** keeps the individual times and measures seconds gained or lost between matching placements. See the [action analysis and controlled tests](../../coordination/continuous/README.md).
@@ -20,9 +20,11 @@ If a full replay is active, its card shows the game clock, real elapsed time, av
 
 ## Read the header
 
-**On screen** counts live games and recent results separately. Watch can show six cards even when the queue is empty. **Queued** counts plans still waiting for a start. The two hourly totals count tests that reached their assigned goal or stopped early. A successful short test can end long before a rocket launch.
+**Live games** separates running games from recent results. Watch fills the remaining slots with past runs. The circular arrow replays recorded actions. Pausing a view only freezes its display. **Queued** counts requested games that have yet to start. **New starts held** gives the reason the scheduler is waiting. **Queue empty** means there are no running games and no queued plans.
 
-**Full practice wins** counts distinct verified games that began at the opening. **Best** gives the fastest confirmed victory in hours, minutes and seconds. Savings in a short trial do not count as another win. **Zaspar’s win** is the launch target. Both use the in-game clock. A checkpoint is a saved game that allows multiple attempts at the same section. The launch tests in **Team review** began with 99 of 100 rocket parts. [See the receipts](../../../runs/wins/README.md).
+**Rocket parts** shows the latest verified count from the original map at the indicated game minute. The plan row shows the next objective and its owners. Open that row for the working route, the parent that has been replayed from the start, and the current obstacle. A newly submitted idea or a test from a save cannot raise the verified count. Without plan data the cell shows completed tests in the last hour.
+
+**Rockets by target** compares the fastest verified launch with Zaspar’s exact target tick. It shows zero when even the fastest full game missed it, a dash if evidence is unavailable and a lower bound if multiple logged wins cannot be separated. **Practice wins** counts distinct verified runs from the opening. The clock is the fastest game time, to hundredths of a second. Open the counter for the archived run’s victory event, final rocket receipt and decision audit. [See the original evidence](../../../runs/wins/README.md).
 
 **Team review → How the teams share actions** requests the latest verified example of one route extending another from the same save. Running games execute fixed plans. The scheduler can use completed results to reorder queued alternatives. A changed order only establishes which plan ran next when a matching start is recorded.
 
@@ -45,7 +47,7 @@ From this directory, use Python 3.10+ and Node.js 18+.
 ```sh
 python3 -B build_pace.py
 node --check pace.next.js
-node --test score-test.cjs
+node --test score-test.cjs header-test.cjs
 ```
 
 [build_pace.py](build_pace.py) assembles the [viewer integration](strategy-base.js), [score](pace-score.js), [race summary and phases](pace.inc.js), [cards](pace-card.inc.js), CSS and two reference files. It writes `pace.next.js` and `pace.next.css` here. Running it leaves the installed dashboard unchanged. The tests cover placement timing, approximate observations, missing data, gaps over 100%, replay boundaries, bar lengths and colors.
