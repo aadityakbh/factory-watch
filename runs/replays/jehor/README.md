@@ -8,6 +8,8 @@ This is one selected checkpoint experiment, `jr-watch-reserve`. It measures a re
 
 [See the 34-minute handoff between Watch and Player](handoff/README.md) for a separate 13-drill opening. The engineer collected 464 copper plates while waiting for inserters. The report checks which orders both routes reused and explains why a minute-by-minute power count missed earlier shortages.
 
+[Follow the water line into sulfur production](sulfur/README.md). The 47-minute trial and the separate branch that reused the line each have an offline check.
+
 ## Check the result offline
 
 From the repository root, run `python3 -B runs/replays/jehor/verify.py` with Python 3.10 or newer. The checker uses the standard library and the [archived JeHor samples](../../../runtime/watch/desktop/jehor-scale.json). It checks the plan against recorded actions and prints every two-minute comparison through minute 26. No game, save file or account is needed.

@@ -42,6 +42,7 @@ def main():
         "../runs/replays/east/verify.py",
         "../runs/replays/jehor/verify.py",
         "../runs/replays/jehor/handoff/verify.py",
+        "../runs/replays/jehor/sulfur/verify.py",
         "../runs/replays/zaspar/verify.py",
         "../runs/replays/zaspar/search/check_flow.py",
     ):

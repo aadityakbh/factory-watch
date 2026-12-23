@@ -16,6 +16,7 @@ The first command checks 4,478 recorded events and reproduces all 12 route selec
 | Understand the live games, Team view and reference clocks | [Desktop Watch](runtime/watch/desktop/README.md) |
 | Check the JeHor opening | [Six labs at minute 26](runs/replays/jehor/README.md) · [How six red packs changed minute 28](runs/replays/jehor/twelve.md) |
 | See which orders Watch and Player reused | [A 20-order copper trip and the 34-minute replay](runs/replays/jehor/handoff/README.md) |
+| Trace a working water line | [Sulfur at 46:54 and 19 orders adopted by Player](runs/replays/jehor/sulfur/README.md) |
 | Decide how many games to run at once | [Trial throughput, concurrent games and map memory](runtime/concurrency/measurements/README.md) · [Measured overlap](runtime/concurrency/measurements/README.md#follow-up-during-active-jehor-trials) |
 | Compare three eastern routes | [102 game minutes against JeHor](runs/replays/east/README.md) · [minute samples](runs/replays/east/sustained-minutes.csv) |
 | Find the Factory Watch, checkpoint and replay code | [How a run works](docs/mechanics.md) · [repository tree](docs/structure.md) |
