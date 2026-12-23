@@ -66,3 +66,9 @@ python3 -B feedback.py "$CONTROL_RUNS" ../../..
 ```
 
 The last two commands read the named historical attempts from the original workspace. New experiments receive new IDs. Never add checkpoint launches to the number of games won from the opening.
+
+## Shorter restart for late copper tests
+
+The original copper comparison resumed at 2:18:15. Future runs of `restart_copper.py` use the verified save at 2:56:51, after step 10,900. The runner checks the save, the final receipt and all 138,951 intervening decisions against the full replay. On restore, each player makes the first pickup locally to establish the current state. The scout can then share the next three.
+
+The [repeat](resume-receipt.json) used buffered results. The scout and seven-coal branch took 1.57 and 1.51 seconds of execution respectively, excluding queue time. Both reproduced the earlier route suffix, tick decisions and final measurements exactly. Timing depends on system load.

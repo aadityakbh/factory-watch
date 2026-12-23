@@ -1,0 +1,224 @@
+{
+  "peers": [
+    {
+      "name": "verifywire563000-scout",
+      "run": "checkpoint-104wqc41",
+      "start": 1797989829.2491882,
+      "end": 1797989830.8181882,
+      "save": "b130f6f6f58fecc69a4c269cd633f0d805a448cf5768e55b4e8389f2bb926f84",
+      "origin": 636686,
+      "decisions": 833,
+      "decisionHash": "57bd4af5a2e23937ed09ea1e499b247b0553b7c03755f73f3383bb0879d45365",
+      "routeHash": "c7088f40618dfd22bc094a4165b4851514fda96c4fab040ea99ed757ff88fcc1",
+      "result": "passed",
+      "reason": ""
+    },
+    {
+      "name": "verifywire563000-seven",
+      "run": "checkpoint-2i58rwtd",
+      "start": 1797989839.983705,
+      "end": 1797989841.490705,
+      "save": "b130f6f6f58fecc69a4c269cd633f0d805a448cf5768e55b4e8389f2bb926f84",
+      "origin": 636686,
+      "decisions": 833,
+      "decisionHash": "57bd4af5a2e23937ed09ea1e499b247b0553b7c03755f73f3383bb0879d45365",
+      "routeHash": "c7088f40618dfd22bc094a4165b4851514fda96c4fab040ea99ed757ff88fcc1",
+      "result": "passed",
+      "reason": ""
+    }
+  ],
+  "first": 10902,
+  "last": 10904,
+  "deposits": 4,
+  "before": 637231,
+  "events": [
+    {
+      "phase": "done",
+      "step": 10902,
+      "tick": 637327,
+      "action": "extract",
+      "role": "verifywire563000-scout",
+      "at": 1797989830.300075
+    },
+    {
+      "phase": "done",
+      "step": 10903,
+      "tick": 637423,
+      "action": "extract",
+      "role": "verifywire563000-scout",
+      "at": 1797989830.312209
+    },
+    {
+      "phase": "done",
+      "step": 10904,
+      "tick": 637519,
+      "action": "extract",
+      "role": "verifywire563000-scout",
+      "at": 1797989830.331302
+    },
+    {
+      "phase": "accepted",
+      "step": 10902,
+      "tick": 637231,
+      "received": 636878,
+      "role": "verifywire563000-seven",
+      "at": 1797989840.892033
+    },
+    {
+      "phase": "executed",
+      "step": 10902,
+      "tick": 637327,
+      "role": "verifywire563000-seven",
+      "at": 1797989840.92543
+    },
+    {
+      "phase": "accepted",
+      "step": 10903,
+      "tick": 637327,
+      "received": 636878,
+      "role": "verifywire563000-seven",
+      "at": 1797989840.9261599
+    },
+    {
+      "phase": "executed",
+      "step": 10903,
+      "tick": 637423,
+      "role": "verifywire563000-seven",
+      "at": 1797989840.941003
+    },
+    {
+      "phase": "accepted",
+      "step": 10904,
+      "tick": 637423,
+      "received": 636878,
+      "role": "verifywire563000-seven",
+      "at": 1797989840.9415
+    },
+    {
+      "phase": "executed",
+      "step": 10904,
+      "tick": 637519,
+      "role": "verifywire563000-seven",
+      "at": 1797989840.9578419
+    },
+    {
+      "phase": "chained",
+      "step": 10905,
+      "tick": 637519,
+      "role": "verifywire563000-seven",
+      "at": 1797989840.958304
+    }
+  ],
+  "native": [
+    {
+      "phase": "accepted",
+      "step": 10902,
+      "tick": 637231,
+      "received": 636878,
+      "source": "verifywire563000-scout"
+    },
+    {
+      "phase": "executed",
+      "step": 10902,
+      "tick": 637327,
+      "source": "verifywire563000-scout"
+    },
+    {
+      "phase": "accepted",
+      "step": 10903,
+      "tick": 637327,
+      "received": 636878,
+      "source": "verifywire563000-scout"
+    },
+    {
+      "phase": "executed",
+      "step": 10903,
+      "tick": 637423,
+      "source": "verifywire563000-scout"
+    },
+    {
+      "phase": "accepted",
+      "step": 10904,
+      "tick": 637423,
+      "received": 636878,
+      "source": "verifywire563000-scout"
+    },
+    {
+      "phase": "executed",
+      "step": 10904,
+      "tick": 637519,
+      "source": "verifywire563000-scout"
+    },
+    {
+      "phase": "chained",
+      "step": 10905,
+      "tick": 637519,
+      "source": "verifywire563000-scout"
+    }
+  ],
+  "actions": [
+    {
+      "step": 10902,
+      "tick": 637327,
+      "queue": 0,
+      "action": "extract",
+      "item": "copper-plate",
+      "count": 96,
+      "moved": 96
+    },
+    {
+      "step": 10903,
+      "tick": 637423,
+      "queue": 0,
+      "action": "extract",
+      "item": "copper-plate",
+      "count": 96,
+      "moved": 96
+    },
+    {
+      "step": 10904,
+      "tick": 637519,
+      "queue": 0,
+      "action": "extract",
+      "item": "copper-plate",
+      "count": 96,
+      "moved": 96
+    },
+    {
+      "step": 10905,
+      "tick": 637526,
+      "queue": 0,
+      "action": "insert",
+      "item": "coal",
+      "count": 7,
+      "moved": 7
+    },
+    {
+      "step": 10906,
+      "tick": 637533,
+      "queue": 0,
+      "action": "insert",
+      "item": "coal",
+      "count": 7,
+      "moved": 7
+    },
+    {
+      "step": 10907,
+      "tick": 637540,
+      "queue": 0,
+      "action": "insert",
+      "item": "coal",
+      "count": 7,
+      "moved": 7
+    },
+    {
+      "step": 10908,
+      "tick": 637547,
+      "queue": 0,
+      "action": "insert",
+      "item": "coal",
+      "count": 7,
+      "moved": 7
+    }
+  ]
+}

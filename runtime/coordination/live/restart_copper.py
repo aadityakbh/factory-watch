@@ -4,21 +4,27 @@ import argparse
 import hashlib
 import time
 from copy import deepcopy
+from itertools import islice, zip_longest
 from pathlib import Path
 
-from extend import CP, SAVE
+from extend import SAVE as PARENT_SAVE
 from practice import connect
 from receipts import entries, read
 from relay import Link, atomic
 
 PLAN = "fe6d9ee73f54559372d2224f740b594f7dea1ee79b5c0f817285784eda2fbf4d"
-FIRST = 10901
+CP = "checkpoint-gewf6t40"
+SAVE = "b130f6f6f58fecc69a4c269cd633f0d805a448cf5768e55b4e8389f2bb926f84"
+PICKUP = 10901
+# A restored game has no in-memory receipt. Do one pickup locally so both
+# engineers can compare their first settled observation before sharing orders.
+FIRST = PICKUP + 1
 LAST = 10904
 
 
 def branches(plan):
     moves = plan + deepcopy([plan[i] for i in (8671, 8669, 8667, 8665)])
-    for i, r in enumerate(moves[FIRST:], FIRST):
+    for i, r in enumerate(moves[PICKUP:], PICKUP):
         if (
             r["action"] != "extract"
             or r["request"]["item"] != "copper-plate"
@@ -45,10 +51,7 @@ def branches(plan):
         yield label, moves + after
 
 
-def run(args):
-    root = args.controls.resolve()
-    q = connect(args.sprint, root)
-    experiments = args.search.resolve() / "experiments"
+def verified_start(experiments):
     cp = experiments / CP
     proof = experiments / "checkpoint-6onluasw"
     base = proof / "plan.jsonl"
@@ -63,12 +66,46 @@ def run(args):
         result["state"] != "passed"
         or result["minute"] != 178
         or result["checkpoint"] is not None
-        or evidence["snapshot"] != SAVE
+        or evidence["snapshot"] != PARENT_SAVE
     ):
         raise ValueError("Unverified control")
     last = list(entries(proof / "profile/script-output/route.jsonl"))[-1]
     if last["inventory"]["copper-plate"] != 7 or last["raw_tick"] != 636686:
         raise ValueError("Unexpected opportunity")
+    meta = read(cp / "checkpoint.json")
+    if (
+        meta["parent"] != evidence["chain"][-1]
+        or meta["start_sha"] != PARENT_SAVE
+        or meta["checkpoint"] != SAVE
+        or meta["after_step"] != PICKUP - 1
+        or meta["raw_tick"] != last["raw_tick"]
+        or meta["identical_ticks"] != 138951
+    ):
+        raise ValueError("Different late save")
+    expected = meta["identical_ticks"]
+    clock = last["tick"]
+    with (
+        (cp / "profile/script-output/decision.txt").open("rb") as restored,
+        (proof / "profile/script-output/decision.txt").open("rb") as full,
+    ):
+        count = 0
+        for source, actual in zip_longest(
+            islice(full, clock - expected + 1, clock + 1), restored
+        ):
+            if source != actual:
+                raise ValueError("Decision mismatch")
+            count += 1
+        if count != expected:
+            raise ValueError("Missing tick evidence")
+    if list(entries(cp / "profile/script-output/route.jsonl"))[-1] != last:
+        raise ValueError("Checkpoint state mismatch")
+    return cp, proof, base
+
+
+def run(args):
+    root = args.controls.resolve()
+    q = connect(args.sprint, root)
+    cp, proof, base = verified_start(args.search.resolve() / "experiments")
     tag = "wire" + str(time.time_ns())[-7:]
     folder = root / "chains" / tag
     folder.mkdir(parents=True)
@@ -80,6 +117,8 @@ def run(args):
         folder / "hypothesis.json",
         dict(
             parent=proof.name,
+            checkpoint=cp.name,
+            localPickup=PICKUP,
             trigger="7 copper plates in hand",
             first=FIRST,
             last=LAST,
