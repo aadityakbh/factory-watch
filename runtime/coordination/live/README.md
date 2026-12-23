@@ -2,6 +2,8 @@
 
 Two controlled games can share the next move when they start from the same save and reach the same state. The receiver has a prechecked list of possible orders. It can activate a matching order after the scout succeeds. It cannot take free-form instructions or adopt an unrelated strategy.
 
+[Late-game comparison](late-game.md) tracks the follow-ups at minute 178. [Measured outcomes](copper-results.json) include the transfer timing for each receiver.
+
 ## Verify a handoff
 
 Run these commands here with Python 3.10 or later. They need no game, model, or network.
