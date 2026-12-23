@@ -28,6 +28,7 @@ factory-watch/
 │   ├── practice/                  Starting-save converter
 │   ├── agent/                     Live player
 │   ├── game/                      Game adapter and lifecycle
+│   ├── concurrency/               Memory budget, tests and four-game results
 │   ├── checkpoints/               Save hooks, branch checks and restart verification
 │   ├── watch/                     Single-game viewer
 │   │   ├── live/                  Portable six-game viewer, feed and swarm tab

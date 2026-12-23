@@ -10,7 +10,7 @@ Open [the wall](http://127.0.0.1:8766/). Pick a group and press **Play** to star
 
 The default view reads [29 recorded traces](../../../runs/data/traces/) in five groups. Each group compares up to six plans. The runs can have different real start times. Step numbers match the zero-based logs. Trails connect observed positions and can skip movement between actions. The seven stopped routes freeze at their last action. Earlier samples from those runs cannot give a minute 68 score. A pass means the assigned actions finished.
 
-The bar compares green science packs consumed at tick 244,800 with [Zaspar’s reference replay](https://www.speedrun.com/factorio/runs/yvk04e8m) at the same minute. The reference count is 2,570. Gray means there is no matched sample. The percentage covers green packs alone.
+The bar compares green science packs consumed at tick 244,800 with [Zaspar’s reference replay](https://www.speedrun.com/factorio/runs/yvk04e8m) at the same minute. The reference count is 2,570. Gray means there is no matched sample. The gap is in green packs used by the labs.
 
 **Swarm archive** opens the separate [historical report](../../../analysis/swarm/README.md) at [`/swarm`](http://127.0.0.1:8766/swarm). This page always uses the saved study.
 

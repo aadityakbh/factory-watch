@@ -87,7 +87,14 @@
             : "coral";
     const bar = el("div");
     bar.style.width = Math.min(100, 100 * ratio) + "%";
-    const pct = el("b", "", (100 * ratio).toFixed(2) + "%");
+    const diff = count - zaspar.greenUsed;
+    const gap = el(
+      "b",
+      "",
+      diff === 0
+        ? "Even"
+        : num(Math.abs(diff)) + (diff > 0 ? " more" : " fewer"),
+    );
     const label = el("span", "", "Green used vs Zaspar · 68 min");
     const totals = el(
       "span",
@@ -96,7 +103,7 @@
     );
     return put(
       pace,
-      put(el("div", "fwPaceLine"), label, put(totals, pct)),
+      put(el("div", "fwPaceLine"), label, put(totals, gap)),
       put(track, bar),
     );
   }

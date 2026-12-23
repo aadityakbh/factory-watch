@@ -139,10 +139,11 @@
       stale = false,
       order = [],
       entries = [];
+    function scienceLabel(value) {
+      return String(value || "").replace(/production[-_ ]science[-_ ]pack/gi, "purple science");
+    }
     function compact(s) {
-      return String(s || "")
-        .replaceAll("-", " ")
-        .replaceAll("_", " ");
+      return scienceLabel(s).replaceAll("-", " ").replaceAll("_", " ");
     }
     const amount = (x) => (Number.isFinite(x) ? count(Math.floor(x)) : "—");
     const timed = (r) => (r.tick ? clock(r.tick / 60) : "Starting");
@@ -223,7 +224,13 @@
             "Gears first",
           ],
           flow54: ["Labs first", "Pipes first", "Red first", "Belts first"],
-          plastic58: ["Iron first", "Labs first", "Iron, then gears", "Plastic first", "Gear stock"],
+          plastic58: [
+            "Iron first",
+            "Labs first",
+            "Iron, then gears",
+            "Plastic first",
+            "Gear stock",
+          ],
           engine64: [
             "Labs first",
             "Parts first",
@@ -279,7 +286,9 @@
       if (err === "no_path") return "No walking path to the next stop";
       if (err === "not_visible") return "Target outside visible area";
       if (err === "full")
-        return (r.action === "extract" ? "Inventory full · " : "Destination full · ") + compact(item);
+        return (
+          (r.action === "extract" ? "Inventory full · " : "Destination full · ") + compact(item)
+        );
       if (err === "source_empty")
         return r.action === "insert"
           ? "No " + compact(item) + " left to deliver"
@@ -325,25 +334,13 @@
     function deficit(a) {
       const score = paceScore(a);
       if (!score) return null;
-      const { k, us, ref } = score,
-        diff = us - ref,
-        n = Math.abs(diff);
-      const p = (n / ref) * 100;
-      const change =
-        n === 0
-          ? "Level"
-          : (p < 1 ? "<1" : p > 99 && p < 100 ? ">99" : Math.round(p)) +
-            "% " +
-            (diff > 0 ? "more" : "fewer");
+      const { k, us, ref, diff, text } = score;
       const what = nouns[k];
       return {
         ...score,
-        diff,
         what,
-        change,
-        short:
-          diff === 0 ? "Level with Zaspar" : amount(n) + " " + (diff > 0 ? "more " : "fewer ") + what,
-        detail: amount(us) + " vs " + amount(ref) + " " + what + " at " + a.minute + "m",
+        short: diff === 0 ? "Equal counts for " + what : text + " " + what,
+        detail: amount(us) + " vs " + amount(ref) + " " + what + " at " + a.minute + " min",
       };
     }
     function trend(r, a) {
@@ -382,13 +379,16 @@
     function statusLine(r) {
       const raw = r.research;
       if (!raw || raw === "-" || !Number.isFinite(r.progress))
-        return r.stage || "Waiting for the factory";
+        return (
+          scienceLabel(r.stage).replace(/^./, (s) => s.toUpperCase()) || "Waiting for the factory"
+        );
       const text =
         {
           "advanced-material-processing": "Steel furnaces",
           "advanced-material-processing-2": "Electric furnaces",
           "advanced-circuit": "Red circuits",
           "chemical-science-pack": "Blue science",
+          "production-science-pack": "Purple science",
           "logistic-science-pack": "Green science",
           "advanced-oil-processing": "Advanced oil",
           "sulfur-processing": "Sulfur",
@@ -450,7 +450,8 @@
       if (r.state === "cut") {
         const reason = why(r);
         if (r.reason?.startsWith("short:")) return reason + ". Split the pickup or wait for stock.";
-        if (r.reason?.startsWith("full:")) return reason + ". Reduce the batch or clear space first.";
+        if (r.reason?.startsWith("full:"))
+          return reason + ". Reduce the batch or clear space first.";
         return reason + ". Rework this step before replaying.";
       }
       if (s.Installed > 0 && s.Powered < s.Installed)
@@ -528,7 +529,12 @@
       if (Number.isFinite(s.Drills) && s.Installed)
         facts.push(amount(s.Drills) + " of " + amount(s.Installed) + " drills mining");
       if (facts.length)
-        el(panel, "p", "muted", "At " + clock((r.sample || r.tick) / 60) + " · " + facts.join(" · "));
+        el(
+          panel,
+          "p",
+          "muted",
+          "At " + clock((r.sample || r.tick) / 60) + " · " + facts.join(" · "),
+        );
       if (r.comparisonRun) {
         const b = r.comparisonRun,
           v = b.values;
@@ -547,7 +553,12 @@
             .map(([k, label]) => label + " " + v[k].map(amount).join(" → "))
             .join("   ·   "),
         );
-        el(panel, "small", "", "Same starting save and time limit. Multiple changes may contribute.");
+        el(
+          panel,
+          "small",
+          "",
+          "Same starting save and time limit. Multiple changes may contribute.",
+        );
       }
       const origin =
         r.infrastructure || stale
@@ -601,7 +612,7 @@
             where,
             "p",
             "muted",
-            status + " · " + r.name + (g ? " · " + g.detail + " · " + g.change + " vs Zaspar" : ""),
+            status + " · " + r.name + (g ? " · " + g.detail + " · " + g.text + " vs Zaspar" : ""),
           );
           el(where, "p", "", n.next);
         };
@@ -671,7 +682,11 @@
           c.t = end;
         else {
           const elapsed = now - (c.d.receivedAt || now);
-          c.t = Math.max(c.t ?? start, start, Math.min(end, start + ((end - start) * elapsed) / 620));
+          c.t = Math.max(
+            c.t ?? start,
+            start,
+            Math.min(end, start + ((end - start) * elapsed) / 620),
+          );
         }
         return c.avg;
       }
@@ -810,7 +825,7 @@
       }
       const stats = r.stats || {};
       el(box, "h3", "", "Engine log");
-      el(box, "p", "muted", "Latest action · " + (r.move || "Pending"));
+      el(box, "p", "muted", "Latest action · " + (scienceLabel(r.move) || "Pending"));
       el(
         box,
         "p",
@@ -818,9 +833,14 @@
         Object.entries(stats)
           .map(
             ([k, v]) =>
-              (({ Red: "Red used", Drills: "Drills mining", Green: "Green used", Blue: "Blue made" })[
-                k
-              ] || k) +
+              (({
+                Red: "Red used",
+                Drills: "Drills mining",
+                Green: "Green used",
+                Blue: "Blue made",
+                Purple: "Purple made",
+                PurpleMade: "Purple made",
+              })[k] || k) +
               " " +
               amount(v),
           )
@@ -834,7 +854,7 @@
         for (const t of [
           clock(e.tick / 60),
           count(e.step + 1),
-          e.move,
+          scienceLabel(e.move),
           e.event === "done" ? "Done" : compact(e.event),
         ])
           el(row, "td", "", t);
@@ -890,7 +910,7 @@
             line,
             "p",
             "muted",
-            g ? g.detail + " · " + g.change + " vs Zaspar" : "Waiting for a shared measurement",
+            g ? g.detail + " · " + g.text + " vs Zaspar" : "Waiting for a shared measurement",
           );
           el(
             line,
@@ -975,7 +995,7 @@
         if (c.endBadge) {
           label(c.endBadge, "Last reading");
           c.endBadge.dataset.outcome = "review";
-          if (c.gauge) {
+          if (c.ours) {
             c.lastScoreStatus = null;
             clearScore(c, "Feed paused");
           }

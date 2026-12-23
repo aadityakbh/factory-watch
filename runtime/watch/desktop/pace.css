@@ -249,7 +249,7 @@ body.streamWall #launchStrip #metric-wins {
   grid-template-columns: 1fr auto;
   grid-template-rows: auto auto;
   align-content: center;
-  column-gap: 16px;
+  column-gap: 10px;
   row-gap: 2px;
 }
 body.streamWall #launchStrip #metric-wins b {
@@ -270,12 +270,6 @@ body.streamWall #launchStrip #metric-wins .targetRatio {
   min-width: 72px;
   text-align: right;
   color: var(--target-ink);
-}
-.targetRatio i {
-  display: block;
-  height: 6px;
-  border-radius: 6px;
-  background: linear-gradient(to right, var(--target-ink) var(--score), #d9e1ec var(--score));
 }
 body.streamWall.gridRace #panels.six article.engView.paced {
   grid-template-rows: 44px minmax(0, 1fr) 86px 33px;
@@ -370,7 +364,7 @@ body.streamWall .paced .paceChapters .stepRail .speedStep {
 body.streamWall .paced .engLine.paceScore {
   display: grid !important;
   grid-template-columns: 1fr;
-  grid-template-rows: 16px 27px 8px;
+  grid-template-rows: auto auto;
   align-content: center;
   align-items: center;
   justify-content: stretch;
@@ -396,37 +390,49 @@ body.streamWall .paced .engLine.paceScore .matchLabel {
   font-weight: 540;
   white-space: nowrap;
 }
-body.streamWall .paced .engLine.paceScore .matchRival {
-  font-weight: 460;
-  color: #adbed6;
-  font-size: 11px;
-}
-body.streamWall .paced .engLine.paceScore b {
-  display: flex;
-  min-width: 0;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 8px;
-  overflow: visible;
-  white-space: nowrap;
-  line-height: 1.12;
-  font-variant-numeric: tabular-nums;
-}
-body.streamWall .paced .paceScore .readout {
-  font-size: clamp(18px, 1.35vw, 23px);
-  font-weight: 640;
-  color: #f3f8ff;
-  line-height: 1.15;
-  letter-spacing: -0.35px;
-  overflow: visible;
+body.streamWall .paced .engLine.paceScore .matchName {
+  font-size: clamp(12px, 0.99vw, 15px);
+  font-weight: 600;
 }
 body.streamWall .paced .paceScore .distance {
-  font-size: clamp(21px, 1.66vw, 27px);
+  font-size: clamp(16px, 1.34vw, 22px);
   color: var(--paceColor);
   font-weight: 720;
-  letter-spacing: -0.55px;
-  line-height: 1;
+  letter-spacing: -0.35px;
+  line-height: 1.15;
   white-space: nowrap;
+}
+body.streamWall .paced .engLine.paceScore .countBars {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 3px 10px;
+  font-size: clamp(12px, 0.94vw, 15px);
+  line-height: 1.2;
+  letter-spacing: normal;
+  overflow: visible;
+}
+body.streamWall .paced .countBars .countRow {
+  display: contents;
+}
+body.streamWall .paced .countRow .seriesName {
+  color: #c6d4e7;
+  font-weight: 500;
+}
+body.streamWall .paced .paceScore .readout {
+  font-size: clamp(13px, 1vw, 16px);
+  font-weight: 660;
+  color: #f3f8ff;
+  text-align: right;
+  min-width: 4ch;
+  font-variant-numeric: tabular-nums;
+  overflow: visible;
+}
+body.streamWall .paced .paceScore .zaspar .gauge .ink {
+  background: #a3b9d6;
+}
+body.streamWall .paced[data-pace="unknown"] .paceScore .zaspar .gauge .ink {
+  background: #a1acbc;
 }
 body.streamWall .paced .paceScore .gauge {
   display: block;
@@ -475,7 +481,6 @@ body.streamWall .reviewToggle {
     grid-template-rows: 38px minmax(0, 1fr) 74px 29px;
   }
   body.streamWall .paced .engLine.paceScore {
-    grid-template-rows: 15px 24px 7px;
     gap: 4px;
     padding: 4px 12px 6px;
   }
@@ -537,11 +542,8 @@ body.streamWall .reviewToggle {
   }
   body.streamWall #launchStrip #metric-wins .targetRatio {
     grid-area: 1/3;
-    grid-template-columns: auto auto;
+    grid-template-columns: auto;
     align-items: center;
-  }
-  body.streamWall #launchStrip #metric-wins .targetRatio i {
-    width: 66px;
   }
   body.streamWall .nav #sync {
     white-space: normal;
@@ -551,9 +553,6 @@ body.streamWall .reviewToggle {
 @media (max-width: 620px) {
   body.streamWall #launchStrip {
     grid-template-columns: 0.72fr 1.37fr 0.72fr 1.04fr 1fr !important;
-  }
-  body.streamWall #launchStrip #metric-wins .targetRatio i {
-    display: none;
   }
   body.streamWall #launchStrip .recordCell small {
     font-size: 10.8px;
@@ -583,6 +582,22 @@ body.streamWall .reviewToggle {
   }
 }
 @media (max-width: 480px) {
+  body.streamWall #launchStrip #metric-wins {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto auto;
+  }
+  body.streamWall #launchStrip #metric-wins small {
+    grid-area: 1/1;
+  }
+  body.streamWall #launchStrip #metric-wins b {
+    grid-area: 2/1;
+    text-align: left;
+    font-size: 13px;
+  }
+  body.streamWall #launchStrip #metric-wins .targetRatio {
+    grid-area: 1/2/3/3;
+    font-size: 14px;
+  }
   body.streamWall #launchStrip .recordCell b {
     font-size: clamp(10px, 3.05vw, 14px);
   }
@@ -591,9 +606,6 @@ body.streamWall .reviewToggle {
   }
   body.streamWall #launchStrip .recordCell {
     padding: 0 4px;
-  }
-  body.streamWall #launchStrip #metric-wins .targetRatio i {
-    display: none;
   }
   body.streamWall .nav {
     gap: 5px;
@@ -607,8 +619,7 @@ body.feedUnavailable #launchStrip,
 body.feedUnavailable #panels {
   visibility: hidden;
 }
-body.streamWall .paced .engLine.paceScore .gauge[hidden],
-body.streamWall .paced .engLine.paceScore .matchRival[hidden] {
+body.streamWall .paced .engLine.paceScore .countBars[hidden] {
   display: none !important;
 }
 

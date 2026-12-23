@@ -16,6 +16,8 @@
 
 ## Factory Watch
 
+[How the scheduler sets capacity](../runtime/concurrency/README.md) explains RAM limits and the four-game verification. Slot counts reflect real concurrent games. A visible card may also show a completed run.
+
 - [Single-game viewer](../runtime/watch/README.md) reads a sample or a live adapter run. [serve.py](../runtime/watch/serve.py) serves the data. [watch.js](../runtime/watch/watch.js) handles the timeline, playback and job details.
 - [Six-game monitor](../runtime/watch/live/README.md) can play the 29 recorded trial segments in groups. [monitor.py](../runtime/watch/live/monitor.py) serves the display, [stream_data.py](../runtime/watch/live/stream_data.py) reads samples and [current.js](../runtime/watch/live/current.js) renders each card. The trails connect recorded positions. They cannot recover every step between samples.
 - [Desktop cards](../runtime/watch/desktop/README.md) run inside the original operator app. [Pace scoring](../runtime/watch/desktop/pace-score.js) compares counts at the same game minute. Use the six-game monitor above to view the recorded trials on a new machine.

@@ -51,6 +51,7 @@ def main():
         "agent",
         "evidence",
         "checkpoints",
+        "concurrency",
     ):
         print(f"Testing {suite}", flush=True)
         run(*python, "-m", "unittest", "discover", "-s", suite)

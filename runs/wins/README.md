@@ -4,7 +4,15 @@ A scripted engineer played continuously from the starting world through Factorio
 
 [Open the report](../replays/zaspar/report.html) · [Victory event](../replays/zaspar/continuous/ascent.jsonl) · [Final receipt](../replays/zaspar/continuous/last-action.json) · [Timeline](../replays/zaspar/continuous/timeline.csv)
 
+## How many wins are recorded?
+
+The [launch audit](launch-audit.md) covers 6,493 experiment folders across ten monitored locations. Of 29 victory events, one came from the initial practice save. The other 28 came from one late checkpoint. See [the 29 records](launches.csv).
+
+The operator's full-win indicator checks the current continuous-run receipt. It can only show zero or one. The audit checked all available launch events independently of that indicator.
+
 ## What else reached a launch?
+
+The two displayed batches are selected comparisons. Additional repeats and incomplete receipts appear in the audit.
 
 | Experiment | Launches | Starting condition |
 | --- | ---: | --- |

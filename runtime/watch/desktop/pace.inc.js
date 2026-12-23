@@ -49,7 +49,7 @@ const atHour = (t) =>
 function phaseAt(r, a, t, review) {
   if (r.type === "Guest") return Math.min(4, five.filter((e) => e[2] < t).length);
   const s = review ? {} : r.stats || {};
-  if (s.LDS || s.Processors || s.Yellow || s.Purple || s.Parts) return 4;
+  if (s.LDS || s.Processors || s.Yellow || s.PurpleMade || s.Purple || s.Parts) return 4;
   if (s.Blue || a?.us?.blue) return 3;
   if (s.Green || s.GreenMade || a?.us?.greenUsed) return 2;
   if (s.Installed || r.splits?.some((e) => e.us <= t && e.label === "Electric drill #1")) return 1;
@@ -220,16 +220,15 @@ function summarizeRace(box) {
       detail,
       "p",
       "",
-      snapshot.seats.reason +
-        " limits concurrency to " +
-        snapshot.seats.cap +
-        " of 6. The scheduler increases capacity as the Mac recovers.",
+      /memory/i.test(snapshot.seats.reason)
+        ? "At a memory warning the scheduler admits up to four games when swap traffic is low. Heavy swapping cuts new starts to one and critical pressure pauses them. Normal capacity recovers gradually to six."
+        : snapshot.seats.reason + " limits this batch to " + snapshot.seats.cap + " games.",
     );
   el(
     detail,
     "p",
     "",
-    "Pace compares counts at the same game minute. Zaspar sets the reference at 100%. Green means matched or ahead. Amber starts at 85%, orange at 50%, and coral is below 50%. The measure advances from iron plates to green packs used, then blue packs used. A score is not a win probability.",
+    "The bars compare the same game minute on one shared scale. Green means matched or ahead. Amber, orange and coral mark progressively larger shortfalls. The measure advances from iron plates made to green packs used, then blue packs used.",
   );
   el(
     detail,
@@ -275,13 +274,12 @@ function raceBar() {
   const hr = hist.hour || snapshot.lastHour || {};
   const status = $("sync");
   const chats = activeChats();
-  const capacity = /memory/i.test(seats.reason) ? "RAM limit " : "Limit ";
-  const msg =
-    n +
-    " live · " +
-    queued +
-    " queued" +
-    (seats.reason && Number.isInteger(seats.cap) ? " · " + capacity + seats.cap + "/6" : "");
+  const capacity = /memory/i.test(seats.reason)
+    ? "RAM pressure"
+    : seats.reason && Number.isInteger(seats.cap)
+      ? "Limit " + seats.cap + "/6"
+      : "";
+  const msg = n + " live · " + queued + " queued" + (capacity ? " · " + capacity : "");
   label(status, stale ? "Offline · last readings" : msg);
   status.title =
     (seats.reason ? seats.reason + " · " : "") +
@@ -305,7 +303,7 @@ function raceBar() {
     "goal",
     "Full wins",
     amount(hist.wins ?? (full ? 1 : null)),
-    "Only wins from the original start count. Open verified replays.",
+    "The verified full practice run started at the opening. Checkpoint launches are counted separately.",
     () => link.click(),
   );
   const endingBatch = (won, total) =>
@@ -345,16 +343,14 @@ function raceBar() {
   if (!cell.querySelector(".targetRatio")) {
     const badge = el(cell, "span", "targetRatio");
     el(badge, "span");
-    el(badge, "i");
   }
   label(cell.querySelector("small"), "Blue packs used by 72 min");
   label(
     cell.querySelector("b"),
-    score ? "Our best " + amount(score.us) + " vs " + amount(target) : "—",
+    score ? "Best " + amount(score.us) + " vs Zaspar " + amount(target) : "—",
   );
   const badge = cell.querySelector(".targetRatio");
-  label(badge.firstChild, score ? score.text + " of Zaspar" : "No sample");
-  badge.style.setProperty("--score", Math.min(100, score?.percent || 0) + "%");
+  label(badge.firstChild, score ? score.text : "No sample");
   badge.dataset.pace = score?.tone || "unknown";
   cell.title =
     "Best verified blue packs used by minute 72 vs Zaspar." +

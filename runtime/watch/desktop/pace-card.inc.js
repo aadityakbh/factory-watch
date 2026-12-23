@@ -11,25 +11,31 @@ function makeScore(c) {
   const row = c.op.parentNode;
   c.node.classList.add("paced");
   row.classList.add("reflection", "paceScore");
-  c.op.replaceChildren();
-  c.reading = el(c.op, "span", "readout");
-  c.direction = el(c.op, "span", "distance");
   c.sub.replaceChildren();
   c.sub.className = "matchLabel";
   c.match = el(c.sub, "span", "matchName");
-  c.rival = el(c.sub, "span", "matchRival", "Pace vs Zaspar");
-  c.gauge = el(row, "span", "gauge");
-  c.ink = el(c.gauge, "span", "ink");
-  c.gauge.setAttribute("aria-hidden", "true");
+  c.direction = el(c.sub, "span", "distance");
+  c.op.replaceChildren();
+  c.op.classList.add("countBars");
+  function series(name, key) {
+    const line = el(c.op, "span", "countRow " + key);
+    el(line, "span", "seriesName", name);
+    const gauge = el(line, "span", "gauge");
+    gauge.setAttribute("aria-hidden", "true");
+    const ink = el(gauge, "span", "ink");
+    const value = el(line, "span", "readout");
+    return { ink, value };
+  }
+  c.ours = series("Ours", "ours");
+  c.zaspar = series("Zaspar", "zaspar");
   c.node.querySelector(".engFoot button:last-of-type").title = "Run details, grades and decisions";
 }
 
 function clearScore(c, reason) {
   c.node.dataset.pace = "unknown";
   label(c.match, reason);
-  label(c.reading, "—");
   label(c.direction, "");
-  c.rival.hidden = c.gauge.hidden = true;
+  c.op.hidden = true;
   c.op.title = c.op.parentNode.title = reason;
   c.op.parentNode.setAttribute("aria-label", reason + ". Open run details.");
 }
@@ -57,8 +63,10 @@ function activity(r) {
     if (reason === "approach") return "Stopped on approach";
     return why(r);
   }
+  const purple = r.stats?.PurpleMade ?? r.stats?.Purple;
+  if (Number.isSafeInteger(purple) && purple > 0) return amount(purple) + " purple made";
   if (r.state === "running" && r.move && !["done", "idle"].includes(r.phase)) {
-    const step = r.move.replace(/ at \(-?\d+, -?\d+\)$/, "");
+    const step = scienceLabel(r.move).replace(/ at \(-?\d+, -?\d+\)$/, "");
     if (step.length <= 28) return step;
   }
   const description = statusLine(r);
@@ -67,7 +75,7 @@ function activity(r) {
 }
 
 function paceCard(c, r, a, t, e) {
-  if (!c.gauge) makeScore(c);
+  if (!c.ours) makeScore(c);
   const review = !!c.rate;
   const mode = stale ? "stale" : review ? "replay" : r.state;
   const status = runStatus(r, review);
@@ -76,7 +84,10 @@ function paceCard(c, r, a, t, e) {
     c.captionSplit = e;
     c.captionStatus = status;
     c.activity = activity(r);
-    c.meter.title = r.state === "cut" ? why(r) : [r.move, statusLine(r)].filter(Boolean).join(" · ");
+    c.meter.title =
+      r.state === "cut"
+        ? why(r)
+        : [scienceLabel(r.move), statusLine(r)].filter(Boolean).join(" · ");
     const owner = raceOwner(r);
     const labelName = r.name.replace(/-start$/, "").replace(/[-_]/g, " ");
     const runName = labelName.charAt(0).toUpperCase() + labelName.slice(1);
@@ -90,7 +101,8 @@ function paceCard(c, r, a, t, e) {
   label(c.meter, review ? "Replay · " + c.rate + "×" : c.activity);
   if (c.node.dataset.mode !== mode) c.node.dataset.mode = mode;
   chapter(c, r, a, t);
-  if (c.lastScoreSample === match && c.lastScoreStatus === status && c.lastScoreId === c.d.id) return;
+  if (c.lastScoreSample === match && c.lastScoreStatus === status && c.lastScoreId === c.d.id)
+    return;
   c.lastScoreSample = match;
   c.lastScoreStatus = status;
   c.lastScoreId = c.d.id;
@@ -107,13 +119,15 @@ function paceCard(c, r, a, t, e) {
   // completed trial gets a colored bar. Never assign a zero to a missing sample.
   const last = r.state === "cut" && !review;
   c.node.dataset.pace = last ? "unknown" : g.tone;
-  label(c.match, (last ? "Last · " : "") + metricNames[g.k] + " · " + match.minute + "m");
-  label(c.reading, amount(g.us) + " vs " + amount(g.ref));
+  label(c.match, metricNames[g.k] + " · " + match.minute + " min");
   label(c.direction, g.text);
-  c.rival.hidden = c.gauge.hidden = false;
-  c.ink.style.width = Math.min(100, g.percent) + "%";
+  label(c.ours.value, amount(g.us));
+  label(c.zaspar.value, amount(g.ref));
+  c.ours.ink.style.width = 100 * g.ourWidth + "%";
+  c.zaspar.ink.style.width = 100 * g.refWidth + "%";
+  c.op.hidden = false;
   const title =
-    (last ? "Stopped early. " : "") + g.detail + ". " + g.text + " of Zaspar. " + trend(r, match);
+    (last ? "Stopped early. " : "") + g.detail + " · " + g.text + " vs Zaspar. " + trend(r, match);
   c.op.title = title;
   c.op.parentNode.title = title;
   c.op.parentNode.setAttribute("aria-label", title + " Open run details.");
@@ -144,12 +158,12 @@ function explainPace(box, r) {
     statusLine(r) + " · " + proof(r) + (r.target ? " · Test ends at " + clock(r.target * 60) : ""),
   );
   if (g) {
-    el(p, "b", "", g.detail + " · " + g.text + " of Zaspar");
+    el(p, "b", "", g.detail + " · " + g.text + " vs Zaspar");
     el(
       p,
       "p",
       "muted",
-      "The bar compares cumulative counts at the same game minute. Zaspar sets the measure, starting with iron, then green packs used, then blue packs used. Gray shows the last reading before a stop.",
+      "Both bars compare cumulative counts at the same game minute. Zaspar sets the measure, starting with iron, then green packs used, then blue packs used. Gray shows the last reading before a stop.",
     );
   } else if (r.infrastructure || r.type === "Guest") {
     el(p, "p", "muted", "Excluded from the practice comparison with Zaspar.");
@@ -158,7 +172,7 @@ function explainPace(box, r) {
       p,
       "p",
       "muted",
-      "No matching count for Zaspar’s game minute. This run has no pace score yet.",
+      "No matching count for Zaspar’s game minute. The comparison is unavailable.",
     );
   }
   if (o && Number.isFinite(o.donePct)) {
@@ -203,7 +217,12 @@ function explainPace(box, r) {
       );
   }
   if (a?.total) {
-    el(p, "h4", "", "Move grades · " + amount(a.evaluated) + " of " + amount(a.total) + " assessed");
+    el(
+      p,
+      "h4",
+      "",
+      "Move grades · " + amount(a.evaluated) + " of " + amount(a.total) + " assessed",
+    );
     const wrap = el(p, "div", "gradeTable");
     for (const [i, n] of a.counts.entries()) {
       const cell = el(wrap, "span", "");
@@ -222,7 +241,7 @@ function explainPace(box, r) {
     el(details, "summary", "", "View " + recent.length + " recent moves and reasons");
     for (const e of recent) {
       const entry = el(details, "div", "receiptEntry");
-      el(entry, "b", "", inGame(e.tick) + " · #" + amount(e.step + 1) + " " + e.move);
+      el(entry, "b", "", inGame(e.tick) + " · #" + amount(e.step + 1) + " " + scienceLabel(e.move));
       el(entry, "p", "", gradeTitle[e.level] + " · " + e.reason);
       if (e.evidence) el(entry, "small", "", e.evidence);
     }

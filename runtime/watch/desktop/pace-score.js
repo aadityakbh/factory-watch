@@ -1,5 +1,5 @@
-// Counts at the same game minute. Zaspar sets the measure, even if the
-// practice run has not reported that measure yet.
+// Compare cumulative counts at the same game minute. The reference picks
+// the measure even when the practice run has not reported that count yet.
 function paceScore(sample) {
   if (!Number.isFinite(sample?.minute) || sample.minute < 0) return null;
   const k = ["blueUsed", "greenUsed", "iron"].find(
@@ -9,17 +9,11 @@ function paceScore(sample) {
   const us = sample.us?.[k],
     ref = sample.zaspar[k];
   if (!Number.isSafeInteger(us) || us < 0) return null;
-  const percent = (100 * us) / ref;
-  // Keep rounding from making a near miss look like a matched target.
-  const rounded = +percent.toFixed(1);
+  const diff = us - ref;
   const text =
-    rounded === 0 && us
-      ? "<0.1%"
-      : rounded === 100 && us !== ref
-        ? us < ref
-          ? "<100%"
-          : ">100%"
-        : rounded + "%";
-  const tone = us >= ref ? "good" : percent >= 85 ? "close" : percent >= 50 ? "behind" : "low";
-  return { k, us, ref, percent, text, tone };
+    diff === 0 ? "Even" : Math.abs(diff).toLocaleString("en-US") + (diff > 0 ? " more" : " fewer");
+  const ratio = us / ref;
+  const tone = ratio >= 1 ? "good" : ratio >= 0.85 ? "close" : ratio >= 0.5 ? "behind" : "low";
+  const maximum = Math.max(us, ref);
+  return { k, us, ref, diff, text, tone, ourWidth: us / maximum, refWidth: ref / maximum };
 }
