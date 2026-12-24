@@ -1,0 +1,21 @@
+{
+  "README.md": "c4cd31e36f465dcfcb1c0388bd6b42b85f569cd2ccb13bcec5de9d5010f5f5f1",
+  "anvil.jsonl.gz": "aaf52870ee48df0d60bd42ca8c9292e064a409a73e333eb25456e72b35d54a8b",
+  "comparison.json": "10a0d189ff586f31cd2d486cfb35cb2a87a24e0fb40d39d6d37f2938412bee2b",
+  "freight-bounds.json": "aa3325ff5bea484bc6496289bf8afe01cd297df20405d229d020a32d193694ae",
+  "limit64-permutation.json": "f80cf6557a1cfeeaba218755564a52a1c36ff05ea4a11051bc5a07cb7740ca9a",
+  "limit72-permutation.json": "c172366abc1dd386ae09e9f4b3fd1f272d4b5bbaa5893481bcff165a964268e9",
+  "local-permutation.json": "136a73bb93d40e4b65c33458875d090fb4aa5865e462890332cf0c3b728fb41b",
+  "recipes.json": "19ae9a449f4220637b50d7d145daffd7647d50e7ec0a8a6412592d152638db16",
+  "robot-v1/README.md": "a2f7c621733bdc7685991169addfa7c7ca787076e6e5956d616e043558f75cd4",
+  "robot-v1/bill.json": "8a0b79500a5d263ad9e5c1830bf5759c9dfcda508046ff27d2207e7a908363b5",
+  "robot-v1/flow.py": "8b8c734711de736908d02d3540df2e8e2070e49ba8d636ca0c4452b36f43dfe9",
+  "robot-v1/manual-line.json": "bbb57f6b6070c0126530463dee209c2ba20134056a858dd3812a3d1791d3a827",
+  "robot-v1/stationary.lua": "abc5818e84598b9870b51a3dad8f7fcac4072bd094d12c6236282e834b8e9cc3",
+  "robot-v1/test.lua": "58dccc7182e4116573011105f7d00943f9e921c0c29f91c278c17810018c4fe0",
+  "stacks.json": "93e4f23f21183e246fde87562965b9de8301f39f31c75b432459d891722b5d6f",
+  "start.json": "028040f4564598773e21942de58d4d595f474022ab82556948f2d4abbc08f855",
+  "steam-permutation.json": "62aa1d087fd9cc3e00e7c5ac7e3b867585951f862454dc322570d6fad291791c",
+  "terminal-routes.json": "234a2dc80af8bf53be1222d0769c409eb3bc905fa2e3a80428e244247af52539",
+  "verify_transport.py": "fae2cbacc0c93d1381cfac62dc4bff6d4492549f9a97336a19ab1ed98848c110"
+}

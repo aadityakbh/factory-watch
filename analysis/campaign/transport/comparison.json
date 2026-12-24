@@ -1,0 +1,1961 @@
+[
+  {
+    "id": "checkpoint-zl9wy490",
+    "sha": "aefed1208a99c965bdf7af2f0dba7fda26e0491faec8e3f999895be10c94e288",
+    "label": "zp-wire6-open-a",
+    "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+    "nativeStart": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+    "driver": [
+      "6384c2a5a970fcf678606598dc413af32e3ba94919ef97feedb084f63df7f19d",
+      "5d995571e6c9e8c82b6ba141a56abd935eca54cf04fe84c1e59954ab096a4e54"
+    ],
+    "certified": false,
+    "orders": 115469,
+    "accepted": 115469,
+    "last": 25239,
+    "tick": 3871384,
+    "first": 0,
+    "launch": null,
+    "launchOrder": 115468,
+    "hand": {
+      "status": "cannot fit",
+      "orders": 115469,
+      "startTick": 751,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 7445101,
+      "handSeconds": 124072.5,
+      "lastBarrier": 112301,
+      "unconfirmedSeconds": 4282.0,
+      "forcedByItem": {
+        "electronic-circuit": 32629.5,
+        "low-density-structure": 28380,
+        "copper-cable": 16399.0,
+        "piercing-rounds-magazine": 8460,
+        "productivity-module": 8010,
+        "flying-robot-frame": 6680,
+        "pipe": 4075.5,
+        "rail": 4005.0,
+        "iron-gear-wheel": 3732.0,
+        "inserter": 2934.5,
+        "electric-furnace": 2670,
+        "firearm-magazine": 2334,
+        "transport-belt": 1509.5,
+        "gun-turret": 1168,
+        "automation-science-pack": 675,
+        "electric-mining-drill": 114,
+        "burner-mining-drill": 66,
+        "logistic-science-pack": 48,
+        "chemical-plant": 30,
+        "rocket-silo": 30,
+        "small-electric-pole": 23.5,
+        "oil-refinery": 16,
+        "storage-tank": 15,
+        "pipe-to-ground": 14.5,
+        "lab": 12,
+        "pumpjack": 10,
+        "assembling-machine-1": 7.5,
+        "iron-chest": 7.5,
+        "medium-electric-pole": 5.5,
+        "assembling-machine-2": 4.0,
+        "light-armor": 3,
+        "steam-engine": 1.0,
+        "offshore-pump": 1.0,
+        "burner-inserter": 1.0,
+        "boiler": 0.5,
+        "wooden-chest": 0.5
+      }
+    },
+    "allStands": {
+      "transfers": 115469,
+      "stands": 106925,
+      "unknownStands": 8544,
+      "distanceFloorTiles": 497363,
+      "minimumTicks": 2088705,
+      "remainingTicksToBeat": 425967,
+      "remainingTicksToCap": 539249,
+      "rulesOutRecord": true,
+      "rulesOut150": true,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 69594
+        },
+        {
+          "before": "copper-plate",
+          "after": "coal",
+          "tiles": 30024
+        },
+        {
+          "before": "iron-plate",
+          "after": "coal",
+          "tiles": 23568
+        },
+        {
+          "before": "engine-unit",
+          "after": "engine-unit",
+          "tiles": 17552
+        },
+        {
+          "before": "chemical-science-pack",
+          "after": "chemical-science-pack",
+          "tiles": 16669
+        },
+        {
+          "before": "sulfur",
+          "after": "automation-science-pack",
+          "tiles": 16591
+        },
+        {
+          "before": "advanced-circuit",
+          "after": "stone-brick",
+          "tiles": 15630
+        },
+        {
+          "before": "electric-furnace",
+          "after": "coal",
+          "tiles": 15621
+        }
+      ]
+    },
+    "transfer": {
+      "transfers": 105846,
+      "stands": 105790,
+      "unknownStands": 56,
+      "distanceFloorTiles": 493349,
+      "minimumTicks": 2071624,
+      "remainingTicksToBeat": 425967,
+      "remainingTicksToCap": 539249,
+      "rulesOutRecord": true,
+      "rulesOut150": true,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 70526
+        },
+        {
+          "before": "copper-plate",
+          "after": "coal",
+          "tiles": 30078
+        },
+        {
+          "before": "iron-plate",
+          "after": "coal",
+          "tiles": 24621
+        },
+        {
+          "before": "engine-unit",
+          "after": "engine-unit",
+          "tiles": 17584
+        },
+        {
+          "before": "chemical-science-pack",
+          "after": "chemical-science-pack",
+          "tiles": 16669
+        },
+        {
+          "before": "sulfur",
+          "after": "automation-science-pack",
+          "tiles": 16591
+        },
+        {
+          "before": "advanced-circuit",
+          "after": "stone-brick",
+          "tiles": 15630
+        },
+        {
+          "before": "electric-furnace",
+          "after": "coal",
+          "tiles": 15621
+        }
+      ]
+    },
+    "count": {
+      "firearm-magazine": 459,
+      "iron-plate": 17873,
+      "coal": 17091,
+      "copper-plate": 14926,
+      "automation-science-pack": 4601,
+      "iron-gear-wheel": 1541,
+      "steel-plate": 7454,
+      "inserter": 518,
+      "transport-belt": 518,
+      "logistic-science-pack": 4460,
+      "pipe": 836,
+      "engine-unit": 3716,
+      "stone": 1172,
+      "stone-brick": 596,
+      "plastic-bar": 6382,
+      "electronic-circuit": 2991,
+      "copper-cable": 2359,
+      "advanced-circuit": 5106,
+      "sulfur": 3473,
+      "chemical-science-pack": 3336,
+      "battery": 168,
+      "processing-unit": 1122,
+      "electric-engine-unit": 291,
+      "flying-robot-frame": 167,
+      "low-density-structure": 434,
+      "utility-science-pack": 835,
+      "electric-furnace": 267,
+      "productivity-module": 267,
+      "rail": 267,
+      "production-science-pack": 1335,
+      "solid-fuel": 4,
+      "rocket-fuel": 204,
+      "piercing-rounds-magazine": 927,
+      "iron-ore": 20,
+      "concrete": 130
+    },
+    "boilers": [
+      [
+        [
+          [
+            8,
+            -81
+          ],
+          "chemical-plant"
+        ],
+        885
+      ],
+      [
+        [
+          [
+            47,
+            -72
+          ],
+          "stone-furnace"
+        ],
+        752
+      ],
+      [
+        [
+          [
+            24,
+            -72
+          ],
+          "stone-furnace"
+        ],
+        638
+      ],
+      [
+        [
+          [
+            47,
+            -69
+          ],
+          "stone-furnace"
+        ],
+        519
+      ],
+      [
+        [
+          [
+            47,
+            -66
+          ],
+          "stone-furnace"
+        ],
+        516
+      ],
+      [
+        [
+          [
+            24,
+            -74
+          ],
+          "stone-furnace"
+        ],
+        390
+      ],
+      [
+        [
+          [
+            24,
+            -76
+          ],
+          "stone-furnace"
+        ],
+        388
+      ],
+      [
+        [
+          [
+            22,
+            -72
+          ],
+          "stone-furnace"
+        ],
+        386
+      ],
+      [
+        [
+          [
+            -7,
+            -72
+          ],
+          "stone-furnace"
+        ],
+        378
+      ],
+      [
+        [
+          [
+            -7,
+            -69
+          ],
+          "stone-furnace"
+        ],
+        360
+      ],
+      [
+        [
+          [
+            -7,
+            -75
+          ],
+          "stone-furnace"
+        ],
+        360
+      ]
+    ]
+  },
+  {
+    "id": "checkpoint-piwm_1az",
+    "sha": "aefed1208a99c965bdf7af2f0dba7fda26e0491faec8e3f999895be10c94e288",
+    "label": "zs67-wire6",
+    "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+    "nativeStart": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+    "driver": [
+      "6384c2a5a970fcf678606598dc413af32e3ba94919ef97feedb084f63df7f19d",
+      "5d995571e6c9e8c82b6ba141a56abd935eca54cf04fe84c1e59954ab096a4e54"
+    ],
+    "certified": false,
+    "orders": 115469,
+    "accepted": 115469,
+    "last": 26751,
+    "tick": 4057960,
+    "first": 0,
+    "launch": null,
+    "launchOrder": 115468,
+    "hand": {
+      "status": "cannot fit",
+      "orders": 115469,
+      "startTick": 751,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 7445101,
+      "handSeconds": 124072.5,
+      "lastBarrier": 112301,
+      "unconfirmedSeconds": 4282.0,
+      "forcedByItem": {
+        "electronic-circuit": 32629.5,
+        "low-density-structure": 28380,
+        "copper-cable": 16399.0,
+        "piercing-rounds-magazine": 8460,
+        "productivity-module": 8010,
+        "flying-robot-frame": 6680,
+        "pipe": 4075.5,
+        "rail": 4005.0,
+        "iron-gear-wheel": 3732.0,
+        "inserter": 2934.5,
+        "electric-furnace": 2670,
+        "firearm-magazine": 2334,
+        "transport-belt": 1509.5,
+        "gun-turret": 1168,
+        "automation-science-pack": 675,
+        "electric-mining-drill": 114,
+        "burner-mining-drill": 66,
+        "logistic-science-pack": 48,
+        "chemical-plant": 30,
+        "rocket-silo": 30,
+        "small-electric-pole": 23.5,
+        "oil-refinery": 16,
+        "storage-tank": 15,
+        "pipe-to-ground": 14.5,
+        "lab": 12,
+        "pumpjack": 10,
+        "assembling-machine-1": 7.5,
+        "iron-chest": 7.5,
+        "medium-electric-pole": 5.5,
+        "assembling-machine-2": 4.0,
+        "light-armor": 3,
+        "steam-engine": 1.0,
+        "offshore-pump": 1.0,
+        "burner-inserter": 1.0,
+        "boiler": 0.5,
+        "wooden-chest": 0.5
+      }
+    },
+    "allStands": {
+      "transfers": 115469,
+      "stands": 106925,
+      "unknownStands": 8544,
+      "distanceFloorTiles": 497363,
+      "minimumTicks": 2088705,
+      "remainingTicksToBeat": 425967,
+      "remainingTicksToCap": 539249,
+      "rulesOutRecord": true,
+      "rulesOut150": true,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 69594
+        },
+        {
+          "before": "copper-plate",
+          "after": "coal",
+          "tiles": 30024
+        },
+        {
+          "before": "iron-plate",
+          "after": "coal",
+          "tiles": 23568
+        },
+        {
+          "before": "engine-unit",
+          "after": "engine-unit",
+          "tiles": 17552
+        },
+        {
+          "before": "chemical-science-pack",
+          "after": "chemical-science-pack",
+          "tiles": 16669
+        },
+        {
+          "before": "sulfur",
+          "after": "automation-science-pack",
+          "tiles": 16591
+        },
+        {
+          "before": "advanced-circuit",
+          "after": "stone-brick",
+          "tiles": 15630
+        },
+        {
+          "before": "electric-furnace",
+          "after": "coal",
+          "tiles": 15621
+        }
+      ]
+    },
+    "transfer": {
+      "transfers": 105846,
+      "stands": 105790,
+      "unknownStands": 56,
+      "distanceFloorTiles": 493349,
+      "minimumTicks": 2071624,
+      "remainingTicksToBeat": 425967,
+      "remainingTicksToCap": 539249,
+      "rulesOutRecord": true,
+      "rulesOut150": true,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 70526
+        },
+        {
+          "before": "copper-plate",
+          "after": "coal",
+          "tiles": 30078
+        },
+        {
+          "before": "iron-plate",
+          "after": "coal",
+          "tiles": 24621
+        },
+        {
+          "before": "engine-unit",
+          "after": "engine-unit",
+          "tiles": 17584
+        },
+        {
+          "before": "chemical-science-pack",
+          "after": "chemical-science-pack",
+          "tiles": 16669
+        },
+        {
+          "before": "sulfur",
+          "after": "automation-science-pack",
+          "tiles": 16591
+        },
+        {
+          "before": "advanced-circuit",
+          "after": "stone-brick",
+          "tiles": 15630
+        },
+        {
+          "before": "electric-furnace",
+          "after": "coal",
+          "tiles": 15621
+        }
+      ]
+    },
+    "count": {
+      "firearm-magazine": 459,
+      "iron-plate": 17873,
+      "coal": 17091,
+      "copper-plate": 14926,
+      "automation-science-pack": 4601,
+      "iron-gear-wheel": 1541,
+      "steel-plate": 7454,
+      "inserter": 518,
+      "transport-belt": 518,
+      "logistic-science-pack": 4460,
+      "pipe": 836,
+      "engine-unit": 3716,
+      "stone": 1172,
+      "stone-brick": 596,
+      "plastic-bar": 6382,
+      "electronic-circuit": 2991,
+      "copper-cable": 2359,
+      "advanced-circuit": 5106,
+      "sulfur": 3473,
+      "chemical-science-pack": 3336,
+      "battery": 168,
+      "processing-unit": 1122,
+      "electric-engine-unit": 291,
+      "flying-robot-frame": 167,
+      "low-density-structure": 434,
+      "utility-science-pack": 835,
+      "electric-furnace": 267,
+      "productivity-module": 267,
+      "rail": 267,
+      "production-science-pack": 1335,
+      "solid-fuel": 4,
+      "rocket-fuel": 204,
+      "piercing-rounds-magazine": 927,
+      "iron-ore": 20,
+      "concrete": 130
+    },
+    "boilers": [
+      [
+        [
+          [
+            8,
+            -81
+          ],
+          "chemical-plant"
+        ],
+        885
+      ],
+      [
+        [
+          [
+            47,
+            -72
+          ],
+          "stone-furnace"
+        ],
+        752
+      ],
+      [
+        [
+          [
+            24,
+            -72
+          ],
+          "stone-furnace"
+        ],
+        638
+      ],
+      [
+        [
+          [
+            47,
+            -69
+          ],
+          "stone-furnace"
+        ],
+        519
+      ],
+      [
+        [
+          [
+            47,
+            -66
+          ],
+          "stone-furnace"
+        ],
+        516
+      ],
+      [
+        [
+          [
+            24,
+            -74
+          ],
+          "stone-furnace"
+        ],
+        390
+      ],
+      [
+        [
+          [
+            24,
+            -76
+          ],
+          "stone-furnace"
+        ],
+        388
+      ],
+      [
+        [
+          [
+            22,
+            -72
+          ],
+          "stone-furnace"
+        ],
+        386
+      ],
+      [
+        [
+          [
+            -7,
+            -72
+          ],
+          "stone-furnace"
+        ],
+        378
+      ],
+      [
+        [
+          [
+            -7,
+            -69
+          ],
+          "stone-furnace"
+        ],
+        360
+      ],
+      [
+        [
+          [
+            -7,
+            -75
+          ],
+          "stone-furnace"
+        ],
+        360
+      ]
+    ]
+  },
+  {
+    "id": "checkpoint-d041vetb",
+    "sha": "44cbc632dded0242944bae2691d700d34cf2a8090c0dd9bedec7c17871aa7358",
+    "label": "watch-zs-three-cells",
+    "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+    "nativeStart": "e2ee55bcca0c89076cd64fd84aa7778982d2321069df8a46495860cfab08a6fd",
+    "driver": [
+      "8311d5afb84bf9745ad0c42021bf18b6c35cffff60a1fa896542e6d82389b2a9",
+      "9ddf8ef9d2ea7410aac66824a45ba9d7cf2dbc5bf94f445f68afcff071385aa3"
+    ],
+    "certified": false,
+    "orders": 115470,
+    "accepted": 115470,
+    "last": 115469,
+    "tick": 18295152,
+    "first": 115251,
+    "launch": {
+      "order_tick": 18293902,
+      "launch_tick": 18295064,
+      "silo": 10844,
+      "finished": true,
+      "finished_now": false,
+      "continuing": true,
+      "rockets": 1
+    },
+    "launchOrder": 115469,
+    "hand": {
+      "status": "cannot fit",
+      "orders": 115470,
+      "startTick": 751,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 7445101,
+      "handSeconds": 124072.5,
+      "lastBarrier": 112301,
+      "unconfirmedSeconds": 4282.0,
+      "forcedByItem": {
+        "electronic-circuit": 32629.5,
+        "low-density-structure": 28380,
+        "copper-cable": 16399.0,
+        "piercing-rounds-magazine": 8460,
+        "productivity-module": 8010,
+        "flying-robot-frame": 6680,
+        "pipe": 4075.5,
+        "rail": 4005.0,
+        "iron-gear-wheel": 3732.0,
+        "inserter": 2934.5,
+        "electric-furnace": 2670,
+        "firearm-magazine": 2334,
+        "transport-belt": 1509.5,
+        "gun-turret": 1168,
+        "automation-science-pack": 675,
+        "electric-mining-drill": 114,
+        "burner-mining-drill": 66,
+        "logistic-science-pack": 48,
+        "chemical-plant": 30,
+        "rocket-silo": 30,
+        "small-electric-pole": 23.5,
+        "oil-refinery": 16,
+        "storage-tank": 15,
+        "pipe-to-ground": 14.5,
+        "lab": 12,
+        "pumpjack": 10,
+        "assembling-machine-1": 7.5,
+        "iron-chest": 7.5,
+        "medium-electric-pole": 5.5,
+        "assembling-machine-2": 4.0,
+        "light-armor": 3,
+        "steam-engine": 1.0,
+        "offshore-pump": 1.0,
+        "burner-inserter": 1.0,
+        "boiler": 0.5,
+        "wooden-chest": 0.5
+      }
+    },
+    "allStands": {
+      "transfers": 115470,
+      "stands": 106926,
+      "unknownStands": 8544,
+      "distanceFloorTiles": 497218,
+      "minimumTicks": 2088131,
+      "remainingTicksToBeat": 425967,
+      "remainingTicksToCap": 539249,
+      "rulesOutRecord": true,
+      "rulesOut150": true,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 69594
+        },
+        {
+          "before": "copper-plate",
+          "after": "coal",
+          "tiles": 30024
+        },
+        {
+          "before": "iron-plate",
+          "after": "coal",
+          "tiles": 23568
+        },
+        {
+          "before": "engine-unit",
+          "after": "engine-unit",
+          "tiles": 17552
+        },
+        {
+          "before": "chemical-science-pack",
+          "after": "chemical-science-pack",
+          "tiles": 16669
+        },
+        {
+          "before": "sulfur",
+          "after": "automation-science-pack",
+          "tiles": 16591
+        },
+        {
+          "before": "advanced-circuit",
+          "after": "stone-brick",
+          "tiles": 15630
+        },
+        {
+          "before": "electric-furnace",
+          "after": "coal",
+          "tiles": 15621
+        }
+      ]
+    },
+    "transfer": {
+      "transfers": 105847,
+      "stands": 105791,
+      "unknownStands": 56,
+      "distanceFloorTiles": 493204,
+      "minimumTicks": 2071050,
+      "remainingTicksToBeat": 425967,
+      "remainingTicksToCap": 539249,
+      "rulesOutRecord": true,
+      "rulesOut150": true,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 70526
+        },
+        {
+          "before": "copper-plate",
+          "after": "coal",
+          "tiles": 30078
+        },
+        {
+          "before": "iron-plate",
+          "after": "coal",
+          "tiles": 24621
+        },
+        {
+          "before": "engine-unit",
+          "after": "engine-unit",
+          "tiles": 17584
+        },
+        {
+          "before": "chemical-science-pack",
+          "after": "chemical-science-pack",
+          "tiles": 16669
+        },
+        {
+          "before": "sulfur",
+          "after": "automation-science-pack",
+          "tiles": 16591
+        },
+        {
+          "before": "advanced-circuit",
+          "after": "stone-brick",
+          "tiles": 15630
+        },
+        {
+          "before": "electric-furnace",
+          "after": "coal",
+          "tiles": 15621
+        }
+      ]
+    },
+    "count": {
+      "firearm-magazine": 459,
+      "iron-plate": 17873,
+      "coal": 17091,
+      "copper-plate": 14926,
+      "automation-science-pack": 4601,
+      "iron-gear-wheel": 1541,
+      "steel-plate": 7454,
+      "inserter": 518,
+      "transport-belt": 518,
+      "logistic-science-pack": 4460,
+      "pipe": 836,
+      "engine-unit": 3716,
+      "stone": 1172,
+      "stone-brick": 596,
+      "plastic-bar": 6382,
+      "electronic-circuit": 2991,
+      "copper-cable": 2359,
+      "advanced-circuit": 5107,
+      "sulfur": 3473,
+      "chemical-science-pack": 3336,
+      "battery": 168,
+      "processing-unit": 1122,
+      "electric-engine-unit": 291,
+      "flying-robot-frame": 167,
+      "low-density-structure": 434,
+      "utility-science-pack": 835,
+      "electric-furnace": 267,
+      "productivity-module": 267,
+      "rail": 267,
+      "production-science-pack": 1335,
+      "solid-fuel": 4,
+      "rocket-fuel": 204,
+      "piercing-rounds-magazine": 927,
+      "iron-ore": 20,
+      "concrete": 130
+    },
+    "boilers": [
+      [
+        [
+          [
+            8,
+            -81
+          ],
+          "chemical-plant"
+        ],
+        885
+      ],
+      [
+        [
+          [
+            47,
+            -72
+          ],
+          "stone-furnace"
+        ],
+        752
+      ],
+      [
+        [
+          [
+            24,
+            -72
+          ],
+          "stone-furnace"
+        ],
+        638
+      ],
+      [
+        [
+          [
+            47,
+            -69
+          ],
+          "stone-furnace"
+        ],
+        519
+      ],
+      [
+        [
+          [
+            47,
+            -66
+          ],
+          "stone-furnace"
+        ],
+        516
+      ],
+      [
+        [
+          [
+            24,
+            -74
+          ],
+          "stone-furnace"
+        ],
+        390
+      ],
+      [
+        [
+          [
+            24,
+            -76
+          ],
+          "stone-furnace"
+        ],
+        388
+      ],
+      [
+        [
+          [
+            22,
+            -72
+          ],
+          "stone-furnace"
+        ],
+        386
+      ],
+      [
+        [
+          [
+            -7,
+            -72
+          ],
+          "stone-furnace"
+        ],
+        378
+      ],
+      [
+        [
+          [
+            -7,
+            -69
+          ],
+          "stone-furnace"
+        ],
+        360
+      ],
+      [
+        [
+          [
+            -7,
+            -75
+          ],
+          "stone-furnace"
+        ],
+        360
+      ]
+    ]
+  },
+  {
+    "id": "checkpoint-aejxfkeu",
+    "sha": "1e7495d472d2f9d9a1ec36b6f95eaebe6dcd4ed0b597e8b1eed06984dc819417",
+    "label": "zs124-nearbank2924",
+    "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+    "nativeStart": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+    "driver": [
+      "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+      "1bd9d2b669b24efae9d5a538790796a0fce741203a636aaec34c5c183e214fcf"
+    ],
+    "certified": true,
+    "orders": 132735,
+    "accepted": 132735,
+    "last": 8263,
+    "tick": 357443,
+    "first": 0,
+    "launch": null,
+    "launchOrder": 132734,
+    "hand": {
+      "status": "cannot fit",
+      "orders": 132735,
+      "startTick": 751,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2022991,
+      "handSeconds": 33704.0,
+      "lastBarrier": 132619,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8910,
+        "iron-gear-wheel": 7056.0,
+        "rail": 4005.0,
+        "pipe": 3451.5,
+        "electric-furnace": 2670,
+        "inserter": 2562.5,
+        "iron-stick": 2005.5,
+        "transport-belt": 1143.5,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "electric-mining-drill": 214,
+        "advanced-circuit": 138,
+        "copper-cable": 91.5,
+        "lab": 78,
+        "burner-mining-drill": 72,
+        "steel-furnace": 72,
+        "small-electric-pole": 57.5,
+        "gun-turret": 56,
+        "automation-science-pack": 50,
+        "firearm-magazine": 50,
+        "electronic-circuit": 49.0,
+        "iron-chest": 42.5,
+        "assembling-machine-1": 38.5,
+        "chemical-plant": 35,
+        "oil-refinery": 24,
+        "assembling-machine-2": 21.0,
+        "production-science-pack": 21,
+        "pumpjack": 20,
+        "pipe-to-ground": 16.0,
+        "storage-tank": 12,
+        "steam-engine": 7.0,
+        "burner-inserter": 7.0,
+        "boiler": 3.5,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "offshore-pump": 1.0,
+        "long-handed-inserter": 0.5
+      }
+    },
+    "allStands": {
+      "transfers": 132735,
+      "stands": 125684,
+      "unknownStands": 7051,
+      "distanceFloorTiles": 1638792,
+      "minimumTicks": 6662815,
+      "remainingTicksToBeat": 425967,
+      "remainingTicksToCap": 539249,
+      "rulesOutRecord": true,
+      "rulesOut150": true,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 533834
+        },
+        {
+          "before": "copper-plate",
+          "after": "copper-plate",
+          "tiles": 133684
+        },
+        {
+          "before": "iron-plate",
+          "after": "coal",
+          "tiles": 92997
+        },
+        {
+          "before": "electronic-circuit",
+          "after": "electronic-circuit",
+          "tiles": 88062
+        },
+        {
+          "before": "iron-plate",
+          "after": "iron-plate",
+          "tiles": 82571
+        },
+        {
+          "before": "advanced-circuit",
+          "after": "advanced-circuit",
+          "tiles": 52828
+        },
+        {
+          "before": "steel-plate",
+          "after": "coal",
+          "tiles": 46770
+        },
+        {
+          "before": "electronic-circuit",
+          "after": "coal",
+          "tiles": 41958
+        }
+      ]
+    },
+    "transfer": {
+      "transfers": 124015,
+      "stands": 123995,
+      "unknownStands": 20,
+      "distanceFloorTiles": 1636412,
+      "minimumTicks": 6651699,
+      "remainingTicksToBeat": 425967,
+      "remainingTicksToCap": 539249,
+      "rulesOutRecord": true,
+      "rulesOut150": true,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 535134
+        },
+        {
+          "before": "copper-plate",
+          "after": "copper-plate",
+          "tiles": 133713
+        },
+        {
+          "before": "iron-plate",
+          "after": "coal",
+          "tiles": 93517
+        },
+        {
+          "before": "electronic-circuit",
+          "after": "electronic-circuit",
+          "tiles": 88062
+        },
+        {
+          "before": "iron-plate",
+          "after": "iron-plate",
+          "tiles": 82716
+        },
+        {
+          "before": "advanced-circuit",
+          "after": "advanced-circuit",
+          "tiles": 52828
+        },
+        {
+          "before": "steel-plate",
+          "after": "coal",
+          "tiles": 46863
+        },
+        {
+          "before": "electronic-circuit",
+          "after": "coal",
+          "tiles": 42039
+        }
+      ]
+    },
+    "count": {
+      "firearm-magazine": 8,
+      "iron-plate": 19088,
+      "coal": 16594,
+      "copper-plate": 14387,
+      "automation-science-pack": 1096,
+      "iron-gear-wheel": 2347,
+      "copper-cable": 12051,
+      "electronic-circuit": 11086,
+      "stone": 585,
+      "inserter": 654,
+      "transport-belt": 659,
+      "steel-plate": 6677,
+      "electric-mining-drill": 2,
+      "stone-brick": 477,
+      "iron-ore": 117,
+      "plastic-bar": 10748,
+      "pipe": 1652,
+      "sulfur": 1987,
+      "advanced-circuit": 10320,
+      "engine-unit": 3124,
+      "chemical-science-pack": 2162,
+      "productivity-module": 269,
+      "logistic-science-pack": 1083,
+      "battery": 334,
+      "processing-unit": 1040,
+      "production-science-pack": 777,
+      "electric-furnace": 267,
+      "rail": 267,
+      "stone-furnace": 1,
+      "wood": 1,
+      "low-density-structure": 1392,
+      "electric-engine-unit": 435,
+      "flying-robot-frame": 501,
+      "utility-science-pack": 502,
+      "productivity-module-3": 6,
+      "concrete": 201,
+      "solid-fuel": 600,
+      "rocket-fuel": 517,
+      "small-electric-pole": 1
+    },
+    "boilers": [
+      [
+        [
+          [
+            14,
+            -84
+          ],
+          "iron-chest"
+        ],
+        980
+      ],
+      [
+        [
+          [
+            -26,
+            41
+          ],
+          "iron-chest"
+        ],
+        350
+      ],
+      [
+        [
+          [
+            -26,
+            37
+          ],
+          "iron-chest"
+        ],
+        349
+      ],
+      [
+        [
+          [
+            -26,
+            31
+          ],
+          "iron-chest"
+        ],
+        348
+      ],
+      [
+        [
+          [
+            -26,
+            23
+          ],
+          "iron-chest"
+        ],
+        347
+      ],
+      [
+        [
+          [
+            -26,
+            16
+          ],
+          "iron-chest"
+        ],
+        345
+      ],
+      [
+        [
+          [
+            -26,
+            11
+          ],
+          "iron-chest"
+        ],
+        343
+      ],
+      [
+        [
+          [
+            -26,
+            5
+          ],
+          "iron-chest"
+        ],
+        339
+      ],
+      [
+        [
+          [
+            15,
+            -73
+          ],
+          "steel-furnace"
+        ],
+        271
+      ],
+      [
+        [
+          [
+            17,
+            -73
+          ],
+          "steel-furnace"
+        ],
+        271
+      ],
+      [
+        [
+          [
+            19,
+            -73
+          ],
+          "steel-furnace"
+        ],
+        271
+      ]
+    ]
+  },
+  {
+    "id": "checkpoint-ttjwgzvr",
+    "sha": "07c54d72d7add0c188d73f8febe069d31cc4703ba1c28090ddef66c4852a762a",
+    "label": "zs124-earlywest",
+    "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+    "nativeStart": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+    "driver": [
+      "3d21b385dfbc1a604f82f8905f260d015c1b0fa269f8a6fc5affa67084528684",
+      "9ddf8ef9d2ea7410aac66824a45ba9d7cf2dbc5bf94f445f68afcff071385aa3"
+    ],
+    "certified": false,
+    "orders": 132735,
+    "accepted": 132735,
+    "last": 7847,
+    "tick": 312715,
+    "first": 0,
+    "launch": null,
+    "launchOrder": 132734,
+    "hand": {
+      "status": "cannot fit",
+      "orders": 132735,
+      "startTick": 751,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2022991,
+      "handSeconds": 33704.0,
+      "lastBarrier": 132619,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8910,
+        "iron-gear-wheel": 7056.0,
+        "rail": 4005.0,
+        "pipe": 3451.5,
+        "electric-furnace": 2670,
+        "inserter": 2562.5,
+        "iron-stick": 2005.5,
+        "transport-belt": 1143.5,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "electric-mining-drill": 214,
+        "advanced-circuit": 138,
+        "copper-cable": 91.5,
+        "lab": 78,
+        "burner-mining-drill": 72,
+        "steel-furnace": 72,
+        "small-electric-pole": 57.5,
+        "gun-turret": 56,
+        "automation-science-pack": 50,
+        "firearm-magazine": 50,
+        "electronic-circuit": 49.0,
+        "iron-chest": 42.5,
+        "assembling-machine-1": 38.5,
+        "chemical-plant": 35,
+        "oil-refinery": 24,
+        "assembling-machine-2": 21.0,
+        "production-science-pack": 21,
+        "pumpjack": 20,
+        "pipe-to-ground": 16.0,
+        "storage-tank": 12,
+        "steam-engine": 7.0,
+        "burner-inserter": 7.0,
+        "boiler": 3.5,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "offshore-pump": 1.0,
+        "long-handed-inserter": 0.5
+      }
+    },
+    "allStands": {
+      "transfers": 132735,
+      "stands": 125684,
+      "unknownStands": 7051,
+      "distanceFloorTiles": 1638892,
+      "minimumTicks": 6663214,
+      "remainingTicksToBeat": 425967,
+      "remainingTicksToCap": 539249,
+      "rulesOutRecord": true,
+      "rulesOut150": true,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 533834
+        },
+        {
+          "before": "copper-plate",
+          "after": "copper-plate",
+          "tiles": 133684
+        },
+        {
+          "before": "iron-plate",
+          "after": "coal",
+          "tiles": 92997
+        },
+        {
+          "before": "electronic-circuit",
+          "after": "electronic-circuit",
+          "tiles": 88062
+        },
+        {
+          "before": "iron-plate",
+          "after": "iron-plate",
+          "tiles": 82571
+        },
+        {
+          "before": "advanced-circuit",
+          "after": "advanced-circuit",
+          "tiles": 52828
+        },
+        {
+          "before": "steel-plate",
+          "after": "coal",
+          "tiles": 46770
+        },
+        {
+          "before": "electronic-circuit",
+          "after": "coal",
+          "tiles": 41921
+        }
+      ]
+    },
+    "transfer": {
+      "transfers": 124015,
+      "stands": 123995,
+      "unknownStands": 20,
+      "distanceFloorTiles": 1636502,
+      "minimumTicks": 6652062,
+      "remainingTicksToBeat": 425967,
+      "remainingTicksToCap": 539249,
+      "rulesOutRecord": true,
+      "rulesOut150": true,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 535134
+        },
+        {
+          "before": "copper-plate",
+          "after": "copper-plate",
+          "tiles": 133713
+        },
+        {
+          "before": "iron-plate",
+          "after": "coal",
+          "tiles": 93602
+        },
+        {
+          "before": "electronic-circuit",
+          "after": "electronic-circuit",
+          "tiles": 88062
+        },
+        {
+          "before": "iron-plate",
+          "after": "iron-plate",
+          "tiles": 82716
+        },
+        {
+          "before": "advanced-circuit",
+          "after": "advanced-circuit",
+          "tiles": 52828
+        },
+        {
+          "before": "steel-plate",
+          "after": "coal",
+          "tiles": 46863
+        },
+        {
+          "before": "electronic-circuit",
+          "after": "coal",
+          "tiles": 42002
+        }
+      ]
+    },
+    "count": {
+      "firearm-magazine": 8,
+      "iron-plate": 19088,
+      "coal": 16594,
+      "copper-plate": 14387,
+      "automation-science-pack": 1096,
+      "iron-gear-wheel": 2347,
+      "copper-cable": 12051,
+      "electronic-circuit": 11086,
+      "stone": 585,
+      "inserter": 654,
+      "transport-belt": 659,
+      "steel-plate": 6677,
+      "electric-mining-drill": 2,
+      "stone-brick": 477,
+      "iron-ore": 117,
+      "plastic-bar": 10748,
+      "pipe": 1652,
+      "sulfur": 1987,
+      "advanced-circuit": 10320,
+      "engine-unit": 3124,
+      "chemical-science-pack": 2162,
+      "productivity-module": 269,
+      "logistic-science-pack": 1083,
+      "battery": 334,
+      "processing-unit": 1040,
+      "production-science-pack": 777,
+      "electric-furnace": 267,
+      "rail": 267,
+      "stone-furnace": 1,
+      "wood": 1,
+      "low-density-structure": 1392,
+      "electric-engine-unit": 435,
+      "flying-robot-frame": 501,
+      "utility-science-pack": 502,
+      "productivity-module-3": 6,
+      "concrete": 201,
+      "solid-fuel": 600,
+      "rocket-fuel": 517,
+      "small-electric-pole": 1
+    },
+    "boilers": [
+      [
+        [
+          [
+            14,
+            -84
+          ],
+          "iron-chest"
+        ],
+        980
+      ],
+      [
+        [
+          [
+            -26,
+            41
+          ],
+          "iron-chest"
+        ],
+        350
+      ],
+      [
+        [
+          [
+            -26,
+            37
+          ],
+          "iron-chest"
+        ],
+        349
+      ],
+      [
+        [
+          [
+            -26,
+            31
+          ],
+          "iron-chest"
+        ],
+        348
+      ],
+      [
+        [
+          [
+            -26,
+            23
+          ],
+          "iron-chest"
+        ],
+        347
+      ],
+      [
+        [
+          [
+            -26,
+            16
+          ],
+          "iron-chest"
+        ],
+        345
+      ],
+      [
+        [
+          [
+            -26,
+            11
+          ],
+          "iron-chest"
+        ],
+        343
+      ],
+      [
+        [
+          [
+            -26,
+            5
+          ],
+          "iron-chest"
+        ],
+        339
+      ],
+      [
+        [
+          [
+            15,
+            -73
+          ],
+          "steel-furnace"
+        ],
+        271
+      ],
+      [
+        [
+          [
+            17,
+            -73
+          ],
+          "steel-furnace"
+        ],
+        271
+      ],
+      [
+        [
+          [
+            19,
+            -73
+          ],
+          "steel-furnace"
+        ],
+        271
+      ]
+    ]
+  },
+  {
+    "id": "checkpoint-1siaru7e",
+    "sha": "e1de75db5e9a2c04461334fb65be650ebabfa8debb815907bbf059ea066c98cc",
+    "label": "zs90-anvil",
+    "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+    "nativeStart": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+    "driver": [
+      "4ac071af50746bb47e1e024bb3a3773c378904e93b9ba4ecd683b1469a3d6974",
+      "8945311ae078ca602c73b8f117c074d786627321f387a852a0d79ea45515d826"
+    ],
+    "certified": false,
+    "orders": 135436,
+    "accepted": 135436,
+    "last": 7801,
+    "tick": 333862,
+    "first": 0,
+    "launch": null,
+    "launchOrder": 135435,
+    "hand": {
+      "status": "cannot fit",
+      "orders": 135436,
+      "startTick": 751,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2058331,
+      "handSeconds": 34293.0,
+      "lastBarrier": 135320,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8970,
+        "iron-gear-wheel": 7170.5,
+        "rail": 4005.0,
+        "pipe": 3788.0,
+        "electric-furnace": 2670,
+        "inserter": 2517.5,
+        "iron-stick": 2005.5,
+        "transport-belt": 1120.0,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "electric-mining-drill": 214,
+        "automation-science-pack": 170,
+        "logistic-science-pack": 144,
+        "copper-cable": 111.0,
+        "advanced-circuit": 108,
+        "lab": 76,
+        "burner-mining-drill": 72,
+        "steel-furnace": 72,
+        "small-electric-pole": 56.5,
+        "iron-chest": 42.0,
+        "assembling-machine-1": 38.0,
+        "chemical-plant": 35,
+        "electronic-circuit": 33.0,
+        "gun-turret": 32,
+        "firearm-magazine": 30,
+        "assembling-machine-2": 17.0,
+        "pipe-to-ground": 16.0,
+        "oil-refinery": 16,
+        "storage-tank": 12,
+        "pumpjack": 10,
+        "steam-engine": 7.0,
+        "burner-inserter": 7.0,
+        "boiler": 3.5,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "offshore-pump": 1.0,
+        "long-handed-inserter": 0.5
+      }
+    },
+    "allStands": {
+      "transfers": 135436,
+      "stands": 128053,
+      "unknownStands": 7383,
+      "distanceFloorTiles": 1590799,
+      "minimumTicks": 6473930,
+      "remainingTicksToBeat": 425967,
+      "remainingTicksToCap": 539249,
+      "rulesOutRecord": true,
+      "rulesOut150": true,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 549761
+        },
+        {
+          "before": "copper-plate",
+          "after": "copper-plate",
+          "tiles": 118397
+        },
+        {
+          "before": "iron-plate",
+          "after": "coal",
+          "tiles": 82400
+        },
+        {
+          "before": "electronic-circuit",
+          "after": "electronic-circuit",
+          "tiles": 78675
+        },
+        {
+          "before": "iron-plate",
+          "after": "iron-plate",
+          "tiles": 71412
+        },
+        {
+          "before": "advanced-circuit",
+          "after": "advanced-circuit",
+          "tiles": 53954
+        },
+        {
+          "before": "electronic-circuit",
+          "after": "coal",
+          "tiles": 44220
+        },
+        {
+          "before": "steel-plate",
+          "after": "coal",
+          "tiles": 43622
+        }
+      ]
+    },
+    "transfer": {
+      "transfers": 126402,
+      "stands": 126382,
+      "unknownStands": 20,
+      "distanceFloorTiles": 1588057,
+      "minimumTicks": 6461395,
+      "remainingTicksToBeat": 425967,
+      "remainingTicksToCap": 539249,
+      "rulesOutRecord": true,
+      "rulesOut150": true,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 551193
+        },
+        {
+          "before": "copper-plate",
+          "after": "copper-plate",
+          "tiles": 118397
+        },
+        {
+          "before": "iron-plate",
+          "after": "coal",
+          "tiles": 82899
+        },
+        {
+          "before": "electronic-circuit",
+          "after": "electronic-circuit",
+          "tiles": 78675
+        },
+        {
+          "before": "iron-plate",
+          "after": "iron-plate",
+          "tiles": 71520
+        },
+        {
+          "before": "advanced-circuit",
+          "after": "advanced-circuit",
+          "tiles": 53954
+        },
+        {
+          "before": "electronic-circuit",
+          "after": "coal",
+          "tiles": 44251
+        },
+        {
+          "before": "steel-plate",
+          "after": "coal",
+          "tiles": 43675
+        }
+      ]
+    },
+    "count": {
+      "firearm-magazine": 5,
+      "iron-plate": 19270,
+      "coal": 16865,
+      "copper-plate": 14537,
+      "automation-science-pack": 1141,
+      "iron-gear-wheel": 2506,
+      "copper-cable": 12478,
+      "electronic-circuit": 11466,
+      "stone": 585,
+      "inserter": 644,
+      "transport-belt": 648,
+      "steel-plate": 6883,
+      "electric-mining-drill": 2,
+      "stone-brick": 476,
+      "iron-ore": 117,
+      "plastic-bar": 10150,
+      "pipe": 1819,
+      "sulfur": 2091,
+      "engine-unit": 3402,
+      "advanced-circuit": 10846,
+      "chemical-science-pack": 2236,
+      "logistic-science-pack": 1128,
+      "battery": 334,
+      "processing-unit": 1040,
+      "electric-furnace": 267,
+      "productivity-module": 267,
+      "rail": 267,
+      "production-science-pack": 777,
+      "stone-furnace": 1,
+      "low-density-structure": 1392,
+      "electric-engine-unit": 435,
+      "flying-robot-frame": 501,
+      "utility-science-pack": 502,
+      "productivity-module-3": 6,
+      "concrete": 201,
+      "solid-fuel": 600,
+      "rocket-fuel": 517
+    },
+    "boilers": [
+      [
+        [
+          [
+            14,
+            -84
+          ],
+          "iron-chest"
+        ],
+        1006
+      ],
+      [
+        [
+          [
+            -26,
+            41
+          ],
+          "iron-chest"
+        ],
+        360
+      ],
+      [
+        [
+          [
+            -26,
+            37
+          ],
+          "iron-chest"
+        ],
+        359
+      ],
+      [
+        [
+          [
+            -26,
+            31
+          ],
+          "iron-chest"
+        ],
+        358
+      ],
+      [
+        [
+          [
+            -26,
+            23
+          ],
+          "iron-chest"
+        ],
+        357
+      ],
+      [
+        [
+          [
+            -26,
+            16
+          ],
+          "iron-chest"
+        ],
+        355
+      ],
+      [
+        [
+          [
+            -26,
+            11
+          ],
+          "iron-chest"
+        ],
+        353
+      ],
+      [
+        [
+          [
+            -26,
+            5
+          ],
+          "iron-chest"
+        ],
+        349
+      ],
+      [
+        [
+          [
+            15,
+            -73
+          ],
+          "steel-furnace"
+        ],
+        273
+      ],
+      [
+        [
+          [
+            15,
+            -68
+          ],
+          "steel-furnace"
+        ],
+        273
+      ],
+      [
+        [
+          [
+            17,
+            -68
+          ],
+          "steel-furnace"
+        ],
+        273
+      ]
+    ]
+  }
+]

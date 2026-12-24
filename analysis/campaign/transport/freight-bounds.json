@@ -1,0 +1,2802 @@
+{
+  "original": {
+    "sha": "e1de75db5e9a2c04461334fb65be650ebabfa8debb815907bbf059ea066c98cc",
+    "outcome": "reject",
+    "full": {
+      "status": "cannot fit",
+      "orders": 135436,
+      "startTick": 751,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2058331,
+      "handSeconds": 34293.0,
+      "lastBarrier": 135320,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8970,
+        "iron-gear-wheel": 7170.5,
+        "rail": 4005.0,
+        "pipe": 3788.0,
+        "electric-furnace": 2670,
+        "inserter": 2517.5,
+        "iron-stick": 2005.5,
+        "transport-belt": 1120.0,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "electric-mining-drill": 214,
+        "automation-science-pack": 170,
+        "logistic-science-pack": 144,
+        "copper-cable": 111.0,
+        "advanced-circuit": 108,
+        "lab": 76,
+        "burner-mining-drill": 72,
+        "steel-furnace": 72,
+        "small-electric-pole": 56.5,
+        "iron-chest": 42.0,
+        "assembling-machine-1": 38.0,
+        "chemical-plant": 35,
+        "electronic-circuit": 33.0,
+        "gun-turret": 32,
+        "firearm-magazine": 30,
+        "assembling-machine-2": 17.0,
+        "pipe-to-ground": 16.0,
+        "oil-refinery": 16,
+        "storage-tank": 12,
+        "pumpjack": 10,
+        "steam-engine": 7.0,
+        "burner-inserter": 7.0,
+        "boiler": 3.5,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "offshore-pump": 1.0,
+        "long-handed-inserter": 0.5
+      },
+      "secondsAvailable": 8987.483333333334,
+      "targetSecondsAvailable": 7099.45,
+      "canBeatReplayByTimeBoundOnly": false,
+      "travel": {
+        "sha256": "e1de75db5e9a2c04461334fb65be650ebabfa8debb815907bbf059ea066c98cc",
+        "offset": 0,
+        "clock": 751,
+        "driverChecked": true,
+        "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+        "launchStep": 135435,
+        "scope": "necessary travel only, no win credit",
+        "moves": {
+          "transfers": 126402,
+          "stands": 126382,
+          "unknownStands": 20,
+          "distanceFloorTiles": 1588057,
+          "minimumTicks": 6461395,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 551193
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 118397
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 82899
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "electronic-circuit",
+              "tiles": 78675
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 71520
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "advanced-circuit",
+              "tiles": 53954
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "coal",
+              "tiles": 44251
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 43675
+            }
+          ]
+        },
+        "withoutSevenRecipes": {
+          "transfers": 120632,
+          "stands": 120618,
+          "unknownStands": 14,
+          "distanceFloorTiles": 1575664,
+          "minimumTicks": 6406440,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 551193
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 118706
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 82919
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "electronic-circuit",
+              "tiles": 78675
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 71583
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "advanced-circuit",
+              "tiles": 53954
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 47460
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "coal",
+              "tiles": 45158
+            }
+          ]
+        },
+        "coalOnly": {
+          "transfers": 16865,
+          "stands": 16858,
+          "unknownStands": 7,
+          "distanceFloorTiles": 899907,
+          "minimumTicks": 3610499,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 899907
+            }
+          ]
+        }
+      },
+      "coalAction": "Require direct steam coal feed or a recompiled, repriced coal schedule",
+      "boundsTicks": {
+        "commands": 135436,
+        "forcedHand": 2057580,
+        "movement": 6461395
+      },
+      "combined": {
+        "minimumTicks": 6461395,
+        "earliestTick": 6462146,
+        "rulesOutRecord": true,
+        "rulesOut150": true
+      }
+    },
+    "remaining": {
+      "status": "cannot fit",
+      "orders": 127637,
+      "startTick": 331451,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2233181,
+      "handSeconds": 31695.5,
+      "lastBarrier": 135320,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8940,
+        "iron-gear-wheel": 6709.0,
+        "rail": 4005.0,
+        "pipe": 3719.5,
+        "electric-furnace": 2670,
+        "iron-stick": 2005.5,
+        "inserter": 1921.0,
+        "transport-belt": 960.5,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "chemical-plant": 15,
+        "storage-tank": 9,
+        "oil-refinery": 8,
+        "assembling-machine-1": 3.5,
+        "assembling-machine-2": 3.5,
+        "pipe-to-ground": 2.0,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "small-electric-pole": 1.0
+      },
+      "secondsAvailable": 3475.8166666666666,
+      "targetSecondsAvailable": 1587.7833333333333,
+      "canBeatReplayByTimeBoundOnly": false,
+      "travel": {
+        "sha256": "e1de75db5e9a2c04461334fb65be650ebabfa8debb815907bbf059ea066c98cc",
+        "offset": 7799,
+        "clock": 331451,
+        "driverChecked": true,
+        "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+        "launchStep": 135435,
+        "scope": "necessary travel only, no win credit",
+        "moves": {
+          "transfers": 120521,
+          "stands": 120521,
+          "unknownStands": 0,
+          "distanceFloorTiles": 1568550,
+          "minimumTicks": 6377933,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 547256
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 118124
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 82315
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "electronic-circuit",
+              "tiles": 78620
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 70964
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "advanced-circuit",
+              "tiles": 53769
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "coal",
+              "tiles": 44108
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 43675
+            }
+          ]
+        },
+        "withoutSevenRecipes": {
+          "transfers": 115237,
+          "stands": 115237,
+          "unknownStands": 0,
+          "distanceFloorTiles": 1556729,
+          "minimumTicks": 6325734,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 547256
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 118124
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 82315
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "electronic-circuit",
+              "tiles": 78620
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 70964
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "advanced-circuit",
+              "tiles": 53769
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 47415
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "coal",
+              "tiles": 45014
+            }
+          ]
+        },
+        "coalOnly": {
+          "transfers": 14698,
+          "stands": 14698,
+          "unknownStands": 0,
+          "distanceFloorTiles": 889615,
+          "minimumTicks": 3567311,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 889615
+            }
+          ]
+        }
+      },
+      "coalAction": "Require direct steam coal feed or a recompiled, repriced coal schedule",
+      "boundsTicks": {
+        "commands": 127637,
+        "forcedHand": 1901730,
+        "movement": 6377933
+      },
+      "combined": {
+        "minimumTicks": 6377933,
+        "earliestTick": 6709384,
+        "rulesOutRecord": true,
+        "rulesOut150": true
+      }
+    },
+    "movementChecked": true,
+    "hypotheticalHandSecondsAfterRemovingTop": {
+      "5": 7689.5,
+      "7": 3166.5
+    },
+    "ledger": {
+      "peak": 61,
+      "low": {},
+      "first": {},
+      "terminal": {},
+      "coalPeak": 189,
+      "coalSlots": 46
+    },
+    "removed": 0,
+    "reducedPickupAtOriginal": null,
+    "totalOrders": 135436,
+    "coalRequested": 268100,
+    "moved": 0
+  },
+  "steam": {
+    "sha": "7520cf27d0cce18cca9a58b1bc12e8357138448d2fee45db387079c08082c603",
+    "outcome": "reject",
+    "full": {
+      "status": "cannot fit",
+      "orders": 135436,
+      "startTick": 751,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2058331,
+      "handSeconds": 34293.0,
+      "lastBarrier": 135320,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8970,
+        "iron-gear-wheel": 7170.5,
+        "rail": 4005.0,
+        "pipe": 3788.0,
+        "electric-furnace": 2670,
+        "inserter": 2517.5,
+        "iron-stick": 2005.5,
+        "transport-belt": 1120.0,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "electric-mining-drill": 214,
+        "automation-science-pack": 170,
+        "logistic-science-pack": 144,
+        "copper-cable": 111.0,
+        "advanced-circuit": 108,
+        "lab": 76,
+        "burner-mining-drill": 72,
+        "steel-furnace": 72,
+        "small-electric-pole": 56.5,
+        "iron-chest": 42.0,
+        "assembling-machine-1": 38.0,
+        "chemical-plant": 35,
+        "electronic-circuit": 33.0,
+        "gun-turret": 32,
+        "firearm-magazine": 30,
+        "assembling-machine-2": 17.0,
+        "pipe-to-ground": 16.0,
+        "oil-refinery": 16,
+        "storage-tank": 12,
+        "pumpjack": 10,
+        "steam-engine": 7.0,
+        "burner-inserter": 7.0,
+        "boiler": 3.5,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "offshore-pump": 1.0,
+        "long-handed-inserter": 0.5
+      },
+      "secondsAvailable": 8987.483333333334,
+      "targetSecondsAvailable": 7099.45,
+      "canBeatReplayByTimeBoundOnly": false,
+      "travel": {
+        "sha256": "7520cf27d0cce18cca9a58b1bc12e8357138448d2fee45db387079c08082c603",
+        "offset": 0,
+        "clock": 751,
+        "driverChecked": true,
+        "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+        "launchStep": 135435,
+        "scope": "necessary travel only, no win credit",
+        "moves": {
+          "transfers": 126402,
+          "stands": 126382,
+          "unknownStands": 20,
+          "distanceFloorTiles": 1145265,
+          "minimumTicks": 4691722,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 118397
+            },
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 107344
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 82899
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "electronic-circuit",
+              "tiles": 78675
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 71520
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "advanced-circuit",
+              "tiles": 53954
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "coal",
+              "tiles": 44251
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 43675
+            }
+          ]
+        },
+        "withoutSevenRecipes": {
+          "transfers": 120632,
+          "stands": 120618,
+          "unknownStands": 14,
+          "distanceFloorTiles": 1132872,
+          "minimumTicks": 4636767,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 118706
+            },
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 107344
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 82919
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "electronic-circuit",
+              "tiles": 78675
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 71583
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "advanced-circuit",
+              "tiles": 53954
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 47460
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "coal",
+              "tiles": 45158
+            }
+          ]
+        },
+        "coalOnly": {
+          "transfers": 16865,
+          "stands": 16858,
+          "unknownStands": 7,
+          "distanceFloorTiles": 454515,
+          "minimumTicks": 1830436,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 454515
+            }
+          ]
+        }
+      },
+      "coalAction": "Require direct steam coal feed or a recompiled, repriced coal schedule",
+      "boundsTicks": {
+        "commands": 135436,
+        "forcedHand": 2057580,
+        "movement": 4691722
+      },
+      "combined": {
+        "minimumTicks": 4691722,
+        "earliestTick": 4692473,
+        "rulesOutRecord": true,
+        "rulesOut150": true
+      }
+    },
+    "remaining": {
+      "status": "cannot fit",
+      "orders": 127637,
+      "startTick": 331451,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2233181,
+      "handSeconds": 31695.5,
+      "lastBarrier": 135320,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8940,
+        "iron-gear-wheel": 6709.0,
+        "rail": 4005.0,
+        "pipe": 3719.5,
+        "electric-furnace": 2670,
+        "iron-stick": 2005.5,
+        "inserter": 1921.0,
+        "transport-belt": 960.5,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "chemical-plant": 15,
+        "storage-tank": 9,
+        "oil-refinery": 8,
+        "assembling-machine-1": 3.5,
+        "assembling-machine-2": 3.5,
+        "pipe-to-ground": 2.0,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "small-electric-pole": 1.0
+      },
+      "secondsAvailable": 3475.8166666666666,
+      "targetSecondsAvailable": 1587.7833333333333,
+      "canBeatReplayByTimeBoundOnly": false,
+      "travel": {
+        "sha256": "7520cf27d0cce18cca9a58b1bc12e8357138448d2fee45db387079c08082c603",
+        "offset": 7799,
+        "clock": 331451,
+        "driverChecked": true,
+        "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+        "launchStep": 135435,
+        "scope": "necessary travel only, no win credit",
+        "moves": {
+          "transfers": 120521,
+          "stands": 120521,
+          "unknownStands": 0,
+          "distanceFloorTiles": 1125765,
+          "minimumTicks": 4608287,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 118124
+            },
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 103407
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 82315
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "electronic-circuit",
+              "tiles": 78620
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 70964
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "advanced-circuit",
+              "tiles": 53769
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "coal",
+              "tiles": 44108
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 43675
+            }
+          ]
+        },
+        "withoutSevenRecipes": {
+          "transfers": 115237,
+          "stands": 115237,
+          "unknownStands": 0,
+          "distanceFloorTiles": 1113944,
+          "minimumTicks": 4556088,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 118124
+            },
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 103407
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 82315
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "electronic-circuit",
+              "tiles": 78620
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 70964
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "advanced-circuit",
+              "tiles": 53769
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 47415
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "coal",
+              "tiles": 45014
+            }
+          ]
+        },
+        "coalOnly": {
+          "transfers": 14698,
+          "stands": 14698,
+          "unknownStands": 0,
+          "distanceFloorTiles": 444265,
+          "minimumTicks": 1787421,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 444265
+            }
+          ]
+        }
+      },
+      "coalAction": "Require direct steam coal feed or a recompiled, repriced coal schedule",
+      "boundsTicks": {
+        "commands": 127637,
+        "forcedHand": 1901730,
+        "movement": 4608287
+      },
+      "combined": {
+        "minimumTicks": 4608287,
+        "earliestTick": 4939738,
+        "rulesOutRecord": true,
+        "rulesOut150": true
+      }
+    },
+    "movementChecked": true,
+    "hypotheticalHandSecondsAfterRemovingTop": {
+      "5": 7689.5,
+      "7": 3166.5
+    },
+    "ledger": {
+      "peak": 61,
+      "low": {},
+      "first": {},
+      "terminal": {},
+      "coalPeak": 732,
+      "coalSlots": 52
+    },
+    "removed": 0,
+    "reducedPickupAtOriginal": null,
+    "totalOrders": 135436,
+    "coalRequested": 268100,
+    "moved": 3924
+  },
+  "local": {
+    "sha": "e7851c026a5f8f42ea9020ff042d0b4b2f47b30fc77472ab037f8e50a3935da1",
+    "outcome": "reject",
+    "full": {
+      "status": "cannot fit",
+      "orders": 135436,
+      "startTick": 751,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2058331,
+      "handSeconds": 34293.0,
+      "lastBarrier": 135320,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8970,
+        "iron-gear-wheel": 7170.5,
+        "rail": 4005.0,
+        "pipe": 3788.0,
+        "electric-furnace": 2670,
+        "inserter": 2517.5,
+        "iron-stick": 2005.5,
+        "transport-belt": 1120.0,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "electric-mining-drill": 214,
+        "automation-science-pack": 170,
+        "logistic-science-pack": 144,
+        "copper-cable": 111.0,
+        "advanced-circuit": 108,
+        "lab": 76,
+        "burner-mining-drill": 72,
+        "steel-furnace": 72,
+        "small-electric-pole": 56.5,
+        "iron-chest": 42.0,
+        "assembling-machine-1": 38.0,
+        "chemical-plant": 35,
+        "electronic-circuit": 33.0,
+        "gun-turret": 32,
+        "firearm-magazine": 30,
+        "assembling-machine-2": 17.0,
+        "pipe-to-ground": 16.0,
+        "oil-refinery": 16,
+        "storage-tank": 12,
+        "pumpjack": 10,
+        "steam-engine": 7.0,
+        "burner-inserter": 7.0,
+        "boiler": 3.5,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "offshore-pump": 1.0,
+        "long-handed-inserter": 0.5
+      },
+      "secondsAvailable": 8987.483333333334,
+      "targetSecondsAvailable": 7099.45,
+      "canBeatReplayByTimeBoundOnly": false,
+      "travel": {
+        "sha256": "e7851c026a5f8f42ea9020ff042d0b4b2f47b30fc77472ab037f8e50a3935da1",
+        "offset": 0,
+        "clock": 751,
+        "driverChecked": true,
+        "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+        "launchStep": 135435,
+        "scope": "necessary travel only, no win credit",
+        "moves": {
+          "transfers": 126402,
+          "stands": 126382,
+          "unknownStands": 20,
+          "distanceFloorTiles": 624032,
+          "minimumTicks": 2611284,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 78768
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 32388
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 27472
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 17207
+            },
+            {
+              "before": "chemical-science-pack",
+              "after": "coal",
+              "tiles": 16858
+            },
+            {
+              "before": "coal",
+              "after": "iron-gear-wheel",
+              "tiles": 14151
+            },
+            {
+              "before": "plastic-bar",
+              "after": "coal",
+              "tiles": 13052
+            },
+            {
+              "before": "production-science-pack",
+              "after": "coal",
+              "tiles": 12624
+            }
+          ]
+        },
+        "withoutSevenRecipes": {
+          "transfers": 120632,
+          "stands": 120618,
+          "unknownStands": 14,
+          "distanceFloorTiles": 614170,
+          "minimumTicks": 2566384,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 79268
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 32451
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 27780
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 17227
+            },
+            {
+              "before": "chemical-science-pack",
+              "after": "coal",
+              "tiles": 16985
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "coal",
+              "tiles": 15565
+            },
+            {
+              "before": "automation-science-pack",
+              "after": "coal",
+              "tiles": 14959
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 14233
+            }
+          ]
+        },
+        "coalOnly": {
+          "transfers": 16865,
+          "stands": 16858,
+          "unknownStands": 7,
+          "distanceFloorTiles": 318354,
+          "minimumTicks": 1286775,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 318354
+            }
+          ]
+        }
+      },
+      "coalAction": "Require direct steam coal feed or a recompiled, repriced coal schedule",
+      "boundsTicks": {
+        "commands": 135436,
+        "forcedHand": 2057580,
+        "movement": 2611284
+      },
+      "combined": {
+        "minimumTicks": 2611284,
+        "earliestTick": 2612035,
+        "rulesOutRecord": true,
+        "rulesOut150": true
+      }
+    },
+    "remaining": {
+      "status": "cannot fit",
+      "orders": 127637,
+      "startTick": 331451,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2233181,
+      "handSeconds": 31695.5,
+      "lastBarrier": 135320,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8940,
+        "iron-gear-wheel": 6709.0,
+        "rail": 4005.0,
+        "pipe": 3719.5,
+        "electric-furnace": 2670,
+        "iron-stick": 2005.5,
+        "inserter": 1921.0,
+        "transport-belt": 960.5,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "chemical-plant": 15,
+        "storage-tank": 9,
+        "oil-refinery": 8,
+        "assembling-machine-1": 3.5,
+        "assembling-machine-2": 3.5,
+        "pipe-to-ground": 2.0,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "small-electric-pole": 1.0
+      },
+      "secondsAvailable": 3475.8166666666666,
+      "targetSecondsAvailable": 1587.7833333333333,
+      "canBeatReplayByTimeBoundOnly": false,
+      "travel": {
+        "sha256": "e7851c026a5f8f42ea9020ff042d0b4b2f47b30fc77472ab037f8e50a3935da1",
+        "offset": 7799,
+        "clock": 331451,
+        "driverChecked": true,
+        "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+        "launchStep": 135435,
+        "scope": "necessary travel only, no win credit",
+        "moves": {
+          "transfers": 120521,
+          "stands": 120521,
+          "unknownStands": 0,
+          "distanceFloorTiles": 604532,
+          "minimumTicks": 2527849,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 74831
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 31832
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 27199
+            },
+            {
+              "before": "chemical-science-pack",
+              "after": "coal",
+              "tiles": 16858
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 16623
+            },
+            {
+              "before": "coal",
+              "after": "iron-gear-wheel",
+              "tiles": 13442
+            },
+            {
+              "before": "plastic-bar",
+              "after": "coal",
+              "tiles": 13052
+            },
+            {
+              "before": "production-science-pack",
+              "after": "coal",
+              "tiles": 12624
+            }
+          ]
+        },
+        "withoutSevenRecipes": {
+          "transfers": 115237,
+          "stands": 115237,
+          "unknownStands": 0,
+          "distanceFloorTiles": 595242,
+          "minimumTicks": 2485705,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 75331
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 31832
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 27199
+            },
+            {
+              "before": "chemical-science-pack",
+              "after": "coal",
+              "tiles": 16985
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 16623
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "coal",
+              "tiles": 15450
+            },
+            {
+              "before": "automation-science-pack",
+              "after": "coal",
+              "tiles": 14875
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 14188
+            }
+          ]
+        },
+        "coalOnly": {
+          "transfers": 14698,
+          "stands": 14698,
+          "unknownStands": 0,
+          "distanceFloorTiles": 308105,
+          "minimumTicks": 1243760,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 308105
+            }
+          ]
+        }
+      },
+      "coalAction": "Require direct steam coal feed or a recompiled, repriced coal schedule",
+      "boundsTicks": {
+        "commands": 127637,
+        "forcedHand": 1901730,
+        "movement": 2527849
+      },
+      "combined": {
+        "minimumTicks": 2527849,
+        "earliestTick": 2859300,
+        "rulesOutRecord": true,
+        "rulesOut150": true
+      }
+    },
+    "movementChecked": true,
+    "hypotheticalHandSecondsAfterRemovingTop": {
+      "5": 7689.5,
+      "7": 3166.5
+    },
+    "ledger": {
+      "peak": 80,
+      "low": {},
+      "first": {},
+      "terminal": {},
+      "coalPeak": 2400,
+      "coalSlots": 67
+    },
+    "removed": 0,
+    "reducedPickupAtOriginal": null,
+    "totalOrders": 135436,
+    "coalRequested": 268100,
+    "moved": 89092
+  },
+  "beltOnly": {
+    "sha": "44f05219333f7664b03033d54e59f02f46d3d28094c83fd84dd5a7141e2e9943",
+    "outcome": "reject",
+    "full": {
+      "status": "cannot fit",
+      "orders": 130837,
+      "startTick": 751,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2058331,
+      "handSeconds": 34293.0,
+      "lastBarrier": 130721,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8970,
+        "iron-gear-wheel": 7170.5,
+        "rail": 4005.0,
+        "pipe": 3788.0,
+        "electric-furnace": 2670,
+        "inserter": 2517.5,
+        "iron-stick": 2005.5,
+        "transport-belt": 1120.0,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "electric-mining-drill": 214,
+        "automation-science-pack": 170,
+        "logistic-science-pack": 144,
+        "copper-cable": 111.0,
+        "advanced-circuit": 108,
+        "lab": 76,
+        "burner-mining-drill": 72,
+        "steel-furnace": 72,
+        "small-electric-pole": 56.5,
+        "iron-chest": 42.0,
+        "assembling-machine-1": 38.0,
+        "chemical-plant": 35,
+        "electronic-circuit": 33.0,
+        "gun-turret": 32,
+        "firearm-magazine": 30,
+        "assembling-machine-2": 17.0,
+        "pipe-to-ground": 16.0,
+        "oil-refinery": 16,
+        "storage-tank": 12,
+        "pumpjack": 10,
+        "steam-engine": 7.0,
+        "burner-inserter": 7.0,
+        "boiler": 3.5,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "offshore-pump": 1.0,
+        "long-handed-inserter": 0.5
+      },
+      "secondsAvailable": 8987.483333333334,
+      "targetSecondsAvailable": 7099.45,
+      "canBeatReplayByTimeBoundOnly": false,
+      "travel": {
+        "sha256": "44f05219333f7664b03033d54e59f02f46d3d28094c83fd84dd5a7141e2e9943",
+        "offset": 0,
+        "clock": 751,
+        "driverChecked": true,
+        "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+        "launchStep": 130836,
+        "scope": "necessary travel only, no win credit",
+        "moves": {
+          "transfers": 121803,
+          "stands": 121783,
+          "unknownStands": 20,
+          "distanceFloorTiles": 1040956,
+          "minimumTicks": 4270482,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 118397
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 80176
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "electronic-circuit",
+              "tiles": 78675
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 71520
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "advanced-circuit",
+              "tiles": 53954
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 42609
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "coal",
+              "tiles": 41981
+            },
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 36097
+            }
+          ]
+        },
+        "withoutSevenRecipes": {
+          "transfers": 116033,
+          "stands": 116019,
+          "unknownStands": 14,
+          "distanceFloorTiles": 1028609,
+          "minimumTicks": 4215712,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 118706
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 80196
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "electronic-circuit",
+              "tiles": 78675
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 71583
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "advanced-circuit",
+              "tiles": 53954
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 46219
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "coal",
+              "tiles": 42887
+            },
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 36097
+            }
+          ]
+        },
+        "coalOnly": {
+          "transfers": 12266,
+          "stands": 12259,
+          "unknownStands": 7,
+          "distanceFloorTiles": 354055,
+          "minimumTicks": 1424689,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 354055
+            }
+          ]
+        }
+      },
+      "coalAction": "Require direct steam coal feed or a recompiled, repriced coal schedule",
+      "boundsTicks": {
+        "commands": 130837,
+        "forcedHand": 2057580,
+        "movement": 4270482
+      },
+      "combined": {
+        "minimumTicks": 4270482,
+        "earliestTick": 4271233,
+        "rulesOutRecord": true,
+        "rulesOut150": true
+      }
+    },
+    "remaining": {
+      "status": "cannot fit",
+      "orders": 123038,
+      "startTick": 331451,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2233181,
+      "handSeconds": 31695.5,
+      "lastBarrier": 130721,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8940,
+        "iron-gear-wheel": 6709.0,
+        "rail": 4005.0,
+        "pipe": 3719.5,
+        "electric-furnace": 2670,
+        "iron-stick": 2005.5,
+        "inserter": 1921.0,
+        "transport-belt": 960.5,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "chemical-plant": 15,
+        "storage-tank": 9,
+        "oil-refinery": 8,
+        "assembling-machine-1": 3.5,
+        "assembling-machine-2": 3.5,
+        "pipe-to-ground": 2.0,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "small-electric-pole": 1.0
+      },
+      "secondsAvailable": 3475.8166666666666,
+      "targetSecondsAvailable": 1587.7833333333333,
+      "canBeatReplayByTimeBoundOnly": false,
+      "travel": {
+        "sha256": "44f05219333f7664b03033d54e59f02f46d3d28094c83fd84dd5a7141e2e9943",
+        "offset": 7799,
+        "clock": 331451,
+        "driverChecked": true,
+        "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+        "launchStep": 130836,
+        "scope": "necessary travel only, no win credit",
+        "moves": {
+          "transfers": 115922,
+          "stands": 115922,
+          "unknownStands": 0,
+          "distanceFloorTiles": 1021533,
+          "minimumTicks": 4187354,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 118124
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 79592
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "electronic-circuit",
+              "tiles": 78620
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 70964
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "advanced-circuit",
+              "tiles": 53769
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 42609
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "coal",
+              "tiles": 41837
+            },
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 32160
+            }
+          ]
+        },
+        "withoutSevenRecipes": {
+          "transfers": 110638,
+          "stands": 110638,
+          "unknownStands": 0,
+          "distanceFloorTiles": 1009758,
+          "minimumTicks": 4135340,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 118124
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 79592
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "electronic-circuit",
+              "tiles": 78620
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 70964
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "advanced-circuit",
+              "tiles": 53769
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 46174
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "coal",
+              "tiles": 42743
+            },
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 32160
+            }
+          ]
+        },
+        "coalOnly": {
+          "transfers": 10099,
+          "stands": 10099,
+          "unknownStands": 0,
+          "distanceFloorTiles": 343884,
+          "minimumTicks": 1381987,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 343884
+            }
+          ]
+        }
+      },
+      "coalAction": "Require direct steam coal feed or a recompiled, repriced coal schedule",
+      "boundsTicks": {
+        "commands": 123038,
+        "forcedHand": 1901730,
+        "movement": 4187354
+      },
+      "combined": {
+        "minimumTicks": 4187354,
+        "earliestTick": 4518805,
+        "rulesOutRecord": true,
+        "rulesOut150": true
+      }
+    },
+    "movementChecked": true,
+    "hypotheticalHandSecondsAfterRemovingTop": {
+      "5": 7689.5,
+      "7": 3166.5
+    },
+    "ledger": {
+      "peak": 61,
+      "low": {},
+      "first": {},
+      "terminal": {},
+      "coalPeak": 207,
+      "coalSlots": 30
+    },
+    "removed": 4599,
+    "reducedPickupAtOriginal": 135198,
+    "totalOrders": 130837,
+    "coalRequested": 50330,
+    "moved": 0
+  },
+  "beltPlusLocal": {
+    "sha": "6827375fd3eeeac9328a181ce08244e54f8516eea2c99617976d423e9cb074c1",
+    "outcome": "reject",
+    "full": {
+      "status": "cannot fit",
+      "orders": 130837,
+      "startTick": 751,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2058331,
+      "handSeconds": 34293.0,
+      "lastBarrier": 130721,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8970,
+        "iron-gear-wheel": 7170.5,
+        "rail": 4005.0,
+        "pipe": 3788.0,
+        "electric-furnace": 2670,
+        "inserter": 2517.5,
+        "iron-stick": 2005.5,
+        "transport-belt": 1120.0,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "electric-mining-drill": 214,
+        "automation-science-pack": 170,
+        "logistic-science-pack": 144,
+        "copper-cable": 111.0,
+        "advanced-circuit": 108,
+        "lab": 76,
+        "burner-mining-drill": 72,
+        "steel-furnace": 72,
+        "small-electric-pole": 56.5,
+        "iron-chest": 42.0,
+        "assembling-machine-1": 38.0,
+        "chemical-plant": 35,
+        "electronic-circuit": 33.0,
+        "gun-turret": 32,
+        "firearm-magazine": 30,
+        "assembling-machine-2": 17.0,
+        "pipe-to-ground": 16.0,
+        "oil-refinery": 16,
+        "storage-tank": 12,
+        "pumpjack": 10,
+        "steam-engine": 7.0,
+        "burner-inserter": 7.0,
+        "boiler": 3.5,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "offshore-pump": 1.0,
+        "long-handed-inserter": 0.5
+      },
+      "secondsAvailable": 8987.483333333334,
+      "targetSecondsAvailable": 7099.45,
+      "canBeatReplayByTimeBoundOnly": false,
+      "travel": {
+        "sha256": "6827375fd3eeeac9328a181ce08244e54f8516eea2c99617976d423e9cb074c1",
+        "offset": 0,
+        "clock": 751,
+        "driverChecked": true,
+        "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+        "launchStep": 130836,
+        "scope": "necessary travel only, no win credit",
+        "moves": {
+          "transfers": 121803,
+          "stands": 121783,
+          "unknownStands": 20,
+          "distanceFloorTiles": 544161,
+          "minimumTicks": 2287786,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 32388
+            },
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 29198
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 27472
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 15254
+            },
+            {
+              "before": "chemical-science-pack",
+              "after": "coal",
+              "tiles": 13560
+            },
+            {
+              "before": "plastic-bar",
+              "after": "coal",
+              "tiles": 12591
+            },
+            {
+              "before": "copper-plate",
+              "after": "coal",
+              "tiles": 12232
+            },
+            {
+              "before": "processing-unit",
+              "after": "processing-unit",
+              "tiles": 11873
+            }
+          ]
+        },
+        "withoutSevenRecipes": {
+          "transfers": 116033,
+          "stands": 116019,
+          "unknownStands": 14,
+          "distanceFloorTiles": 534330,
+          "minimumTicks": 2243014,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 32451
+            },
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 29331
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 27780
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 15273
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "coal",
+              "tiles": 14654
+            },
+            {
+              "before": "automation-science-pack",
+              "after": "coal",
+              "tiles": 14591
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 13700
+            },
+            {
+              "before": "chemical-science-pack",
+              "after": "coal",
+              "tiles": 13686
+            }
+          ]
+        },
+        "coalOnly": {
+          "transfers": 12266,
+          "stands": 12259,
+          "unknownStands": 7,
+          "distanceFloorTiles": 227322,
+          "minimumTicks": 918719,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 227322
+            }
+          ]
+        }
+      },
+      "coalAction": "Require direct steam coal feed or a recompiled, repriced coal schedule",
+      "boundsTicks": {
+        "commands": 130837,
+        "forcedHand": 2057580,
+        "movement": 2287786
+      },
+      "combined": {
+        "minimumTicks": 2287786,
+        "earliestTick": 2288537,
+        "rulesOutRecord": true,
+        "rulesOut150": true
+      }
+    },
+    "remaining": {
+      "status": "cannot fit",
+      "orders": 123038,
+      "startTick": 331451,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2233181,
+      "handSeconds": 31695.5,
+      "lastBarrier": 130721,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8940,
+        "iron-gear-wheel": 6709.0,
+        "rail": 4005.0,
+        "pipe": 3719.5,
+        "electric-furnace": 2670,
+        "iron-stick": 2005.5,
+        "inserter": 1921.0,
+        "transport-belt": 960.5,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "chemical-plant": 15,
+        "storage-tank": 9,
+        "oil-refinery": 8,
+        "assembling-machine-1": 3.5,
+        "assembling-machine-2": 3.5,
+        "pipe-to-ground": 2.0,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "small-electric-pole": 1.0
+      },
+      "secondsAvailable": 3475.8166666666666,
+      "targetSecondsAvailable": 1587.7833333333333,
+      "canBeatReplayByTimeBoundOnly": false,
+      "travel": {
+        "sha256": "6827375fd3eeeac9328a181ce08244e54f8516eea2c99617976d423e9cb074c1",
+        "offset": 7799,
+        "clock": 331451,
+        "driverChecked": true,
+        "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+        "launchStep": 130836,
+        "scope": "necessary travel only, no win credit",
+        "moves": {
+          "transfers": 115922,
+          "stands": 115922,
+          "unknownStands": 0,
+          "distanceFloorTiles": 524737,
+          "minimumTicks": 2204658,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 31832
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 27199
+            },
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 25261
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 14670
+            },
+            {
+              "before": "chemical-science-pack",
+              "after": "coal",
+              "tiles": 13560
+            },
+            {
+              "before": "plastic-bar",
+              "after": "coal",
+              "tiles": 12591
+            },
+            {
+              "before": "processing-unit",
+              "after": "processing-unit",
+              "tiles": 11873
+            },
+            {
+              "before": "copper-plate",
+              "after": "coal",
+              "tiles": 11439
+            }
+          ]
+        },
+        "withoutSevenRecipes": {
+          "transfers": 110638,
+          "stands": 110638,
+          "unknownStands": 0,
+          "distanceFloorTiles": 515479,
+          "minimumTicks": 2162642,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 31832
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 27199
+            },
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 25394
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 14670
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "coal",
+              "tiles": 14631
+            },
+            {
+              "before": "automation-science-pack",
+              "after": "coal",
+              "tiles": 14506
+            },
+            {
+              "before": "chemical-science-pack",
+              "after": "coal",
+              "tiles": 13686
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 13655
+            }
+          ]
+        },
+        "coalOnly": {
+          "transfers": 10099,
+          "stands": 10099,
+          "unknownStands": 0,
+          "distanceFloorTiles": 217151,
+          "minimumTicks": 876017,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 217151
+            }
+          ]
+        }
+      },
+      "coalAction": "Require direct steam coal feed or a recompiled, repriced coal schedule",
+      "boundsTicks": {
+        "commands": 123038,
+        "forcedHand": 1901730,
+        "movement": 2204658
+      },
+      "combined": {
+        "minimumTicks": 2204658,
+        "earliestTick": 2536109,
+        "rulesOutRecord": true,
+        "rulesOut150": true
+      }
+    },
+    "movementChecked": true,
+    "hypotheticalHandSecondsAfterRemovingTop": {
+      "5": 7689.5,
+      "7": 3166.5
+    },
+    "ledger": {
+      "peak": 61,
+      "low": {},
+      "first": {},
+      "terminal": {},
+      "coalPeak": 632,
+      "coalSlots": 38
+    },
+    "removed": 4599,
+    "reducedPickupAtOriginal": 135198,
+    "totalOrders": 130837,
+    "coalRequested": 50330,
+    "moved": 89092
+  },
+  "limit72": {
+    "sha": "cd9fec3f18a32491f749cc507967522892ef4631f7f703fddd059d3731372d3c",
+    "outcome": "reject",
+    "full": {
+      "status": "cannot fit",
+      "orders": 135436,
+      "startTick": 751,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2058331,
+      "handSeconds": 34293.0,
+      "lastBarrier": 135320,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8970,
+        "iron-gear-wheel": 7170.5,
+        "rail": 4005.0,
+        "pipe": 3788.0,
+        "electric-furnace": 2670,
+        "inserter": 2517.5,
+        "iron-stick": 2005.5,
+        "transport-belt": 1120.0,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "electric-mining-drill": 214,
+        "automation-science-pack": 170,
+        "logistic-science-pack": 144,
+        "copper-cable": 111.0,
+        "advanced-circuit": 108,
+        "lab": 76,
+        "burner-mining-drill": 72,
+        "steel-furnace": 72,
+        "small-electric-pole": 56.5,
+        "iron-chest": 42.0,
+        "assembling-machine-1": 38.0,
+        "chemical-plant": 35,
+        "electronic-circuit": 33.0,
+        "gun-turret": 32,
+        "firearm-magazine": 30,
+        "assembling-machine-2": 17.0,
+        "pipe-to-ground": 16.0,
+        "oil-refinery": 16,
+        "storage-tank": 12,
+        "pumpjack": 10,
+        "steam-engine": 7.0,
+        "burner-inserter": 7.0,
+        "boiler": 3.5,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "offshore-pump": 1.0,
+        "long-handed-inserter": 0.5
+      },
+      "secondsAvailable": 8987.483333333334,
+      "targetSecondsAvailable": 7099.45,
+      "canBeatReplayByTimeBoundOnly": false,
+      "travel": {
+        "sha256": "cd9fec3f18a32491f749cc507967522892ef4631f7f703fddd059d3731372d3c",
+        "offset": 0,
+        "clock": 751,
+        "driverChecked": true,
+        "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+        "launchStep": 135435,
+        "scope": "necessary travel only, no win credit",
+        "moves": {
+          "transfers": 126402,
+          "stands": 126382,
+          "unknownStands": 20,
+          "distanceFloorTiles": 626545,
+          "minimumTicks": 2621286,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 79310
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 32884
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 27523
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 17033
+            },
+            {
+              "before": "chemical-science-pack",
+              "after": "coal",
+              "tiles": 16858
+            },
+            {
+              "before": "coal",
+              "after": "iron-gear-wheel",
+              "tiles": 13939
+            },
+            {
+              "before": "plastic-bar",
+              "after": "coal",
+              "tiles": 13052
+            },
+            {
+              "before": "production-science-pack",
+              "after": "coal",
+              "tiles": 12624
+            }
+          ]
+        },
+        "withoutSevenRecipes": {
+          "transfers": 120632,
+          "stands": 120618,
+          "unknownStands": 14,
+          "distanceFloorTiles": 616691,
+          "minimumTicks": 2576420,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 80059
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 32948
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 27831
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 17052
+            },
+            {
+              "before": "chemical-science-pack",
+              "after": "coal",
+              "tiles": 16985
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "coal",
+              "tiles": 15363
+            },
+            {
+              "before": "automation-science-pack",
+              "after": "coal",
+              "tiles": 14959
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 14125
+            }
+          ]
+        },
+        "coalOnly": {
+          "transfers": 16865,
+          "stands": 16858,
+          "unknownStands": 7,
+          "distanceFloorTiles": 318938,
+          "minimumTicks": 1289112,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 318938
+            }
+          ]
+        }
+      },
+      "coalAction": "Require direct steam coal feed or a recompiled, repriced coal schedule",
+      "boundsTicks": {
+        "commands": 135436,
+        "forcedHand": 2057580,
+        "movement": 2621286
+      },
+      "combined": {
+        "minimumTicks": 2621286,
+        "earliestTick": 2622037,
+        "rulesOutRecord": true,
+        "rulesOut150": true
+      }
+    },
+    "remaining": {
+      "status": "cannot fit",
+      "orders": 127637,
+      "startTick": 331451,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2233181,
+      "handSeconds": 31695.5,
+      "lastBarrier": 135320,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8940,
+        "iron-gear-wheel": 6709.0,
+        "rail": 4005.0,
+        "pipe": 3719.5,
+        "electric-furnace": 2670,
+        "iron-stick": 2005.5,
+        "inserter": 1921.0,
+        "transport-belt": 960.5,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "chemical-plant": 15,
+        "storage-tank": 9,
+        "oil-refinery": 8,
+        "assembling-machine-1": 3.5,
+        "assembling-machine-2": 3.5,
+        "pipe-to-ground": 2.0,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "small-electric-pole": 1.0
+      },
+      "secondsAvailable": 3475.8166666666666,
+      "targetSecondsAvailable": 1587.7833333333333,
+      "canBeatReplayByTimeBoundOnly": false,
+      "travel": {
+        "sha256": "cd9fec3f18a32491f749cc507967522892ef4631f7f703fddd059d3731372d3c",
+        "offset": 7799,
+        "clock": 331451,
+        "driverChecked": true,
+        "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+        "launchStep": 135435,
+        "scope": "necessary travel only, no win credit",
+        "moves": {
+          "transfers": 120521,
+          "stands": 120521,
+          "unknownStands": 0,
+          "distanceFloorTiles": 607044,
+          "minimumTicks": 2537851,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 75373
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 32328
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 27250
+            },
+            {
+              "before": "chemical-science-pack",
+              "after": "coal",
+              "tiles": 16858
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 16449
+            },
+            {
+              "before": "coal",
+              "after": "iron-gear-wheel",
+              "tiles": 13231
+            },
+            {
+              "before": "plastic-bar",
+              "after": "coal",
+              "tiles": 13052
+            },
+            {
+              "before": "production-science-pack",
+              "after": "coal",
+              "tiles": 12624
+            }
+          ]
+        },
+        "withoutSevenRecipes": {
+          "transfers": 115237,
+          "stands": 115237,
+          "unknownStands": 0,
+          "distanceFloorTiles": 597763,
+          "minimumTicks": 2495741,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 76122
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 32328
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 27250
+            },
+            {
+              "before": "chemical-science-pack",
+              "after": "coal",
+              "tiles": 16985
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 16449
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "coal",
+              "tiles": 15248
+            },
+            {
+              "before": "automation-science-pack",
+              "after": "coal",
+              "tiles": 14875
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 14080
+            }
+          ]
+        },
+        "coalOnly": {
+          "transfers": 14698,
+          "stands": 14698,
+          "unknownStands": 0,
+          "distanceFloorTiles": 308689,
+          "minimumTicks": 1246097,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 308689
+            }
+          ]
+        }
+      },
+      "coalAction": "Require direct steam coal feed or a recompiled, repriced coal schedule",
+      "boundsTicks": {
+        "commands": 127637,
+        "forcedHand": 1901730,
+        "movement": 2537851
+      },
+      "combined": {
+        "minimumTicks": 2537851,
+        "earliestTick": 2869302,
+        "rulesOutRecord": true,
+        "rulesOut150": true
+      }
+    },
+    "movementChecked": true,
+    "hypotheticalHandSecondsAfterRemovingTop": {
+      "5": 7689.5,
+      "7": 3166.5
+    },
+    "ledger": {
+      "peak": 72,
+      "low": {},
+      "first": {},
+      "terminal": {},
+      "coalPeak": 2400,
+      "coalSlots": 67
+    },
+    "removed": 0,
+    "reducedPickupAtOriginal": null,
+    "totalOrders": 135436,
+    "coalRequested": 268100,
+    "moved": 89091
+  },
+  "limit64": {
+    "sha": "306f4d68125eddf213913624b3e5a0040ee43d6d296a72e6eb361e2f015c58e3",
+    "outcome": "reject",
+    "full": {
+      "status": "cannot fit",
+      "orders": 135436,
+      "startTick": 751,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2058331,
+      "handSeconds": 34293.0,
+      "lastBarrier": 135320,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8970,
+        "iron-gear-wheel": 7170.5,
+        "rail": 4005.0,
+        "pipe": 3788.0,
+        "electric-furnace": 2670,
+        "inserter": 2517.5,
+        "iron-stick": 2005.5,
+        "transport-belt": 1120.0,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "electric-mining-drill": 214,
+        "automation-science-pack": 170,
+        "logistic-science-pack": 144,
+        "copper-cable": 111.0,
+        "advanced-circuit": 108,
+        "lab": 76,
+        "burner-mining-drill": 72,
+        "steel-furnace": 72,
+        "small-electric-pole": 56.5,
+        "iron-chest": 42.0,
+        "assembling-machine-1": 38.0,
+        "chemical-plant": 35,
+        "electronic-circuit": 33.0,
+        "gun-turret": 32,
+        "firearm-magazine": 30,
+        "assembling-machine-2": 17.0,
+        "pipe-to-ground": 16.0,
+        "oil-refinery": 16,
+        "storage-tank": 12,
+        "pumpjack": 10,
+        "steam-engine": 7.0,
+        "burner-inserter": 7.0,
+        "boiler": 3.5,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "offshore-pump": 1.0,
+        "long-handed-inserter": 0.5
+      },
+      "secondsAvailable": 8987.483333333334,
+      "targetSecondsAvailable": 7099.45,
+      "canBeatReplayByTimeBoundOnly": false,
+      "travel": {
+        "sha256": "306f4d68125eddf213913624b3e5a0040ee43d6d296a72e6eb361e2f015c58e3",
+        "offset": 0,
+        "clock": 751,
+        "driverChecked": true,
+        "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+        "launchStep": 135435,
+        "scope": "necessary travel only, no win credit",
+        "moves": {
+          "transfers": 126402,
+          "stands": 126382,
+          "unknownStands": 20,
+          "distanceFloorTiles": 630430,
+          "minimumTicks": 2636766,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 79787
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 33321
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 28059
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 16876
+            },
+            {
+              "before": "chemical-science-pack",
+              "after": "coal",
+              "tiles": 16858
+            },
+            {
+              "before": "coal",
+              "after": "iron-gear-wheel",
+              "tiles": 14151
+            },
+            {
+              "before": "plastic-bar",
+              "after": "coal",
+              "tiles": 13052
+            },
+            {
+              "before": "processing-unit",
+              "after": "processing-unit",
+              "tiles": 12684
+            }
+          ]
+        },
+        "withoutSevenRecipes": {
+          "transfers": 120632,
+          "stands": 120618,
+          "unknownStands": 14,
+          "distanceFloorTiles": 620576,
+          "minimumTicks": 2591900,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 80535
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 33384
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 28367
+            },
+            {
+              "before": "chemical-science-pack",
+              "after": "coal",
+              "tiles": 16985
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 16896
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "coal",
+              "tiles": 15333
+            },
+            {
+              "before": "automation-science-pack",
+              "after": "coal",
+              "tiles": 14959
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 14159
+            }
+          ]
+        },
+        "coalOnly": {
+          "transfers": 16865,
+          "stands": 16858,
+          "unknownStands": 7,
+          "distanceFloorTiles": 319543,
+          "minimumTicks": 1291513,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 319543
+            }
+          ]
+        }
+      },
+      "coalAction": "Require direct steam coal feed or a recompiled, repriced coal schedule",
+      "boundsTicks": {
+        "commands": 135436,
+        "forcedHand": 2057580,
+        "movement": 2636766
+      },
+      "combined": {
+        "minimumTicks": 2636766,
+        "earliestTick": 2637517,
+        "rulesOutRecord": true,
+        "rulesOut150": true
+      }
+    },
+    "remaining": {
+      "status": "cannot fit",
+      "orders": 127637,
+      "startTick": 331451,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2233181,
+      "handSeconds": 31695.5,
+      "lastBarrier": 135320,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8940,
+        "iron-gear-wheel": 6709.0,
+        "rail": 4005.0,
+        "pipe": 3719.5,
+        "electric-furnace": 2670,
+        "iron-stick": 2005.5,
+        "inserter": 1921.0,
+        "transport-belt": 960.5,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "chemical-plant": 15,
+        "storage-tank": 9,
+        "oil-refinery": 8,
+        "assembling-machine-1": 3.5,
+        "assembling-machine-2": 3.5,
+        "pipe-to-ground": 2.0,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "small-electric-pole": 1.0
+      },
+      "secondsAvailable": 3475.8166666666666,
+      "targetSecondsAvailable": 1587.7833333333333,
+      "canBeatReplayByTimeBoundOnly": false,
+      "travel": {
+        "sha256": "306f4d68125eddf213913624b3e5a0040ee43d6d296a72e6eb361e2f015c58e3",
+        "offset": 7799,
+        "clock": 331451,
+        "driverChecked": true,
+        "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+        "launchStep": 135435,
+        "scope": "necessary travel only, no win credit",
+        "moves": {
+          "transfers": 120521,
+          "stands": 120521,
+          "unknownStands": 0,
+          "distanceFloorTiles": 610930,
+          "minimumTicks": 2553331,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 75850
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 32765
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 27786
+            },
+            {
+              "before": "chemical-science-pack",
+              "after": "coal",
+              "tiles": 16858
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 16292
+            },
+            {
+              "before": "coal",
+              "after": "iron-gear-wheel",
+              "tiles": 13442
+            },
+            {
+              "before": "plastic-bar",
+              "after": "coal",
+              "tiles": 13052
+            },
+            {
+              "before": "processing-unit",
+              "after": "processing-unit",
+              "tiles": 12684
+            }
+          ]
+        },
+        "withoutSevenRecipes": {
+          "transfers": 115237,
+          "stands": 115237,
+          "unknownStands": 0,
+          "distanceFloorTiles": 601648,
+          "minimumTicks": 2511221,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 76598
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 32765
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 27786
+            },
+            {
+              "before": "chemical-science-pack",
+              "after": "coal",
+              "tiles": 16985
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 16292
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "coal",
+              "tiles": 15218
+            },
+            {
+              "before": "automation-science-pack",
+              "after": "coal",
+              "tiles": 14875
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 14114
+            }
+          ]
+        },
+        "coalOnly": {
+          "transfers": 14698,
+          "stands": 14698,
+          "unknownStands": 0,
+          "distanceFloorTiles": 309293,
+          "minimumTicks": 1248498,
+          "remainingTicksToBeat": 95267,
+          "remainingTicksToCap": 208549,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 309293
+            }
+          ]
+        }
+      },
+      "coalAction": "Require direct steam coal feed or a recompiled, repriced coal schedule",
+      "boundsTicks": {
+        "commands": 127637,
+        "forcedHand": 1901730,
+        "movement": 2553331
+      },
+      "combined": {
+        "minimumTicks": 2553331,
+        "earliestTick": 2884782,
+        "rulesOutRecord": true,
+        "rulesOut150": true
+      }
+    },
+    "movementChecked": true,
+    "hypotheticalHandSecondsAfterRemovingTop": {
+      "5": 7689.5,
+      "7": 3166.5
+    },
+    "ledger": {
+      "peak": 64,
+      "low": {},
+      "first": {},
+      "terminal": {},
+      "coalPeak": 2200,
+      "coalSlots": 63
+    },
+    "removed": 0,
+    "reducedPickupAtOriginal": null,
+    "totalOrders": 135436,
+    "coalRequested": 268100,
+    "moved": 89080
+  }
+}

@@ -1,0 +1,2476 @@
+{
+  "source": "checkpoint-ho_29b5l",
+  "plan": "3145af5ef57e9ebad05355127bc685759047e2532033c3144ba6cd4e616b28ee",
+  "seed": 950356627,
+  "bill": {
+    "small-electric-pole": 12,
+    "transport-belt": 35,
+    "electric-mining-drill": 10,
+    "stone-furnace": 12,
+    "coal": 48,
+    "inserter": 12
+  },
+  "complete": 72994,
+  "stockSamples": {
+    "75600": {
+      "held": 125,
+      "status": {
+        "working": 12
+      }
+    },
+    "79200": {
+      "held": 352,
+      "status": {
+        "working": 12
+      }
+    },
+    "86400": {
+      "held": 660,
+      "status": {
+        "no_fuel": 12
+      }
+    }
+  },
+  "orders": [
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": 43,
+          "y": -74
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "small-electric-pole",
+        "placed_with_item": "small-electric-pole",
+        "direction": 0,
+        "actual_center": {
+          "x": 43.5,
+          "y": -73.5
+        }
+      },
+      "observed_position": {
+        "x": 47.5,
+        "y": -74.5
+      },
+      "step": 1275
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": 47,
+          "y": -74
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "small-electric-pole",
+        "placed_with_item": "small-electric-pole",
+        "direction": 0,
+        "actual_center": {
+          "x": 47.5,
+          "y": -73.5
+        }
+      },
+      "observed_position": {
+        "x": 41.5,
+        "y": -68.5
+      },
+      "step": 1461
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": 47,
+          "y": -81
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "small-electric-pole",
+        "placed_with_item": "small-electric-pole",
+        "direction": 0,
+        "actual_center": {
+          "x": 47.5,
+          "y": -80.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1462
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": 47,
+          "y": -88
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "small-electric-pole",
+        "placed_with_item": "small-electric-pole",
+        "direction": 0,
+        "actual_center": {
+          "x": 47.5,
+          "y": -87.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1463
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": 47,
+          "y": -67
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "small-electric-pole",
+        "placed_with_item": "small-electric-pole",
+        "direction": 0,
+        "actual_center": {
+          "x": 47.5,
+          "y": -66.5
+        }
+      },
+      "observed_position": {
+        "x": 41.5,
+        "y": -68.5
+      },
+      "step": 1464
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -69
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -68.5
+        }
+      },
+      "observed_position": {
+        "x": 41.5,
+        "y": -68.5
+      },
+      "step": 1465
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -70
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -69.5
+        }
+      },
+      "observed_position": {
+        "x": 41.5,
+        "y": -68.5
+      },
+      "step": 1466
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -71
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -70.5
+        }
+      },
+      "observed_position": {
+        "x": 41.5,
+        "y": -68.5
+      },
+      "step": 1467
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -72
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -71.5
+        }
+      },
+      "observed_position": {
+        "x": 41.5,
+        "y": -68.5
+      },
+      "step": 1468
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -73
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -72.5
+        }
+      },
+      "observed_position": {
+        "x": 41.5,
+        "y": -68.5
+      },
+      "step": 1469
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -74
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -73.5
+        }
+      },
+      "observed_position": {
+        "x": 41.5,
+        "y": -68.5
+      },
+      "step": 1470
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -75
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -74.5
+        }
+      },
+      "observed_position": {
+        "x": 41.5,
+        "y": -68.5
+      },
+      "step": 1471
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -76
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -75.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1472
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -77
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -76.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1473
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -78
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -77.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1474
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -79
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -78.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1475
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -80
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -79.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1476
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -81
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -80.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1477
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -82
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -81.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1478
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -83
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -82.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1479
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -84
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -83.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1480
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -85
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -84.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1481
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -86
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -85.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1482
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -87
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -86.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1483
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -88
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -87.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1484
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -89
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -88.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1485
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -90
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 0,
+        "actual_center": {
+          "x": 48.5,
+          "y": -89.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1486
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 49,
+          "y": -70
+        },
+        "direction": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 12,
+        "actual_center": {
+          "x": 50.5,
+          "y": -68.5
+        }
+      },
+      "observed_position": {
+        "x": 41.5,
+        "y": -68.5
+      },
+      "step": 1487
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 49,
+          "y": -73
+        },
+        "direction": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 12,
+        "actual_center": {
+          "x": 50.5,
+          "y": -71.5
+        }
+      },
+      "observed_position": {
+        "x": 41.5,
+        "y": -68.5
+      },
+      "step": 1488
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 45,
+          "y": -77
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 4,
+        "actual_center": {
+          "x": 46.5,
+          "y": -75.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1489
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 49,
+          "y": -77
+        },
+        "direction": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 12,
+        "actual_center": {
+          "x": 50.5,
+          "y": -75.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1490
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 45,
+          "y": -80
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 4,
+        "actual_center": {
+          "x": 46.5,
+          "y": -78.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1491
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 49,
+          "y": -80
+        },
+        "direction": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 12,
+        "actual_center": {
+          "x": 50.5,
+          "y": -78.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1492
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 45,
+          "y": -84
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 4,
+        "actual_center": {
+          "x": 46.5,
+          "y": -82.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1493
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 49,
+          "y": -84
+        },
+        "direction": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 12,
+        "actual_center": {
+          "x": 50.5,
+          "y": -82.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1494
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 45,
+          "y": -87
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 4,
+        "actual_center": {
+          "x": 46.5,
+          "y": -85.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1495
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 49,
+          "y": -87
+        },
+        "direction": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 12,
+        "actual_center": {
+          "x": 50.5,
+          "y": -85.5
+        }
+      },
+      "observed_position": {
+        "x": 42.5,
+        "y": -80.5
+      },
+      "step": 1496
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 48,
+          "y": -91
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 4,
+        "actual_center": {
+          "x": 48.5,
+          "y": -90.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1497
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 49,
+          "y": -91
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 4,
+        "actual_center": {
+          "x": 49.5,
+          "y": -90.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1498
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 50,
+          "y": -91
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 4,
+        "actual_center": {
+          "x": 50.5,
+          "y": -90.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1499
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 51,
+          "y": -91
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 4,
+        "actual_center": {
+          "x": 51.5,
+          "y": -90.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1500
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 52,
+          "y": -91
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 4,
+        "actual_center": {
+          "x": 52.5,
+          "y": -90.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1501
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 53,
+          "y": -91
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 4,
+        "actual_center": {
+          "x": 53.5,
+          "y": -90.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1502
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 54,
+          "y": -91
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 4,
+        "actual_center": {
+          "x": 54.5,
+          "y": -90.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1503
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 55,
+          "y": -91
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 4,
+        "actual_center": {
+          "x": 55.5,
+          "y": -90.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1504
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 56,
+          "y": -91
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 4,
+        "actual_center": {
+          "x": 56.5,
+          "y": -90.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1505
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 57,
+          "y": -91
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 4,
+        "actual_center": {
+          "x": 57.5,
+          "y": -90.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1506
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 58,
+          "y": -91
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 4,
+        "actual_center": {
+          "x": 58.5,
+          "y": -90.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1507
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 59,
+          "y": -91
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 4,
+        "actual_center": {
+          "x": 59.5,
+          "y": -90.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1508
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 60,
+          "y": -91
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "transport-belt",
+        "placed_with_item": "transport-belt",
+        "direction": 4,
+        "actual_center": {
+          "x": 60.5,
+          "y": -90.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1509
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": 47,
+          "y": -92
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "small-electric-pole",
+        "placed_with_item": "small-electric-pole",
+        "direction": 0,
+        "actual_center": {
+          "x": 47.5,
+          "y": -91.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1510
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": 51,
+          "y": -90
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "small-electric-pole",
+        "placed_with_item": "small-electric-pole",
+        "direction": 0,
+        "actual_center": {
+          "x": 51.5,
+          "y": -89.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1511
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": 51,
+          "y": -92
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "small-electric-pole",
+        "placed_with_item": "small-electric-pole",
+        "direction": 0,
+        "actual_center": {
+          "x": 51.5,
+          "y": -91.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1512
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": 55,
+          "y": -90
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "small-electric-pole",
+        "placed_with_item": "small-electric-pole",
+        "direction": 0,
+        "actual_center": {
+          "x": 55.5,
+          "y": -89.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1513
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": 55,
+          "y": -92
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "small-electric-pole",
+        "placed_with_item": "small-electric-pole",
+        "direction": 0,
+        "actual_center": {
+          "x": 55.5,
+          "y": -91.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1514
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": 59,
+          "y": -90
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "small-electric-pole",
+        "placed_with_item": "small-electric-pole",
+        "direction": 0,
+        "actual_center": {
+          "x": 59.5,
+          "y": -89.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1515
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": 59,
+          "y": -92
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "small-electric-pole",
+        "placed_with_item": "small-electric-pole",
+        "direction": 0,
+        "actual_center": {
+          "x": 59.5,
+          "y": -91.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1516
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 49,
+          "y": -94
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": 50.0,
+          "y": -93.0
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1517
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 49,
+          "y": -94
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1518
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "inserter",
+        "anchor": {
+          "x": 50,
+          "y": -92
+        },
+        "direction": 8
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "inserter",
+        "placed_with_item": "inserter",
+        "direction": 8,
+        "actual_center": {
+          "x": 50.5,
+          "y": -91.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1519
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 49,
+          "y": -89
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": 50.0,
+          "y": -88.0
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1520
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 49,
+          "y": -89
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1521
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "inserter",
+        "anchor": {
+          "x": 50,
+          "y": -90
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "inserter",
+        "placed_with_item": "inserter",
+        "direction": 0,
+        "actual_center": {
+          "x": 50.5,
+          "y": -89.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1522
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 51,
+          "y": -94
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": 52.0,
+          "y": -93.0
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1523
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 51,
+          "y": -94
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1524
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "inserter",
+        "anchor": {
+          "x": 52,
+          "y": -92
+        },
+        "direction": 8
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "inserter",
+        "placed_with_item": "inserter",
+        "direction": 8,
+        "actual_center": {
+          "x": 52.5,
+          "y": -91.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1525
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 51,
+          "y": -89
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": 52.0,
+          "y": -88.0
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1526
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 51,
+          "y": -89
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1527
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "inserter",
+        "anchor": {
+          "x": 52,
+          "y": -90
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "inserter",
+        "placed_with_item": "inserter",
+        "direction": 0,
+        "actual_center": {
+          "x": 52.5,
+          "y": -89.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1528
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 53,
+          "y": -94
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": 54.0,
+          "y": -93.0
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1529
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 53,
+          "y": -94
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1530
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "inserter",
+        "anchor": {
+          "x": 54,
+          "y": -92
+        },
+        "direction": 8
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "inserter",
+        "placed_with_item": "inserter",
+        "direction": 8,
+        "actual_center": {
+          "x": 54.5,
+          "y": -91.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1531
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 53,
+          "y": -89
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": 54.0,
+          "y": -88.0
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1532
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 53,
+          "y": -89
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1533
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "inserter",
+        "anchor": {
+          "x": 54,
+          "y": -90
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "inserter",
+        "placed_with_item": "inserter",
+        "direction": 0,
+        "actual_center": {
+          "x": 54.5,
+          "y": -89.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1534
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 55,
+          "y": -94
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": 56.0,
+          "y": -93.0
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1535
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 55,
+          "y": -94
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1536
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "inserter",
+        "anchor": {
+          "x": 56,
+          "y": -92
+        },
+        "direction": 8
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "inserter",
+        "placed_with_item": "inserter",
+        "direction": 8,
+        "actual_center": {
+          "x": 56.5,
+          "y": -91.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1537
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 55,
+          "y": -89
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": 56.0,
+          "y": -88.0
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1538
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 55,
+          "y": -89
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1539
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "inserter",
+        "anchor": {
+          "x": 56,
+          "y": -90
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "inserter",
+        "placed_with_item": "inserter",
+        "direction": 0,
+        "actual_center": {
+          "x": 56.5,
+          "y": -89.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1540
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 57,
+          "y": -94
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": 58.0,
+          "y": -93.0
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1541
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 57,
+          "y": -94
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1542
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "inserter",
+        "anchor": {
+          "x": 58,
+          "y": -92
+        },
+        "direction": 8
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "inserter",
+        "placed_with_item": "inserter",
+        "direction": 8,
+        "actual_center": {
+          "x": 58.5,
+          "y": -91.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1543
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 57,
+          "y": -89
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": 58.0,
+          "y": -88.0
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1544
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 57,
+          "y": -89
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1545
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "inserter",
+        "anchor": {
+          "x": 58,
+          "y": -90
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "inserter",
+        "placed_with_item": "inserter",
+        "direction": 0,
+        "actual_center": {
+          "x": 58.5,
+          "y": -89.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1546
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 59,
+          "y": -94
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": 60.0,
+          "y": -93.0
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1547
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 59,
+          "y": -94
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1548
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "inserter",
+        "anchor": {
+          "x": 60,
+          "y": -92
+        },
+        "direction": 8
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "inserter",
+        "placed_with_item": "inserter",
+        "direction": 8,
+        "actual_center": {
+          "x": 60.5,
+          "y": -91.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1549
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 59,
+          "y": -89
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": 60.0,
+          "y": -88.0
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1550
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 59,
+          "y": -89
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1551
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "inserter",
+        "anchor": {
+          "x": 60,
+          "y": -90
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "inserter",
+        "placed_with_item": "inserter",
+        "direction": 0,
+        "actual_center": {
+          "x": 60.5,
+          "y": -89.5
+        }
+      },
+      "observed_position": {
+        "x": 54.5,
+        "y": -95.5
+      },
+      "step": 1552
+    }
+  ],
+  "policy": "Historical positions only. Translate the footprint to independently observed ore and land, then refit power, route and stand positions. Reprice paths, output pickup and refueling on every map."
+}

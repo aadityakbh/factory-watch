@@ -1,0 +1,437 @@
+{
+  "version": "stationary-construction-v1",
+  "plan": "e1de75db5e9a2c04461334fb65be650ebabfa8debb815907bbf059ea066c98cc",
+  "source": "checkpoint-1siaru7e",
+  "research": [
+    "advanced-oil-processing",
+    "lubricant",
+    "electric-engine",
+    "robotics",
+    "construction-robotics"
+  ],
+  "researchSeconds": 10500,
+  "packsEach": 350,
+  "extraAgainstSilo": {
+    "packsEach": 100,
+    "seconds": 3000
+  },
+  "decisionAfter": 4949,
+  "at": 176279,
+  "comparisonOnly": {
+    "step": 7775,
+    "rawTick": 331016,
+    "inventory": {
+      "transport-belt": 125,
+      "inserter": 124,
+      "small-electric-pole": 1,
+      "pipe": 2,
+      "stone-brick": 10,
+      "electric-mining-drill": 13,
+      "stone-furnace": 30,
+      "productivity-module": 2,
+      "wood": 3,
+      "coal": 138,
+      "stone": 16,
+      "iron-ore": 131,
+      "iron-plate": 864,
+      "copper-plate": 213,
+      "steel-plate": 588,
+      "sulfur": 23,
+      "battery": 4,
+      "iron-gear-wheel": 72,
+      "copper-cable": 23,
+      "electronic-circuit": 288,
+      "advanced-circuit": 50,
+      "processing-unit": 10,
+      "firearm-magazine": 0
+    }
+  },
+  "starter": {
+    "parts": {
+      "roboport": 1,
+      "passive-provider-chest": 1,
+      "construction-robot": 1
+    },
+    "debits": {
+      "steel-plate": 55,
+      "iron-gear-wheel": 46,
+      "advanced-circuit": 46,
+      "electronic-circuit": 10,
+      "pipe": 2,
+      "lubricant": 15,
+      "battery": 2
+    },
+    "craftBatches": {
+      "roboport": 1,
+      "passive-provider-chest": 1,
+      "steel-chest": 1,
+      "construction-robot": 1,
+      "flying-robot-frame": 1,
+      "electric-engine-unit": 1,
+      "engine-unit": 1
+    },
+    "recipeSeconds": {
+      "crafting": 26.5,
+      "crafting-with-fluid": 10,
+      "advanced-crafting": 10
+    },
+    "spares": {},
+    "shortageAgainstHistoricalSolids": {}
+  },
+  "support": {
+    "pipe-to-ground": 7,
+    "pipe": 57,
+    "small-electric-pole": 4,
+    "oil-refinery": 1,
+    "storage-tank": 3,
+    "chemical-plant": 1,
+    "assembling-machine-2": 1
+  },
+  "withInfrastructure": {
+    "1": {
+      "full": {
+        "parts": {
+          "pipe-to-ground": 7,
+          "pipe": 57,
+          "small-electric-pole": 4,
+          "oil-refinery": 1,
+          "storage-tank": 3,
+          "chemical-plant": 1,
+          "assembling-machine-2": 1,
+          "roboport": 1,
+          "passive-provider-chest": 1,
+          "construction-robot": 1
+        },
+        "debits": {
+          "pipe": 2,
+          "iron-plate": 201,
+          "wood": 2,
+          "copper-cable": 4,
+          "steel-plate": 92,
+          "iron-gear-wheel": 71,
+          "stone-brick": 10,
+          "electronic-circuit": 31,
+          "advanced-circuit": 46,
+          "lubricant": 15,
+          "battery": 2
+        },
+        "craftBatches": {
+          "pipe-to-ground": 4,
+          "pipe": 112,
+          "small-electric-pole": 2,
+          "oil-refinery": 1,
+          "storage-tank": 3,
+          "chemical-plant": 1,
+          "assembling-machine-2": 1,
+          "assembling-machine-1": 1,
+          "roboport": 1,
+          "passive-provider-chest": 1,
+          "steel-chest": 1,
+          "construction-robot": 1,
+          "flying-robot-frame": 1,
+          "electric-engine-unit": 1,
+          "engine-unit": 1
+        },
+        "recipeSeconds": {
+          "crafting": 108.5,
+          "crafting-with-fluid": 10,
+          "advanced-crafting": 10
+        },
+        "spares": {
+          "pipe-to-ground": 1
+        },
+        "shortageAgainstHistoricalSolids": {}
+      },
+      "conditionalOnReturn": {
+        "parts": {
+          "pipe-to-ground": 6,
+          "pipe": 57,
+          "small-electric-pole": 4,
+          "oil-refinery": 1,
+          "storage-tank": 3,
+          "chemical-plant": 1,
+          "assembling-machine-2": 1,
+          "roboport": 1,
+          "passive-provider-chest": 1,
+          "construction-robot": 1
+        },
+        "debits": {
+          "pipe": 2,
+          "iron-plate": 186,
+          "wood": 2,
+          "copper-cable": 4,
+          "steel-plate": 92,
+          "iron-gear-wheel": 71,
+          "stone-brick": 10,
+          "electronic-circuit": 31,
+          "advanced-circuit": 46,
+          "lubricant": 15,
+          "battery": 2
+        },
+        "craftBatches": {
+          "pipe-to-ground": 3,
+          "pipe": 102,
+          "small-electric-pole": 2,
+          "oil-refinery": 1,
+          "storage-tank": 3,
+          "chemical-plant": 1,
+          "assembling-machine-2": 1,
+          "assembling-machine-1": 1,
+          "roboport": 1,
+          "passive-provider-chest": 1,
+          "steel-chest": 1,
+          "construction-robot": 1,
+          "flying-robot-frame": 1,
+          "electric-engine-unit": 1,
+          "engine-unit": 1
+        },
+        "recipeSeconds": {
+          "crafting": 103.0,
+          "crafting-with-fluid": 10,
+          "advanced-crafting": 10
+        },
+        "spares": {},
+        "shortageAgainstHistoricalSolids": {}
+      },
+      "steelFurnace": {
+        "parts": {
+          "pipe-to-ground": 7,
+          "pipe": 57,
+          "small-electric-pole": 4,
+          "oil-refinery": 1,
+          "storage-tank": 3,
+          "chemical-plant": 1,
+          "assembling-machine-2": 1,
+          "roboport": 1,
+          "passive-provider-chest": 1,
+          "construction-robot": 1,
+          "steel-furnace": 1
+        },
+        "debits": {
+          "pipe": 2,
+          "iron-plate": 201,
+          "wood": 2,
+          "copper-cable": 4,
+          "steel-plate": 98,
+          "iron-gear-wheel": 71,
+          "stone-brick": 20,
+          "electronic-circuit": 31,
+          "advanced-circuit": 46,
+          "lubricant": 15,
+          "battery": 2
+        },
+        "craftBatches": {
+          "pipe-to-ground": 4,
+          "pipe": 112,
+          "small-electric-pole": 2,
+          "oil-refinery": 1,
+          "storage-tank": 3,
+          "chemical-plant": 1,
+          "assembling-machine-2": 1,
+          "assembling-machine-1": 1,
+          "roboport": 1,
+          "passive-provider-chest": 1,
+          "steel-chest": 1,
+          "construction-robot": 1,
+          "flying-robot-frame": 1,
+          "electric-engine-unit": 1,
+          "engine-unit": 1,
+          "steel-furnace": 1
+        },
+        "recipeSeconds": {
+          "crafting": 111.5,
+          "crafting-with-fluid": 10,
+          "advanced-crafting": 10
+        },
+        "spares": {
+          "pipe-to-ground": 1
+        },
+        "shortageAgainstHistoricalSolids": {
+          "stone-brick": 10
+        }
+      },
+      "water": 50,
+      "crude": 100,
+      "heavyMade": 25,
+      "heavyUsed": 20,
+      "lubricantMade": 20,
+      "lubricantNeeded": 15,
+      "oilEvidence": "No native production at this fork. Require water, crude, outlets, energy and real frame receipts."
+    },
+    "2": {
+      "full": {
+        "parts": {
+          "pipe-to-ground": 7,
+          "pipe": 57,
+          "small-electric-pole": 4,
+          "oil-refinery": 1,
+          "storage-tank": 3,
+          "chemical-plant": 1,
+          "assembling-machine-2": 1,
+          "roboport": 1,
+          "passive-provider-chest": 1,
+          "construction-robot": 2
+        },
+        "debits": {
+          "pipe": 2,
+          "iron-plate": 203,
+          "wood": 2,
+          "copper-cable": 4,
+          "steel-plate": 94,
+          "iron-gear-wheel": 72,
+          "stone-brick": 10,
+          "electronic-circuit": 38,
+          "advanced-circuit": 46,
+          "lubricant": 30,
+          "battery": 4
+        },
+        "craftBatches": {
+          "pipe-to-ground": 4,
+          "pipe": 114,
+          "small-electric-pole": 2,
+          "oil-refinery": 1,
+          "storage-tank": 3,
+          "chemical-plant": 1,
+          "assembling-machine-2": 1,
+          "assembling-machine-1": 1,
+          "roboport": 1,
+          "passive-provider-chest": 1,
+          "steel-chest": 1,
+          "construction-robot": 2,
+          "flying-robot-frame": 2,
+          "electric-engine-unit": 2,
+          "engine-unit": 2
+        },
+        "recipeSeconds": {
+          "crafting": 130.0,
+          "crafting-with-fluid": 20,
+          "advanced-crafting": 20
+        },
+        "spares": {
+          "pipe-to-ground": 1
+        },
+        "shortageAgainstHistoricalSolids": {}
+      },
+      "conditionalOnReturn": {
+        "parts": {
+          "pipe-to-ground": 6,
+          "pipe": 57,
+          "small-electric-pole": 4,
+          "oil-refinery": 1,
+          "storage-tank": 3,
+          "chemical-plant": 1,
+          "assembling-machine-2": 1,
+          "roboport": 1,
+          "passive-provider-chest": 1,
+          "construction-robot": 2
+        },
+        "debits": {
+          "pipe": 2,
+          "iron-plate": 188,
+          "wood": 2,
+          "copper-cable": 4,
+          "steel-plate": 94,
+          "iron-gear-wheel": 72,
+          "stone-brick": 10,
+          "electronic-circuit": 38,
+          "advanced-circuit": 46,
+          "lubricant": 30,
+          "battery": 4
+        },
+        "craftBatches": {
+          "pipe-to-ground": 3,
+          "pipe": 104,
+          "small-electric-pole": 2,
+          "oil-refinery": 1,
+          "storage-tank": 3,
+          "chemical-plant": 1,
+          "assembling-machine-2": 1,
+          "assembling-machine-1": 1,
+          "roboport": 1,
+          "passive-provider-chest": 1,
+          "steel-chest": 1,
+          "construction-robot": 2,
+          "flying-robot-frame": 2,
+          "electric-engine-unit": 2,
+          "engine-unit": 2
+        },
+        "recipeSeconds": {
+          "crafting": 124.5,
+          "crafting-with-fluid": 20,
+          "advanced-crafting": 20
+        },
+        "spares": {},
+        "shortageAgainstHistoricalSolids": {}
+      },
+      "steelFurnace": {
+        "parts": {
+          "pipe-to-ground": 7,
+          "pipe": 57,
+          "small-electric-pole": 4,
+          "oil-refinery": 1,
+          "storage-tank": 3,
+          "chemical-plant": 1,
+          "assembling-machine-2": 1,
+          "roboport": 1,
+          "passive-provider-chest": 1,
+          "construction-robot": 2,
+          "steel-furnace": 1
+        },
+        "debits": {
+          "pipe": 2,
+          "iron-plate": 203,
+          "wood": 2,
+          "copper-cable": 4,
+          "steel-plate": 100,
+          "iron-gear-wheel": 72,
+          "stone-brick": 20,
+          "electronic-circuit": 38,
+          "advanced-circuit": 46,
+          "lubricant": 30,
+          "battery": 4
+        },
+        "craftBatches": {
+          "pipe-to-ground": 4,
+          "pipe": 114,
+          "small-electric-pole": 2,
+          "oil-refinery": 1,
+          "storage-tank": 3,
+          "chemical-plant": 1,
+          "assembling-machine-2": 1,
+          "assembling-machine-1": 1,
+          "roboport": 1,
+          "passive-provider-chest": 1,
+          "steel-chest": 1,
+          "construction-robot": 2,
+          "flying-robot-frame": 2,
+          "electric-engine-unit": 2,
+          "engine-unit": 2,
+          "steel-furnace": 1
+        },
+        "recipeSeconds": {
+          "crafting": 133.0,
+          "crafting-with-fluid": 20,
+          "advanced-crafting": 20
+        },
+        "spares": {
+          "pipe-to-ground": 1
+        },
+        "shortageAgainstHistoricalSolids": {
+          "stone-brick": 10
+        }
+      },
+      "water": 100,
+      "crude": 200,
+      "heavyMade": 50,
+      "heavyUsed": 30,
+      "lubricantMade": 30,
+      "lubricantNeeded": 30,
+      "oilEvidence": "No native production at this fork. Require water, crude, outlets, energy and real frame receipts."
+    }
+  },
+  "calibrationPayload": {
+    "stone-furnace": 1
+  },
+  "won": false,
+  "nativeRobotProof": false
+}
