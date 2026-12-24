@@ -1,0 +1,480 @@
+{
+  "at": 1798138677.83344,
+  "candidate": "r179",
+  "coverage": "modeled",
+  "withdrawalReview": {
+    "blockedControl": {
+      "controlStep": 7216,
+      "request": 82,
+      "available": 78,
+      "shortBy": 4,
+      "source": [
+        38,
+        -8,
+        "electronic-circuit",
+        "wooden-chest"
+      ],
+      "at": 355565,
+      "refillIfUnchanged": {
+        "conditionalOnly": true,
+        "ticksPerItem": 210,
+        "matchingIntervals": 25,
+        "lastIncrease": 355496,
+        "projectedReady": 356336,
+        "additionalTicks": 771
+      }
+    },
+    "sameSource": [
+      {
+        "step": 7231,
+        "request": 82,
+        "cumulativeBeyondReceipts": 82,
+        "vsBlockedStock": 4,
+        "unchangedThroughBlock": false
+      },
+      {
+        "step": 7482,
+        "request": 82,
+        "cumulativeBeyondReceipts": 164,
+        "vsBlockedStock": 86,
+        "unchangedThroughBlock": false
+      },
+      {
+        "step": 7754,
+        "request": 82,
+        "cumulativeBeyondReceipts": 246,
+        "vsBlockedStock": 168,
+        "unchangedThroughBlock": false
+      },
+      {
+        "step": 8005,
+        "request": 82,
+        "cumulativeBeyondReceipts": 328,
+        "vsBlockedStock": 250,
+        "unchangedThroughBlock": false
+      }
+    ],
+    "sourcesRequested": 96,
+    "pickupBatches": [
+      {
+        "item": "electronic-circuit",
+        "requested": 328,
+        "sourceCount": 4,
+        "pickups": [
+          {
+            "step": 7231,
+            "source": [
+              38,
+              -8,
+              "electronic-circuit",
+              "wooden-chest"
+            ],
+            "request": 82,
+            "previousPickup": null,
+            "cumulativeRequest": 82,
+            "controlWithdrawn": 0,
+            "controlAtBlock": 78,
+            "additionalNeededVsControl": 4
+          },
+          {
+            "step": 7232,
+            "source": [
+              38,
+              -2,
+              "electronic-circuit",
+              "iron-chest"
+            ],
+            "request": 82,
+            "previousPickup": 6950,
+            "cumulativeRequest": 297,
+            "controlWithdrawn": 215
+          },
+          {
+            "step": 7237,
+            "source": [
+              38,
+              4,
+              "electronic-circuit",
+              "iron-chest"
+            ],
+            "request": 82,
+            "previousPickup": 6955,
+            "cumulativeRequest": 297,
+            "controlWithdrawn": 215
+          },
+          {
+            "step": 7238,
+            "source": [
+              38,
+              10,
+              "electronic-circuit",
+              "iron-chest"
+            ],
+            "request": 82,
+            "previousPickup": 6956,
+            "cumulativeRequest": 297,
+            "controlWithdrawn": 215
+          }
+        ]
+      },
+      {
+        "item": "electronic-circuit",
+        "requested": 328,
+        "sourceCount": 4,
+        "pickups": [
+          {
+            "step": 7482,
+            "source": [
+              38,
+              -8,
+              "electronic-circuit",
+              "wooden-chest"
+            ],
+            "request": 82,
+            "previousPickup": 7231,
+            "cumulativeRequest": 164,
+            "controlWithdrawn": 0,
+            "controlAtBlock": 78,
+            "additionalNeededVsControl": 86
+          },
+          {
+            "step": 7483,
+            "source": [
+              38,
+              -2,
+              "electronic-circuit",
+              "iron-chest"
+            ],
+            "request": 82,
+            "previousPickup": 7232,
+            "cumulativeRequest": 379,
+            "controlWithdrawn": 215
+          },
+          {
+            "step": 7488,
+            "source": [
+              38,
+              4,
+              "electronic-circuit",
+              "iron-chest"
+            ],
+            "request": 82,
+            "previousPickup": 7237,
+            "cumulativeRequest": 379,
+            "controlWithdrawn": 215
+          },
+          {
+            "step": 7489,
+            "source": [
+              38,
+              10,
+              "electronic-circuit",
+              "iron-chest"
+            ],
+            "request": 82,
+            "previousPickup": 7238,
+            "cumulativeRequest": 379,
+            "controlWithdrawn": 215
+          }
+        ]
+      },
+      {
+        "item": "electronic-circuit",
+        "requested": 328,
+        "sourceCount": 4,
+        "pickups": [
+          {
+            "step": 7754,
+            "source": [
+              38,
+              -8,
+              "electronic-circuit",
+              "wooden-chest"
+            ],
+            "request": 82,
+            "previousPickup": 7482,
+            "cumulativeRequest": 246,
+            "controlWithdrawn": 0,
+            "controlAtBlock": 78,
+            "additionalNeededVsControl": 168
+          },
+          {
+            "step": 7755,
+            "source": [
+              38,
+              -2,
+              "electronic-circuit",
+              "iron-chest"
+            ],
+            "request": 82,
+            "previousPickup": 7483,
+            "cumulativeRequest": 461,
+            "controlWithdrawn": 215
+          },
+          {
+            "step": 7760,
+            "source": [
+              38,
+              4,
+              "electronic-circuit",
+              "iron-chest"
+            ],
+            "request": 82,
+            "previousPickup": 7488,
+            "cumulativeRequest": 461,
+            "controlWithdrawn": 215
+          },
+          {
+            "step": 7761,
+            "source": [
+              38,
+              10,
+              "electronic-circuit",
+              "iron-chest"
+            ],
+            "request": 82,
+            "previousPickup": 7489,
+            "cumulativeRequest": 461,
+            "controlWithdrawn": 215
+          }
+        ]
+      },
+      {
+        "item": "electronic-circuit",
+        "requested": 328,
+        "sourceCount": 4,
+        "pickups": [
+          {
+            "step": 8005,
+            "source": [
+              38,
+              -8,
+              "electronic-circuit",
+              "wooden-chest"
+            ],
+            "request": 82,
+            "previousPickup": 7754,
+            "cumulativeRequest": 328,
+            "controlWithdrawn": 0,
+            "controlAtBlock": 78,
+            "additionalNeededVsControl": 250
+          },
+          {
+            "step": 8006,
+            "source": [
+              38,
+              -2,
+              "electronic-circuit",
+              "iron-chest"
+            ],
+            "request": 82,
+            "previousPickup": 7755,
+            "cumulativeRequest": 543,
+            "controlWithdrawn": 215
+          },
+          {
+            "step": 8011,
+            "source": [
+              38,
+              4,
+              "electronic-circuit",
+              "iron-chest"
+            ],
+            "request": 82,
+            "previousPickup": 7760,
+            "cumulativeRequest": 543,
+            "controlWithdrawn": 215
+          },
+          {
+            "step": 8012,
+            "source": [
+              38,
+              10,
+              "electronic-circuit",
+              "iron-chest"
+            ],
+            "request": 82,
+            "previousPickup": 7761,
+            "cumulativeRequest": 543,
+            "controlWithdrawn": 215
+          }
+        ]
+      }
+    ],
+    "paidAfterWaiting": [
+      {
+        "controlStep": 3222,
+        "source": [
+          -34,
+          -26,
+          "steel-plate",
+          "stone-furnace"
+        ],
+        "moved": 4,
+        "initialShortage": "source_empty:steel-plate",
+        "ticks": 3831,
+        "candidatePickups": [
+          {
+            "step": 3220,
+            "request": 4
+          },
+          {
+            "step": 3222,
+            "request": 4
+          },
+          {
+            "step": 4290,
+            "request": 4
+          },
+          {
+            "step": 4292,
+            "request": 4
+          }
+        ]
+      },
+      {
+        "controlStep": 6185,
+        "source": [
+          23,
+          -173,
+          "chemical-science-pack",
+          "wooden-chest"
+        ],
+        "moved": 10,
+        "initialShortage": "source_empty:chemical-science-pack",
+        "ticks": 3266,
+        "candidatePickups": [
+          {
+            "step": 6196,
+            "request": 10
+          },
+          {
+            "step": 6197,
+            "request": 10
+          },
+          {
+            "step": 6198,
+            "request": 10
+          },
+          {
+            "step": 6199,
+            "request": 10
+          }
+        ]
+      },
+      {
+        "controlStep": 2739,
+        "source": [
+          -17,
+          -44,
+          "pipe",
+          "assembling-machine-1"
+        ],
+        "moved": 45,
+        "initialShortage": "short:pipe:2/45",
+        "ticks": 2545,
+        "candidatePickups": [
+          {
+            "step": 7272,
+            "request": 100
+          },
+          {
+            "step": 7524,
+            "request": 100
+          },
+          {
+            "step": 7799,
+            "request": 100
+          },
+          {
+            "step": 8046,
+            "request": 100
+          }
+        ]
+      },
+      {
+        "controlStep": 5942,
+        "source": [
+          7,
+          -159,
+          "plastic-bar",
+          "iron-chest"
+        ],
+        "moved": 120,
+        "initialShortage": "short:plastic-bar:48/120",
+        "ticks": 2482,
+        "candidatePickups": [
+          {
+            "step": 5953,
+            "request": 120
+          },
+          {
+            "step": 6345,
+            "request": 240
+          },
+          {
+            "step": 7047,
+            "request": 336
+          },
+          {
+            "step": 7299,
+            "request": 480
+          }
+        ]
+      }
+    ],
+    "sourcesBeyondControl": 39
+  },
+  "mining": {
+    "sameLocation": 68,
+    "variableDrops": 0
+  },
+  "control": "r178",
+  "lane": "guide",
+  "openingSHA": "22f2086b5d601eaec14195372d45922cfb199f8db8c60c9b54a6d7b99ba98c94",
+  "planSHA": "8ca1fcacaa3ca0ae802fe22ef1daff4bf4333859218eff4e2f53d320e4691439",
+  "firstDifference": 3307,
+  "receipt": 3210,
+  "rawTick": 182930,
+  "orders": 9737,
+  "advisoryOnly": true,
+  "projected": 6526,
+  "firstGap": null,
+  "extraInputs": {},
+  "gaps": [],
+  "assumedWithdrawals": {
+    "steel-plate": 1945,
+    "iron-gear-wheel": 3453,
+    "transport-belt": 837,
+    "inserter": 608,
+    "copper-plate": 1003,
+    "coal": 3065,
+    "stone-brick": 40,
+    "iron-plate": 12727,
+    "engine-unit": 3,
+    "plastic-bar": 5062,
+    "electronic-circuit": 3597,
+    "copper-cable": 15360,
+    "sulfur": 851,
+    "chemical-science-pack": 96,
+    "pipe": 1800,
+    "battery": 4,
+    "processing-unit": 2,
+    "electric-engine-unit": 2,
+    "flying-robot-frame": 2,
+    "utility-science-pack": 3,
+    "production-science-pack": 3
+  },
+  "assumedMining": {
+    "wood": 236,
+    "stone": 186,
+    "coal": 34,
+    "fast-inserter": 4,
+    "inserter": 24,
+    "lab": 12,
+    "small-electric-pole": 7
+  },
+  "nominalCraftSeconds": 4269.0,
+  "launchOrders": [],
+  "stoppedAt": null
+}

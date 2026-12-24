@@ -1,0 +1,97 @@
+{
+  "at": 1798138449.369586,
+  "candidate": "r178",
+  "coverage": "modeled",
+  "withdrawalReview": {
+    "blockedControl": {
+      "controlStep": 7213,
+      "request": 82,
+      "available": 20,
+      "shortBy": 62,
+      "source": [
+        38,
+        4,
+        "electronic-circuit",
+        "iron-chest"
+      ],
+      "at": 358619
+    },
+    "sameSource": [
+      {
+        "step": 7222,
+        "request": 82,
+        "cumulativeBeyondReceipts": 82,
+        "vsBlockedStock": 62,
+        "unchangedThroughBlock": false
+      },
+      {
+        "step": 7473,
+        "request": 82,
+        "cumulativeBeyondReceipts": 164,
+        "vsBlockedStock": 144,
+        "unchangedThroughBlock": false
+      },
+      {
+        "step": 7745,
+        "request": 82,
+        "cumulativeBeyondReceipts": 246,
+        "vsBlockedStock": 226,
+        "unchangedThroughBlock": false
+      },
+      {
+        "step": 7996,
+        "request": 82,
+        "cumulativeBeyondReceipts": 328,
+        "vsBlockedStock": 308,
+        "unchangedThroughBlock": false
+      }
+    ],
+    "sourcesRequested": 55,
+    "sourcesBeyondControl": 40
+  },
+  "mining": {
+    "sameLocation": 19,
+    "variableDrops": 0
+  },
+  "control": "r177",
+  "lane": "guide",
+  "openingSHA": "22f2086b5d601eaec14195372d45922cfb199f8db8c60c9b54a6d7b99ba98c94",
+  "planSHA": "eca4593d2753be1ec2e18e83450cf9e72c1bc3cf58dd8c3fd3ec51f6ec45ac7f",
+  "firstDifference": 6201,
+  "receipt": 6200,
+  "rawTick": 303233,
+  "orders": 9722,
+  "advisoryOnly": true,
+  "projected": 3521,
+  "firstGap": null,
+  "extraInputs": {},
+  "gaps": [],
+  "assumedWithdrawals": {
+    "iron-plate": 8698,
+    "electronic-circuit": 3372,
+    "copper-cable": 14400,
+    "plastic-bar": 4940,
+    "sulfur": 831,
+    "chemical-science-pack": 56,
+    "iron-gear-wheel": 1855,
+    "coal": 2323,
+    "steel-plate": 1654,
+    "copper-plate": 350,
+    "pipe": 1800,
+    "battery": 4,
+    "processing-unit": 2,
+    "stone-brick": 20,
+    "engine-unit": 2,
+    "electric-engine-unit": 2,
+    "flying-robot-frame": 2,
+    "utility-science-pack": 3,
+    "production-science-pack": 3
+  },
+  "assumedMining": {
+    "wood": 68,
+    "stone": 20
+  },
+  "nominalCraftSeconds": 2545.5,
+  "launchOrders": [],
+  "stoppedAt": null
+}

@@ -1,0 +1,1533 @@
+[
+  {
+    "candidate": "r177",
+    "control": "r173",
+    "reviewUTC": 1798138277.531884,
+    "endedUTC": 1798138342.588552,
+    "lastStep": 7213,
+    "lastReason": "short:electronic-circuit:20/82",
+    "withdrawals": [
+      {
+        "step": 6930,
+        "source": [
+          38,
+          -2,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 75,
+        "observed": "done",
+        "moved": 75,
+        "rawTick": 334040,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 7211,
+        "source": [
+          38,
+          -2,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "done",
+        "moved": 82,
+        "rawTick": 353104,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 7458,
+        "source": [
+          38,
+          -2,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 7726,
+        "source": [
+          38,
+          -2,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      }
+    ],
+    "pickupBatches": []
+  },
+  {
+    "candidate": "r178",
+    "control": "r173",
+    "reviewUTC": 1798138479.464024,
+    "endedUTC": 1798138574.62047,
+    "lastStep": 7216,
+    "lastReason": "short:electronic-circuit:78/82",
+    "withdrawals": [
+      {
+        "step": 6935,
+        "source": [
+          38,
+          -2,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 75,
+        "observed": "done",
+        "moved": 75,
+        "rawTick": 334216,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 7217,
+        "source": [
+          38,
+          -2,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 7468,
+        "source": [
+          38,
+          -2,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 7740,
+        "source": [
+          38,
+          -2,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      }
+    ],
+    "pickupBatches": [
+      [
+        {
+          "step": 6935,
+          "source": [
+            38,
+            -2,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 75,
+          "observed": "done",
+          "moved": 75,
+          "rawTick": 334216,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 6940,
+          "source": [
+            38,
+            4,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 75,
+          "observed": "done",
+          "moved": 75,
+          "rawTick": 334590,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 6941,
+          "source": [
+            38,
+            10,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 75,
+          "observed": "done",
+          "moved": 75,
+          "rawTick": 334665,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        }
+      ],
+      [
+        {
+          "step": 7216,
+          "source": [
+            38,
+            -8,
+            "electronic-circuit",
+            "wooden-chest"
+          ],
+          "requested": 82,
+          "observed": "blocked",
+          "moved": null,
+          "rawTick": 355565,
+          "reason": "short:electronic-circuit:78/82",
+          "initialShortage": "short:electronic-circuit:52/82",
+          "ticksFromFirstShortage": 5400
+        },
+        {
+          "step": 7217,
+          "source": [
+            38,
+            -2,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7222,
+          "source": [
+            38,
+            4,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7223,
+          "source": [
+            38,
+            10,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        }
+      ],
+      [
+        {
+          "step": 7467,
+          "source": [
+            38,
+            -8,
+            "electronic-circuit",
+            "wooden-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7468,
+          "source": [
+            38,
+            -2,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7473,
+          "source": [
+            38,
+            4,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7474,
+          "source": [
+            38,
+            10,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        }
+      ],
+      [
+        {
+          "step": 7739,
+          "source": [
+            38,
+            -8,
+            "electronic-circuit",
+            "wooden-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7740,
+          "source": [
+            38,
+            -2,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7745,
+          "source": [
+            38,
+            4,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7746,
+          "source": [
+            38,
+            10,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        }
+      ]
+    ]
+  },
+  {
+    "candidate": "r177",
+    "control": "r176",
+    "reviewUTC": 1798138277.299563,
+    "endedUTC": 1798138342.588552,
+    "lastStep": 7213,
+    "lastReason": "short:electronic-circuit:20/82",
+    "withdrawals": [
+      {
+        "step": 4762,
+        "source": [
+          31,
+          -24,
+          "inserter",
+          "wooden-chest"
+        ],
+        "requested": 78,
+        "observed": "done",
+        "moved": 78,
+        "rawTick": 244619,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      }
+    ],
+    "pickupBatches": []
+  },
+  {
+    "candidate": "r178",
+    "control": "r177",
+    "reviewUTC": 1798138449.369586,
+    "endedUTC": 1798138574.62047,
+    "lastStep": 7216,
+    "lastReason": "short:electronic-circuit:78/82",
+    "withdrawals": [
+      {
+        "step": 7222,
+        "source": [
+          38,
+          4,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 7473,
+        "source": [
+          38,
+          4,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 7745,
+        "source": [
+          38,
+          4,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 7996,
+        "source": [
+          38,
+          4,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      }
+    ],
+    "pickupBatches": []
+  },
+  {
+    "candidate": "r179",
+    "control": "r177",
+    "reviewUTC": 1798138701.258091,
+    "endedUTC": 1798138775.88828,
+    "lastStep": 7468,
+    "lastReason": "short:iron-plate:40/84",
+    "withdrawals": [
+      {
+        "step": 7237,
+        "source": [
+          38,
+          4,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "done",
+        "moved": 82,
+        "rawTick": 351241,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 7488,
+        "source": [
+          38,
+          4,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 7760,
+        "source": [
+          38,
+          4,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 8011,
+        "source": [
+          38,
+          4,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      }
+    ],
+    "pickupBatches": [
+      [
+        {
+          "step": 7231,
+          "source": [
+            38,
+            -8,
+            "electronic-circuit",
+            "wooden-chest"
+          ],
+          "requested": 82,
+          "observed": "done",
+          "moved": 82,
+          "rawTick": 350827,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7232,
+          "source": [
+            38,
+            -2,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "done",
+          "moved": 82,
+          "rawTick": 350909,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7237,
+          "source": [
+            38,
+            4,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "done",
+          "moved": 82,
+          "rawTick": 351241,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7238,
+          "source": [
+            38,
+            10,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "done",
+          "moved": 82,
+          "rawTick": 351323,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        }
+      ],
+      [
+        {
+          "step": 7482,
+          "source": [
+            38,
+            -8,
+            "electronic-circuit",
+            "wooden-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7483,
+          "source": [
+            38,
+            -2,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7488,
+          "source": [
+            38,
+            4,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7489,
+          "source": [
+            38,
+            10,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        }
+      ],
+      [
+        {
+          "step": 7754,
+          "source": [
+            38,
+            -8,
+            "electronic-circuit",
+            "wooden-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7755,
+          "source": [
+            38,
+            -2,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7760,
+          "source": [
+            38,
+            4,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7761,
+          "source": [
+            38,
+            10,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        }
+      ],
+      [
+        {
+          "step": 8005,
+          "source": [
+            38,
+            -8,
+            "electronic-circuit",
+            "wooden-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 8006,
+          "source": [
+            38,
+            -2,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 8011,
+          "source": [
+            38,
+            4,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 8012,
+          "source": [
+            38,
+            10,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        }
+      ]
+    ]
+  },
+  {
+    "candidate": "r179",
+    "control": "r178",
+    "reviewUTC": 1798138677.83344,
+    "endedUTC": 1798138775.88828,
+    "lastStep": 7468,
+    "lastReason": "short:iron-plate:40/84",
+    "withdrawals": [
+      {
+        "step": 7231,
+        "source": [
+          38,
+          -8,
+          "electronic-circuit",
+          "wooden-chest"
+        ],
+        "requested": 82,
+        "observed": "done",
+        "moved": 82,
+        "rawTick": 350827,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 7482,
+        "source": [
+          38,
+          -8,
+          "electronic-circuit",
+          "wooden-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 7754,
+        "source": [
+          38,
+          -8,
+          "electronic-circuit",
+          "wooden-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 8005,
+        "source": [
+          38,
+          -8,
+          "electronic-circuit",
+          "wooden-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      }
+    ],
+    "pickupBatches": [
+      [
+        {
+          "step": 7231,
+          "source": [
+            38,
+            -8,
+            "electronic-circuit",
+            "wooden-chest"
+          ],
+          "requested": 82,
+          "observed": "done",
+          "moved": 82,
+          "rawTick": 350827,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7232,
+          "source": [
+            38,
+            -2,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "done",
+          "moved": 82,
+          "rawTick": 350909,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7237,
+          "source": [
+            38,
+            4,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "done",
+          "moved": 82,
+          "rawTick": 351241,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7238,
+          "source": [
+            38,
+            10,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "done",
+          "moved": 82,
+          "rawTick": 351323,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        }
+      ],
+      [
+        {
+          "step": 7482,
+          "source": [
+            38,
+            -8,
+            "electronic-circuit",
+            "wooden-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7483,
+          "source": [
+            38,
+            -2,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7488,
+          "source": [
+            38,
+            4,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7489,
+          "source": [
+            38,
+            10,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        }
+      ],
+      [
+        {
+          "step": 7754,
+          "source": [
+            38,
+            -8,
+            "electronic-circuit",
+            "wooden-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7755,
+          "source": [
+            38,
+            -2,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7760,
+          "source": [
+            38,
+            4,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7761,
+          "source": [
+            38,
+            10,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        }
+      ],
+      [
+        {
+          "step": 8005,
+          "source": [
+            38,
+            -8,
+            "electronic-circuit",
+            "wooden-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 8006,
+          "source": [
+            38,
+            -2,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 8011,
+          "source": [
+            38,
+            4,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 8012,
+          "source": [
+            38,
+            10,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        }
+      ]
+    ]
+  },
+  {
+    "candidate": "r181",
+    "control": "r180",
+    "reviewUTC": 1798139063.828385,
+    "endedUTC": 1798139111.078018,
+    "lastStep": 7503,
+    "lastReason": "short:electronic-circuit:67/82",
+    "withdrawals": [
+      {
+        "step": 7503,
+        "source": [
+          38,
+          -2,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "blocked",
+        "moved": null,
+        "rawTick": 369683,
+        "reason": "short:electronic-circuit:67/82",
+        "initialShortage": "short:electronic-circuit:42/82",
+        "ticksFromFirstShortage": 5400
+      },
+      {
+        "step": 7777,
+        "source": [
+          38,
+          -2,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 8032,
+        "source": [
+          38,
+          -2,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      },
+      {
+        "step": 8281,
+        "source": [
+          38,
+          -2,
+          "electronic-circuit",
+          "iron-chest"
+        ],
+        "requested": 82,
+        "observed": "unreached",
+        "moved": null,
+        "rawTick": null,
+        "reason": null,
+        "initialShortage": null,
+        "ticksFromFirstShortage": null
+      }
+    ],
+    "pickupBatches": [
+      [
+        {
+          "step": 7502,
+          "source": [
+            38,
+            -8,
+            "electronic-circuit",
+            "wooden-chest"
+          ],
+          "requested": 82,
+          "observed": "done",
+          "moved": 82,
+          "rawTick": 364282,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7503,
+          "source": [
+            38,
+            -2,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "blocked",
+          "moved": null,
+          "rawTick": 369683,
+          "reason": "short:electronic-circuit:67/82",
+          "initialShortage": "short:electronic-circuit:42/82",
+          "ticksFromFirstShortage": 5400
+        },
+        {
+          "step": 7508,
+          "source": [
+            38,
+            4,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7509,
+          "source": [
+            38,
+            10,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        }
+      ],
+      [
+        {
+          "step": 7776,
+          "source": [
+            38,
+            -8,
+            "electronic-circuit",
+            "wooden-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7777,
+          "source": [
+            38,
+            -2,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7782,
+          "source": [
+            38,
+            4,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 7783,
+          "source": [
+            38,
+            10,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        }
+      ],
+      [
+        {
+          "step": 8031,
+          "source": [
+            38,
+            -8,
+            "electronic-circuit",
+            "wooden-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 8032,
+          "source": [
+            38,
+            -2,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 8037,
+          "source": [
+            38,
+            4,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 8038,
+          "source": [
+            38,
+            10,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        }
+      ],
+      [
+        {
+          "step": 8280,
+          "source": [
+            38,
+            -8,
+            "electronic-circuit",
+            "wooden-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 8281,
+          "source": [
+            38,
+            -2,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 8286,
+          "source": [
+            38,
+            4,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        },
+        {
+          "step": 8287,
+          "source": [
+            38,
+            10,
+            "electronic-circuit",
+            "iron-chest"
+          ],
+          "requested": 82,
+          "observed": "unreached",
+          "moved": null,
+          "rawTick": null,
+          "reason": null,
+          "initialShortage": null,
+          "ticksFromFirstShortage": null
+        }
+      ]
+    ]
+  },
+  {
+    "candidate": "r184",
+    "control": "r183",
+    "reviewUTC": 1798139511.459233,
+    "endedUTC": 1798139580.863042,
+    "lastStep": 7311,
+    "lastReason": "no_entity:iron-chest",
+    "withdrawals": [],
+    "pickupBatches": []
+  }
+]

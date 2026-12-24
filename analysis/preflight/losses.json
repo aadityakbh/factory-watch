@@ -1,0 +1,164 @@
+{
+  "controlStep": 7311,
+  "source": [
+    42,
+    -107,
+    "steel-plate",
+    "iron-chest"
+  ],
+  "lastPaid": 337557,
+  "lossTick": 340318,
+  "by": "enemy",
+  "candidateDraws": [
+    6222,
+    7055,
+    7311,
+    7564,
+    7841,
+    8092,
+    8341,
+    8590,
+    8841,
+    9094,
+    9340
+  ],
+  "advisoryOnly": true,
+  "events": [
+    {
+      "tick": 285846,
+      "asset": "gun-turret",
+      "position": {
+        "y": -168,
+        "x": 34
+      },
+      "by": "enemy"
+    },
+    {
+      "tick": 311381,
+      "asset": "gun-turret",
+      "position": {
+        "y": -103,
+        "x": 50
+      },
+      "by": "enemy"
+    },
+    {
+      "tick": 339755,
+      "asset": "gun-turret",
+      "position": {
+        "y": -95,
+        "x": 50
+      },
+      "by": "enemy"
+    },
+    {
+      "tick": 339832,
+      "asset": "transport-belt",
+      "position": {
+        "y": -104.5,
+        "x": 46.5
+      },
+      "by": "enemy"
+    },
+    {
+      "tick": 339910,
+      "asset": "transport-belt",
+      "position": {
+        "y": -104.5,
+        "x": 45.5
+      },
+      "by": "enemy"
+    },
+    {
+      "tick": 339994,
+      "asset": "transport-belt",
+      "position": {
+        "y": -104.5,
+        "x": 44.5
+      },
+      "by": "enemy"
+    },
+    {
+      "tick": 340035,
+      "asset": "transport-belt",
+      "position": {
+        "y": -105.5,
+        "x": 44.5
+      },
+      "by": "enemy"
+    },
+    {
+      "tick": 340073,
+      "asset": "transport-belt",
+      "position": {
+        "y": -106.5,
+        "x": 44.5
+      },
+      "by": "enemy"
+    },
+    {
+      "tick": 340126,
+      "asset": "small-electric-pole",
+      "position": {
+        "y": -105.5,
+        "x": 43.5
+      },
+      "by": "enemy"
+    },
+    {
+      "tick": 340142,
+      "asset": "inserter",
+      "position": {
+        "y": -106.5,
+        "x": 43.5
+      },
+      "by": "enemy"
+    },
+    {
+      "tick": 340318,
+      "asset": "iron-chest",
+      "position": {
+        "y": -106.5,
+        "x": 42.5
+      },
+      "by": "enemy"
+    }
+  ],
+  "receipts": [
+    {
+      "step": 5715,
+      "raw_tick": 282287,
+      "why": null,
+      "event": "done",
+      "moved": null
+    },
+    {
+      "step": 6222,
+      "raw_tick": 299756,
+      "why": null,
+      "event": "done",
+      "moved": 140
+    },
+    {
+      "step": 7055,
+      "raw_tick": 337557,
+      "why": null,
+      "event": "done",
+      "moved": 120
+    },
+    {
+      "step": 7311,
+      "raw_tick": 350767,
+      "why": "no_entity:iron-chest",
+      "event": "wait",
+      "moved": null
+    },
+    {
+      "step": 7311,
+      "raw_tick": 356167,
+      "why": "no_entity:iron-chest",
+      "event": "blocked",
+      "moved": null
+    }
+  ]
+}

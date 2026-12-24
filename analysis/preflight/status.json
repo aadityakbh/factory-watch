@@ -1,0 +1,73 @@
+{
+  "asOfUTC": "2026-12-24T19:13:53.808826+00:00",
+  "humanReplays": {
+    "total": 9,
+    "verified": 5,
+    "recordedAt": "2026-12-24T18:51:16+00:00"
+  },
+  "newAutonomousWin": false,
+  "historicalOutcomes": {
+    "placement or access": 4,
+    "bag": 3,
+    "unaudited interruption": 1,
+    "world stock": 17,
+    "capacity": 2,
+    "pace cut": 4,
+    "technology": 1,
+    "in progress at cut": 3
+  },
+  "storage": {
+    "archivedRoutes": 67,
+    "retiredLogFiles": 467,
+    "retiredLogSavingsMiB": 592.67,
+    "routeSavingsMiB": 1008.7265625,
+    "diskFloorGiB": 15,
+    "freeGiB": 18.58
+  },
+  "planReview": {
+    "attempts": 5,
+    "scope": "Only previously short locations and nearby pickup sequences. A listed order is a review request, never a predicted failure.",
+    "directAlerts": {
+      "done": 6,
+      "unreached": 18,
+      "blocked": 1
+    },
+    "allBatchMembers": {
+      "done": 8,
+      "blocked": 2,
+      "unreached": 37
+    },
+    "terminalOrders": {
+      "r177": {
+        "step": 7213,
+        "reason": "short:electronic-circuit:20/82",
+        "directAlert": false,
+        "listedInBatch": false
+      },
+      "r178": {
+        "step": 7216,
+        "reason": "short:electronic-circuit:78/82",
+        "directAlert": false,
+        "listedInBatch": true
+      },
+      "r179": {
+        "step": 7468,
+        "reason": "short:iron-plate:40/84",
+        "directAlert": false,
+        "listedInBatch": false
+      },
+      "r181": {
+        "step": 7503,
+        "reason": "short:electronic-circuit:67/82",
+        "directAlert": true,
+        "listedInBatch": true
+      },
+      "r184": {
+        "step": 7311,
+        "reason": "no_entity:iron-chest",
+        "directAlert": false,
+        "listedInBatch": false
+      }
+    }
+  }
+}

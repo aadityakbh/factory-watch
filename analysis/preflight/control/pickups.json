@@ -1,0 +1,1216 @@
+[
+  {
+    "run": "r177",
+    "order": {
+      "step": 7213,
+      "accepted": true,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 38,
+          "y": 4
+        },
+        "item": "electronic-circuit",
+        "count": 82
+      },
+      "observed": {
+        "entity": "iron-chest"
+      }
+    },
+    "records": [
+      {
+        "step": 7213,
+        "action": "extract",
+        "raw_tick": 353219,
+        "why": "short:electronic-circuit:16/82",
+        "event": "wait"
+      },
+      {
+        "step": 7213,
+        "action": "extract",
+        "raw_tick": 354526,
+        "why": "short:electronic-circuit:17/82",
+        "event": "wait"
+      },
+      {
+        "step": 7213,
+        "action": "extract",
+        "raw_tick": 355622,
+        "why": "short:electronic-circuit:18/82",
+        "event": "wait"
+      },
+      {
+        "step": 7213,
+        "action": "extract",
+        "raw_tick": 356526,
+        "why": "short:electronic-circuit:19/82",
+        "event": "wait"
+      },
+      {
+        "step": 7213,
+        "action": "extract",
+        "raw_tick": 357318,
+        "why": "short:electronic-circuit:20/82",
+        "event": "wait"
+      },
+      {
+        "step": 7213,
+        "action": "extract",
+        "raw_tick": 358619,
+        "why": "short:electronic-circuit:20/82",
+        "event": "blocked"
+      }
+    ],
+    "expected": {
+      "controlStep": 7213,
+      "request": 82,
+      "available": 20,
+      "shortBy": 62,
+      "source": [
+        38,
+        4,
+        "electronic-circuit",
+        "iron-chest"
+      ],
+      "at": 358619,
+      "observedStock": {
+        "readings": 5,
+        "ticks": 4099,
+        "firstObservation": 353219,
+        "lastObservation": 357318,
+        "ticksToTimeout": 1301,
+        "low": 16,
+        "high": 20,
+        "change": 4,
+        "shortEvenAtObservedPeak": 62
+      }
+    }
+  },
+  {
+    "run": "r178",
+    "order": {
+      "step": 7216,
+      "accepted": true,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 38,
+          "y": -8
+        },
+        "item": "electronic-circuit",
+        "count": 82
+      },
+      "observed": {
+        "entity": "wooden-chest"
+      },
+      "observed_position": {
+        "x": 46.5,
+        "y": -5.5
+      }
+    },
+    "records": [
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 350165,
+        "why": "short:electronic-circuit:52/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 350246,
+        "why": "short:electronic-circuit:53/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 350456,
+        "why": "short:electronic-circuit:54/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 350666,
+        "why": "short:electronic-circuit:55/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 350876,
+        "why": "short:electronic-circuit:56/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 351086,
+        "why": "short:electronic-circuit:57/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 351296,
+        "why": "short:electronic-circuit:58/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 351506,
+        "why": "short:electronic-circuit:59/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 351716,
+        "why": "short:electronic-circuit:60/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 351926,
+        "why": "short:electronic-circuit:61/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 352136,
+        "why": "short:electronic-circuit:62/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 352346,
+        "why": "short:electronic-circuit:63/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 352556,
+        "why": "short:electronic-circuit:64/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 352766,
+        "why": "short:electronic-circuit:65/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 352976,
+        "why": "short:electronic-circuit:66/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 353186,
+        "why": "short:electronic-circuit:67/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 353396,
+        "why": "short:electronic-circuit:68/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 353606,
+        "why": "short:electronic-circuit:69/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 353816,
+        "why": "short:electronic-circuit:70/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 354026,
+        "why": "short:electronic-circuit:71/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 354236,
+        "why": "short:electronic-circuit:72/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 354446,
+        "why": "short:electronic-circuit:73/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 354656,
+        "why": "short:electronic-circuit:74/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 354866,
+        "why": "short:electronic-circuit:75/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 355076,
+        "why": "short:electronic-circuit:76/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 355286,
+        "why": "short:electronic-circuit:77/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 355496,
+        "why": "short:electronic-circuit:78/82",
+        "event": "wait"
+      },
+      {
+        "step": 7216,
+        "action": "extract",
+        "raw_tick": 355565,
+        "why": "short:electronic-circuit:78/82",
+        "event": "blocked"
+      }
+    ],
+    "expected": {
+      "controlStep": 7216,
+      "request": 82,
+      "available": 78,
+      "shortBy": 4,
+      "source": [
+        38,
+        -8,
+        "electronic-circuit",
+        "wooden-chest"
+      ],
+      "at": 355565,
+      "observedStock": {
+        "readings": 27,
+        "ticks": 5331,
+        "firstObservation": 350165,
+        "lastObservation": 355496,
+        "ticksToTimeout": 69,
+        "low": 52,
+        "high": 78,
+        "change": 26,
+        "shortEvenAtObservedPeak": 4
+      },
+      "refillIfUnchanged": {
+        "conditionalOnly": true,
+        "ticksPerItem": 210,
+        "matchingIntervals": 25,
+        "lastIncrease": 355496,
+        "projectedReady": 356336,
+        "additionalTicks": 771
+      }
+    }
+  },
+  {
+    "run": "r179",
+    "order": {
+      "step": 7468,
+      "accepted": true,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 28,
+          "y": -73
+        },
+        "item": "iron-plate",
+        "count": 84
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": 26.5,
+        "y": -76.5
+      }
+    },
+    "records": [
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 365374,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 365463,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 365480,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 365655,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 365672,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 365847,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 365864,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 366039,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 366056,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 366231,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 366248,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 366423,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 366440,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 366615,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 366632,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 366807,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 366824,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 366999,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 367016,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 367191,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 367208,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 367383,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 367400,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 367575,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 367592,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 367767,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 367784,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 367959,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 367976,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 368151,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 368168,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 368343,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 368360,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 368535,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 368552,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 368727,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 368744,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 368919,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 368936,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 369111,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 369128,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 369303,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 369320,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 369495,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 369512,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 369687,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 369704,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 369879,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 369896,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 370071,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 370088,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 370263,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 370280,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 370455,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 370472,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 370647,
+        "why": "short:iron-plate:39/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 370664,
+        "why": "short:iron-plate:40/84",
+        "event": "wait"
+      },
+      {
+        "step": 7468,
+        "action": "extract",
+        "raw_tick": 370774,
+        "why": "short:iron-plate:40/84",
+        "event": "blocked"
+      }
+    ],
+    "expected": {
+      "controlStep": 7468,
+      "request": 84,
+      "available": 40,
+      "shortBy": 44,
+      "source": [
+        28,
+        -73,
+        "iron-plate",
+        "stone-furnace"
+      ],
+      "at": 370774,
+      "observedStock": {
+        "readings": 57,
+        "ticks": 5290,
+        "firstObservation": 365374,
+        "lastObservation": 370664,
+        "ticksToTimeout": 110,
+        "low": 39,
+        "high": 40,
+        "change": 0,
+        "shortEvenAtObservedPeak": 44
+      }
+    }
+  },
+  {
+    "run": "r180",
+    "order": {
+      "step": 7492,
+      "accepted": true,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 38,
+          "y": -2
+        },
+        "item": "electronic-circuit",
+        "count": 82
+      },
+      "observed": {
+        "entity": "iron-chest"
+      }
+    },
+    "records": [
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 367168,
+        "why": "short:electronic-circuit:31/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 367222,
+        "why": "short:electronic-circuit:32/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 367361,
+        "why": "short:electronic-circuit:33/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 367595,
+        "why": "short:electronic-circuit:34/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 367778,
+        "why": "short:electronic-circuit:35/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 367994,
+        "why": "short:electronic-circuit:36/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 368216,
+        "why": "short:electronic-circuit:37/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 368498,
+        "why": "short:electronic-circuit:38/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 368640,
+        "why": "short:electronic-circuit:39/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 369010,
+        "why": "short:electronic-circuit:40/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 369258,
+        "why": "short:electronic-circuit:41/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 369730,
+        "why": "short:electronic-circuit:42/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 370362,
+        "why": "short:electronic-circuit:43/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 370642,
+        "why": "short:electronic-circuit:44/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 371450,
+        "why": "short:electronic-circuit:45/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 371626,
+        "why": "short:electronic-circuit:46/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 372026,
+        "why": "short:electronic-circuit:47/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 372282,
+        "why": "short:electronic-circuit:48/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 372458,
+        "why": "short:electronic-circuit:49/82",
+        "event": "wait"
+      },
+      {
+        "step": 7492,
+        "action": "extract",
+        "raw_tick": 372568,
+        "why": "short:electronic-circuit:49/82",
+        "event": "blocked"
+      }
+    ],
+    "expected": {
+      "controlStep": 7492,
+      "request": 82,
+      "available": 49,
+      "shortBy": 33,
+      "source": [
+        38,
+        -2,
+        "electronic-circuit",
+        "iron-chest"
+      ],
+      "at": 372568,
+      "observedStock": {
+        "readings": 19,
+        "ticks": 5290,
+        "firstObservation": 367168,
+        "lastObservation": 372458,
+        "ticksToTimeout": 110,
+        "low": 31,
+        "high": 49,
+        "change": 18,
+        "shortEvenAtObservedPeak": 33
+      }
+    }
+  },
+  {
+    "run": "r181",
+    "order": {
+      "step": 7503,
+      "accepted": true,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 38,
+          "y": -2
+        },
+        "item": "electronic-circuit",
+        "count": 82
+      },
+      "observed": {
+        "entity": "iron-chest"
+      }
+    },
+    "records": [
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 364283,
+        "why": "short:electronic-circuit:42/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 364411,
+        "why": "short:electronic-circuit:43/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 364553,
+        "why": "short:electronic-circuit:44/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 364693,
+        "why": "short:electronic-circuit:45/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 364905,
+        "why": "short:electronic-circuit:46/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 365118,
+        "why": "short:electronic-circuit:47/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 365341,
+        "why": "short:electronic-circuit:48/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 365553,
+        "why": "short:electronic-circuit:49/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 365768,
+        "why": "short:electronic-circuit:50/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 365982,
+        "why": "short:electronic-circuit:51/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 366212,
+        "why": "short:electronic-circuit:52/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 366427,
+        "why": "short:electronic-circuit:53/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 366642,
+        "why": "short:electronic-circuit:54/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 366854,
+        "why": "short:electronic-circuit:55/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 367069,
+        "why": "short:electronic-circuit:56/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 367303,
+        "why": "short:electronic-circuit:57/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 367530,
+        "why": "short:electronic-circuit:58/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 367750,
+        "why": "short:electronic-circuit:59/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 367969,
+        "why": "short:electronic-circuit:60/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 368187,
+        "why": "short:electronic-circuit:61/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 368407,
+        "why": "short:electronic-circuit:62/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 368630,
+        "why": "short:electronic-circuit:63/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 368856,
+        "why": "short:electronic-circuit:64/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 369095,
+        "why": "short:electronic-circuit:65/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 369372,
+        "why": "short:electronic-circuit:66/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 369664,
+        "why": "short:electronic-circuit:67/82",
+        "event": "wait"
+      },
+      {
+        "step": 7503,
+        "action": "extract",
+        "raw_tick": 369683,
+        "why": "short:electronic-circuit:67/82",
+        "event": "blocked"
+      }
+    ],
+    "expected": {
+      "controlStep": 7503,
+      "request": 82,
+      "available": 67,
+      "shortBy": 15,
+      "source": [
+        38,
+        -2,
+        "electronic-circuit",
+        "iron-chest"
+      ],
+      "at": 369683,
+      "observedStock": {
+        "readings": 26,
+        "ticks": 5381,
+        "firstObservation": 364283,
+        "lastObservation": 369664,
+        "ticksToTimeout": 19,
+        "low": 42,
+        "high": 67,
+        "change": 25,
+        "shortEvenAtObservedPeak": 15
+      }
+    }
+  }
+]

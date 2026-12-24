@@ -1,0 +1,825 @@
+[
+  {
+    "id": "r168",
+    "prefixSHA256": "c903d936ddffa433b43247eb81908ae9880b879d375cbda00bd64b85a0b740b4",
+    "anchor": {
+      "tick": 251828,
+      "step": 5215,
+      "action": "move",
+      "event": "done",
+      "why": "arrived",
+      "position": {
+        "y": -76.4140625,
+        "x": 36.55859375
+      },
+      "red_used": 905,
+      "green_used": 614,
+      "electric": true,
+      "drills": 93,
+      "inventory": {
+        "transport-belt": 43,
+        "inserter": 5,
+        "wood": 98,
+        "coal": 30,
+        "stone": 280,
+        "iron-ore": 1,
+        "copper-ore": 1,
+        "raw-fish": 5,
+        "iron-plate": 2070,
+        "copper-plate": 17,
+        "steel-plate": 5,
+        "iron-gear-wheel": 6,
+        "electronic-circuit": 109,
+        "firearm-magazine": 212
+      },
+      "queue": 0,
+      "iron": 42339,
+      "copper": 9525,
+      "source_step": 5215,
+      "coal": 15455,
+      "ore": 44608,
+      "burners": 43,
+      "red": 996,
+      "automation": true,
+      "raw_tick": 252579
+    },
+    "orders": [
+      {
+        "step": 5216,
+        "accepted": true,
+        "action": "craft",
+        "request": {
+          "item": "pipe",
+          "count": 25
+        },
+        "observed": {
+          "recipe": "pipe",
+          "queued": 25
+        }
+      },
+      {
+        "step": 5217,
+        "accepted": true,
+        "action": "craft",
+        "request": {
+          "item": "small-electric-pole",
+          "count": 3
+        },
+        "observed": {
+          "recipe": "small-electric-pole",
+          "queued": 3
+        }
+      },
+      {
+        "step": 5218,
+        "accepted": true,
+        "action": "move",
+        "request": {
+          "x": 36.5,
+          "y": -85.5
+        },
+        "observed": {},
+        "observed_position": {
+          "x": 36.5,
+          "y": -85.5
+        }
+      },
+      {
+        "step": 5219,
+        "accepted": true,
+        "action": "move",
+        "request": {
+          "x": 32.5,
+          "y": -103.5
+        },
+        "observed": {},
+        "observed_position": {
+          "x": 32.5,
+          "y": -103.5
+        }
+      },
+      {
+        "step": 5220,
+        "accepted": true,
+        "action": "move",
+        "request": {
+          "x": 32.5,
+          "y": -120.5
+        },
+        "observed": {},
+        "observed_position": {
+          "x": 32.5,
+          "y": -120.5
+        }
+      },
+      {
+        "step": 5221,
+        "accepted": true,
+        "action": "move",
+        "request": {
+          "x": 32.5,
+          "y": -139.5
+        },
+        "observed": {},
+        "observed_position": {
+          "x": 32.5,
+          "y": -139.5
+        }
+      },
+      {
+        "step": 5222,
+        "accepted": true,
+        "action": "craft",
+        "request": {
+          "item": "chemical-plant",
+          "count": 1
+        },
+        "observed": {
+          "recipe": "chemical-plant",
+          "queued": 1
+        },
+        "wait_crafts": true
+      },
+      {
+        "step": 5223,
+        "accepted": true,
+        "action": "craft",
+        "request": {
+          "item": "gun-turret",
+          "count": 2
+        },
+        "observed": {
+          "recipe": "gun-turret",
+          "queued": 2
+        }
+      }
+    ],
+    "expected": {
+      "firstGap": {
+        "step": 5223,
+        "item": "gun-turret",
+        "action": "craft",
+        "request": 2,
+        "modeledLimit": 1,
+        "missing": {
+          "copper-plate": 6
+        }
+      }
+    },
+    "outcome": {
+      "event": "blocked",
+      "rawTick": 258942,
+      "why": "cannot_craft:gun-turret:1/2"
+    }
+  },
+  {
+    "id": "r170",
+    "prefixSHA256": "555f33b63199b4dd4331c943be503002c4abe6c6e28cd658c1d89161ffd1b01d",
+    "anchor": {
+      "tick": 251827,
+      "step": 5216,
+      "action": "move",
+      "event": "done",
+      "why": "arrived",
+      "position": {
+        "y": -76.4140625,
+        "x": 36.55859375
+      },
+      "red_used": 917,
+      "green_used": 626,
+      "electric": true,
+      "drills": 93,
+      "inventory": {
+        "transport-belt": 43,
+        "inserter": 5,
+        "wood": 98,
+        "coal": 49,
+        "stone": 285,
+        "iron-ore": 1,
+        "copper-ore": 1,
+        "raw-fish": 5,
+        "iron-plate": 2070,
+        "copper-plate": 117,
+        "steel-plate": 5,
+        "iron-gear-wheel": 6,
+        "electronic-circuit": 109,
+        "firearm-magazine": 212
+      },
+      "queue": 0,
+      "iron": 42323,
+      "copper": 9606,
+      "source_step": 5216,
+      "coal": 15527,
+      "ore": 44597,
+      "burners": 43,
+      "red": 996,
+      "automation": true,
+      "raw_tick": 252578
+    },
+    "orders": [
+      {
+        "step": 5217,
+        "accepted": true,
+        "action": "craft",
+        "request": {
+          "item": "pipe",
+          "count": 25
+        },
+        "observed": {
+          "recipe": "pipe",
+          "queued": 25
+        }
+      },
+      {
+        "step": 5218,
+        "accepted": true,
+        "action": "craft",
+        "request": {
+          "item": "small-electric-pole",
+          "count": 3
+        },
+        "observed": {
+          "recipe": "small-electric-pole",
+          "queued": 3
+        }
+      },
+      {
+        "step": 5219,
+        "accepted": true,
+        "action": "move",
+        "request": {
+          "x": 36.5,
+          "y": -85.5
+        },
+        "observed": {},
+        "observed_position": {
+          "x": 36.5,
+          "y": -85.5
+        }
+      },
+      {
+        "step": 5220,
+        "accepted": true,
+        "action": "move",
+        "request": {
+          "x": 32.5,
+          "y": -103.5
+        },
+        "observed": {},
+        "observed_position": {
+          "x": 32.5,
+          "y": -103.5
+        }
+      },
+      {
+        "step": 5221,
+        "accepted": true,
+        "action": "move",
+        "request": {
+          "x": 32.5,
+          "y": -120.5
+        },
+        "observed": {},
+        "observed_position": {
+          "x": 32.5,
+          "y": -120.5
+        }
+      },
+      {
+        "step": 5222,
+        "accepted": true,
+        "action": "move",
+        "request": {
+          "x": 32.5,
+          "y": -139.5
+        },
+        "observed": {},
+        "observed_position": {
+          "x": 32.5,
+          "y": -139.5
+        }
+      },
+      {
+        "step": 5223,
+        "accepted": true,
+        "action": "craft",
+        "request": {
+          "item": "chemical-plant",
+          "count": 1
+        },
+        "observed": {
+          "recipe": "chemical-plant",
+          "queued": 1
+        },
+        "wait_crafts": true
+      },
+      {
+        "step": 5224,
+        "accepted": true,
+        "action": "craft",
+        "request": {
+          "item": "gun-turret",
+          "count": 2
+        },
+        "observed": {
+          "recipe": "gun-turret",
+          "queued": 2
+        }
+      }
+    ],
+    "expected": {
+      "firstGap": null
+    },
+    "outcome": {
+      "event": "done",
+      "rawTick": 253541,
+      "why": null
+    }
+  },
+  {
+    "id": "r171",
+    "prefixSHA256": "04e3831ca949f9393af13446b5b1d08408b2488d69acc3cbcd9d0bf40624fbc2",
+    "anchor": {
+      "tick": 317859,
+      "step": 6474,
+      "action": "build",
+      "event": "done",
+      "position": {
+        "y": -178.4453125,
+        "x": -44.30078125
+      },
+      "red_used": 1766,
+      "green_used": 1474,
+      "electric": true,
+      "drills": 93,
+      "inventory": {
+        "transport-belt": 22,
+        "inserter": 14,
+        "long-handed-inserter": 15,
+        "small-electric-pole": 8,
+        "pipe": 40,
+        "assembling-machine-2": 15,
+        "wood": 116,
+        "coal": 81,
+        "stone": 145,
+        "iron-ore": 1,
+        "copper-ore": 1,
+        "raw-fish": 5,
+        "iron-plate": 493,
+        "copper-plate": 123,
+        "steel-plate": 20,
+        "plastic-bar": 182,
+        "sulfur": 30,
+        "iron-gear-wheel": 26,
+        "copper-cable": 385,
+        "electronic-circuit": 172,
+        "automation-science-pack": 6,
+        "firearm-magazine": 1
+      },
+      "queue": 0,
+      "iron": 70026,
+      "copper": 15182,
+      "source_step": 6474,
+      "coal": 22911,
+      "ore": 72144,
+      "burners": 43,
+      "red": 1930,
+      "automation": true,
+      "raw_tick": 318610
+    },
+    "orders": [
+      {
+        "step": 6475,
+        "accepted": true,
+        "action": "craft",
+        "request": {
+          "item": "firearm-magazine",
+          "count": 71
+        },
+        "observed": {
+          "recipe": "firearm-magazine",
+          "queued": 71
+        }
+      },
+      {
+        "step": 6476,
+        "accepted": true,
+        "action": "craft",
+        "request": {
+          "item": "firearm-magazine",
+          "count": 71
+        },
+        "observed": {
+          "recipe": "firearm-magazine",
+          "queued": 71
+        }
+      }
+    ],
+    "expected": {
+      "firstGap": {
+        "step": 6476,
+        "item": "firearm-magazine",
+        "action": "craft",
+        "request": 71,
+        "modeledLimit": 52,
+        "missing": {
+          "iron-plate": 75
+        }
+      }
+    },
+    "outcome": {
+      "event": "blocked",
+      "rawTick": 324012,
+      "why": "cannot_craft:firearm-magazine:52/71"
+    }
+  },
+  {
+    "id": "r172",
+    "prefixSHA256": "0f536119a9fcdb0ef8b4112705039692a134c37ae97f388108b709dae938c3df",
+    "anchor": {
+      "tick": 317921,
+      "step": 6475,
+      "action": "build",
+      "event": "done",
+      "position": {
+        "y": -178.4453125,
+        "x": -44.30078125
+      },
+      "red_used": 1766,
+      "green_used": 1474,
+      "electric": true,
+      "drills": 93,
+      "inventory": {
+        "transport-belt": 22,
+        "inserter": 14,
+        "long-handed-inserter": 15,
+        "small-electric-pole": 8,
+        "pipe": 40,
+        "assembling-machine-2": 15,
+        "wood": 116,
+        "coal": 81,
+        "stone": 145,
+        "iron-ore": 1,
+        "copper-ore": 1,
+        "raw-fish": 5,
+        "iron-plate": 745,
+        "copper-plate": 123,
+        "steel-plate": 20,
+        "plastic-bar": 182,
+        "sulfur": 30,
+        "iron-gear-wheel": 26,
+        "copper-cable": 361,
+        "electronic-circuit": 180,
+        "automation-science-pack": 6,
+        "firearm-magazine": 1
+      },
+      "queue": 0,
+      "iron": 70056,
+      "copper": 15187,
+      "source_step": 6475,
+      "coal": 22917,
+      "ore": 72170,
+      "burners": 43,
+      "red": 1930,
+      "automation": true,
+      "raw_tick": 318672
+    },
+    "orders": [
+      {
+        "step": 6476,
+        "accepted": true,
+        "action": "craft",
+        "request": {
+          "item": "firearm-magazine",
+          "count": 71
+        },
+        "observed": {
+          "recipe": "firearm-magazine",
+          "queued": 71
+        }
+      },
+      {
+        "step": 6477,
+        "accepted": true,
+        "action": "craft",
+        "request": {
+          "item": "firearm-magazine",
+          "count": 71
+        },
+        "observed": {
+          "recipe": "firearm-magazine",
+          "queued": 71
+        }
+      }
+    ],
+    "expected": {
+      "firstGap": null
+    },
+    "outcome": {
+      "event": "done",
+      "rawTick": 318674,
+      "why": null
+    }
+  },
+  {
+    "id": "checkpoint-8ulh1ttx",
+    "prefixSHA256": "65bad861f49a971fdd8208e7d1111aad884cad7ada2f2fa2e7fdddbd058b5e31",
+    "anchor": {
+      "tick": 227594,
+      "step": 6480,
+      "action": "insert",
+      "event": "done",
+      "position": {
+        "y": -64.546875,
+        "x": 15.640625
+      },
+      "red_used": 1640,
+      "green_used": 1449,
+      "electric": true,
+      "drills": 125,
+      "inventory": {
+        "transport-belt": 19,
+        "inserter": 17,
+        "small-electric-pole": 2,
+        "pipe": 13,
+        "stone-brick": 10,
+        "electric-mining-drill": 13,
+        "stone-furnace": 30,
+        "wood": 2,
+        "coal": 403,
+        "stone": 16,
+        "iron-ore": 135,
+        "iron-plate": 1169,
+        "copper-plate": 1876,
+        "steel-plate": 379,
+        "plastic-bar": 72,
+        "sulfur": 42,
+        "iron-gear-wheel": 18,
+        "copper-cable": 46,
+        "electronic-circuit": 474,
+        "advanced-circuit": 12,
+        "firearm-magazine": 0
+      },
+      "queue": 0,
+      "iron": 50914,
+      "copper": 15162,
+      "moved": 3,
+      "source_step": 6480,
+      "coal": 19774,
+      "ore": 54510,
+      "burners": 36,
+      "red": 1707,
+      "automation": true,
+      "raw_tick": 228345
+    },
+    "orders": [
+      {
+        "action": "insert",
+        "request": {
+          "entity": {
+            "x": 9,
+            "y": -63
+          },
+          "item": "transport-belt",
+          "count": 9
+        },
+        "accepted": true,
+        "derived": true,
+        "observed": {
+          "entity": "assembling-machine-1"
+        },
+        "observed_position": {
+          "x": 15.5,
+          "y": -64.5
+        },
+        "step": 6481
+      },
+      {
+        "action": "insert",
+        "request": {
+          "entity": {
+            "x": 9,
+            "y": -63
+          },
+          "item": "inserter",
+          "count": 9
+        },
+        "accepted": true,
+        "derived": true,
+        "observed": {
+          "entity": "assembling-machine-1"
+        },
+        "observed_position": {
+          "x": 15.5,
+          "y": -64.5
+        },
+        "step": 6482
+      },
+      {
+        "action": "insert",
+        "request": {
+          "entity": {
+            "x": 13,
+            "y": -63
+          },
+          "item": "transport-belt",
+          "count": 9
+        },
+        "accepted": true,
+        "derived": true,
+        "observed": {
+          "entity": "assembling-machine-1"
+        },
+        "observed_position": {
+          "x": 15.5,
+          "y": -64.5
+        },
+        "step": 6483
+      },
+      {
+        "action": "insert",
+        "request": {
+          "entity": {
+            "x": 13,
+            "y": -63
+          },
+          "item": "inserter",
+          "count": 9
+        },
+        "accepted": true,
+        "derived": true,
+        "observed": {
+          "entity": "assembling-machine-1"
+        },
+        "observed_position": {
+          "x": 15.5,
+          "y": -64.5
+        },
+        "step": 6484
+      }
+    ],
+    "expected": {
+      "firstGap": {
+        "step": 6484,
+        "item": "inserter",
+        "action": "insert",
+        "request": 9,
+        "modeledLimit": 8,
+        "missing": {
+          "inserter": 1
+        }
+      }
+    },
+    "outcome": {
+      "event": "blocked",
+      "rawTick": 228492,
+      "why": "short:inserter:8/9"
+    }
+  },
+  {
+    "id": "checkpoint-a8fyb46j",
+    "prefixSHA256": "91c8f95b08f8f7412f355ad1da66fda7b7540a08a58548c54febacc1f5ab6abf",
+    "anchor": {
+      "tick": 226469,
+      "step": 6490,
+      "action": "insert",
+      "event": "done",
+      "position": {
+        "y": -64.55078125,
+        "x": 15.640625
+      },
+      "red_used": 1641,
+      "green_used": 1450,
+      "electric": true,
+      "drills": 125,
+      "inventory": {
+        "transport-belt": 19,
+        "inserter": 18,
+        "small-electric-pole": 2,
+        "pipe": 13,
+        "stone-brick": 10,
+        "electric-mining-drill": 13,
+        "stone-furnace": 30,
+        "wood": 2,
+        "coal": 403,
+        "stone": 16,
+        "iron-ore": 135,
+        "iron-plate": 1166,
+        "copper-plate": 1876,
+        "steel-plate": 379,
+        "plastic-bar": 72,
+        "sulfur": 42,
+        "iron-gear-wheel": 18,
+        "copper-cable": 46,
+        "electronic-circuit": 473,
+        "advanced-circuit": 12,
+        "firearm-magazine": 0
+      },
+      "queue": 0,
+      "iron": 50806,
+      "copper": 15227,
+      "moved": 3,
+      "source_step": 6490,
+      "coal": 19621,
+      "ore": 54396,
+      "burners": 36,
+      "red": 1707,
+      "automation": true,
+      "raw_tick": 227220
+    },
+    "orders": [
+      {
+        "action": "insert",
+        "request": {
+          "entity": {
+            "x": 9,
+            "y": -63
+          },
+          "item": "transport-belt",
+          "count": 9
+        },
+        "accepted": true,
+        "derived": true,
+        "observed": {
+          "entity": "assembling-machine-1"
+        },
+        "observed_position": {
+          "x": 15.5,
+          "y": -64.5
+        },
+        "step": 6491
+      },
+      {
+        "action": "insert",
+        "request": {
+          "entity": {
+            "x": 9,
+            "y": -63
+          },
+          "item": "inserter",
+          "count": 9
+        },
+        "accepted": true,
+        "derived": true,
+        "observed": {
+          "entity": "assembling-machine-1"
+        },
+        "observed_position": {
+          "x": 15.5,
+          "y": -64.5
+        },
+        "step": 6492
+      },
+      {
+        "action": "insert",
+        "request": {
+          "entity": {
+            "x": 13,
+            "y": -63
+          },
+          "item": "transport-belt",
+          "count": 9
+        },
+        "accepted": true,
+        "derived": true,
+        "observed": {
+          "entity": "assembling-machine-1"
+        },
+        "observed_position": {
+          "x": 15.5,
+          "y": -64.5
+        },
+        "step": 6493
+      },
+      {
+        "action": "insert",
+        "request": {
+          "entity": {
+            "x": 13,
+            "y": -63
+          },
+          "item": "inserter",
+          "count": 9
+        },
+        "accepted": true,
+        "derived": true,
+        "observed": {
+          "entity": "assembling-machine-1"
+        },
+        "observed_position": {
+          "x": 15.5,
+          "y": -64.5
+        },
+        "step": 6494
+      }
+    ],
+    "expected": {
+      "firstGap": null
+    },
+    "outcome": {
+      "event": "done",
+      "rawTick": 227248,
+      "why": null
+    }
+  }
+]

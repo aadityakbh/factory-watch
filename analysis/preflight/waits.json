@@ -1,0 +1,3270 @@
+[
+ {
+  "run": "r179",
+  "plan": "8ca1fcacaa3ca0ae802fe22ef1daff4bf4333859218eff4e2f53d320e4691439",
+  "decisions": 370023,
+  "paidStockWait": 56161,
+  "blocked": 5400,
+  "queue": {
+   "empty": 20563,
+   "busy": 35122,
+   "unknown": 476
+  },
+  "bySource": [
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -30,
+    "y": -59,
+    "empty": 4571,
+    "busy": 1,
+    "unknown": 215,
+    "total": 4787,
+    "steps": [
+     [
+      15,
+      {
+       "empty": 425
+      }
+     ],
+     [
+      22,
+      {
+       "empty": 1303
+      }
+     ],
+     [
+      29,
+      {
+       "empty": 488
+      }
+     ],
+     [
+      37,
+      {
+       "empty": 75
+      }
+     ],
+     [
+      53,
+      {
+       "busy": 1,
+       "unknown": 215,
+       "empty": 480
+      }
+     ],
+     [
+      186,
+      {
+       "empty": 1800
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-gear-wheel",
+    "machine": "assembling-machine-1",
+    "x": -24,
+    "y": -44,
+    "empty": 4141,
+    "busy": 842,
+    "unknown": 59,
+    "total": 5042,
+    "steps": [
+     [
+      736,
+      {
+       "busy": 842,
+       "unknown": 59,
+       "empty": 1620
+      }
+     ],
+     [
+      1255,
+      {
+       "empty": 2521
+      }
+     ]
+    ]
+   },
+   {
+    "item": "chemical-science-pack",
+    "machine": "wooden-chest",
+    "x": 23,
+    "y": -173,
+    "empty": 3361,
+    "busy": 9146,
+    "unknown": 157,
+    "total": 12664,
+    "steps": [
+     [
+      6196,
+      {
+       "busy": 2809,
+       "unknown": 157,
+       "empty": 300
+      }
+     ],
+     [
+      6197,
+      {
+       "empty": 1054
+      }
+     ],
+     [
+      6198,
+      {
+       "empty": 864
+      }
+     ],
+     [
+      6199,
+      {
+       "empty": 1143
+      }
+     ],
+     [
+      6671,
+      {
+       "busy": 3011
+      }
+     ],
+     [
+      6672,
+      {
+       "busy": 846
+      }
+     ],
+     [
+      6673,
+      {
+       "busy": 689
+      }
+     ],
+     [
+      6674,
+      {
+       "busy": 689
+      }
+     ],
+     [
+      6675,
+      {
+       "busy": 689
+      }
+     ],
+     [
+      6676,
+      {
+       "busy": 413
+      }
+     ]
+    ]
+   },
+   {
+    "item": "pipe",
+    "machine": "assembling-machine-1",
+    "x": -17,
+    "y": -44,
+    "empty": 2545,
+    "busy": 0,
+    "unknown": 0,
+    "total": 2545,
+    "steps": [
+     [
+      2739,
+      {
+       "empty": 2545
+      }
+     ]
+    ]
+   },
+   {
+    "item": "plastic-bar",
+    "machine": "iron-chest",
+    "x": 7,
+    "y": -159,
+    "empty": 1284,
+    "busy": 3913,
+    "unknown": 45,
+    "total": 5242,
+    "steps": [
+     [
+      5953,
+      {
+       "busy": 1151,
+       "unknown": 45,
+       "empty": 1284
+      }
+     ],
+     [
+      7299,
+      {
+       "busy": 2762
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -14,
+    "y": -73,
+    "empty": 886,
+    "busy": 0,
+    "unknown": 0,
+    "total": 886,
+    "steps": [
+     [
+      698,
+      {
+       "empty": 886
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -36,
+    "y": -59,
+    "empty": 778,
+    "busy": 0,
+    "unknown": 0,
+    "total": 778,
+    "steps": [
+     [
+      40,
+      {
+       "empty": 412
+      }
+     ],
+     [
+      56,
+      {
+       "empty": 340
+      }
+     ],
+     [
+      189,
+      {
+       "empty": 26
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -34,
+    "y": -59,
+    "empty": 585,
+    "busy": 0,
+    "unknown": 0,
+    "total": 585,
+    "steps": [
+     [
+      31,
+      {
+       "empty": 412
+      }
+     ],
+     [
+      39,
+      {
+       "empty": 173
+      }
+     ]
+    ]
+   },
+   {
+    "item": "inserter",
+    "machine": "wooden-chest",
+    "x": 31,
+    "y": -24,
+    "empty": 582,
+    "busy": 0,
+    "unknown": 0,
+    "total": 582,
+    "steps": [
+     [
+      2701,
+      {
+       "empty": 582
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -38,
+    "y": -59,
+    "empty": 412,
+    "busy": 0,
+    "unknown": 0,
+    "total": 412,
+    "steps": [
+     [
+      57,
+      {
+       "empty": 412
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -42,
+    "y": -59,
+    "empty": 248,
+    "busy": 0,
+    "unknown": 0,
+    "total": 248,
+    "steps": [
+     [
+      193,
+      {
+       "empty": 248
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -36,
+    "y": 27,
+    "empty": 248,
+    "busy": 0,
+    "unknown": 0,
+    "total": 248,
+    "steps": [
+     [
+      262,
+      {
+       "empty": 248
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -40,
+    "y": -59,
+    "empty": 228,
+    "busy": 0,
+    "unknown": 0,
+    "total": 228,
+    "steps": [
+     [
+      192,
+      {
+       "empty": 228
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-gear-wheel",
+    "machine": "assembling-machine-1",
+    "x": -21,
+    "y": -44,
+    "empty": 178,
+    "busy": 0,
+    "unknown": 0,
+    "total": 178,
+    "steps": [
+     [
+      737,
+      {
+       "empty": 89
+      }
+     ],
+     [
+      1256,
+      {
+       "empty": 89
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -32,
+    "y": -59,
+    "empty": 80,
+    "busy": 0,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      187,
+      {
+       "empty": 80
+      }
+     ]
+    ]
+   },
+   {
+    "item": "pipe",
+    "machine": "assembling-machine-1",
+    "x": -14,
+    "y": -44,
+    "empty": 73,
+    "busy": 0,
+    "unknown": 0,
+    "total": 73,
+    "steps": [
+     [
+      2740,
+      {
+       "empty": 73
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -38,
+    "y": 27,
+    "empty": 66,
+    "busy": 0,
+    "unknown": 0,
+    "total": 66,
+    "steps": [
+     [
+      261,
+      {
+       "empty": 66
+      }
+     ]
+    ]
+   },
+   {
+    "item": "inserter",
+    "machine": "wooden-chest",
+    "x": 31,
+    "y": -30,
+    "empty": 59,
+    "busy": 0,
+    "unknown": 0,
+    "total": 59,
+    "steps": [
+     [
+      2702,
+      {
+       "empty": 59
+      }
+     ]
+    ]
+   },
+   {
+    "item": "plastic-bar",
+    "machine": "chemical-plant",
+    "x": 10,
+    "y": -160,
+    "empty": 59,
+    "busy": 0,
+    "unknown": 0,
+    "total": 59,
+    "steps": [
+     [
+      5309,
+      {
+       "empty": 59
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -44,
+    "y": -59,
+    "empty": 30,
+    "busy": 0,
+    "unknown": 0,
+    "total": 30,
+    "steps": [
+     [
+      194,
+      {
+       "empty": 30
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -46,
+    "y": -59,
+    "empty": 30,
+    "busy": 0,
+    "unknown": 0,
+    "total": 30,
+    "steps": [
+     [
+      195,
+      {
+       "empty": 30
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -48,
+    "y": -59,
+    "empty": 30,
+    "busy": 0,
+    "unknown": 0,
+    "total": 30,
+    "steps": [
+     [
+      196,
+      {
+       "empty": 30
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -34,
+    "y": 27,
+    "empty": 30,
+    "busy": 0,
+    "unknown": 0,
+    "total": 30,
+    "steps": [
+     [
+      263,
+      {
+       "empty": 30
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -32,
+    "y": 27,
+    "empty": 30,
+    "busy": 0,
+    "unknown": 0,
+    "total": 30,
+    "steps": [
+     [
+      264,
+      {
+       "empty": 30
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -30,
+    "y": 27,
+    "empty": 29,
+    "busy": 0,
+    "unknown": 0,
+    "total": 29,
+    "steps": [
+     [
+      265,
+      {
+       "empty": 29
+      }
+     ]
+    ]
+   },
+   {
+    "item": "firearm-magazine",
+    "machine": "wooden-chest",
+    "x": 28,
+    "y": -56,
+    "empty": 0,
+    "busy": 1512,
+    "unknown": 0,
+    "total": 1512,
+    "steps": [
+     [
+      1228,
+      {
+       "busy": 1512
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -8,
+    "y": 26,
+    "empty": 0,
+    "busy": 1134,
+    "unknown": 0,
+    "total": 1134,
+    "steps": [
+     [
+      1373,
+      {
+       "busy": 1134
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -14,
+    "y": -80,
+    "empty": 0,
+    "busy": 1237,
+    "unknown": 0,
+    "total": 1237,
+    "steps": [
+     [
+      2367,
+      {
+       "busy": 1237
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -34,
+    "y": -26,
+    "empty": 0,
+    "busy": 14137,
+    "unknown": 0,
+    "total": 14137,
+    "steps": [
+     [
+      3220,
+      {
+       "busy": 3823
+      }
+     ],
+     [
+      3222,
+      {
+       "busy": 3831
+      }
+     ],
+     [
+      4565,
+      {
+       "busy": 934
+      }
+     ],
+     [
+      5446,
+      {
+       "busy": 3238
+      }
+     ],
+     [
+      5461,
+      {
+       "busy": 2311
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -39,
+    "y": -26,
+    "empty": 0,
+    "busy": 88,
+    "unknown": 0,
+    "total": 88,
+    "steps": [
+     [
+      3221,
+      {
+       "busy": 7
+      }
+     ],
+     [
+      3223,
+      {
+       "busy": 7
+      }
+     ],
+     [
+      5448,
+      {
+       "busy": 37
+      }
+     ],
+     [
+      5463,
+      {
+       "busy": 37
+      }
+     ]
+    ]
+   },
+   {
+    "item": "engine-unit",
+    "machine": "assembling-machine-1",
+    "x": 37,
+    "y": -23,
+    "empty": 0,
+    "busy": 1199,
+    "unknown": 0,
+    "total": 1199,
+    "steps": [
+     [
+      4580,
+      {
+       "busy": 1199
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -37,
+    "y": -26,
+    "empty": 0,
+    "busy": 74,
+    "unknown": 0,
+    "total": 74,
+    "steps": [
+     [
+      5447,
+      {
+       "busy": 37
+      }
+     ],
+     [
+      5462,
+      {
+       "busy": 37
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -41,
+    "y": -26,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5449,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5464,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -43,
+    "y": -26,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5450,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5465,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -45,
+    "y": -26,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5451,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5466,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -34,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5452,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5467,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -37,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5453,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5468,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -39,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5454,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5469,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -41,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5455,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5470,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -43,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5456,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5471,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -45,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5457,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5472,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -47,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5458,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5473,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -37,
+    "y": -20,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5459,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5474,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -39,
+    "y": -20,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5460,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5475,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "sulfur",
+    "machine": "chemical-plant",
+    "x": 15,
+    "y": -160,
+    "empty": 0,
+    "busy": 879,
+    "unknown": 0,
+    "total": 879,
+    "steps": [
+     [
+      7051,
+      {
+       "busy": 79
+      }
+     ],
+     [
+      7302,
+      {
+       "busy": 201
+      }
+     ],
+     [
+      7303,
+      {
+       "busy": 599
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "run": "r180",
+  "plan": "df8f613fbfa95d6888411e6c1f51260a4de588bf2a05fd6c534eb5680c47d018",
+  "decisions": 371817,
+  "paidStockWait": 56177,
+  "blocked": 5400,
+  "queue": {
+   "empty": 20564,
+   "busy": 35137,
+   "unknown": 476
+  },
+  "bySource": [
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -30,
+    "y": -59,
+    "empty": 4571,
+    "busy": 1,
+    "unknown": 215,
+    "total": 4787,
+    "steps": [
+     [
+      15,
+      {
+       "empty": 425
+      }
+     ],
+     [
+      22,
+      {
+       "empty": 1303
+      }
+     ],
+     [
+      29,
+      {
+       "empty": 488
+      }
+     ],
+     [
+      37,
+      {
+       "empty": 75
+      }
+     ],
+     [
+      53,
+      {
+       "busy": 1,
+       "unknown": 215,
+       "empty": 480
+      }
+     ],
+     [
+      186,
+      {
+       "empty": 1800
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-gear-wheel",
+    "machine": "assembling-machine-1",
+    "x": -24,
+    "y": -44,
+    "empty": 4141,
+    "busy": 842,
+    "unknown": 59,
+    "total": 5042,
+    "steps": [
+     [
+      736,
+      {
+       "busy": 842,
+       "unknown": 59,
+       "empty": 1620
+      }
+     ],
+     [
+      1255,
+      {
+       "empty": 2521
+      }
+     ]
+    ]
+   },
+   {
+    "item": "chemical-science-pack",
+    "machine": "wooden-chest",
+    "x": 23,
+    "y": -173,
+    "empty": 3362,
+    "busy": 9147,
+    "unknown": 157,
+    "total": 12666,
+    "steps": [
+     [
+      6208,
+      {
+       "busy": 2809,
+       "unknown": 157,
+       "empty": 300
+      }
+     ],
+     [
+      6209,
+      {
+       "empty": 1054
+      }
+     ],
+     [
+      6210,
+      {
+       "empty": 864
+      }
+     ],
+     [
+      6211,
+      {
+       "empty": 1144
+      }
+     ],
+     [
+      6683,
+      {
+       "busy": 3011
+      }
+     ],
+     [
+      6684,
+      {
+       "busy": 847
+      }
+     ],
+     [
+      6685,
+      {
+       "busy": 689
+      }
+     ],
+     [
+      6686,
+      {
+       "busy": 689
+      }
+     ],
+     [
+      6687,
+      {
+       "busy": 689
+      }
+     ],
+     [
+      6688,
+      {
+       "busy": 413
+      }
+     ]
+    ]
+   },
+   {
+    "item": "pipe",
+    "machine": "assembling-machine-1",
+    "x": -17,
+    "y": -44,
+    "empty": 2545,
+    "busy": 0,
+    "unknown": 0,
+    "total": 2545,
+    "steps": [
+     [
+      2739,
+      {
+       "empty": 2545
+      }
+     ]
+    ]
+   },
+   {
+    "item": "plastic-bar",
+    "machine": "iron-chest",
+    "x": 7,
+    "y": -159,
+    "empty": 1284,
+    "busy": 3927,
+    "unknown": 45,
+    "total": 5256,
+    "steps": [
+     [
+      5965,
+      {
+       "busy": 1151,
+       "unknown": 45,
+       "empty": 1284
+      }
+     ],
+     [
+      7311,
+      {
+       "busy": 2776
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -14,
+    "y": -73,
+    "empty": 886,
+    "busy": 0,
+    "unknown": 0,
+    "total": 886,
+    "steps": [
+     [
+      698,
+      {
+       "empty": 886
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -36,
+    "y": -59,
+    "empty": 778,
+    "busy": 0,
+    "unknown": 0,
+    "total": 778,
+    "steps": [
+     [
+      40,
+      {
+       "empty": 412
+      }
+     ],
+     [
+      56,
+      {
+       "empty": 340
+      }
+     ],
+     [
+      189,
+      {
+       "empty": 26
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -34,
+    "y": -59,
+    "empty": 585,
+    "busy": 0,
+    "unknown": 0,
+    "total": 585,
+    "steps": [
+     [
+      31,
+      {
+       "empty": 412
+      }
+     ],
+     [
+      39,
+      {
+       "empty": 173
+      }
+     ]
+    ]
+   },
+   {
+    "item": "inserter",
+    "machine": "wooden-chest",
+    "x": 31,
+    "y": -24,
+    "empty": 582,
+    "busy": 0,
+    "unknown": 0,
+    "total": 582,
+    "steps": [
+     [
+      2701,
+      {
+       "empty": 582
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -38,
+    "y": -59,
+    "empty": 412,
+    "busy": 0,
+    "unknown": 0,
+    "total": 412,
+    "steps": [
+     [
+      57,
+      {
+       "empty": 412
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -42,
+    "y": -59,
+    "empty": 248,
+    "busy": 0,
+    "unknown": 0,
+    "total": 248,
+    "steps": [
+     [
+      193,
+      {
+       "empty": 248
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -36,
+    "y": 27,
+    "empty": 248,
+    "busy": 0,
+    "unknown": 0,
+    "total": 248,
+    "steps": [
+     [
+      262,
+      {
+       "empty": 248
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -40,
+    "y": -59,
+    "empty": 228,
+    "busy": 0,
+    "unknown": 0,
+    "total": 228,
+    "steps": [
+     [
+      192,
+      {
+       "empty": 228
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-gear-wheel",
+    "machine": "assembling-machine-1",
+    "x": -21,
+    "y": -44,
+    "empty": 178,
+    "busy": 0,
+    "unknown": 0,
+    "total": 178,
+    "steps": [
+     [
+      737,
+      {
+       "empty": 89
+      }
+     ],
+     [
+      1256,
+      {
+       "empty": 89
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -32,
+    "y": -59,
+    "empty": 80,
+    "busy": 0,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      187,
+      {
+       "empty": 80
+      }
+     ]
+    ]
+   },
+   {
+    "item": "pipe",
+    "machine": "assembling-machine-1",
+    "x": -14,
+    "y": -44,
+    "empty": 73,
+    "busy": 0,
+    "unknown": 0,
+    "total": 73,
+    "steps": [
+     [
+      2740,
+      {
+       "empty": 73
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -38,
+    "y": 27,
+    "empty": 66,
+    "busy": 0,
+    "unknown": 0,
+    "total": 66,
+    "steps": [
+     [
+      261,
+      {
+       "empty": 66
+      }
+     ]
+    ]
+   },
+   {
+    "item": "inserter",
+    "machine": "wooden-chest",
+    "x": 31,
+    "y": -30,
+    "empty": 59,
+    "busy": 0,
+    "unknown": 0,
+    "total": 59,
+    "steps": [
+     [
+      2702,
+      {
+       "empty": 59
+      }
+     ]
+    ]
+   },
+   {
+    "item": "plastic-bar",
+    "machine": "chemical-plant",
+    "x": 10,
+    "y": -160,
+    "empty": 59,
+    "busy": 0,
+    "unknown": 0,
+    "total": 59,
+    "steps": [
+     [
+      5321,
+      {
+       "empty": 59
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -44,
+    "y": -59,
+    "empty": 30,
+    "busy": 0,
+    "unknown": 0,
+    "total": 30,
+    "steps": [
+     [
+      194,
+      {
+       "empty": 30
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -46,
+    "y": -59,
+    "empty": 30,
+    "busy": 0,
+    "unknown": 0,
+    "total": 30,
+    "steps": [
+     [
+      195,
+      {
+       "empty": 30
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -48,
+    "y": -59,
+    "empty": 30,
+    "busy": 0,
+    "unknown": 0,
+    "total": 30,
+    "steps": [
+     [
+      196,
+      {
+       "empty": 30
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -34,
+    "y": 27,
+    "empty": 30,
+    "busy": 0,
+    "unknown": 0,
+    "total": 30,
+    "steps": [
+     [
+      263,
+      {
+       "empty": 30
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -32,
+    "y": 27,
+    "empty": 30,
+    "busy": 0,
+    "unknown": 0,
+    "total": 30,
+    "steps": [
+     [
+      264,
+      {
+       "empty": 30
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -30,
+    "y": 27,
+    "empty": 29,
+    "busy": 0,
+    "unknown": 0,
+    "total": 29,
+    "steps": [
+     [
+      265,
+      {
+       "empty": 29
+      }
+     ]
+    ]
+   },
+   {
+    "item": "firearm-magazine",
+    "machine": "wooden-chest",
+    "x": 28,
+    "y": -56,
+    "empty": 0,
+    "busy": 1512,
+    "unknown": 0,
+    "total": 1512,
+    "steps": [
+     [
+      1228,
+      {
+       "busy": 1512
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -8,
+    "y": 26,
+    "empty": 0,
+    "busy": 1134,
+    "unknown": 0,
+    "total": 1134,
+    "steps": [
+     [
+      1373,
+      {
+       "busy": 1134
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -14,
+    "y": -80,
+    "empty": 0,
+    "busy": 1237,
+    "unknown": 0,
+    "total": 1237,
+    "steps": [
+     [
+      2367,
+      {
+       "busy": 1237
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -34,
+    "y": -26,
+    "empty": 0,
+    "busy": 14137,
+    "unknown": 0,
+    "total": 14137,
+    "steps": [
+     [
+      3220,
+      {
+       "busy": 3823
+      }
+     ],
+     [
+      3222,
+      {
+       "busy": 3831
+      }
+     ],
+     [
+      4577,
+      {
+       "busy": 934
+      }
+     ],
+     [
+      5458,
+      {
+       "busy": 3238
+      }
+     ],
+     [
+      5473,
+      {
+       "busy": 2311
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -39,
+    "y": -26,
+    "empty": 0,
+    "busy": 88,
+    "unknown": 0,
+    "total": 88,
+    "steps": [
+     [
+      3221,
+      {
+       "busy": 7
+      }
+     ],
+     [
+      3223,
+      {
+       "busy": 7
+      }
+     ],
+     [
+      5460,
+      {
+       "busy": 37
+      }
+     ],
+     [
+      5475,
+      {
+       "busy": 37
+      }
+     ]
+    ]
+   },
+   {
+    "item": "engine-unit",
+    "machine": "assembling-machine-1",
+    "x": 37,
+    "y": -23,
+    "empty": 0,
+    "busy": 1199,
+    "unknown": 0,
+    "total": 1199,
+    "steps": [
+     [
+      4592,
+      {
+       "busy": 1199
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -37,
+    "y": -26,
+    "empty": 0,
+    "busy": 74,
+    "unknown": 0,
+    "total": 74,
+    "steps": [
+     [
+      5459,
+      {
+       "busy": 37
+      }
+     ],
+     [
+      5474,
+      {
+       "busy": 37
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -41,
+    "y": -26,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5461,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5476,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -43,
+    "y": -26,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5462,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5477,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -45,
+    "y": -26,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5463,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5478,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -34,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5464,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5479,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -37,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5465,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5480,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -39,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5466,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5481,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -41,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5467,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5482,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -43,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5468,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5483,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -45,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5469,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5484,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -47,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5470,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5485,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -37,
+    "y": -20,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5471,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5486,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -39,
+    "y": -20,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5472,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5487,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "sulfur",
+    "machine": "chemical-plant",
+    "x": 15,
+    "y": -160,
+    "empty": 0,
+    "busy": 879,
+    "unknown": 0,
+    "total": 879,
+    "steps": [
+     [
+      7063,
+      {
+       "busy": 79
+      }
+     ],
+     [
+      7314,
+      {
+       "busy": 201
+      }
+     ],
+     [
+      7315,
+      {
+       "busy": 599
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "run": "r181",
+  "plan": "579f52bf34ba88ecfe905418c4eab33005672e5066c9f10412a676f743b2e885",
+  "decisions": 368932,
+  "paidStockWait": 56072,
+  "blocked": 5400,
+  "queue": {
+   "empty": 19280,
+   "busy": 36361,
+   "unknown": 431
+  },
+  "bySource": [
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -30,
+    "y": -59,
+    "empty": 4571,
+    "busy": 1,
+    "unknown": 215,
+    "total": 4787,
+    "steps": [
+     [
+      15,
+      {
+       "empty": 425
+      }
+     ],
+     [
+      22,
+      {
+       "empty": 1303
+      }
+     ],
+     [
+      29,
+      {
+       "empty": 488
+      }
+     ],
+     [
+      37,
+      {
+       "empty": 75
+      }
+     ],
+     [
+      53,
+      {
+       "busy": 1,
+       "unknown": 215,
+       "empty": 480
+      }
+     ],
+     [
+      186,
+      {
+       "empty": 1800
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-gear-wheel",
+    "machine": "assembling-machine-1",
+    "x": -24,
+    "y": -44,
+    "empty": 4141,
+    "busy": 842,
+    "unknown": 59,
+    "total": 5042,
+    "steps": [
+     [
+      736,
+      {
+       "busy": 842,
+       "unknown": 59,
+       "empty": 1620
+      }
+     ],
+     [
+      1255,
+      {
+       "empty": 2521
+      }
+     ]
+    ]
+   },
+   {
+    "item": "chemical-science-pack",
+    "machine": "wooden-chest",
+    "x": 23,
+    "y": -173,
+    "empty": 3362,
+    "busy": 9146,
+    "unknown": 157,
+    "total": 12665,
+    "steps": [
+     [
+      6209,
+      {
+       "busy": 2809,
+       "unknown": 157,
+       "empty": 300
+      }
+     ],
+     [
+      6210,
+      {
+       "empty": 1054
+      }
+     ],
+     [
+      6211,
+      {
+       "empty": 864
+      }
+     ],
+     [
+      6212,
+      {
+       "empty": 1144
+      }
+     ],
+     [
+      6684,
+      {
+       "busy": 3011
+      }
+     ],
+     [
+      6685,
+      {
+       "busy": 846
+      }
+     ],
+     [
+      6686,
+      {
+       "busy": 689
+      }
+     ],
+     [
+      6687,
+      {
+       "busy": 689
+      }
+     ],
+     [
+      6688,
+      {
+       "busy": 689
+      }
+     ],
+     [
+      6689,
+      {
+       "busy": 413
+      }
+     ]
+    ]
+   },
+   {
+    "item": "pipe",
+    "machine": "assembling-machine-1",
+    "x": -17,
+    "y": -44,
+    "empty": 2545,
+    "busy": 0,
+    "unknown": 0,
+    "total": 2545,
+    "steps": [
+     [
+      2739,
+      {
+       "empty": 2545
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -14,
+    "y": -73,
+    "empty": 886,
+    "busy": 0,
+    "unknown": 0,
+    "total": 886,
+    "steps": [
+     [
+      698,
+      {
+       "empty": 886
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -36,
+    "y": -59,
+    "empty": 778,
+    "busy": 0,
+    "unknown": 0,
+    "total": 778,
+    "steps": [
+     [
+      40,
+      {
+       "empty": 412
+      }
+     ],
+     [
+      56,
+      {
+       "empty": 340
+      }
+     ],
+     [
+      189,
+      {
+       "empty": 26
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -34,
+    "y": -59,
+    "empty": 585,
+    "busy": 0,
+    "unknown": 0,
+    "total": 585,
+    "steps": [
+     [
+      31,
+      {
+       "empty": 412
+      }
+     ],
+     [
+      39,
+      {
+       "empty": 173
+      }
+     ]
+    ]
+   },
+   {
+    "item": "inserter",
+    "machine": "wooden-chest",
+    "x": 31,
+    "y": -24,
+    "empty": 582,
+    "busy": 0,
+    "unknown": 0,
+    "total": 582,
+    "steps": [
+     [
+      2701,
+      {
+       "empty": 582
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -38,
+    "y": -59,
+    "empty": 412,
+    "busy": 0,
+    "unknown": 0,
+    "total": 412,
+    "steps": [
+     [
+      57,
+      {
+       "empty": 412
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -42,
+    "y": -59,
+    "empty": 248,
+    "busy": 0,
+    "unknown": 0,
+    "total": 248,
+    "steps": [
+     [
+      193,
+      {
+       "empty": 248
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -36,
+    "y": 27,
+    "empty": 248,
+    "busy": 0,
+    "unknown": 0,
+    "total": 248,
+    "steps": [
+     [
+      262,
+      {
+       "empty": 248
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -40,
+    "y": -59,
+    "empty": 228,
+    "busy": 0,
+    "unknown": 0,
+    "total": 228,
+    "steps": [
+     [
+      192,
+      {
+       "empty": 228
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-gear-wheel",
+    "machine": "assembling-machine-1",
+    "x": -21,
+    "y": -44,
+    "empty": 178,
+    "busy": 0,
+    "unknown": 0,
+    "total": 178,
+    "steps": [
+     [
+      737,
+      {
+       "empty": 89
+      }
+     ],
+     [
+      1256,
+      {
+       "empty": 89
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -32,
+    "y": -59,
+    "empty": 80,
+    "busy": 0,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      187,
+      {
+       "empty": 80
+      }
+     ]
+    ]
+   },
+   {
+    "item": "pipe",
+    "machine": "assembling-machine-1",
+    "x": -14,
+    "y": -44,
+    "empty": 73,
+    "busy": 0,
+    "unknown": 0,
+    "total": 73,
+    "steps": [
+     [
+      2740,
+      {
+       "empty": 73
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -38,
+    "y": 27,
+    "empty": 66,
+    "busy": 0,
+    "unknown": 0,
+    "total": 66,
+    "steps": [
+     [
+      261,
+      {
+       "empty": 66
+      }
+     ]
+    ]
+   },
+   {
+    "item": "inserter",
+    "machine": "wooden-chest",
+    "x": 31,
+    "y": -30,
+    "empty": 59,
+    "busy": 0,
+    "unknown": 0,
+    "total": 59,
+    "steps": [
+     [
+      2702,
+      {
+       "empty": 59
+      }
+     ]
+    ]
+   },
+   {
+    "item": "plastic-bar",
+    "machine": "chemical-plant",
+    "x": 10,
+    "y": -160,
+    "empty": 59,
+    "busy": 0,
+    "unknown": 0,
+    "total": 59,
+    "steps": [
+     [
+      5321,
+      {
+       "empty": 59
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -44,
+    "y": -59,
+    "empty": 30,
+    "busy": 0,
+    "unknown": 0,
+    "total": 30,
+    "steps": [
+     [
+      194,
+      {
+       "empty": 30
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -46,
+    "y": -59,
+    "empty": 30,
+    "busy": 0,
+    "unknown": 0,
+    "total": 30,
+    "steps": [
+     [
+      195,
+      {
+       "empty": 30
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -48,
+    "y": -59,
+    "empty": 30,
+    "busy": 0,
+    "unknown": 0,
+    "total": 30,
+    "steps": [
+     [
+      196,
+      {
+       "empty": 30
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -34,
+    "y": 27,
+    "empty": 30,
+    "busy": 0,
+    "unknown": 0,
+    "total": 30,
+    "steps": [
+     [
+      263,
+      {
+       "empty": 30
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -32,
+    "y": 27,
+    "empty": 30,
+    "busy": 0,
+    "unknown": 0,
+    "total": 30,
+    "steps": [
+     [
+      264,
+      {
+       "empty": 30
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -30,
+    "y": 27,
+    "empty": 29,
+    "busy": 0,
+    "unknown": 0,
+    "total": 29,
+    "steps": [
+     [
+      265,
+      {
+       "empty": 29
+      }
+     ]
+    ]
+   },
+   {
+    "item": "firearm-magazine",
+    "machine": "wooden-chest",
+    "x": 28,
+    "y": -56,
+    "empty": 0,
+    "busy": 1512,
+    "unknown": 0,
+    "total": 1512,
+    "steps": [
+     [
+      1228,
+      {
+       "busy": 1512
+      }
+     ]
+    ]
+   },
+   {
+    "item": "copper-plate",
+    "machine": "stone-furnace",
+    "x": -8,
+    "y": 26,
+    "empty": 0,
+    "busy": 1134,
+    "unknown": 0,
+    "total": 1134,
+    "steps": [
+     [
+      1373,
+      {
+       "busy": 1134
+      }
+     ]
+    ]
+   },
+   {
+    "item": "iron-plate",
+    "machine": "stone-furnace",
+    "x": -14,
+    "y": -80,
+    "empty": 0,
+    "busy": 1237,
+    "unknown": 0,
+    "total": 1237,
+    "steps": [
+     [
+      2367,
+      {
+       "busy": 1237
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -34,
+    "y": -26,
+    "empty": 0,
+    "busy": 14137,
+    "unknown": 0,
+    "total": 14137,
+    "steps": [
+     [
+      3220,
+      {
+       "busy": 3823
+      }
+     ],
+     [
+      3222,
+      {
+       "busy": 3831
+      }
+     ],
+     [
+      4577,
+      {
+       "busy": 934
+      }
+     ],
+     [
+      5458,
+      {
+       "busy": 3238
+      }
+     ],
+     [
+      5473,
+      {
+       "busy": 2311
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -39,
+    "y": -26,
+    "empty": 0,
+    "busy": 88,
+    "unknown": 0,
+    "total": 88,
+    "steps": [
+     [
+      3221,
+      {
+       "busy": 7
+      }
+     ],
+     [
+      3223,
+      {
+       "busy": 7
+      }
+     ],
+     [
+      5460,
+      {
+       "busy": 37
+      }
+     ],
+     [
+      5475,
+      {
+       "busy": 37
+      }
+     ]
+    ]
+   },
+   {
+    "item": "engine-unit",
+    "machine": "assembling-machine-1",
+    "x": 37,
+    "y": -23,
+    "empty": 0,
+    "busy": 1199,
+    "unknown": 0,
+    "total": 1199,
+    "steps": [
+     [
+      4592,
+      {
+       "busy": 1199
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -37,
+    "y": -26,
+    "empty": 0,
+    "busy": 74,
+    "unknown": 0,
+    "total": 74,
+    "steps": [
+     [
+      5459,
+      {
+       "busy": 37
+      }
+     ],
+     [
+      5474,
+      {
+       "busy": 37
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -41,
+    "y": -26,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5461,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5476,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -43,
+    "y": -26,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5462,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5477,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -45,
+    "y": -26,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5463,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5478,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -34,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5464,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5479,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -37,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5465,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5480,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -39,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5466,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5481,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -41,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5467,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5482,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -43,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5468,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5483,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -45,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5469,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5484,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -47,
+    "y": -23,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5470,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5485,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -37,
+    "y": -20,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5471,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5486,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "steel-plate",
+    "machine": "stone-furnace",
+    "x": -39,
+    "y": -20,
+    "empty": 0,
+    "busy": 80,
+    "unknown": 0,
+    "total": 80,
+    "steps": [
+     [
+      5472,
+      {
+       "busy": 40
+      }
+     ],
+     [
+      5487,
+      {
+       "busy": 40
+      }
+     ]
+    ]
+   },
+   {
+    "item": "plastic-bar",
+    "machine": "iron-chest",
+    "x": 7,
+    "y": -159,
+    "empty": 0,
+    "busy": 4310,
+    "unknown": 0,
+    "total": 4310,
+    "steps": [
+     [
+      5966,
+      {
+       "busy": 2480
+      }
+     ],
+     [
+      7318,
+      {
+       "busy": 1830
+      }
+     ]
+    ]
+   },
+   {
+    "item": "sulfur",
+    "machine": "chemical-plant",
+    "x": 15,
+    "y": -160,
+    "empty": 0,
+    "busy": 879,
+    "unknown": 0,
+    "total": 879,
+    "steps": [
+     [
+      7064,
+      {
+       "busy": 79
+      }
+     ],
+     [
+      7321,
+      {
+       "busy": 201
+      }
+     ],
+     [
+      7322,
+      {
+       "busy": 599
+      }
+     ]
+    ]
+   },
+   {
+    "item": "electronic-circuit",
+    "machine": "iron-chest",
+    "x": 38,
+    "y": 4,
+    "empty": 0,
+    "busy": 842,
+    "unknown": 0,
+    "total": 842,
+    "steps": [
+     [
+      7256,
+      {
+       "busy": 842
+      }
+     ]
+    ]
+   }
+  ]
+ }
+]

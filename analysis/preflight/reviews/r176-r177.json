@@ -1,0 +1,82 @@
+{
+  "at": 1798138277.299563,
+  "candidate": "r177",
+  "withdrawalReview": {
+    "blockedControl": {
+      "controlStep": 5513,
+      "request": 78,
+      "available": 0,
+      "shortBy": 78,
+      "source": [
+        31,
+        -24,
+        "inserter",
+        "wooden-chest"
+      ],
+      "at": 278560
+    },
+    "sameSource": [
+      {
+        "step": 4762,
+        "request": 78,
+        "cumulativeBeyondReceipts": 78,
+        "vsBlockedStock": 78,
+        "unchangedThroughBlock": false
+      }
+    ],
+    "sourcesRequested": 93,
+    "sourcesBeyondControl": 56
+  },
+  "mining": {
+    "sameLocation": 46,
+    "variableDrops": 22
+  },
+  "control": "r176",
+  "lane": "guide",
+  "openingSHA": "22f2086b5d601eaec14195372d45922cfb199f8db8c60c9b54a6d7b99ba98c94",
+  "planSHA": "99fba1e3c3f95419d7bb6619e11defb691672f611f4b46c2cd15f5dd064620ba",
+  "firstDifference": 4182,
+  "receipt": 3210,
+  "rawTick": 182930,
+  "orders": 9681,
+  "advisoryOnly": true,
+  "projected": 6470,
+  "firstGap": null,
+  "extraInputs": {},
+  "gaps": [],
+  "assumedWithdrawals": {
+    "steel-plate": 1945,
+    "iron-gear-wheel": 3453,
+    "transport-belt": 837,
+    "inserter": 608,
+    "copper-plate": 1003,
+    "stone-brick": 40,
+    "iron-plate": 10811,
+    "engine-unit": 3,
+    "plastic-bar": 5062,
+    "coal": 3059,
+    "electronic-circuit": 3597,
+    "copper-cable": 15360,
+    "sulfur": 851,
+    "chemical-science-pack": 96,
+    "pipe": 1800,
+    "battery": 4,
+    "processing-unit": 2,
+    "electric-engine-unit": 2,
+    "flying-robot-frame": 2,
+    "utility-science-pack": 3,
+    "production-science-pack": 3
+  },
+  "assumedMining": {
+    "wood": 177,
+    "stone": 161,
+    "coal": 50,
+    "fast-inserter": 4,
+    "inserter": 24,
+    "lab": 12,
+    "small-electric-pole": 7
+  },
+  "nominalCraftSeconds": 4254.0,
+  "launchOrders": [],
+  "stoppedAt": null
+}

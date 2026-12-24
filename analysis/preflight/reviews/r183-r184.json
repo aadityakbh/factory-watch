@@ -1,0 +1,215 @@
+{
+  "at": 1798139511.459233,
+  "candidate": "r184",
+  "coverage": "modeled",
+  "withdrawalReview": {
+    "blockedControl": null,
+    "sameSource": [],
+    "sourcesRequested": 48,
+    "stableControlSourcesChecked": 15,
+    "shortAtControlSnapshots": [],
+    "recheckAfterPlannedChange": [
+      {
+        "step": 7294,
+        "source": [
+          -17,
+          -44,
+          "pipe",
+          "assembling-machine-1"
+        ],
+        "request": 100,
+        "rawTicks": [
+          288000,
+          291600,
+          295200
+        ],
+        "amounts": [
+          0,
+          0,
+          0
+        ],
+        "beyondPaid": 100,
+        "shortAtPriorPeak": 100,
+        "plannedChange": {
+          "step": 7022,
+          "action": "insert",
+          "item": "iron-plate",
+          "amount": 100
+        }
+      },
+      {
+        "step": 7296,
+        "source": [
+          -14,
+          -44,
+          "pipe",
+          "assembling-machine-1"
+        ],
+        "request": 100,
+        "rawTicks": [
+          288000,
+          291600,
+          295200
+        ],
+        "amounts": [
+          0,
+          0,
+          0
+        ],
+        "beyondPaid": 100,
+        "shortAtPriorPeak": 100,
+        "plannedChange": {
+          "step": 7023,
+          "action": "insert",
+          "item": "iron-plate",
+          "amount": 100
+        }
+      }
+    ],
+    "pickupBatches": [],
+    "paidAfterWaiting": [
+      {
+        "controlStep": 2741,
+        "source": [
+          -17,
+          -44,
+          "pipe",
+          "assembling-machine-1"
+        ],
+        "moved": 45,
+        "initialShortage": "short:pipe:2/45",
+        "ticks": 2545,
+        "candidatePickups": [
+          {
+            "step": 7294,
+            "request": 100
+          },
+          {
+            "step": 7547,
+            "request": 100
+          },
+          {
+            "step": 7824,
+            "request": 100
+          },
+          {
+            "step": 8075,
+            "request": 100
+          }
+        ]
+      },
+      {
+        "controlStep": 5969,
+        "source": [
+          7,
+          -159,
+          "plastic-bar",
+          "iron-chest"
+        ],
+        "moved": 120,
+        "initialShortage": "short:plastic-bar:48/120",
+        "ticks": 2482,
+        "candidatePickups": [
+          {
+            "step": 5969,
+            "request": 120
+          },
+          {
+            "step": 6361,
+            "request": 240
+          },
+          {
+            "step": 7063,
+            "request": 336
+          },
+          {
+            "step": 7321,
+            "request": 480
+          }
+        ]
+      },
+      {
+        "controlStep": 186,
+        "source": [
+          -30,
+          -59,
+          "iron-plate",
+          "stone-furnace"
+        ],
+        "moved": 19,
+        "initialShortage": "short:iron-plate:11/19",
+        "ticks": 1800,
+        "candidatePickups": [
+          {
+            "step": 7029,
+            "request": 22
+          }
+        ]
+      },
+      {
+        "controlStep": 31,
+        "source": [
+          -34,
+          -59,
+          "iron-plate",
+          "stone-furnace"
+        ],
+        "moved": 3,
+        "initialShortage": "short:iron-plate:1/3",
+        "ticks": 412,
+        "candidatePickups": [
+          {
+            "step": 7031,
+            "request": 22
+          }
+        ]
+      }
+    ],
+    "sourcesBeyondControl": 48
+  },
+  "mining": {
+    "sameLocation": 0,
+    "variableDrops": 19
+  },
+  "control": "r183",
+  "lane": "guide",
+  "openingSHA": "22f2086b5d601eaec14195372d45922cfb199f8db8c60c9b54a6d7b99ba98c94",
+  "planSHA": "71bf7c524268fd01cd878654b2a686f3f052b6e542a582028d00de5b698453a7",
+  "firstDifference": 5793,
+  "receipt": 5792,
+  "rawTick": 282975,
+  "orders": 9777,
+  "advisoryOnly": true,
+  "projected": 3984,
+  "firstGap": null,
+  "extraInputs": {},
+  "gaps": [],
+  "assumedWithdrawals": {
+    "plastic-bar": 5060,
+    "sulfur": 851,
+    "chemical-science-pack": 96,
+    "steel-plate": 1794,
+    "iron-gear-wheel": 2195,
+    "iron-plate": 10358,
+    "electronic-circuit": 3372,
+    "copper-cable": 14400,
+    "coal": 2323,
+    "copper-plate": 350,
+    "pipe": 1800,
+    "battery": 4,
+    "processing-unit": 2,
+    "stone-brick": 20,
+    "engine-unit": 2,
+    "electric-engine-unit": 2,
+    "flying-robot-frame": 2,
+    "utility-science-pack": 3,
+    "production-science-pack": 3
+  },
+  "assumedMining": {
+    "wood": 18,
+    "stone": 1
+  },
+  "nominalCraftSeconds": 2752.5,
+  "launchOrders": [],
+  "stoppedAt": null
+}

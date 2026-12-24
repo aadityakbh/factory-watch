@@ -1,0 +1,313 @@
+[
+  {
+    "id": "r167",
+    "category": "placement or access",
+    "anchor": 3171,
+    "step": 4257,
+    "event": "blocked",
+    "action": "build",
+    "reason": "cannot_build:transport-belt"
+  },
+  {
+    "id": "r168",
+    "category": "bag",
+    "anchor": 5215,
+    "step": 5223,
+    "event": "blocked",
+    "action": "craft",
+    "reason": "cannot_craft:gun-turret:1/2"
+  },
+  {
+    "id": "r169",
+    "category": "unaudited interruption",
+    "lastDone": 600
+  },
+  {
+    "id": "r170",
+    "category": "world stock",
+    "anchor": 6193,
+    "step": 6197,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "short:iron-gear-wheel:12/80"
+  },
+  {
+    "id": "r171",
+    "category": "bag",
+    "anchor": 6474,
+    "step": 6476,
+    "event": "blocked",
+    "action": "craft",
+    "reason": "cannot_craft:firearm-magazine:52/71"
+  },
+  {
+    "id": "r172",
+    "category": "world stock",
+    "anchor": 6894,
+    "step": 6895,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "source_empty:iron-plate"
+  },
+  {
+    "id": "r173",
+    "category": "world stock",
+    "anchor": 6883,
+    "step": 6896,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "short:electronic-circuit:70/75"
+  },
+  {
+    "id": "checkpoint-ylcnmlyl",
+    "category": "capacity",
+    "anchor": 5324,
+    "step": 5327,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "full:iron-plate"
+  },
+  {
+    "id": "checkpoint-zj1awmjj",
+    "category": "placement or access",
+    "anchor": 6301,
+    "step": 6302,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "no_entity:stone-furnace"
+  },
+  {
+    "id": "checkpoint-y7345fou",
+    "category": "capacity",
+    "anchor": 6512,
+    "step": 6578,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "full:pipe"
+  },
+  {
+    "id": "checkpoint-nlwzpr1o",
+    "category": "world stock",
+    "anchor": 6670,
+    "step": 6674,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "short:sulfur:50/60"
+  },
+  {
+    "id": "checkpoint-byqd4j04",
+    "category": "world stock",
+    "anchor": 6864,
+    "step": 7005,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "short:plastic-bar:124/144"
+  },
+  {
+    "id": "checkpoint-57w1n91v",
+    "category": "world stock",
+    "anchor": 7523,
+    "step": 7606,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "source_empty:automation-science-pack"
+  },
+  {
+    "id": "checkpoint-pbbnt4sw",
+    "category": "pace cut",
+    "anchor": 7851,
+    "step": 7856,
+    "event": "cut",
+    "action": "extract",
+    "reason": "No processor made by 86m24s"
+  },
+  {
+    "id": "checkpoint-vobmpl5x",
+    "category": "pace cut",
+    "anchor": 7851,
+    "step": 7856,
+    "event": "cut",
+    "action": "extract",
+    "reason": "No processor made by 86m24s"
+  },
+  {
+    "id": "checkpoint-lvc3_rv6",
+    "category": "world stock",
+    "anchor": 7140,
+    "step": 7178,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "short:chemical-science-pack:2/4"
+  },
+  {
+    "id": "checkpoint-8ulh1ttx",
+    "category": "bag",
+    "anchor": 6483,
+    "step": 6484,
+    "event": "blocked",
+    "action": "insert",
+    "reason": "short:inserter:8/9"
+  },
+  {
+    "id": "checkpoint-a8fyb46j",
+    "category": "world stock",
+    "anchor": 7194,
+    "step": 7232,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "short:chemical-science-pack:2/4"
+  },
+  {
+    "id": "checkpoint-796l6tic",
+    "category": "world stock",
+    "anchor": 7198,
+    "step": 7236,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "short:chemical-science-pack:2/4"
+  },
+  {
+    "id": "checkpoint-w966v8lx",
+    "category": "world stock",
+    "anchor": 7201,
+    "step": 7283,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "short:plastic-bar:12/36"
+  },
+  {
+    "id": "checkpoint-tftsrb5x",
+    "category": "technology",
+    "anchor": 8387,
+    "step": 8388,
+    "event": "blocked",
+    "action": "set-recipe",
+    "reason": "locked:flying-robot-frame"
+  },
+  {
+    "id": "checkpoint-4iujreyn",
+    "category": "world stock",
+    "anchor": 6576,
+    "step": 6660,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "short:chemical-science-pack:8/12"
+  },
+  {
+    "id": "checkpoint-sfvfl6ff",
+    "category": "pace cut",
+    "anchor": 7904,
+    "step": 7905,
+    "event": "cut",
+    "action": "extract",
+    "reason": "No processor made by 86m24s"
+  },
+  {
+    "id": "checkpoint-n0l2se9l",
+    "category": "world stock",
+    "anchor": 8157,
+    "step": 8158,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "short:chemical-science-pack:2/4"
+  },
+  {
+    "id": "checkpoint-aejxfkeu",
+    "category": "pace cut",
+    "anchor": 8263,
+    "step": 8264,
+    "event": "cut",
+    "action": "extract",
+    "reason": "No purple science used by 99m36s"
+  },
+  {
+    "id": "checkpoint-ttjwgzvr",
+    "category": "world stock",
+    "anchor": 7847,
+    "step": 7848,
+    "event": "cut",
+    "action": "extract",
+    "reason": "source_empty:chemical-science-pack"
+  },
+  {
+    "id": "checkpoint-wgs2n5f1",
+    "category": "world stock",
+    "anchor": 1348,
+    "step": 1349,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "short:electronic-circuit:26/40"
+  },
+  {
+    "id": "checkpoint-h382eqjb",
+    "category": "placement or access",
+    "anchor": 1720,
+    "step": 1795,
+    "event": "blocked",
+    "action": "insert",
+    "reason": "approach"
+  },
+  {
+    "id": "checkpoint-pm9ukts8",
+    "category": "placement or access",
+    "anchor": 1837,
+    "step": 1893,
+    "event": "blocked",
+    "action": "build",
+    "reason": "cannot_build:electric-mining-drill"
+  },
+  {
+    "id": "checkpoint-gmecbo2y",
+    "category": "in progress at cut",
+    "anchor": 2428,
+    "step": 2429,
+    "event": "cut",
+    "action": "insert",
+    "reason": "approach"
+  },
+  {
+    "id": "checkpoint-yle31ksc",
+    "category": "in progress at cut",
+    "anchor": 2387,
+    "step": 2388,
+    "event": "cut",
+    "action": "extract",
+    "reason": "transferring"
+  },
+  {
+    "id": "checkpoint-pd_7xp8m",
+    "category": "in progress at cut",
+    "anchor": 2931,
+    "step": 2932,
+    "event": "cut",
+    "action": "extract",
+    "reason": "approach"
+  },
+  {
+    "id": "checkpoint-zr44zg4e",
+    "category": "world stock",
+    "anchor": 1114,
+    "step": 1115,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "short:iron-gear-wheel:19/21"
+  },
+  {
+    "id": "checkpoint-0vvj2o08",
+    "category": "world stock",
+    "anchor": 1543,
+    "step": 1547,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "short:copper-cable:199/200"
+  },
+  {
+    "id": "checkpoint-ww72m0oy",
+    "category": "world stock",
+    "anchor": 1778,
+    "step": 1779,
+    "event": "blocked",
+    "action": "extract",
+    "reason": "short:steel-plate:7/8"
+  }
+]

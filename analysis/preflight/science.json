@@ -1,0 +1,691 @@
+{
+ "version": "2.1.28",
+ "technology": {
+  "utility-science-pack": {
+   "prerequisites": [
+    "robotics",
+    "processing-unit",
+    "low-density-structure"
+   ],
+   "time": 30,
+   "count": 100,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "logistics-2": {
+   "prerequisites": [
+    "logistics",
+    "logistic-science-pack"
+   ],
+   "time": 30,
+   "count": 200,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "research-speed-3": {
+   "prerequisites": [
+    "research-speed-2",
+    "chemical-science-pack"
+   ],
+   "time": 30,
+   "count": 250,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   },
+   "speed": 0.4
+  },
+  "productivity-module-2": {
+   "prerequisites": [
+    "productivity-module",
+    "processing-unit"
+   ],
+   "time": 30,
+   "count": 75,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "productivity-module-3": {
+   "prerequisites": [
+    "productivity-module-2",
+    "production-science-pack"
+   ],
+   "time": 60,
+   "count": 300,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1,
+    "production-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "electric-energy-distribution-1": {
+   "prerequisites": [
+    "steel-processing",
+    "logistic-science-pack"
+   ],
+   "time": 30,
+   "count": 120,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "electronics": {
+   "prerequisites": [],
+   "time": 0,
+   "count": 0,
+   "packs": {},
+   "speed": 0.0
+  },
+  "production-science-pack": {
+   "prerequisites": [
+    "productivity-module",
+    "advanced-material-processing-2",
+    "railway"
+   ],
+   "time": 30,
+   "count": 100,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "logistic-science-pack": {
+   "prerequisites": [
+    "automation-science-pack"
+   ],
+   "time": 5,
+   "count": 75,
+   "packs": {
+    "automation-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "plastics": {
+   "prerequisites": [
+    "oil-processing"
+   ],
+   "time": 30,
+   "count": 200,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "research-speed-6": {
+   "prerequisites": [
+    "research-speed-5",
+    "utility-science-pack"
+   ],
+   "time": 30,
+   "count": 500,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1,
+    "production-science-pack": 1,
+    "utility-science-pack": 1
+   },
+   "speed": 0.6
+  },
+  "research-speed-4": {
+   "prerequisites": [
+    "research-speed-3"
+   ],
+   "time": 30,
+   "count": 500,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   },
+   "speed": 0.5
+  },
+  "railway": {
+   "prerequisites": [
+    "logistics-2",
+    "engine"
+   ],
+   "time": 30,
+   "count": 75,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "concrete": {
+   "prerequisites": [
+    "advanced-material-processing",
+    "automation-2"
+   ],
+   "time": 30,
+   "count": 250,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "advanced-material-processing": {
+   "prerequisites": [
+    "steel-processing",
+    "logistic-science-pack"
+   ],
+   "time": 30,
+   "count": 75,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "chemical-science-pack": {
+   "prerequisites": [
+    "advanced-circuit",
+    "sulfur-processing"
+   ],
+   "time": 10,
+   "count": 75,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "solar-energy": {
+   "prerequisites": [
+    "steel-processing",
+    "logistic-science-pack"
+   ],
+   "time": 30,
+   "count": 250,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "automation": {
+   "prerequisites": [
+    "automation-science-pack"
+   ],
+   "time": 10,
+   "count": 10,
+   "packs": {
+    "automation-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "advanced-oil-processing": {
+   "prerequisites": [
+    "chemical-science-pack"
+   ],
+   "time": 30,
+   "count": 75,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "research-speed-1": {
+   "prerequisites": [
+    "automation-2"
+   ],
+   "time": 30,
+   "count": 100,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.2
+  },
+  "rocket-fuel": {
+   "prerequisites": [
+    "flammables",
+    "advanced-oil-processing"
+   ],
+   "time": 45,
+   "count": 300,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "fluid-handling": {
+   "prerequisites": [
+    "automation-2",
+    "engine"
+   ],
+   "time": 15,
+   "count": 50,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "automation-2": {
+   "prerequisites": [
+    "automation",
+    "steel-processing",
+    "logistic-science-pack"
+   ],
+   "time": 15,
+   "count": 40,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "automation-science-pack": {
+   "prerequisites": [
+    "steam-power",
+    "electronics"
+   ],
+   "time": 0,
+   "count": 0,
+   "packs": {},
+   "speed": 0.0
+  },
+  "speed-module": {
+   "prerequisites": [
+    "modules"
+   ],
+   "time": 30,
+   "count": 50,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "radar": {
+   "prerequisites": [
+    "automation-science-pack"
+   ],
+   "time": 10,
+   "count": 20,
+   "packs": {
+    "automation-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "low-density-structure": {
+   "prerequisites": [
+    "advanced-material-processing",
+    "chemical-science-pack"
+   ],
+   "time": 45,
+   "count": 300,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "research-speed-5": {
+   "prerequisites": [
+    "research-speed-4",
+    "production-science-pack"
+   ],
+   "time": 30,
+   "count": 500,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1,
+    "production-science-pack": 1
+   },
+   "speed": 0.5
+  },
+  "robotics": {
+   "prerequisites": [
+    "electric-engine",
+    "battery"
+   ],
+   "time": 30,
+   "count": 75,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "flammables": {
+   "prerequisites": [
+    "oil-processing"
+   ],
+   "time": 30,
+   "count": 50,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "steam-power": {
+   "prerequisites": [],
+   "time": 0,
+   "count": 0,
+   "packs": {},
+   "speed": 0.0
+  },
+  "battery": {
+   "prerequisites": [
+    "sulfur-processing"
+   ],
+   "time": 30,
+   "count": 150,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "processing-unit": {
+   "prerequisites": [
+    "chemical-science-pack"
+   ],
+   "time": 30,
+   "count": 300,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "engine": {
+   "prerequisites": [
+    "steel-processing",
+    "logistic-science-pack"
+   ],
+   "time": 15,
+   "count": 100,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "speed-module-3": {
+   "prerequisites": [
+    "speed-module-2",
+    "production-science-pack"
+   ],
+   "time": 60,
+   "count": 300,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1,
+    "production-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "lubricant": {
+   "prerequisites": [
+    "advanced-oil-processing"
+   ],
+   "time": 30,
+   "count": 50,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "research-speed-2": {
+   "prerequisites": [
+    "research-speed-1"
+   ],
+   "time": 30,
+   "count": 200,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.3
+  },
+  "modules": {
+   "prerequisites": [
+    "advanced-circuit"
+   ],
+   "time": 30,
+   "count": 100,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "advanced-material-processing-2": {
+   "prerequisites": [
+    "advanced-material-processing",
+    "chemical-science-pack"
+   ],
+   "time": 30,
+   "count": 250,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "sulfur-processing": {
+   "prerequisites": [
+    "oil-processing"
+   ],
+   "time": 30,
+   "count": 150,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "electric-engine": {
+   "prerequisites": [
+    "lubricant"
+   ],
+   "time": 30,
+   "count": 50,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "advanced-circuit": {
+   "prerequisites": [
+    "plastics"
+   ],
+   "time": 15,
+   "count": 200,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "logistics": {
+   "prerequisites": [
+    "automation-science-pack"
+   ],
+   "time": 15,
+   "count": 20,
+   "packs": {
+    "automation-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "steel-processing": {
+   "prerequisites": [
+    "automation-science-pack"
+   ],
+   "time": 5,
+   "count": 50,
+   "packs": {
+    "automation-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "productivity-module": {
+   "prerequisites": [
+    "modules"
+   ],
+   "time": 30,
+   "count": 50,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "oil-gathering": {
+   "prerequisites": [
+    "fluid-handling"
+   ],
+   "time": 30,
+   "count": 100,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "rocket-silo": {
+   "prerequisites": [
+    "concrete",
+    "rocket-fuel",
+    "electric-energy-accumulators",
+    "solar-energy",
+    "utility-science-pack",
+    "speed-module-3",
+    "productivity-module-3",
+    "radar"
+   ],
+   "time": 60,
+   "count": 1000,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1,
+    "production-science-pack": 1,
+    "utility-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "oil-processing": {
+   "prerequisites": [
+    "oil-gathering"
+   ],
+   "time": 0,
+   "count": 0,
+   "packs": {},
+   "speed": 0.0
+  },
+  "electric-energy-accumulators": {
+   "prerequisites": [
+    "electric-energy-distribution-1",
+    "battery"
+   ],
+   "time": 30,
+   "count": 150,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1
+   },
+   "speed": 0.0
+  },
+  "speed-module-2": {
+   "prerequisites": [
+    "speed-module",
+    "processing-unit"
+   ],
+   "time": 30,
+   "count": 75,
+   "packs": {
+    "automation-science-pack": 1,
+    "logistic-science-pack": 1,
+    "chemical-science-pack": 1
+   },
+   "speed": 0.0
+  }
+ },
+ "required": [
+  "advanced-circuit",
+  "advanced-material-processing",
+  "advanced-material-processing-2",
+  "advanced-oil-processing",
+  "automation",
+  "automation-2",
+  "automation-science-pack",
+  "battery",
+  "chemical-science-pack",
+  "concrete",
+  "electric-energy-accumulators",
+  "electric-energy-distribution-1",
+  "electric-engine",
+  "electronics",
+  "engine",
+  "flammables",
+  "fluid-handling",
+  "logistic-science-pack",
+  "logistics",
+  "logistics-2",
+  "low-density-structure",
+  "lubricant",
+  "modules",
+  "oil-gathering",
+  "oil-processing",
+  "plastics",
+  "processing-unit",
+  "production-science-pack",
+  "productivity-module",
+  "productivity-module-2",
+  "productivity-module-3",
+  "radar",
+  "railway",
+  "robotics",
+  "rocket-fuel",
+  "rocket-silo",
+  "solar-energy",
+  "speed-module",
+  "speed-module-2",
+  "speed-module-3",
+  "steam-power",
+  "steel-processing",
+  "sulfur-processing",
+  "utility-science-pack"
+ ]
+}

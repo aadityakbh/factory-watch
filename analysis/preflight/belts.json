@@ -1,0 +1,299 @@
+[
+  {
+    "run": "r181",
+    "plan": "579f52bf34ba88ecfe905418c4eab33005672e5066c9f10412a676f743b2e885",
+    "orders": 9774,
+    "completed": 7503,
+    "terminal": "short:electronic-circuit:67/82",
+    "nativeVictory": null,
+    "launchOrdered": false,
+    "firstGears": {
+      "step": 1255,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -24,
+          "y": -44
+        },
+        "item": "iron-gear-wheel",
+        "count": 45
+      },
+      "moved": 45,
+      "belts": 89,
+      "queue": 0,
+      "tick": 86325
+    },
+    "secondGears": {
+      "step": 1256,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -21,
+          "y": -44
+        },
+        "item": "iron-gear-wheel",
+        "count": 45
+      },
+      "moved": 45,
+      "belts": 89,
+      "queue": 0,
+      "tick": 86415
+    },
+    "beltDraw": {
+      "step": 1778,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 28,
+          "y": -40
+        },
+        "item": "transport-belt",
+        "count": "all"
+      },
+      "moved": 446,
+      "belts": 446,
+      "queue": 0,
+      "tick": 113653
+    },
+    "earlierStop": {
+      "step": 2488,
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 19,
+          "y": -83
+        },
+        "direction": 4
+      },
+      "moved": null,
+      "belts": 39,
+      "queue": 5,
+      "tick": 140902
+    },
+    "minimumPoint": {
+      "step": 2556,
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 33,
+          "y": -72
+        },
+        "direction": 8
+      },
+      "moved": null,
+      "belts": 3,
+      "queue": 0,
+      "tick": 143004
+    },
+    "nextDraw": {
+      "step": 2582,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 28,
+          "y": -40
+        },
+        "item": "transport-belt",
+        "count": "all"
+      },
+      "moved": 439,
+      "belts": 443,
+      "queue": 0,
+      "tick": 144379
+    },
+    "minimum": 3
+  },
+  {
+    "run": "r182",
+    "plan": "e6c95d15d2a37cfb4feb770f8c28a11613c80ac0dbb141721658894b9f47017f",
+    "orders": 9775,
+    "completed": 2488,
+    "terminal": "missing_item:transport-belt",
+    "nativeVictory": null,
+    "launchOrdered": false,
+    "firstGears": {
+      "step": 1255,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -24,
+          "y": -44
+        },
+        "item": "iron-gear-wheel",
+        "count": 45
+      },
+      "moved": 45,
+      "belts": 89,
+      "queue": 0,
+      "tick": 83804
+    },
+    "secondGears": {
+      "step": 1256,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -21,
+          "y": -44
+        },
+        "item": "iron-gear-wheel",
+        "count": 45
+      },
+      "moved": 45,
+      "belts": 89,
+      "queue": 0,
+      "tick": 83805
+    },
+    "beltDraw": {
+      "step": 1778,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 28,
+          "y": -40
+        },
+        "item": "transport-belt",
+        "count": "all"
+      },
+      "moved": 406,
+      "belts": 406,
+      "queue": 0,
+      "tick": 111043
+    }
+  },
+  {
+    "run": "r183",
+    "plan": "f825e7056429e2350bd2fb3f564a5174921121611c2919337a111773308fff39",
+    "orders": 9777,
+    "completed": 6044,
+    "terminal": "short:firearm-magazine:27/30",
+    "nativeVictory": null,
+    "launchOrdered": false,
+    "firstGears": {
+      "step": 1255,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -24,
+          "y": -44
+        },
+        "item": "iron-gear-wheel",
+        "count": 45
+      },
+      "moved": 45,
+      "belts": 89,
+      "queue": 0,
+      "tick": 83804
+    },
+    "secondGears": {
+      "step": 1256,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -21,
+          "y": -44
+        },
+        "item": "iron-gear-wheel",
+        "count": 45
+      },
+      "moved": 45,
+      "belts": 89,
+      "queue": 0,
+      "tick": 83805
+    },
+    "beltDraw": {
+      "step": 1778,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 28,
+          "y": -40
+        },
+        "item": "transport-belt",
+        "count": "all"
+      },
+      "moved": 406,
+      "belts": 406,
+      "queue": 0,
+      "tick": 111043
+    },
+    "earlierStop": {
+      "step": 2490,
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 19,
+          "y": -83
+        },
+        "direction": 4
+      },
+      "moved": null,
+      "belts": 39,
+      "queue": 5,
+      "tick": 139914
+    },
+    "minimumPoint": {
+      "step": 2558,
+      "action": "build",
+      "request": {
+        "name": "transport-belt",
+        "anchor": {
+          "x": 33,
+          "y": -72
+        },
+        "direction": 8
+      },
+      "moved": null,
+      "belts": 3,
+      "queue": 0,
+      "tick": 142016
+    },
+    "nextDraw": {
+      "step": 2584,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 28,
+          "y": -40
+        },
+        "item": "transport-belt",
+        "count": "all"
+      },
+      "moved": 462,
+      "belts": 466,
+      "queue": 0,
+      "tick": 143391
+    },
+    "iron": {
+      "step": 1785,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 28,
+          "y": -73
+        },
+        "item": "iron-plate",
+        "count": 96
+      },
+      "moved": 96,
+      "belts": 406,
+      "queue": 0,
+      "tick": 111723
+    },
+    "extraCraft": {
+      "step": 1786,
+      "action": "craft",
+      "request": {
+        "item": "transport-belt",
+        "count": 20
+      },
+      "moved": null,
+      "belts": 406,
+      "queue": 1,
+      "tick": 111724
+    },
+    "minimum": 3
+  }
+]

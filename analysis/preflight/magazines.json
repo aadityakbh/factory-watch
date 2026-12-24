@@ -1,0 +1,273 @@
+[
+  {
+    "run": "r181",
+    "planSHA": "579f52bf34ba88ecfe905418c4eab33005672e5066c9f10412a676f743b2e885",
+    "orders": 9774,
+    "completed": 7503,
+    "nativeVictory": null,
+    "terminal": "short:electronic-circuit:67/82",
+    "terminalStep": 7503,
+    "pickup": {
+      "step": 2576,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 28,
+          "y": -56
+        },
+        "item": "firearm-magazine",
+        "count": "all"
+      },
+      "tick": 144232,
+      "event": "done",
+      "why": null,
+      "moved": 234,
+      "held": 236,
+      "iron": 177
+    },
+    "before": {
+      "step": 5789,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 35,
+          "y": -91
+        },
+        "item": "firearm-magazine",
+        "count": 16
+      },
+      "tick": 284283,
+      "event": "done",
+      "why": null,
+      "moved": 16,
+      "held": 54,
+      "iron": 1607
+    },
+    "craft": {
+      "step": 5790,
+      "action": "craft",
+      "request": {
+        "item": "firearm-magazine",
+        "count": 97
+      },
+      "tick": 284284,
+      "event": "done",
+      "why": null,
+      "moved": null,
+      "held": 54,
+      "iron": 1219
+    },
+    "turret": {
+      "step": 6041,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -13,
+          "y": -191
+        },
+        "item": "firearm-magazine",
+        "count": 30
+      },
+      "tick": 292255,
+      "event": "done",
+      "why": null,
+      "moved": 30,
+      "held": 1,
+      "iron": 1152
+    },
+    "pipes": []
+  },
+  {
+    "run": "r183",
+    "planSHA": "f825e7056429e2350bd2fb3f564a5174921121611c2919337a111773308fff39",
+    "orders": 9777,
+    "completed": 6044,
+    "nativeVictory": null,
+    "terminal": "short:firearm-magazine:27/30",
+    "terminalStep": 6044,
+    "pickup": {
+      "step": 2578,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 28,
+          "y": -56
+        },
+        "item": "firearm-magazine",
+        "count": "all"
+      },
+      "tick": 143244,
+      "event": "done",
+      "why": null,
+      "moved": 230,
+      "held": 232,
+      "iron": 169
+    },
+    "before": {
+      "step": 5792,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 35,
+          "y": -91
+        },
+        "item": "firearm-magazine",
+        "count": 16
+      },
+      "tick": 282975,
+      "event": "done",
+      "why": null,
+      "moved": 16,
+      "held": 50,
+      "iron": 1657
+    },
+    "craft": {
+      "step": 5793,
+      "action": "craft",
+      "request": {
+        "item": "firearm-magazine",
+        "count": 97
+      },
+      "tick": 282976,
+      "event": "done",
+      "why": null,
+      "moved": null,
+      "held": 50,
+      "iron": 1269
+    },
+    "turret": {
+      "step": 6044,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -13,
+          "y": -191
+        },
+        "item": "firearm-magazine",
+        "count": 30
+      },
+      "tick": 296322,
+      "event": "blocked",
+      "why": "short:firearm-magazine:27/30",
+      "moved": null,
+      "held": 27,
+      "iron": 1202
+    },
+    "pipes": []
+  },
+  {
+    "run": "r184",
+    "planSHA": "71bf7c524268fd01cd878654b2a686f3f052b6e542a582028d00de5b698453a7",
+    "orders": 9777,
+    "completed": 7311,
+    "nativeVictory": null,
+    "terminal": "no_entity:iron-chest",
+    "terminalStep": 7311,
+    "pickup": {
+      "step": 2578,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 28,
+          "y": -56
+        },
+        "item": "firearm-magazine",
+        "count": "all"
+      },
+      "tick": 143244,
+      "event": "done",
+      "why": null,
+      "moved": 230,
+      "held": 232,
+      "iron": 169
+    },
+    "before": {
+      "step": 5792,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 35,
+          "y": -91
+        },
+        "item": "firearm-magazine",
+        "count": 16
+      },
+      "tick": 282975,
+      "event": "done",
+      "why": null,
+      "moved": 16,
+      "held": 50,
+      "iron": 1657
+    },
+    "craft": {
+      "step": 5793,
+      "action": "craft",
+      "request": {
+        "item": "firearm-magazine",
+        "count": 101
+      },
+      "tick": 282976,
+      "event": "done",
+      "why": null,
+      "moved": null,
+      "held": 50,
+      "iron": 1253
+    },
+    "turret": {
+      "step": 6044,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -13,
+          "y": -191
+        },
+        "item": "firearm-magazine",
+        "count": 30
+      },
+      "tick": 290951,
+      "event": "done",
+      "why": null,
+      "moved": 30,
+      "held": 1,
+      "iron": 1186
+    },
+    "pipes": [
+      {
+        "step": 7294,
+        "action": "extract",
+        "request": {
+          "entity": {
+            "x": -17,
+            "y": -44
+          },
+          "item": "pipe",
+          "count": 100
+        },
+        "tick": 349585,
+        "event": "done",
+        "why": null,
+        "moved": 100,
+        "held": 271,
+        "iron": 499
+      },
+      {
+        "step": 7296,
+        "action": "extract",
+        "request": {
+          "entity": {
+            "x": -14,
+            "y": -44
+          },
+          "item": "pipe",
+          "count": 100
+        },
+        "tick": 349587,
+        "event": "done",
+        "why": null,
+        "moved": 100,
+        "held": 271,
+        "iron": 399
+      }
+    ]
+  }
+]
