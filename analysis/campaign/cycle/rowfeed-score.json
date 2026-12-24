@@ -1,0 +1,785 @@
+{
+  "checkpoint-jjfy1gkn": {
+    "id": "checkpoint-jjfy1gkn",
+    "samples": {
+      "39600": {
+        "tick": 39600,
+        "step": 757,
+        "iron": 2201,
+        "copper": 592,
+        "red": 37,
+        "coal": 1014,
+        "drills": 0,
+        "fuel": 54,
+        "installed": 0,
+        "mining": 0,
+        "powered": 0,
+        "gears": 409,
+        "wire": 538,
+        "circuits": 105,
+        "steel": false,
+        "research": "electric-mining-drill",
+        "progress": 0.9874666666664357,
+        "steam": 4,
+        "mandatory": 100.0,
+        "workingFurnaces": 21
+      },
+      "43200": {
+        "tick": 43200,
+        "step": 883,
+        "iron": 2528,
+        "copper": 712,
+        "red": 55,
+        "coal": 1164,
+        "drills": 17,
+        "fuel": 35,
+        "installed": 15,
+        "mining": 15,
+        "powered": 15,
+        "gears": 507,
+        "wire": 780,
+        "circuits": 184,
+        "steel": false,
+        "research": "steel-processing",
+        "progress": 0.3674666666666922,
+        "steam": 4,
+        "mandatory": 191.8667,
+        "workingFurnaces": 34
+      },
+      "46800": {
+        "tick": 46800,
+        "step": 944,
+        "iron": 2963,
+        "copper": 878,
+        "red": 73,
+        "coal": 1314,
+        "drills": 17,
+        "fuel": 10,
+        "installed": 17,
+        "mining": 17,
+        "powered": 17,
+        "gears": 511,
+        "wire": 790,
+        "circuits": 185,
+        "steel": false,
+        "research": "steel-processing",
+        "progress": 0.7274666666666567,
+        "steam": 4,
+        "mandatory": 281.8667,
+        "workingFurnaces": 32
+      },
+      "50400": {
+        "tick": 50400,
+        "step": 1040,
+        "iron": 3351,
+        "copper": 1056,
+        "red": 74,
+        "coal": 1520,
+        "drills": 37,
+        "fuel": 10,
+        "installed": 21,
+        "mining": 21,
+        "powered": 21,
+        "gears": 571,
+        "wire": 1018,
+        "circuits": 249,
+        "steel": false,
+        "research": "steel-processing",
+        "progress": 0.7799999999999429,
+        "steam": 4,
+        "mandatory": 295.0,
+        "workingFurnaces": 16
+      },
+      "54000": {
+        "tick": 54000,
+        "step": 1150,
+        "iron": 3963,
+        "copper": 1188,
+        "red": 74,
+        "coal": 1790,
+        "drills": 37,
+        "fuel": 15,
+        "installed": 37,
+        "mining": 37,
+        "powered": 37,
+        "gears": 571,
+        "wire": 1230,
+        "circuits": 253,
+        "steel": false,
+        "research": "steel-processing",
+        "progress": 0.7799999999999429,
+        "steam": 6,
+        "mandatory": 295.0,
+        "workingFurnaces": 41
+      },
+      "57600": {
+        "tick": 57600,
+        "step": 1198,
+        "iron": 4554,
+        "copper": 1279,
+        "red": 89,
+        "coal": 2057,
+        "drills": 37,
+        "fuel": 16,
+        "installed": 37,
+        "mining": 34,
+        "powered": 37,
+        "gears": 721,
+        "wire": 1470,
+        "circuits": 369,
+        "steel": true,
+        "research": "logistics",
+        "progress": 0.12316666666666758,
+        "steam": 8,
+        "mandatory": 386.95,
+        "workingFurnaces": 24
+      },
+      "61200": {
+        "tick": 61200,
+        "step": 1326,
+        "iron": 4994,
+        "copper": 1491,
+        "red": 101,
+        "coal": 2327,
+        "drills": 51,
+        "fuel": 19,
+        "installed": 51,
+        "mining": 49,
+        "powered": 51,
+        "gears": 757,
+        "wire": 1602,
+        "circuits": 369,
+        "steel": true,
+        "research": "logistics",
+        "progress": 0.7231666666667613,
+        "steam": 8,
+        "mandatory": 566.95,
+        "workingFurnaces": 43
+      },
+      "64800": {
+        "tick": 64800,
+        "step": 1436,
+        "iron": 5744,
+        "copper": 1789,
+        "red": 116,
+        "coal": 2597,
+        "drills": 61,
+        "fuel": 15,
+        "installed": 51,
+        "mining": 44,
+        "powered": 51,
+        "gears": 825,
+        "wire": 1602,
+        "circuits": 443,
+        "steel": true,
+        "research": "gun-turret",
+        "progress": 0.9695000000000702,
+        "steam": 8,
+        "mandatory": 650.0,
+        "workingFurnaces": 59
+      },
+      "68400": {
+        "tick": 68400,
+        "step": 1499,
+        "iron": 6434,
+        "copper": 2038,
+        "red": 137,
+        "coal": 2867,
+        "drills": 61,
+        "fuel": 20,
+        "installed": 61,
+        "mining": 50,
+        "powered": 61,
+        "gears": 857,
+        "wire": 1662,
+        "circuits": 481,
+        "steel": true,
+        "research": "logistic-science-pack",
+        "progress": 0.27586666666673976,
+        "steam": 8,
+        "mandatory": 753.45,
+        "workingFurnaces": 55
+      },
+      "72000": {
+        "tick": 72000,
+        "step": 1637,
+        "iron": 7401,
+        "copper": 2352,
+        "red": 155,
+        "coal": 3137,
+        "drills": 61,
+        "fuel": 18,
+        "installed": 61,
+        "mining": 49,
+        "powered": 61,
+        "gears": 937,
+        "wire": 1902,
+        "circuits": 545,
+        "steel": true,
+        "research": "logistic-science-pack",
+        "progress": 0.5158666666666833,
+        "steam": 8,
+        "mandatory": 843.45,
+        "workingFurnaces": 70
+      },
+      "75600": {
+        "tick": 75600,
+        "step": 1670,
+        "iron": 8401,
+        "copper": 2657,
+        "red": 173,
+        "coal": 3407,
+        "drills": 65,
+        "fuel": 12,
+        "installed": 61,
+        "mining": 52,
+        "powered": 61,
+        "gears": 1057,
+        "wire": 2002,
+        "circuits": 545,
+        "steel": true,
+        "research": "logistic-science-pack",
+        "progress": 0.7557333333331361,
+        "steam": 8,
+        "mandatory": 933.4,
+        "workingFurnaces": 65
+      },
+      "79200": {
+        "tick": 79200,
+        "step": 1859,
+        "iron": 8995,
+        "copper": 2966,
+        "red": 191,
+        "coal": 3677,
+        "drills": 65,
+        "fuel": 25,
+        "installed": 61,
+        "mining": 30,
+        "powered": 61,
+        "gears": 1198,
+        "wire": 2176,
+        "circuits": 599,
+        "steel": true,
+        "research": "logistic-science-pack",
+        "progress": 0.9957333333329187,
+        "steam": 10,
+        "mandatory": 1023.4,
+        "workingFurnaces": 54
+      },
+      "82800": {
+        "tick": 82800,
+        "step": 1972,
+        "iron": 9893,
+        "copper": 3399,
+        "red": 191,
+        "coal": 3947,
+        "drills": 65,
+        "fuel": 25,
+        "installed": 61,
+        "mining": 49,
+        "powered": 61,
+        "gears": 1319,
+        "wire": 2486,
+        "circuits": 702,
+        "steel": true,
+        "research": "engine",
+        "progress": 0.004022222222222236,
+        "steam": 10,
+        "mandatory": 1031.0333,
+        "workingFurnaces": 78
+      },
+      "86400": {
+        "tick": 86400,
+        "step": 2060,
+        "iron": 10882,
+        "copper": 3758,
+        "red": 211,
+        "coal": 4217,
+        "drills": 65,
+        "fuel": 25,
+        "installed": 61,
+        "mining": 28,
+        "powered": 61,
+        "gears": 1539,
+        "wire": 3024,
+        "circuits": 896,
+        "steel": true,
+        "research": "engine",
+        "progress": 0.20074444444447206,
+        "steam": 10,
+        "mandatory": 1326.1167,
+        "workingFurnaces": 68
+      }
+    },
+    "wall": 78.351,
+    "sha": "17e391f622cb1ea7360e3b7df79eb77a0f3583eba6ef018b4de6465c66849671",
+    "decision": "5d9330a198790681683b90da66a474f78448fc6448c614b8cd086cbf010acd7b",
+    "state": "passed",
+    "reason": "",
+    "end": 356400,
+    "status": {
+      "11": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 21,
+          "no_ingredients": 6
+        },
+        "boiler": {
+          "working": 2
+        },
+        "electric-mining-drill": {},
+        "assembling-machine-1": {
+          "working": 6,
+          "full_output": 3
+        }
+      },
+      "12": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "no_ingredients": 8,
+          "working": 34
+        },
+        "boiler": {
+          "working": 2
+        },
+        "electric-mining-drill": {
+          "working": 15
+        },
+        "assembling-machine-1": {
+          "full_output": 3,
+          "working": 6
+        }
+      },
+      "13": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 32,
+          "no_ingredients": 10
+        },
+        "boiler": {
+          "working": 2
+        },
+        "electric-mining-drill": {
+          "working": 17
+        },
+        "assembling-machine-1": {
+          "full_output": 2,
+          "item_ingredient_shortage": 6,
+          "working": 1
+        }
+      },
+      "14": {
+        "lab": {
+          "missing_science_packs": 3
+        },
+        "stone-furnace": {
+          "working": 16,
+          "no_ingredients": 18,
+          "no_fuel": 8
+        },
+        "boiler": {
+          "working": 2
+        },
+        "electric-mining-drill": {
+          "working": 21
+        },
+        "assembling-machine-1": {
+          "working": 2,
+          "full_output": 4,
+          "item_ingredient_shortage": 3
+        }
+      },
+      "15": {
+        "lab": {
+          "missing_science_packs": 3
+        },
+        "stone-furnace": {
+          "working": 41,
+          "no_ingredients": 17
+        },
+        "boiler": {
+          "working": 3
+        },
+        "electric-mining-drill": {
+          "working": 37
+        },
+        "assembling-machine-1": {
+          "working": 4,
+          "item_ingredient_shortage": 5
+        }
+      },
+      "16": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "no_fuel": 7,
+          "no_ingredients": 27,
+          "working": 24
+        },
+        "boiler": {
+          "working": 4
+        },
+        "electric-mining-drill": {
+          "working": 34,
+          "waiting_for_space_in_destination": 3
+        },
+        "assembling-machine-1": {
+          "working": 5,
+          "full_output": 4
+        }
+      },
+      "17": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 43,
+          "no_ingredients": 19
+        },
+        "boiler": {
+          "working": 4
+        },
+        "electric-mining-drill": {
+          "working": 49,
+          "waiting_for_space_in_destination": 2
+        },
+        "assembling-machine-1": {
+          "full_output": 6,
+          "working": 3
+        }
+      },
+      "18": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 59,
+          "no_ingredients": 15
+        },
+        "boiler": {
+          "working": 3,
+          "no_fuel": 1
+        },
+        "electric-mining-drill": {
+          "working": 44,
+          "waiting_for_space_in_destination": 7
+        },
+        "assembling-machine-1": {
+          "item_ingredient_shortage": 2,
+          "working": 7
+        }
+      },
+      "19": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 55,
+          "no_ingredients": 29
+        },
+        "boiler": {
+          "working": 4
+        },
+        "electric-mining-drill": {
+          "working": 50,
+          "waiting_for_space_in_destination": 11
+        },
+        "assembling-machine-1": {
+          "working": 5,
+          "full_output": 4
+        }
+      },
+      "20": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 70,
+          "no_ingredients": 14
+        },
+        "boiler": {
+          "working": 4
+        },
+        "electric-mining-drill": {
+          "working": 49,
+          "waiting_for_space_in_destination": 12
+        },
+        "assembling-machine-1": {
+          "working": 7,
+          "full_output": 2
+        }
+      },
+      "21": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 65,
+          "no_fuel": 3,
+          "no_ingredients": 16
+        },
+        "boiler": {
+          "working": 4
+        },
+        "electric-mining-drill": {
+          "working": 52,
+          "waiting_for_space_in_destination": 9
+        },
+        "assembling-machine-1": {
+          "full_output": 6,
+          "working": 3
+        }
+      },
+      "22": {
+        "lab": {
+          "missing_science_packs": 2,
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 54,
+          "no_ingredients": 6,
+          "no_fuel": 24
+        },
+        "boiler": {
+          "working": 5
+        },
+        "electric-mining-drill": {
+          "working": 30,
+          "waiting_for_space_in_destination": 31
+        },
+        "assembling-machine-1": {
+          "working": 13,
+          "item_ingredient_shortage": 2,
+          "full_output": 4,
+          "no_recipe": 2
+        }
+      },
+      "23": {
+        "lab": {
+          "missing_science_packs": 2,
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 78,
+          "no_fuel": 4,
+          "no_ingredients": 2
+        },
+        "boiler": {
+          "working": 5
+        },
+        "electric-mining-drill": {
+          "working": 49,
+          "waiting_for_space_in_destination": 12
+        },
+        "assembling-machine-1": {
+          "working": 15,
+          "item_ingredient_shortage": 7,
+          "full_output": 2
+        }
+      },
+      "24": {
+        "lab": {
+          "working": 5
+        },
+        "stone-furnace": {
+          "working": 68,
+          "no_fuel": 4,
+          "no_ingredients": 20
+        },
+        "boiler": {
+          "working": 5
+        },
+        "electric-mining-drill": {
+          "working": 28,
+          "waiting_for_space_in_destination": 33
+        },
+        "assembling-machine-1": {
+          "item_ingredient_shortage": 1,
+          "working": 25,
+          "full_output": 3
+        }
+      }
+    }
+  },
+  "checkpoint-o8ntfrar": {
+    "id": "checkpoint-o8ntfrar",
+    "samples": {
+      "39600": {
+        "tick": 39600,
+        "step": 758,
+        "iron": 2201,
+        "copper": 592,
+        "red": 37,
+        "coal": 1014,
+        "drills": 0,
+        "fuel": 54,
+        "installed": 0,
+        "mining": 0,
+        "powered": 0,
+        "gears": 411,
+        "wire": 538,
+        "circuits": 105,
+        "steel": false,
+        "research": "electric-mining-drill",
+        "progress": 0.9874666666664357,
+        "steam": 4,
+        "mandatory": 100.0,
+        "workingFurnaces": 21
+      },
+      "43200": {
+        "tick": 43200,
+        "step": 800,
+        "iron": 2442,
+        "copper": 712,
+        "red": 55,
+        "coal": 1164,
+        "drills": 8,
+        "fuel": 41,
+        "installed": 0,
+        "mining": 0,
+        "powered": 0,
+        "gears": 509,
+        "wire": 682,
+        "circuits": 123,
+        "steel": false,
+        "research": "steel-processing",
+        "progress": 0.3674666666666922,
+        "steam": 4,
+        "mandatory": 191.8667,
+        "workingFurnaces": 17
+      },
+      "46800": {
+        "tick": 46800,
+        "step": 956,
+        "iron": 2864,
+        "copper": 772,
+        "red": 73,
+        "coal": 1314,
+        "drills": 17,
+        "fuel": 23,
+        "installed": 14,
+        "mining": 13,
+        "powered": 14,
+        "gears": 573,
+        "wire": 790,
+        "circuits": 185,
+        "steel": false,
+        "research": "steel-processing",
+        "progress": 0.7274666666666567,
+        "steam": 4,
+        "mandatory": 281.8667,
+        "workingFurnaces": 29
+      },
+      "50400": {
+        "tick": 50400,
+        "step": 994,
+        "iron": 3336,
+        "copper": 896,
+        "red": 88,
+        "coal": 1464,
+        "drills": 17,
+        "fuel": 9,
+        "installed": 17,
+        "mining": 17,
+        "powered": 17,
+        "gears": 573,
+        "wire": 790,
+        "circuits": 185,
+        "steel": true,
+        "research": "logistics",
+        "progress": 0.12288888888888949,
+        "steam": 4,
+        "mandatory": 386.8667,
+        "workingFurnaces": 28
+      }
+    },
+    "wall": 5.79,
+    "sha": "a0864376502af108084ff6a2ede8eff32b1a5f3347c6e4f4fcbd89a50ff09dc4",
+    "decision": "28e20e9857a84f5e93b707d15e9348189f6caaf7e56afcbeca987b67252fc707",
+    "state": "passed",
+    "reason": "",
+    "end": 50400,
+    "status": {
+      "11": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 21,
+          "no_ingredients": 6
+        },
+        "boiler": {
+          "working": 2
+        },
+        "electric-mining-drill": {},
+        "assembling-machine-1": {
+          "working": 6,
+          "full_output": 3
+        }
+      },
+      "12": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 17,
+          "no_ingredients": 10
+        },
+        "boiler": {
+          "working": 2
+        },
+        "electric-mining-drill": {},
+        "assembling-machine-1": {
+          "working": 8,
+          "full_output": 1
+        }
+      },
+      "13": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 29,
+          "no_ingredients": 14
+        },
+        "boiler": {
+          "working": 2
+        },
+        "electric-mining-drill": {
+          "working": 13,
+          "waiting_for_space_in_destination": 1
+        },
+        "assembling-machine-1": {
+          "full_output": 6,
+          "working": 3
+        }
+      },
+      "14": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 28,
+          "no_ingredients": 18
+        },
+        "boiler": {
+          "working": 2
+        },
+        "electric-mining-drill": {
+          "working": 17
+        },
+        "assembling-machine-1": {
+          "full_output": 6,
+          "working": 3
+        }
+      }
+    }
+  }
+}

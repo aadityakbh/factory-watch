@@ -1,0 +1,698 @@
+{
+  "trial": {
+    "id": "checkpoint-gmecbo2y",
+    "label": "zs124-hotore",
+    "state": "cut",
+    "wall": 16.371,
+    "reason": "approach",
+    "last": 115200,
+    "paid": {
+      "9": 60,
+      "15": 60,
+      "21": 60
+    },
+    "total": 180,
+    "payments": [
+      [
+        64197,
+        9,
+        8
+      ],
+      [
+        64205,
+        15,
+        8
+      ],
+      [
+        64213,
+        21,
+        8
+      ],
+      [
+        64221,
+        9,
+        8
+      ],
+      [
+        64229,
+        15,
+        8
+      ],
+      [
+        64237,
+        21,
+        8
+      ],
+      [
+        64432,
+        9,
+        8
+      ],
+      [
+        64440,
+        15,
+        8
+      ],
+      [
+        64448,
+        21,
+        8
+      ],
+      [
+        65272,
+        9,
+        8
+      ],
+      [
+        65280,
+        15,
+        8
+      ],
+      [
+        65288,
+        21,
+        8
+      ],
+      [
+        66112,
+        9,
+        8
+      ],
+      [
+        66120,
+        15,
+        8
+      ],
+      [
+        66128,
+        21,
+        8
+      ],
+      [
+        71386,
+        9,
+        20
+      ],
+      [
+        71406,
+        15,
+        20
+      ],
+      [
+        71426,
+        21,
+        20
+      ]
+    ],
+    "byDeadline": true,
+    "sha256": "b6162df4745f48f3e92bcd182fac04ea3659193180a58155ab6681a795280be2",
+    "dry": [
+      90000,
+      93600,
+      104400
+    ],
+    "samples": {
+      "54000": {
+        "iron": 3963,
+        "copper": 1188,
+        "circuits": 253,
+        "red": 74,
+        "installed": 37,
+        "mining": 37,
+        "mandatory": 295.0,
+        "workingFurnaces": 41,
+        "dryFurnaces": 0
+      },
+      "57600": {
+        "iron": 4554,
+        "copper": 1279,
+        "circuits": 369,
+        "red": 89,
+        "installed": 37,
+        "mining": 34,
+        "mandatory": 386.95,
+        "workingFurnaces": 24,
+        "dryFurnaces": 7
+      },
+      "61200": {
+        "iron": 4922,
+        "copper": 1374,
+        "circuits": 369,
+        "red": 101,
+        "installed": 37,
+        "mining": 26,
+        "mandatory": 566.95,
+        "workingFurnaces": 23,
+        "dryFurnaces": 8
+      },
+      "64800": {
+        "iron": 5145,
+        "copper": 1504,
+        "circuits": 555,
+        "red": 116,
+        "installed": 37,
+        "mining": 19,
+        "mandatory": 650.0,
+        "workingFurnaces": 20,
+        "dryFurnaces": 16
+      },
+      "68400": {
+        "iron": 5384,
+        "copper": 1710,
+        "circuits": 673,
+        "red": 140,
+        "installed": 47,
+        "mining": 23,
+        "mandatory": 772.05,
+        "workingFurnaces": 30,
+        "dryFurnaces": 16
+      },
+      "72000": {
+        "iron": 5581,
+        "copper": 2050,
+        "circuits": 776,
+        "red": 158,
+        "installed": 47,
+        "mining": 21,
+        "mandatory": 862.05,
+        "workingFurnaces": 38,
+        "dryFurnaces": 24
+      },
+      "75600": {
+        "iron": 6159,
+        "copper": 2450,
+        "circuits": 878,
+        "red": 167,
+        "installed": 57,
+        "mining": 42,
+        "mandatory": 910.0,
+        "workingFurnaces": 46,
+        "dryFurnaces": 9
+      },
+      "79200": {
+        "iron": 6753,
+        "copper": 2669,
+        "circuits": 981,
+        "red": 185,
+        "installed": 61,
+        "mining": 49,
+        "mandatory": 1000.0,
+        "workingFurnaces": 50,
+        "dryFurnaces": 10
+      },
+      "82800": {
+        "iron": 7632,
+        "copper": 2814,
+        "circuits": 1084,
+        "red": 197,
+        "installed": 71,
+        "mining": 54,
+        "mandatory": 1120.167,
+        "workingFurnaces": 63,
+        "dryFurnaces": 7
+      },
+      "86400": {
+        "iron": 8614,
+        "copper": 3218,
+        "circuits": 1188,
+        "red": 209,
+        "installed": 71,
+        "mining": 59,
+        "mandatory": 1300.167,
+        "workingFurnaces": 85,
+        "dryFurnaces": 0
+      },
+      "90000": {
+        "iron": 9855,
+        "copper": 3658,
+        "circuits": 1284,
+        "red": 221,
+        "installed": 81,
+        "mining": 0,
+        "mandatory": 1461.696,
+        "workingFurnaces": 97,
+        "dryFurnaces": 0
+      },
+      "93600": {
+        "iron": 11086,
+        "copper": 3984,
+        "circuits": 1340,
+        "red": 226,
+        "installed": 81,
+        "mining": 0,
+        "mandatory": 1539.336,
+        "workingFurnaces": 74,
+        "dryFurnaces": 16
+      },
+      "97200": {
+        "iron": 12377,
+        "copper": 4090,
+        "circuits": 1409,
+        "red": 238,
+        "installed": 81,
+        "mining": 52,
+        "mandatory": 1716.096,
+        "workingFurnaces": 64,
+        "dryFurnaces": 17
+      },
+      "100800": {
+        "iron": 13387,
+        "copper": 4225,
+        "circuits": 1418,
+        "red": 266,
+        "installed": 81,
+        "mining": 60,
+        "mandatory": 2126.862,
+        "workingFurnaces": 76,
+        "dryFurnaces": 3
+      },
+      "104400": {
+        "iron": 14269,
+        "copper": 4542,
+        "circuits": 1515,
+        "red": 293,
+        "installed": 81,
+        "mining": 38,
+        "mandatory": 2540.3,
+        "workingFurnaces": 53,
+        "dryFurnaces": 0
+      },
+      "108000": {
+        "iron": 14948,
+        "copper": 4862,
+        "circuits": 1608,
+        "red": 321,
+        "installed": 81,
+        "mining": 29,
+        "mandatory": 2960.3,
+        "workingFurnaces": 44,
+        "dryFurnaces": 0
+      },
+      "111600": {
+        "iron": 15394,
+        "copper": 5183,
+        "circuits": 1696,
+        "red": 349,
+        "installed": 81,
+        "mining": 33,
+        "mandatory": 3380.3,
+        "workingFurnaces": 52,
+        "dryFurnaces": 0
+      },
+      "115200": {
+        "iron": 16253,
+        "copper": 5517,
+        "circuits": 1784,
+        "red": 377,
+        "installed": 81,
+        "mining": 38,
+        "mandatory": 3800.3,
+        "workingFurnaces": 77,
+        "dryFurnaces": 0
+      }
+    }
+  },
+  "bill": {
+    "verifiedThrough": 2428,
+    "tick": 114982,
+    "lastEvent": {
+      "step": 2429,
+      "raw_tick": 115200,
+      "action": "insert",
+      "event": "cut",
+      "why": "approach"
+    },
+    "unpaid": {
+      "index": 2429,
+      "order": {
+        "entity": {
+          "x": 46,
+          "y": -63
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "action": "insert",
+      "phase": "stoke"
+    },
+    "creditedExtractions": {
+      "iron-plate": 6391,
+      "electronic-circuit": 292,
+      "copper-plate": 1104,
+      "stone": 156,
+      "coal": 2934,
+      "iron-gear-wheel": 400,
+      "inserter": 156
+    },
+    "drainSites": 20,
+    "minNewPlateDrain": 98,
+    "totalNewPlateDrain": 2120,
+    "short": [],
+    "unreconciled": [],
+    "billSatisfied": false
+  },
+  "payments": [
+    {
+      "index": 1564,
+      "item": "iron-gear-wheel",
+      "moved": 50,
+      "requested": 50,
+      "bagChange": 50,
+      "tick": 73338,
+      "verified": true
+    },
+    {
+      "index": 1565,
+      "item": "iron-gear-wheel",
+      "moved": 50,
+      "requested": 50,
+      "bagChange": 50,
+      "tick": 73339,
+      "verified": true
+    },
+    {
+      "index": 2007,
+      "item": "iron-gear-wheel",
+      "moved": 50,
+      "requested": 50,
+      "bagChange": 50,
+      "tick": 92307,
+      "verified": true
+    },
+    {
+      "index": 2008,
+      "item": "iron-gear-wheel",
+      "moved": 50,
+      "requested": 50,
+      "bagChange": 50,
+      "tick": 92308,
+      "verified": true
+    },
+    {
+      "index": 2069,
+      "item": "inserter",
+      "moved": 25,
+      "requested": 25,
+      "bagChange": 25,
+      "tick": 96044,
+      "verified": true
+    },
+    {
+      "index": 2070,
+      "item": "inserter",
+      "moved": 25,
+      "requested": 25,
+      "bagChange": 25,
+      "tick": 96045,
+      "verified": true
+    },
+    {
+      "index": 2093,
+      "item": "iron-gear-wheel",
+      "moved": 50,
+      "requested": 50,
+      "bagChange": 50,
+      "tick": 96915,
+      "verified": true
+    },
+    {
+      "index": 2094,
+      "item": "iron-gear-wheel",
+      "moved": 50,
+      "requested": 50,
+      "bagChange": 50,
+      "tick": 96916,
+      "verified": true
+    },
+    {
+      "index": 2196,
+      "item": "inserter",
+      "moved": 25,
+      "requested": 25,
+      "bagChange": 25,
+      "tick": 102394,
+      "verified": true
+    },
+    {
+      "index": 2197,
+      "item": "inserter",
+      "moved": 25,
+      "requested": 25,
+      "bagChange": 25,
+      "tick": 102395,
+      "verified": true
+    },
+    {
+      "index": 2226,
+      "item": "iron-gear-wheel",
+      "moved": 50,
+      "requested": 50,
+      "bagChange": 50,
+      "tick": 103344,
+      "verified": true
+    },
+    {
+      "index": 2227,
+      "item": "iron-gear-wheel",
+      "moved": 50,
+      "requested": 50,
+      "bagChange": 50,
+      "tick": 103345,
+      "verified": true
+    },
+    {
+      "index": 2241,
+      "item": "inserter",
+      "moved": 28,
+      "requested": 28,
+      "bagChange": 28,
+      "tick": 105772,
+      "verified": true
+    },
+    {
+      "index": 2242,
+      "item": "inserter",
+      "moved": 28,
+      "requested": 28,
+      "bagChange": 28,
+      "tick": 105773,
+      "verified": true
+    }
+  ],
+  "verifiedGears": 400,
+  "verifiedInserters": 156,
+  "labs": [
+    [
+      20,
+      862.05,
+      843.45,
+      18.6
+    ],
+    [
+      22,
+      1000.0,
+      1023.4,
+      -23.4
+    ],
+    [
+      24,
+      1300.167,
+      1326.117,
+      -25.95
+    ],
+    [
+      25,
+      1461.696,
+      1626.117,
+      -164.421
+    ],
+    [
+      26,
+      1539.336,
+      1926.117,
+      -386.781
+    ],
+    [
+      27,
+      1716.096,
+      2226.044,
+      -509.948
+    ],
+    [
+      28,
+      2126.862,
+      2525.567,
+      -398.705
+    ],
+    [
+      29,
+      2540.3,
+      2825.567,
+      -285.267
+    ],
+    [
+      30,
+      2960.3,
+      3125.567,
+      -165.267
+    ],
+    [
+      31,
+      3380.3,
+      3463.533,
+      -83.233
+    ],
+    [
+      32,
+      3800.3,
+      4059.983,
+      -259.683
+    ]
+  ],
+  "retainedStock": {
+    "coal": 97,
+    "iron-plate": 4292,
+    "copper-plate": 877,
+    "inserter": 0,
+    "iron-gear-wheel": 0,
+    "electronic-circuit": 6
+  },
+  "furnaceReceipts": [
+    {
+      "build": 1921,
+      "activationLowerBound": 88379
+    },
+    {
+      "build": 1924,
+      "activationLowerBound": 88393
+    },
+    {
+      "build": 1927,
+      "activationLowerBound": 88407
+    },
+    {
+      "build": 1930,
+      "activationLowerBound": 88421
+    },
+    {
+      "build": 1933,
+      "activationLowerBound": 88435
+    },
+    {
+      "build": 1936,
+      "activationLowerBound": 88449
+    },
+    {
+      "build": 1939,
+      "activationLowerBound": 88463
+    },
+    {
+      "build": 1942,
+      "activationLowerBound": 88477
+    },
+    {
+      "build": 1945,
+      "activationLowerBound": 88491
+    },
+    {
+      "build": 1948,
+      "activationLowerBound": 88505
+    },
+    {
+      "build": 1951,
+      "activationLowerBound": 88519
+    },
+    {
+      "build": 1954,
+      "activationLowerBound": 88531
+    }
+  ],
+  "optimisticFromPaidOrderedFurnaces": 1666,
+  "gates": [
+    {
+      "title": "Smallest chest pickup by 20m",
+      "actual": 60,
+      "minimum": 40,
+      "status": "pass"
+    },
+    {
+      "title": "No sampled boiler outages through 20m",
+      "actual": 1,
+      "minimum": 1,
+      "status": "pass"
+    },
+    {
+      "title": "20m circuits",
+      "actual": 776,
+      "minimum": 545,
+      "status": "pass"
+    },
+    {
+      "title": "20m mandatory",
+      "actual": 862.05,
+      "minimum": 843.45,
+      "status": "pass"
+    },
+    {
+      "title": "20m iron",
+      "actual": 5581,
+      "minimum": 7401,
+      "status": "fail"
+    },
+    {
+      "title": "20m copper",
+      "actual": 2050,
+      "minimum": 2352,
+      "status": "fail"
+    },
+    {
+      "title": "24m circuits",
+      "actual": 1188,
+      "minimum": 1046,
+      "status": "pass"
+    },
+    {
+      "title": "24m mandatory",
+      "actual": 1300.167,
+      "minimum": 1326.117,
+      "status": "fail"
+    },
+    {
+      "title": "24m iron",
+      "actual": 8614,
+      "minimum": 10882,
+      "status": "fail"
+    },
+    {
+      "title": "24m copper",
+      "actual": 3218,
+      "minimum": 3758,
+      "status": "fail"
+    },
+    {
+      "title": "32m circuits",
+      "actual": 1784,
+      "minimum": 2078,
+      "status": "fail"
+    },
+    {
+      "title": "32m mandatory",
+      "actual": 3800.3,
+      "minimum": 4059.983,
+      "status": "fail"
+    },
+    {
+      "title": "32m iron",
+      "actual": 16253,
+      "minimum": 19850,
+      "status": "fail"
+    },
+    {
+      "title": "32m copper",
+      "actual": 5517,
+      "minimum": 6468,
+      "status": "fail"
+    }
+  ],
+  "win": false
+}

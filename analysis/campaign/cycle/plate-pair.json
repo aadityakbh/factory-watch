@@ -1,0 +1,214 @@
+{
+  "source": "checkpoint-gmecbo2y",
+  "sha": "b6162df4745f48f3e92bcd182fac04ea3659193180a58155ab6681a795280be2",
+  "scope": "Offline proposal only. Reprice if merged with power or any different opening. No automatic submission.",
+  "time": 98694,
+  "after": 2117,
+  "queue": "Six belt batches, two inserters, eight replacement gears. First eight crafts take 240 ticks using held gears. Total 480 ticks.",
+  "cost": {
+    "iron-plate": 24,
+    "electronic-circuit": 2
+  },
+  "sampledMinima": {
+    "iron-plate": 1078,
+    "electronic-circuit": 4,
+    "iron-gear-wheel": 0
+  },
+  "peak": [
+    60,
+    2428
+  ],
+  "after2130": "After the original 40 copper pickup, draw north from the copper furnace at (-15,-80), turn the new belt east on y=-83 into the northbound belt at (-4,-83).",
+  "after2144": "Feed south from (24,-77) using an inserter on (24,-75) onto the existing iron line at (24,-74).",
+  "removeOnly": [
+    2376,
+    2483
+  ],
+  "removedIron": 66,
+  "removedCopper": 48,
+  "receivedByControl": [
+    66,
+    0
+  ],
+  "belt": [
+    [
+      -15,
+      -82
+    ],
+    [
+      -15,
+      -83
+    ],
+    [
+      -14,
+      -83
+    ],
+    [
+      -13,
+      -83
+    ],
+    [
+      -12,
+      -83
+    ],
+    [
+      -11,
+      -83
+    ],
+    [
+      -10,
+      -83
+    ],
+    [
+      -9,
+      -83
+    ],
+    [
+      -8,
+      -83
+    ],
+    [
+      -7,
+      -83
+    ],
+    [
+      -6,
+      -83
+    ],
+    [
+      -5,
+      -83
+    ]
+  ],
+  "arms": [
+    [
+      -15,
+      -81
+    ],
+    [
+      24,
+      -75
+    ]
+  ],
+  "oldStands": [
+    [
+      -16.5,
+      -77
+    ],
+    [
+      -9.5,
+      -88.5
+    ],
+    [
+      23.5,
+      -69.5
+    ]
+  ],
+  "maxCenterDistance": 7.810249675906654,
+  "furnaceSamples": [
+    [
+      97200,
+      [
+        [
+          -14,
+          -79,
+          "no_fuel",
+          59
+        ],
+        [
+          25,
+          -76,
+          "working",
+          72
+        ]
+      ]
+    ],
+    [
+      100800,
+      [
+        [
+          -14,
+          -79,
+          "working",
+          28
+        ],
+        [
+          25,
+          -76,
+          "working",
+          91
+        ]
+      ]
+    ],
+    [
+      104400,
+      [
+        [
+          -14,
+          -79,
+          "working",
+          47
+        ],
+        [
+          25,
+          -76,
+          "full_output",
+          100
+        ]
+      ]
+    ],
+    [
+      108000,
+      [
+        [
+          -14,
+          -79,
+          "working",
+          65
+        ],
+        [
+          25,
+          -76,
+          "full_output",
+          100
+        ]
+      ]
+    ],
+    [
+      111600,
+      [
+        [
+          -14,
+          -79,
+          "working",
+          84
+        ],
+        [
+          25,
+          -76,
+          "full_output",
+          100
+        ]
+      ]
+    ],
+    [
+      115200,
+      [
+        [
+          -14,
+          -79,
+          "full_output",
+          100
+        ],
+        [
+          25,
+          -76,
+          "working",
+          47
+        ]
+      ]
+    ]
+  ],
+  "extraCommandsNet": 15,
+  "test": "Check all moves and power. Keep coal visits, no diverted stock credit. Require 400 gears and 156 arms paid. Match required research at 32 min. Compare actual output and circuit receipts with a matched control. Require at least 40 more circuits produced and available, and reprice displaced plate use and path including the northern detour. Avoid attributing old chest stock to the extension."
+}

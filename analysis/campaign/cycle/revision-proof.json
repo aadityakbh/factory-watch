@@ -1,0 +1,2041 @@
+{
+  "trial": {
+    "code": "checkpoint-o8ntfrar",
+    "samples": {
+      "11": {
+        "tick": 39600,
+        "step": 758,
+        "iron": 2201,
+        "copper": 592,
+        "red": 37,
+        "coal": 1014,
+        "drills": 0,
+        "fuel": 54,
+        "installed": 0,
+        "mining": 0,
+        "powered": 0,
+        "gears": 411,
+        "wire": 538,
+        "circuits": 105,
+        "steel": false,
+        "research": "electric-mining-drill",
+        "progress": 0.9874666666664357,
+        "steam": 4
+      },
+      "12": {
+        "tick": 43200,
+        "step": 800,
+        "iron": 2442,
+        "copper": 712,
+        "red": 55,
+        "coal": 1164,
+        "drills": 8,
+        "fuel": 41,
+        "installed": 0,
+        "mining": 0,
+        "powered": 0,
+        "gears": 509,
+        "wire": 682,
+        "circuits": 123,
+        "steel": false,
+        "research": "steel-processing",
+        "progress": 0.3674666666666922,
+        "steam": 4
+      },
+      "13": {
+        "tick": 46800,
+        "step": 956,
+        "iron": 2864,
+        "copper": 772,
+        "red": 73,
+        "coal": 1314,
+        "drills": 17,
+        "fuel": 23,
+        "installed": 14,
+        "mining": 13,
+        "powered": 14,
+        "gears": 573,
+        "wire": 790,
+        "circuits": 185,
+        "steel": false,
+        "research": "steel-processing",
+        "progress": 0.7274666666666567,
+        "steam": 4
+      },
+      "14": {
+        "tick": 50400,
+        "step": 994,
+        "iron": 3336,
+        "copper": 896,
+        "red": 88,
+        "coal": 1464,
+        "drills": 17,
+        "fuel": 9,
+        "installed": 17,
+        "mining": 17,
+        "powered": 17,
+        "gears": 573,
+        "wire": 790,
+        "circuits": 185,
+        "steel": true,
+        "research": "logistics",
+        "progress": 0.12288888888888949,
+        "steam": 4
+      }
+    },
+    "machines": {
+      "11": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 21,
+          "no_ingredients": 6
+        },
+        "electric-mining-drill": {},
+        "boiler": {
+          "working": 2
+        },
+        "visibleOutputs": {
+          "copper-plate": 8,
+          "iron-plate": 19
+        }
+      },
+      "12": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 17,
+          "no_ingredients": 10
+        },
+        "electric-mining-drill": {},
+        "boiler": {
+          "working": 2
+        },
+        "visibleOutputs": {
+          "copper-plate": 8,
+          "iron-plate": 19
+        }
+      },
+      "13": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 29,
+          "no_ingredients": 14
+        },
+        "electric-mining-drill": {
+          "working": 13,
+          "waiting_for_space_in_destination": 1
+        },
+        "boiler": {
+          "working": 2
+        },
+        "visibleOutputs": {
+          "copper-plate": 12,
+          "iron-plate": 31
+        }
+      },
+      "14": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 28,
+          "no_ingredients": 18
+        },
+        "electric-mining-drill": {
+          "working": 17
+        },
+        "boiler": {
+          "working": 2
+        },
+        "visibleOutputs": {
+          "copper-plate": 15,
+          "iron-plate": 31
+        }
+      }
+    },
+    "lastDone": 993,
+    "lastCompleteTick": 49605,
+    "hardware": {
+      "small-electric-pole": 17,
+      "transport-belt": 24,
+      "stone-furnace": 19,
+      "inserter": 12,
+      "electric-mining-drill": 17,
+      "iron-chest": 4,
+      "burner-inserter": 2
+    },
+    "placements": [
+      [
+        838,
+        43935,
+        "stone-furnace",
+        {
+          "x": 39,
+          "y": -57
+        }
+      ],
+      [
+        840,
+        43941,
+        "inserter",
+        {
+          "x": 38,
+          "y": -56
+        }
+      ],
+      [
+        841,
+        43944,
+        "stone-furnace",
+        {
+          "x": 39,
+          "y": -59
+        }
+      ],
+      [
+        843,
+        43950,
+        "inserter",
+        {
+          "x": 38,
+          "y": -58
+        }
+      ],
+      [
+        844,
+        43953,
+        "stone-furnace",
+        {
+          "x": 39,
+          "y": -61
+        }
+      ],
+      [
+        846,
+        43959,
+        "inserter",
+        {
+          "x": 38,
+          "y": -60
+        }
+      ],
+      [
+        847,
+        43962,
+        "stone-furnace",
+        {
+          "x": 39,
+          "y": -63
+        }
+      ],
+      [
+        849,
+        43968,
+        "inserter",
+        {
+          "x": 38,
+          "y": -62
+        }
+      ],
+      [
+        850,
+        43971,
+        "electric-mining-drill",
+        {
+          "x": 34,
+          "y": -58
+        }
+      ],
+      [
+        851,
+        43974,
+        "electric-mining-drill",
+        {
+          "x": 34,
+          "y": -61
+        }
+      ],
+      [
+        852,
+        43977,
+        "electric-mining-drill",
+        {
+          "x": 34,
+          "y": -64
+        }
+      ],
+      [
+        863,
+        44065,
+        "stone-furnace",
+        {
+          "x": 39,
+          "y": -65
+        }
+      ],
+      [
+        865,
+        44071,
+        "inserter",
+        {
+          "x": 38,
+          "y": -64
+        }
+      ],
+      [
+        866,
+        44074,
+        "stone-furnace",
+        {
+          "x": 39,
+          "y": -67
+        }
+      ],
+      [
+        868,
+        44080,
+        "inserter",
+        {
+          "x": 38,
+          "y": -66
+        }
+      ],
+      [
+        869,
+        44083,
+        "stone-furnace",
+        {
+          "x": 39,
+          "y": -69
+        }
+      ],
+      [
+        871,
+        44089,
+        "inserter",
+        {
+          "x": 38,
+          "y": -68
+        }
+      ],
+      [
+        872,
+        44092,
+        "stone-furnace",
+        {
+          "x": 39,
+          "y": -71
+        }
+      ],
+      [
+        874,
+        44098,
+        "inserter",
+        {
+          "x": 38,
+          "y": -70
+        }
+      ],
+      [
+        875,
+        44101,
+        "electric-mining-drill",
+        {
+          "x": 34,
+          "y": -67
+        }
+      ],
+      [
+        876,
+        44104,
+        "electric-mining-drill",
+        {
+          "x": 34,
+          "y": -70
+        }
+      ],
+      [
+        887,
+        44192,
+        "stone-furnace",
+        {
+          "x": 39,
+          "y": -73
+        }
+      ],
+      [
+        889,
+        44198,
+        "inserter",
+        {
+          "x": 38,
+          "y": -72
+        }
+      ],
+      [
+        890,
+        44201,
+        "stone-furnace",
+        {
+          "x": 39,
+          "y": -75
+        }
+      ],
+      [
+        892,
+        44207,
+        "inserter",
+        {
+          "x": 38,
+          "y": -74
+        }
+      ],
+      [
+        893,
+        44210,
+        "stone-furnace",
+        {
+          "x": 39,
+          "y": -77
+        }
+      ],
+      [
+        895,
+        44216,
+        "inserter",
+        {
+          "x": 38,
+          "y": -76
+        }
+      ],
+      [
+        896,
+        44219,
+        "stone-furnace",
+        {
+          "x": 39,
+          "y": -79
+        }
+      ],
+      [
+        898,
+        44225,
+        "inserter",
+        {
+          "x": 38,
+          "y": -78
+        }
+      ],
+      [
+        899,
+        44228,
+        "electric-mining-drill",
+        {
+          "x": 34,
+          "y": -73
+        }
+      ],
+      [
+        900,
+        44231,
+        "electric-mining-drill",
+        {
+          "x": 34,
+          "y": -76
+        }
+      ],
+      [
+        901,
+        44233,
+        "electric-mining-drill",
+        {
+          "x": 34,
+          "y": -79
+        }
+      ],
+      [
+        925,
+        45642,
+        "stone-furnace",
+        {
+          "x": -7,
+          "y": -63
+        }
+      ],
+      [
+        927,
+        45647,
+        "electric-mining-drill",
+        {
+          "x": -10,
+          "y": -63
+        }
+      ],
+      [
+        928,
+        45650,
+        "stone-furnace",
+        {
+          "x": -7,
+          "y": -66
+        }
+      ],
+      [
+        930,
+        45655,
+        "electric-mining-drill",
+        {
+          "x": -10,
+          "y": -66
+        }
+      ],
+      [
+        931,
+        45658,
+        "stone-furnace",
+        {
+          "x": -7,
+          "y": -69
+        }
+      ],
+      [
+        933,
+        45663,
+        "electric-mining-drill",
+        {
+          "x": -10,
+          "y": -69
+        }
+      ],
+      [
+        934,
+        45665,
+        "stone-furnace",
+        {
+          "x": -7,
+          "y": -72
+        }
+      ],
+      [
+        936,
+        45669,
+        "electric-mining-drill",
+        {
+          "x": -10,
+          "y": -72
+        }
+      ],
+      [
+        942,
+        45887,
+        "electric-mining-drill",
+        {
+          "x": -7,
+          "y": -100
+        }
+      ],
+      [
+        944,
+        45893,
+        "electric-mining-drill",
+        {
+          "x": -3,
+          "y": -100
+        }
+      ],
+      [
+        985,
+        49583,
+        "stone-furnace",
+        {
+          "x": -7,
+          "y": -75
+        }
+      ],
+      [
+        987,
+        49589,
+        "electric-mining-drill",
+        {
+          "x": -10,
+          "y": -75
+        }
+      ],
+      [
+        988,
+        49592,
+        "stone-furnace",
+        {
+          "x": -7,
+          "y": -78
+        }
+      ],
+      [
+        990,
+        49598,
+        "electric-mining-drill",
+        {
+          "x": -10,
+          "y": -78
+        }
+      ],
+      [
+        991,
+        49600,
+        "stone-furnace",
+        {
+          "x": -7,
+          "y": -81
+        }
+      ],
+      [
+        993,
+        49605,
+        "electric-mining-drill",
+        {
+          "x": -10,
+          "y": -81
+        }
+      ]
+    ],
+    "purchases": {
+      "burner-inserter": 2,
+      "small-electric-pole": 4,
+      "electric-mining-drill": 9,
+      "stone-furnace": 3
+    },
+    "withdrawals": {
+      "iron-gear-wheel": 121,
+      "iron-plate": 180,
+      "copper-plate": 24,
+      "electronic-circuit": 26,
+      "coal": 190,
+      "stone": 11
+    },
+    "short": [],
+    "ambiguous": [],
+    "deposits": {
+      "coal": 321,
+      "iron-plate": 120,
+      "iron-gear-wheel": 24,
+      "copper-plate": 24
+    },
+    "stock": {
+      "iron-chest": 2,
+      "transport-belt": 40,
+      "inserter": 8,
+      "small-electric-pole": 2,
+      "wood": 4,
+      "coal": 42,
+      "iron-ore": 1,
+      "iron-plate": 39,
+      "copper-plate": 3,
+      "iron-gear-wheel": 50,
+      "firearm-magazine": 10
+    },
+    "stepAt14": 993,
+    "clockAt14": 49605,
+    "nextOrder": null
+  },
+  "control": {
+    "code": "checkpoint-aejxfkeu",
+    "samples": {
+      "11": {
+        "tick": 39600,
+        "step": 757,
+        "iron": 2201,
+        "copper": 592,
+        "red": 37,
+        "coal": 1014,
+        "drills": 0,
+        "fuel": 54,
+        "installed": 0,
+        "mining": 0,
+        "powered": 0,
+        "gears": 409,
+        "wire": 538,
+        "circuits": 105,
+        "steel": false,
+        "research": "electric-mining-drill",
+        "progress": 0.9874666666664357,
+        "steam": 4
+      },
+      "12": {
+        "tick": 43200,
+        "step": 883,
+        "iron": 2528,
+        "copper": 712,
+        "red": 55,
+        "coal": 1164,
+        "drills": 17,
+        "fuel": 35,
+        "installed": 15,
+        "mining": 15,
+        "powered": 15,
+        "gears": 507,
+        "wire": 780,
+        "circuits": 184,
+        "steel": false,
+        "research": "steel-processing",
+        "progress": 0.3674666666666922,
+        "steam": 4
+      },
+      "13": {
+        "tick": 46800,
+        "step": 944,
+        "iron": 2963,
+        "copper": 878,
+        "red": 73,
+        "coal": 1314,
+        "drills": 17,
+        "fuel": 10,
+        "installed": 17,
+        "mining": 17,
+        "powered": 17,
+        "gears": 511,
+        "wire": 790,
+        "circuits": 185,
+        "steel": false,
+        "research": "steel-processing",
+        "progress": 0.7274666666666567,
+        "steam": 4
+      },
+      "14": {
+        "tick": 50400,
+        "step": 1040,
+        "iron": 3351,
+        "copper": 1056,
+        "red": 74,
+        "coal": 1520,
+        "drills": 37,
+        "fuel": 10,
+        "installed": 21,
+        "mining": 21,
+        "powered": 21,
+        "gears": 571,
+        "wire": 1018,
+        "circuits": 249,
+        "steel": false,
+        "research": "steel-processing",
+        "progress": 0.7799999999999429,
+        "steam": 4
+      },
+      "15": {
+        "tick": 54000,
+        "step": 1150,
+        "iron": 3963,
+        "copper": 1188,
+        "red": 74,
+        "coal": 1790,
+        "drills": 37,
+        "fuel": 15,
+        "installed": 37,
+        "mining": 37,
+        "powered": 37,
+        "gears": 571,
+        "wire": 1230,
+        "circuits": 253,
+        "steel": false,
+        "research": "steel-processing",
+        "progress": 0.7799999999999429,
+        "steam": 6
+      }
+    },
+    "machines": {
+      "11": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 21,
+          "no_ingredients": 6
+        },
+        "electric-mining-drill": {},
+        "boiler": {
+          "working": 2
+        },
+        "visibleOutputs": {
+          "copper-plate": 8,
+          "iron-plate": 19
+        }
+      },
+      "12": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "no_ingredients": 8,
+          "working": 34
+        },
+        "electric-mining-drill": {
+          "working": 15
+        },
+        "boiler": {
+          "working": 2
+        },
+        "visibleOutputs": {
+          "copper-plate": 8,
+          "iron-plate": 27
+        }
+      },
+      "13": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 32,
+          "no_ingredients": 10
+        },
+        "electric-mining-drill": {
+          "working": 17
+        },
+        "boiler": {
+          "working": 2
+        },
+        "visibleOutputs": {
+          "copper-plate": 11,
+          "iron-plate": 25
+        }
+      },
+      "14": {
+        "lab": {
+          "missing_science_packs": 3
+        },
+        "stone-furnace": {
+          "working": 16,
+          "no_ingredients": 18,
+          "no_fuel": 8
+        },
+        "electric-mining-drill": {
+          "working": 21
+        },
+        "boiler": {
+          "working": 2
+        },
+        "visibleOutputs": {
+          "copper-plate": 11,
+          "iron-plate": 27
+        }
+      },
+      "15": {
+        "lab": {
+          "missing_science_packs": 3
+        },
+        "stone-furnace": {
+          "working": 41,
+          "no_ingredients": 17
+        },
+        "electric-mining-drill": {
+          "working": 37
+        },
+        "boiler": {
+          "working": 3
+        },
+        "visibleOutputs": {
+          "copper-plate": 11,
+          "iron-plate": 43
+        }
+      }
+    },
+    "lastDone": 1149,
+    "lastCompleteTick": 53978,
+    "hardware": {
+      "small-electric-pole": 17,
+      "stone-furnace": 7,
+      "electric-mining-drill": 13,
+      "iron-chest": 6,
+      "burner-inserter": 2
+    },
+    "placements": [
+      [
+        859,
+        42973,
+        "stone-furnace",
+        {
+          "x": -7,
+          "y": -63
+        }
+      ],
+      [
+        861,
+        42979,
+        "electric-mining-drill",
+        {
+          "x": -10,
+          "y": -63
+        }
+      ],
+      [
+        862,
+        42982,
+        "stone-furnace",
+        {
+          "x": -7,
+          "y": -66
+        }
+      ],
+      [
+        864,
+        42988,
+        "electric-mining-drill",
+        {
+          "x": -10,
+          "y": -66
+        }
+      ],
+      [
+        865,
+        42991,
+        "stone-furnace",
+        {
+          "x": -7,
+          "y": -69
+        }
+      ],
+      [
+        867,
+        42997,
+        "electric-mining-drill",
+        {
+          "x": -10,
+          "y": -69
+        }
+      ],
+      [
+        868,
+        43000,
+        "stone-furnace",
+        {
+          "x": -7,
+          "y": -72
+        }
+      ],
+      [
+        870,
+        43006,
+        "electric-mining-drill",
+        {
+          "x": -10,
+          "y": -72
+        }
+      ],
+      [
+        871,
+        43069,
+        "stone-furnace",
+        {
+          "x": -7,
+          "y": -75
+        }
+      ],
+      [
+        873,
+        43075,
+        "electric-mining-drill",
+        {
+          "x": -10,
+          "y": -75
+        }
+      ],
+      [
+        874,
+        43078,
+        "stone-furnace",
+        {
+          "x": -7,
+          "y": -78
+        }
+      ],
+      [
+        876,
+        43084,
+        "electric-mining-drill",
+        {
+          "x": -10,
+          "y": -78
+        }
+      ],
+      [
+        877,
+        43087,
+        "stone-furnace",
+        {
+          "x": -7,
+          "y": -81
+        }
+      ],
+      [
+        879,
+        43093,
+        "electric-mining-drill",
+        {
+          "x": -10,
+          "y": -81
+        }
+      ],
+      [
+        885,
+        43253,
+        "electric-mining-drill",
+        {
+          "x": -7,
+          "y": -100
+        }
+      ],
+      [
+        887,
+        43258,
+        "electric-mining-drill",
+        {
+          "x": -3,
+          "y": -100
+        }
+      ],
+      [
+        974,
+        48704,
+        "electric-mining-drill",
+        {
+          "x": -75,
+          "y": -81
+        }
+      ],
+      [
+        975,
+        48707,
+        "electric-mining-drill",
+        {
+          "x": -71,
+          "y": -81
+        }
+      ],
+      [
+        976,
+        48710,
+        "electric-mining-drill",
+        {
+          "x": -75,
+          "y": -84
+        }
+      ],
+      [
+        977,
+        48713,
+        "electric-mining-drill",
+        {
+          "x": -71,
+          "y": -84
+        }
+      ]
+    ],
+    "purchases": {
+      "small-electric-pole": 8,
+      "iron-chest": 4,
+      "electric-mining-drill": 20,
+      "stone-furnace": 16,
+      "burner-inserter": 2,
+      "boiler": 1,
+      "steam-engine": 2,
+      "pipe": 3
+    },
+    "withdrawals": {
+      "coal": 400,
+      "copper-plate": 496,
+      "iron-gear-wheel": 121,
+      "electronic-circuit": 74,
+      "iron-plate": 775,
+      "copper-cable": 193,
+      "stone": 76
+    },
+    "short": [],
+    "ambiguous": [],
+    "deposits": {
+      "coal": 237,
+      "copper-plate": 198,
+      "copper-cable": 192,
+      "iron-plate": 184
+    },
+    "stock": {
+      "small-electric-pole": 8,
+      "electric-mining-drill": 16,
+      "stone-furnace": 12,
+      "wood": 12,
+      "coal": 186,
+      "iron-ore": 1,
+      "iron-plate": 371,
+      "copper-plate": 293,
+      "iron-gear-wheel": 6,
+      "copper-cable": 1,
+      "electronic-circuit": 14,
+      "firearm-magazine": 10
+    },
+    "stepAt14": 1039,
+    "clockAt14": 50384,
+    "nextOrder": {
+      "entity": {
+        "x": 14,
+        "y": -48
+      },
+      "item": "iron-plate",
+      "count": 60
+    }
+  },
+  "firstDifference": 781,
+  "lastComparableMinute": 14,
+  "diff": {
+    "iron": -15,
+    "copper": -160,
+    "red": 14,
+    "gears": 2,
+    "wire": -228,
+    "circuits": -64,
+    "installed": -4,
+    "powered": -4,
+    "mining": -4
+  },
+  "sha": "a0864376502af108084ff6a2ede8eff32b1a5f3347c6e4f4fcbd89a50ff09dc4",
+  "reason": "",
+  "state": "passed",
+  "wall": 5.79,
+  "last": 49605,
+  "win": false,
+  "rowSamples": {
+    "checkpoint-1zyk2rc7": {
+      "46800": {
+        "furnaces": 12,
+        "status": {
+          "working": 12
+        },
+        "ironInside": 133
+      },
+      "50400": {
+        "furnaces": 12,
+        "status": {
+          "no_fuel": 10,
+          "working": 2
+        },
+        "ironInside": 314
+      }
+    },
+    "checkpoint-o8ntfrar": {
+      "46800": {
+        "furnaces": 12,
+        "status": {
+          "working": 12
+        },
+        "ironInside": 133
+      },
+      "50400": {
+        "furnaces": 12,
+        "status": {
+          "working": 11,
+          "no_ingredients": 1
+        },
+        "ironInside": 352
+      }
+    }
+  },
+  "firstRequestChange": 839,
+  "elapsedCosts": {
+    "checkpoint-1zyk2rc7": {
+      "source": "checkpoint-1zyk2rc7",
+      "startExclusive": 42895,
+      "endInclusive": 49604,
+      "delta": 751,
+      "clocks": {
+        "transferring": 561,
+        "done": 182,
+        "approach": 4969,
+        "selecting": 95,
+        "clearing": 90,
+        "out_of_reach": 2,
+        "mining": 132,
+        "idle": 678
+      },
+      "approach": {
+        "coal": 853,
+        "small-electric-pole": 694,
+        "transport-belt": 216,
+        "mine": 373,
+        "electronic-circuit": 201,
+        "iron-chest": 1191,
+        "stone-furnace": 1239,
+        "stone": 202
+      },
+      "transfers": {
+        "iron-gear-wheel": 46,
+        "coal": 306,
+        "iron-plate": 176,
+        "electronic-circuit": 24,
+        "stone": 9
+      },
+      "otherTop": [
+        [
+          "mining",
+          "mine",
+          132
+        ],
+        [
+          "selecting",
+          "transport-belt",
+          24
+        ],
+        [
+          "clearing",
+          "transport-belt",
+          24
+        ],
+        [
+          "selecting",
+          "stone-furnace",
+          19
+        ],
+        [
+          "selecting",
+          "small-electric-pole",
+          17
+        ],
+        [
+          "clearing",
+          "small-electric-pole",
+          17
+        ],
+        [
+          "clearing",
+          "stone-furnace",
+          17
+        ],
+        [
+          "selecting",
+          "electric-mining-drill",
+          17
+        ],
+        [
+          "clearing",
+          "electric-mining-drill",
+          15
+        ],
+        [
+          "selecting",
+          "inserter",
+          12
+        ]
+      ],
+      "byMinute": {
+        "12": {
+          "transferring": 79,
+          "done": 19,
+          "approach": 207
+        },
+        "13": {
+          "approach": 2735,
+          "transferring": 447,
+          "done": 131,
+          "selecting": 77,
+          "clearing": 76,
+          "out_of_reach": 2,
+          "mining": 132
+        },
+        "14": {
+          "approach": 2027,
+          "selecting": 18,
+          "clearing": 14,
+          "done": 32,
+          "transferring": 35,
+          "idle": 678
+        }
+      },
+      "longestApproach": [
+        {
+          "step": 931,
+          "ticks": 1191,
+          "command": "build",
+          "request": {
+            "name": "iron-chest",
+            "anchor": {
+              "x": -26,
+              "y": 37
+            },
+            "direction": 0
+          },
+          "stand": {
+            "x": -20.5,
+            "y": 40.5
+          }
+        },
+        {
+          "step": 939,
+          "ticks": 1100,
+          "command": "build",
+          "request": {
+            "name": "stone-furnace",
+            "anchor": {
+              "x": -7,
+              "y": -63
+            },
+            "direction": 0
+          },
+          "stand": {
+            "x": -11.5,
+            "y": -68
+          }
+        },
+        {
+          "step": 920,
+          "ticks": 442,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": -64,
+              "y": -85
+            },
+            "item": "coal",
+            "count": 19
+          },
+          "stand": {
+            "x": -59.12890625,
+            "y": -80.08203125
+          }
+        },
+        {
+          "step": 907,
+          "ticks": 299,
+          "command": "build",
+          "request": {
+            "name": "small-electric-pole",
+            "anchor": {
+              "x": -7,
+              "y": -55
+            },
+            "direction": 0
+          },
+          "stand": {
+            "x": -4,
+            "y": -62
+          }
+        },
+        {
+          "step": 800,
+          "ticks": 237,
+          "command": "insert",
+          "request": {
+            "entity": {
+              "x": 30,
+              "y": -75
+            },
+            "item": "coal",
+            "count": 4
+          },
+          "stand": {
+            "x": 39.49,
+            "y": -67.5
+          }
+        },
+        {
+          "step": 902,
+          "ticks": 228,
+          "command": "mine",
+          "request": {
+            "x": 24,
+            "y": -76
+          },
+          "stand": {
+            "x": 21.58203125,
+            "y": -75.06640625
+          }
+        },
+        {
+          "step": 951,
+          "ticks": 202,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": -6,
+              "y": -97
+            },
+            "item": "stone",
+            "count": 6
+          },
+          "stand": {
+            "x": -3.5,
+            "y": -94.5
+          }
+        },
+        {
+          "step": 904,
+          "ticks": 201,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": 14,
+              "y": -48
+            },
+            "item": "electronic-circuit",
+            "count": 13
+          },
+          "stand": {
+            "x": 14.5,
+            "y": -50.5
+          }
+        },
+        {
+          "step": 784,
+          "ticks": 167,
+          "command": "insert",
+          "request": {
+            "entity": {
+              "x": 28,
+              "y": -75
+            },
+            "item": "coal",
+            "count": 3
+          },
+          "stand": {
+            "x": 25.1328125,
+            "y": -66.078125
+          }
+        },
+        {
+          "step": 930,
+          "ticks": 145,
+          "command": "mine",
+          "request": {
+            "x": -46,
+            "y": -93
+          },
+          "stand": {
+            "x": -42.68359375,
+            "y": -92.82421875
+          }
+        }
+      ],
+      "longestTransfer": [
+        {
+          "step": 781,
+          "ticks": 46,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": 14,
+              "y": -53
+            },
+            "item": "iron-gear-wheel",
+            "count": 47
+          },
+          "stand": {
+            "x": 14.5,
+            "y": -50.5
+          }
+        },
+        {
+          "step": 822,
+          "ticks": 44,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": 44,
+              "y": -69
+            },
+            "item": "iron-plate",
+            "count": 45
+          },
+          "stand": {
+            "x": 40.5,
+            "y": -68
+          }
+        },
+        {
+          "step": 823,
+          "ticks": 44,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": 44,
+              "y": -67
+            },
+            "item": "iron-plate",
+            "count": 45
+          },
+          "stand": {
+            "x": 40.5,
+            "y": -68
+          }
+        },
+        {
+          "step": 824,
+          "ticks": 44,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": 44,
+              "y": -71
+            },
+            "item": "iron-plate",
+            "count": 45
+          },
+          "stand": {
+            "x": 40.5,
+            "y": -68
+          }
+        },
+        {
+          "step": 825,
+          "ticks": 44,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": 44,
+              "y": -65
+            },
+            "item": "iron-plate",
+            "count": 45
+          },
+          "stand": {
+            "x": 40.5,
+            "y": -68
+          }
+        },
+        {
+          "step": 920,
+          "ticks": 18,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": -64,
+              "y": -85
+            },
+            "item": "coal",
+            "count": 19
+          },
+          "stand": {
+            "x": -59.12890625,
+            "y": -80.08203125
+          }
+        },
+        {
+          "step": 921,
+          "ticks": 18,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": -64,
+              "y": -83
+            },
+            "item": "coal",
+            "count": 19
+          },
+          "stand": {
+            "x": -59.12890625,
+            "y": -80.08203125
+          }
+        },
+        {
+          "step": 922,
+          "ticks": 18,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": -64,
+              "y": -81
+            },
+            "item": "coal",
+            "count": 19
+          },
+          "stand": {
+            "x": -59.12890625,
+            "y": -80.08203125
+          }
+        },
+        {
+          "step": 923,
+          "ticks": 18,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": -64,
+              "y": -79
+            },
+            "item": "coal",
+            "count": 19
+          },
+          "stand": {
+            "x": -59.12890625,
+            "y": -80.08203125
+          }
+        },
+        {
+          "step": 924,
+          "ticks": 18,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": -64,
+              "y": -77
+            },
+            "item": "coal",
+            "count": 19
+          },
+          "stand": {
+            "x": -59.12890625,
+            "y": -80.08203125
+          }
+        }
+      ]
+    },
+    "checkpoint-o8ntfrar": {
+      "source": "checkpoint-o8ntfrar",
+      "startExclusive": 42895,
+      "endInclusive": 49604,
+      "delta": 751,
+      "clocks": {
+        "transferring": 759,
+        "done": 212,
+        "approach": 5419,
+        "selecting": 95,
+        "clearing": 90,
+        "out_of_reach": 2,
+        "mining": 132
+      },
+      "approach": {
+        "coal": 2098,
+        "small-electric-pole": 773,
+        "transport-belt": 216,
+        "mine": 373,
+        "copper-plate": 136,
+        "electronic-circuit": 171,
+        "iron-gear-wheel": 47,
+        "stone-furnace": 211,
+        "iron-chest": 1194,
+        "stone": 200
+      },
+      "transfers": {
+        "iron-gear-wheel": 67,
+        "coal": 321,
+        "iron-plate": 294,
+        "copper-plate": 44,
+        "electronic-circuit": 24,
+        "stone": 9
+      },
+      "otherTop": [
+        [
+          "mining",
+          "mine",
+          132
+        ],
+        [
+          "selecting",
+          "transport-belt",
+          24
+        ],
+        [
+          "clearing",
+          "transport-belt",
+          24
+        ],
+        [
+          "selecting",
+          "stone-furnace",
+          19
+        ],
+        [
+          "selecting",
+          "small-electric-pole",
+          17
+        ],
+        [
+          "clearing",
+          "small-electric-pole",
+          17
+        ],
+        [
+          "clearing",
+          "stone-furnace",
+          17
+        ],
+        [
+          "selecting",
+          "electric-mining-drill",
+          17
+        ],
+        [
+          "clearing",
+          "electric-mining-drill",
+          15
+        ],
+        [
+          "selecting",
+          "inserter",
+          12
+        ]
+      ],
+      "byMinute": {
+        "12": {
+          "transferring": 79,
+          "done": 19,
+          "approach": 207
+        },
+        "13": {
+          "approach": 2496,
+          "transferring": 646,
+          "done": 156,
+          "selecting": 85,
+          "clearing": 83,
+          "out_of_reach": 2,
+          "mining": 132
+        },
+        "14": {
+          "approach": 2716,
+          "selecting": 10,
+          "clearing": 7,
+          "done": 37,
+          "transferring": 34
+        }
+      },
+      "longestApproach": [
+        {
+          "step": 956,
+          "ticks": 1194,
+          "command": "build",
+          "request": {
+            "name": "iron-chest",
+            "anchor": {
+              "x": -26,
+              "y": 37
+            },
+            "direction": 0
+          },
+          "stand": {
+            "x": -20.5,
+            "y": 40.5
+          }
+        },
+        {
+          "step": 964,
+          "ticks": 1038,
+          "command": "insert",
+          "request": {
+            "entity": {
+              "x": -1,
+              "y": -64
+            },
+            "item": "coal",
+            "count": 2
+          },
+          "stand": {
+            "x": 4.0546875,
+            "y": -69.109375
+          }
+        },
+        {
+          "step": 945,
+          "ticks": 443,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": -64,
+              "y": -85
+            },
+            "item": "coal",
+            "count": 19
+          },
+          "stand": {
+            "x": -59.12890625,
+            "y": -80.08203125
+          }
+        },
+        {
+          "step": 920,
+          "ticks": 345,
+          "command": "build",
+          "request": {
+            "name": "small-electric-pole",
+            "anchor": {
+              "x": -7,
+              "y": -55
+            },
+            "direction": 0
+          },
+          "stand": {
+            "x": -4,
+            "y": -62
+          }
+        },
+        {
+          "step": 800,
+          "ticks": 237,
+          "command": "insert",
+          "request": {
+            "entity": {
+              "x": 30,
+              "y": -75
+            },
+            "item": "coal",
+            "count": 4
+          },
+          "stand": {
+            "x": 39.49,
+            "y": -67.5
+          }
+        },
+        {
+          "step": 902,
+          "ticks": 228,
+          "command": "mine",
+          "request": {
+            "x": 24,
+            "y": -76
+          },
+          "stand": {
+            "x": 21.58203125,
+            "y": -75.06640625
+          }
+        },
+        {
+          "step": 978,
+          "ticks": 206,
+          "command": "insert",
+          "request": {
+            "item": "coal",
+            "entity": {
+              "x": -7,
+              "y": -63
+            },
+            "count": 1
+          },
+          "stand": {
+            "x": -11.5,
+            "y": -68
+          }
+        },
+        {
+          "step": 982,
+          "ticks": 200,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": -6,
+              "y": -97
+            },
+            "item": "stone",
+            "count": 6
+          },
+          "stand": {
+            "x": -3.5,
+            "y": -94.5
+          }
+        },
+        {
+          "step": 907,
+          "ticks": 171,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": 14,
+              "y": -48
+            },
+            "item": "electronic-circuit",
+            "count": 13
+          },
+          "stand": {
+            "x": 14.5,
+            "y": -50.5
+          }
+        },
+        {
+          "step": 784,
+          "ticks": 167,
+          "command": "insert",
+          "request": {
+            "entity": {
+              "x": 28,
+              "y": -75
+            },
+            "item": "coal",
+            "count": 3
+          },
+          "stand": {
+            "x": 25.1328125,
+            "y": -66.078125
+          }
+        }
+      ],
+      "longestTransfer": [
+        {
+          "step": 912,
+          "ticks": 59,
+          "command": "insert",
+          "request": {
+            "entity": {
+              "x": 14,
+              "y": -53
+            },
+            "item": "iron-plate",
+            "count": 60
+          },
+          "stand": {
+            "x": 14.5,
+            "y": -50.5
+          }
+        },
+        {
+          "step": 913,
+          "ticks": 59,
+          "command": "insert",
+          "request": {
+            "entity": {
+              "x": 17,
+              "y": -48
+            },
+            "item": "iron-plate",
+            "count": 60
+          },
+          "stand": {
+            "x": 14.5,
+            "y": -50.5
+          }
+        },
+        {
+          "step": 781,
+          "ticks": 46,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": 14,
+              "y": -53
+            },
+            "item": "iron-gear-wheel",
+            "count": 47
+          },
+          "stand": {
+            "x": 14.5,
+            "y": -50.5
+          }
+        },
+        {
+          "step": 822,
+          "ticks": 44,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": 44,
+              "y": -69
+            },
+            "item": "iron-plate",
+            "count": 45
+          },
+          "stand": {
+            "x": 40.5,
+            "y": -68
+          }
+        },
+        {
+          "step": 823,
+          "ticks": 44,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": 44,
+              "y": -67
+            },
+            "item": "iron-plate",
+            "count": 45
+          },
+          "stand": {
+            "x": 40.5,
+            "y": -68
+          }
+        },
+        {
+          "step": 824,
+          "ticks": 44,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": 44,
+              "y": -71
+            },
+            "item": "iron-plate",
+            "count": 45
+          },
+          "stand": {
+            "x": 40.5,
+            "y": -68
+          }
+        },
+        {
+          "step": 825,
+          "ticks": 44,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": 44,
+              "y": -65
+            },
+            "item": "iron-plate",
+            "count": 45
+          },
+          "stand": {
+            "x": 40.5,
+            "y": -68
+          }
+        },
+        {
+          "step": 904,
+          "ticks": 23,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": 1,
+              "y": -62
+            },
+            "item": "copper-plate",
+            "count": 24
+          },
+          "stand": {
+            "x": 4.0546875,
+            "y": -69.109375
+          }
+        },
+        {
+          "step": 945,
+          "ticks": 18,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": -64,
+              "y": -85
+            },
+            "item": "coal",
+            "count": 19
+          },
+          "stand": {
+            "x": -59.12890625,
+            "y": -80.08203125
+          }
+        },
+        {
+          "step": 946,
+          "ticks": 18,
+          "command": "extract",
+          "request": {
+            "entity": {
+              "x": -64,
+              "y": -83
+            },
+            "item": "coal",
+            "count": 19
+          },
+          "stand": {
+            "x": -59.12890625,
+            "y": -80.08203125
+          }
+        }
+      ]
+    }
+  }
+}

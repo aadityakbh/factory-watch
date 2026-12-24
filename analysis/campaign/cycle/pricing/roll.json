@@ -1,0 +1,718 @@
+{
+  "sha": "cc9aebca722892b360a40a277aef67425f8170ec4baf5fa14b948b244f36777b",
+  "control": "checkpoint-o8ntfrar",
+  "controlSHA": "a0864376502af108084ff6a2ede8eff32b1a5f3347c6e4f4fcbd89a50ff09dc4",
+  "firstChange": 994,
+  "raw": 49605,
+  "opening": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+  "orders": 1072,
+  "start": {
+    "iron-chest": 2,
+    "transport-belt": 40,
+    "inserter": 8,
+    "small-electric-pole": 2,
+    "wood": 4,
+    "coal": 42,
+    "iron-ore": 1,
+    "iron-plate": 39,
+    "copper-plate": 3,
+    "iron-gear-wheel": 50,
+    "firearm-magazine": 10
+  },
+  "spans": {
+    "copper": [
+      994,
+      1001,
+      {
+        "iron-chest": 2,
+        "transport-belt": 40,
+        "inserter": 8,
+        "small-electric-pole": 2,
+        "wood": 4,
+        "coal": 42,
+        "iron-ore": 1,
+        "iron-plate": 39,
+        "copper-plate": 259,
+        "iron-gear-wheel": 50,
+        "firearm-magazine": 10
+      }
+    ],
+    "extraEC": [
+      1002,
+      1002,
+      {
+        "iron-chest": 2,
+        "transport-belt": 40,
+        "inserter": 8,
+        "small-electric-pole": 2,
+        "wood": 4,
+        "coal": 42,
+        "iron-ore": 1,
+        "iron-plate": 29,
+        "copper-plate": 244,
+        "iron-gear-wheel": 50,
+        "firearm-magazine": 10,
+        "electronic-circuit": 10
+      }
+    ],
+    "gearEC": [
+      1003,
+      1006,
+      {
+        "iron-chest": 2,
+        "transport-belt": 40,
+        "inserter": 8,
+        "small-electric-pole": 2,
+        "wood": 4,
+        "coal": 42,
+        "iron-ore": 1,
+        "iron-plate": 29,
+        "copper-plate": 244,
+        "iron-gear-wheel": 110,
+        "firearm-magazine": 10,
+        "electronic-circuit": 64
+      }
+    ],
+    "red": [
+      1007,
+      1012,
+      {
+        "iron-chest": 2,
+        "transport-belt": 40,
+        "inserter": 8,
+        "small-electric-pole": 2,
+        "wood": 4,
+        "coal": 42,
+        "iron-ore": 1,
+        "iron-plate": 29,
+        "copper-plate": 208,
+        "iron-gear-wheel": 74,
+        "firearm-magazine": 10,
+        "electronic-circuit": 64
+      }
+    ],
+    "queue": [
+      1013,
+      1014,
+      {
+        "iron-chest": 2,
+        "transport-belt": 40,
+        "inserter": 8,
+        "small-electric-pole": 2,
+        "wood": 4,
+        "coal": 42,
+        "iron-ore": 1,
+        "iron-plate": 29,
+        "copper-plate": 208,
+        "iron-gear-wheel": 74,
+        "firearm-magazine": 10,
+        "electronic-circuit": 64
+      }
+    ],
+    "east": [
+      1015,
+      1022,
+      {
+        "iron-chest": 2,
+        "transport-belt": 40,
+        "inserter": 8,
+        "small-electric-pole": 2,
+        "wood": 4,
+        "coal": 42,
+        "iron-ore": 1,
+        "iron-plate": 349,
+        "copper-plate": 208,
+        "iron-gear-wheel": 74,
+        "firearm-magazine": 10,
+        "electronic-circuit": 64
+      }
+    ],
+    "eastCoal": [
+      1023,
+      1032,
+      {
+        "iron-chest": 2,
+        "transport-belt": 40,
+        "inserter": 8,
+        "small-electric-pole": 2,
+        "wood": 4,
+        "coal": 24,
+        "iron-ore": 1,
+        "iron-plate": 349,
+        "copper-plate": 208,
+        "iron-gear-wheel": 74,
+        "firearm-magazine": 10,
+        "electronic-circuit": 64
+      }
+    ],
+    "tree": [
+      1033,
+      1033,
+      {
+        "iron-chest": 2,
+        "transport-belt": 40,
+        "inserter": 8,
+        "small-electric-pole": 2,
+        "wood": 8,
+        "coal": 24,
+        "iron-ore": 1,
+        "iron-plate": 349,
+        "copper-plate": 208,
+        "iron-gear-wheel": 74,
+        "firearm-magazine": 10,
+        "electronic-circuit": 64
+      }
+    ],
+    "capital": [
+      1034,
+      1035,
+      {
+        "iron-chest": 2,
+        "transport-belt": 40,
+        "inserter": 12,
+        "small-electric-pole": 2,
+        "wood": 8,
+        "coal": 24,
+        "iron-ore": 1,
+        "iron-plate": 85,
+        "copper-plate": 208,
+        "firearm-magazine": 10,
+        "electric-mining-drill": 20
+      }
+    ],
+    "row": [
+      1036,
+      1059,
+      {
+        "iron-chest": 2,
+        "transport-belt": 40,
+        "inserter": 12,
+        "small-electric-pole": 2,
+        "wood": 8,
+        "iron-ore": 1,
+        "iron-plate": 205,
+        "copper-plate": 208,
+        "firearm-magazine": 10,
+        "electric-mining-drill": 20
+      }
+    ],
+    "poles": [
+      1060,
+      1061,
+      {
+        "iron-chest": 2,
+        "transport-belt": 40,
+        "inserter": 12,
+        "small-electric-pole": 18,
+        "wood": 2,
+        "iron-ore": 1,
+        "iron-plate": 205,
+        "copper-plate": 200,
+        "firearm-magazine": 10,
+        "electric-mining-drill": 20
+      }
+    ],
+    "cable": [
+      1062,
+      1063,
+      {
+        "iron-chest": 2,
+        "transport-belt": 40,
+        "inserter": 12,
+        "small-electric-pole": 18,
+        "wood": 2,
+        "iron-ore": 1,
+        "iron-plate": 205,
+        "copper-plate": 200,
+        "firearm-magazine": 10,
+        "copper-cable": 192,
+        "electric-mining-drill": 20
+      }
+    ],
+    "recharge": [
+      1064,
+      1071,
+      {
+        "iron-chest": 2,
+        "transport-belt": 40,
+        "inserter": 12,
+        "small-electric-pole": 18,
+        "wood": 2,
+        "iron-ore": 1,
+        "iron-plate": 21,
+        "copper-plate": 2,
+        "firearm-magazine": 10,
+        "electric-mining-drill": 20
+      }
+    ]
+  },
+  "available46800": [
+    [
+      994,
+      [
+        1,
+        -62
+      ],
+      "copper-plate",
+      18,
+      18
+    ],
+    [
+      995,
+      [
+        1,
+        -64
+      ],
+      "copper-plate",
+      34,
+      34
+    ],
+    [
+      996,
+      [
+        1,
+        -66
+      ],
+      "copper-plate",
+      34,
+      34
+    ],
+    [
+      997,
+      [
+        1,
+        -68
+      ],
+      "copper-plate",
+      34,
+      34
+    ],
+    [
+      998,
+      [
+        1,
+        -70
+      ],
+      "copper-plate",
+      34,
+      34
+    ],
+    [
+      999,
+      [
+        1,
+        -72
+      ],
+      "copper-plate",
+      34,
+      34
+    ],
+    [
+      1000,
+      [
+        1,
+        -74
+      ],
+      "copper-plate",
+      34,
+      34
+    ],
+    [
+      1001,
+      [
+        1,
+        -76
+      ],
+      "copper-plate",
+      34,
+      34
+    ],
+    [
+      1003,
+      [
+        14,
+        -53
+      ],
+      "iron-gear-wheel",
+      30,
+      30
+    ],
+    [
+      1004,
+      [
+        17,
+        -48
+      ],
+      "iron-gear-wheel",
+      30,
+      30
+    ],
+    [
+      1005,
+      [
+        14,
+        -48
+      ],
+      "electronic-circuit",
+      27,
+      27
+    ],
+    [
+      1006,
+      [
+        11,
+        -48
+      ],
+      "electronic-circuit",
+      27,
+      27
+    ],
+    [
+      1015,
+      [
+        26,
+        -75
+      ],
+      "iron-plate",
+      40,
+      46
+    ],
+    [
+      1016,
+      [
+        26,
+        -73
+      ],
+      "iron-plate",
+      40,
+      45
+    ],
+    [
+      1017,
+      [
+        26,
+        -71
+      ],
+      "iron-plate",
+      40,
+      40
+    ],
+    [
+      1018,
+      [
+        26,
+        -69
+      ],
+      "iron-plate",
+      40,
+      44
+    ],
+    [
+      1019,
+      [
+        26,
+        -67
+      ],
+      "iron-plate",
+      40,
+      46
+    ],
+    [
+      1020,
+      [
+        26,
+        -65
+      ],
+      "iron-plate",
+      40,
+      46
+    ],
+    [
+      1021,
+      [
+        26,
+        -63
+      ],
+      "iron-plate",
+      40,
+      44
+    ],
+    [
+      1022,
+      [
+        26,
+        -61
+      ],
+      "iron-plate",
+      40,
+      44
+    ],
+    [
+      1037,
+      [
+        39,
+        -79
+      ],
+      "iron-plate",
+      11,
+      12
+    ],
+    [
+      1039,
+      [
+        39,
+        -77
+      ],
+      "iron-plate",
+      5,
+      5
+    ],
+    [
+      1041,
+      [
+        39,
+        -75
+      ],
+      "iron-plate",
+      11,
+      12
+    ],
+    [
+      1043,
+      [
+        39,
+        -73
+      ],
+      "iron-plate",
+      11,
+      12
+    ],
+    [
+      1045,
+      [
+        39,
+        -71
+      ],
+      "iron-plate",
+      8,
+      8
+    ],
+    [
+      1047,
+      [
+        39,
+        -69
+      ],
+      "iron-plate",
+      11,
+      13
+    ],
+    [
+      1049,
+      [
+        39,
+        -67
+      ],
+      "iron-plate",
+      11,
+      13
+    ],
+    [
+      1051,
+      [
+        39,
+        -65
+      ],
+      "iron-plate",
+      9,
+      9
+    ],
+    [
+      1053,
+      [
+        39,
+        -63
+      ],
+      "iron-plate",
+      11,
+      13
+    ],
+    [
+      1055,
+      [
+        39,
+        -61
+      ],
+      "iron-plate",
+      11,
+      13
+    ],
+    [
+      1057,
+      [
+        39,
+        -59
+      ],
+      "iron-plate",
+      10,
+      10
+    ],
+    [
+      1059,
+      [
+        39,
+        -57
+      ],
+      "iron-plate",
+      11,
+      13
+    ],
+    [
+      1062,
+      [
+        11,
+        -53
+      ],
+      "copper-cable",
+      96,
+      96
+    ],
+    [
+      1063,
+      [
+        8,
+        -51
+      ],
+      "copper-cable",
+      96,
+      97
+    ]
+  ],
+  "draws": {
+    "copper-plate": 256,
+    "iron-gear-wheel": 60,
+    "electronic-circuit": 54,
+    "iron-plate": 440,
+    "copper-cable": 192
+  },
+  "deposits": {
+    "iron-gear-wheel": 36,
+    "copper-plate": 234,
+    "coal": 42,
+    "copper-cable": 192,
+    "iron-plate": 184
+  },
+  "hand": [
+    [
+      1002,
+      "copper-cable",
+      15,
+      7.5
+    ],
+    [
+      1002,
+      "electronic-circuit",
+      10,
+      5.0
+    ],
+    [
+      1034,
+      "inserter",
+      4,
+      2.0
+    ],
+    [
+      1035,
+      "iron-gear-wheel",
+      30,
+      15.0
+    ],
+    [
+      1035,
+      "electric-mining-drill",
+      20,
+      40
+    ],
+    [
+      1061,
+      "copper-cable",
+      8,
+      4.0
+    ],
+    [
+      1061,
+      "small-electric-pole",
+      8,
+      4.0
+    ]
+  ],
+  "handSeconds": 77.5,
+  "peakSlots": 17,
+  "afterQueue": {
+    "iron-chest": 2,
+    "transport-belt": 40,
+    "inserter": 12,
+    "small-electric-pole": 18,
+    "wood": 2,
+    "iron-ore": 1,
+    "iron-plate": 21,
+    "copper-plate": 2,
+    "firearm-magazine": 10,
+    "electric-mining-drill": 20
+  },
+  "gate": {
+    "sha": "cc9aebca722892b360a40a277aef67425f8170ec4baf5fa14b948b244f36777b",
+    "outcome": "diagnostic only",
+    "full": {
+      "status": "no launch order",
+      "orders": 1072,
+      "win": false,
+      "secondsAvailable": 8987.483333333334,
+      "targetSecondsAvailable": 7099.45,
+      "canBeatReplayByTimeBoundOnly": false,
+      "boundsTicks": {
+        "commands": 1072,
+        "forcedHand": null,
+        "movement": null
+      },
+      "combined": {
+        "minimumTicks": 1072,
+        "earliestTick": 1823,
+        "rulesOutRecord": false,
+        "rulesOut150": false
+      },
+      "recordBound": {
+        "status": "no launch order",
+        "orders": 1072,
+        "win": false
+      }
+    },
+    "remaining": {
+      "status": "no launch order",
+      "orders": 78,
+      "win": false,
+      "secondsAvailable": 8173.25,
+      "targetSecondsAvailable": 6285.216666666666,
+      "canBeatReplayByTimeBoundOnly": false,
+      "boundsTicks": {
+        "commands": 78,
+        "forcedHand": null,
+        "movement": null
+      },
+      "combined": {
+        "minimumTicks": 78,
+        "earliestTick": 49683,
+        "rulesOutRecord": false,
+        "rulesOut150": false
+      },
+      "recordBound": {
+        "status": "no launch order",
+        "orders": 78,
+        "win": false
+      }
+    },
+    "movementChecked": false,
+    "hypotheticalHandSecondsAfterRemovingTop": {}
+  },
+  "further": "No future output booked. Working hand may still be crafting. Retain the original research order, skipping 1159 and 1236 already queued. Keep the later red loads at 1153. Take 43+42 stone after original 958 and 959 replacing 38+38, then 17 furnaces. Two chests left. 8 x28 miners need another 2 coal each, x39 needs its next 2 each after 88.9 running seconds. 1065\u201368 capped at 48/48/48/54. No x37 furnaces. Original stands in x39..40 iron row are blocked. Preserve fresh steam. No 224 copper booked."
+}

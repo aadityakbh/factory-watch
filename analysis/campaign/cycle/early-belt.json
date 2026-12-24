@@ -1,0 +1,80 @@
+{
+  "source": "checkpoint-gmecbo2y",
+  "sha": "b6162df4745f48f3e92bcd182fac04ea3659193180a58155ab6681a795280be2",
+  "scope": "Conditional price only. No submission or editing. No booked slot. Reference requests do not establish stock.",
+  "fixedCut": 943,
+  "tick": 46795,
+  "baseline12m": "Only 51 iron, 3 gears and no circuits at step 882. Reject an immediate full 24-furnace transplant.",
+  "actual46800": [
+    24,
+    24,
+    24,
+    24,
+    24,
+    25,
+    25,
+    25
+  ],
+  "observedDryAt50400": 8,
+  "changes": [
+    "After original 943 on the way from (26,-77), visit x37 y\u221279..\u221258. Take 20 iron per furnace and insert one existing coal per site. Cut 1077,1079,...1091 from 3 coal to 2.",
+    "Buy 2 AM1s, 2 ordinary inserters, 1 iron chest. Queue 12 replacement gears. Require all hardware by deployment, replacement gears before 945 if needed. Verify 14m cells are active by tick 50400.",
+    "From known stand (10.5,-59.5) after 944 build the pair with the existing poles. Charge 64 iron in gear AM1 and 32 in belt AM1. Both inserters face west as pickup, east as drop.",
+    "At 1078 through 1092 take exactly 29 additional iron per site. Require 49 total each, up from 41. No debit earlier than these receipts. If unavailable reject the bridge.",
+    "After 1140 collect 64 belts. Require receipt before reducing 1166 hand gears from 81 to 49 and 1196 hand belt batches from 37 to 5. Leave all other donors untouched.",
+    "After 2117, restore eight circuits using eight iron and 24 cable before the final service batches. Do not stack with other 2117 changes."
+  ],
+  "centersOrTiles": [
+    [
+      8,
+      -56
+    ],
+    [
+      10,
+      -55
+    ],
+    [
+      12,
+      -56
+    ],
+    [
+      14,
+      -57
+    ],
+    [
+      15,
+      -57
+    ]
+  ],
+  "maxReach": 5.830951894845301,
+  "gearAnchor": [
+    7,
+    -57
+  ],
+  "beltAnchor": [
+    11,
+    -57
+  ],
+  "outputChest": [
+    15,
+    -57
+  ],
+  "hardware": {
+    "iron-plate": 52,
+    "electronic-circuit": 8
+  },
+  "inputIron": 96,
+  "requestedBelts": 64,
+  "conditionalBalanceFloor": {
+    "iron-plate": 13,
+    "coal": 0,
+    "electronic-circuit": 6,
+    "copper-cable": 0
+  },
+  "nominalSecondsFreed": 19.5,
+  "stockChangeIfPaid": {
+    "iron-plate": 4,
+    "copper-cable": -24
+  },
+  "risk": "The 49th plate cannot be expected before roughly 51,348 at the last cell, even at full power. Stop on late draws, unfunded queue, power, blocked approach or missing output. About 19.5 hand seconds are released only if all bills clear. Detours and waits could cost more. Require no later research or automation losses."
+}

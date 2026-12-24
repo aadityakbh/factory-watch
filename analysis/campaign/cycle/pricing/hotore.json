@@ -1,0 +1,2349 @@
+{
+  "recomputedSites": [
+    {
+      "site": [
+        26,
+        -63
+      ],
+      "drill": [
+        28,
+        -63
+      ],
+      "firstCharge": 1785,
+      "tick": 84118,
+      "taken": 42,
+      "before": 44,
+      "after": 11,
+      "made": 9,
+      "storage": 138,
+      "oreCeiling": 122
+    },
+    {
+      "site": [
+        26,
+        -61
+      ],
+      "drill": [
+        28,
+        -61
+      ],
+      "firstCharge": 1786,
+      "tick": 84126,
+      "taken": 42,
+      "before": 51,
+      "after": 18,
+      "made": 9,
+      "storage": 131,
+      "oreCeiling": 122
+    },
+    {
+      "site": [
+        32,
+        -75
+      ],
+      "drill": [
+        30,
+        -75
+      ],
+      "firstCharge": 1791,
+      "tick": 84226,
+      "taken": 36,
+      "before": 38,
+      "after": 11,
+      "made": 9,
+      "storage": 138,
+      "oreCeiling": 122
+    },
+    {
+      "site": [
+        32,
+        -73
+      ],
+      "drill": [
+        30,
+        -73
+      ],
+      "firstCharge": 1792,
+      "tick": 84234,
+      "taken": 36,
+      "before": 38,
+      "after": 11,
+      "made": 9,
+      "storage": 138,
+      "oreCeiling": 122
+    },
+    {
+      "site": [
+        32,
+        -71
+      ],
+      "drill": [
+        30,
+        -71
+      ],
+      "firstCharge": 1793,
+      "tick": 84242,
+      "taken": 36,
+      "before": 38,
+      "after": 11,
+      "made": 9,
+      "storage": 138,
+      "oreCeiling": 121
+    },
+    {
+      "site": [
+        32,
+        -69
+      ],
+      "drill": [
+        30,
+        -69
+      ],
+      "firstCharge": 1794,
+      "tick": 84250,
+      "taken": 36,
+      "before": 38,
+      "after": 11,
+      "made": 9,
+      "storage": 138,
+      "oreCeiling": 121
+    },
+    {
+      "site": [
+        32,
+        -67
+      ],
+      "drill": [
+        30,
+        -67
+      ],
+      "firstCharge": 1795,
+      "tick": 84258,
+      "taken": 36,
+      "before": 38,
+      "after": 11,
+      "made": 9,
+      "storage": 138,
+      "oreCeiling": 121
+    },
+    {
+      "site": [
+        32,
+        -65
+      ],
+      "drill": [
+        30,
+        -65
+      ],
+      "firstCharge": 1796,
+      "tick": 84266,
+      "taken": 36,
+      "before": 39,
+      "after": 12,
+      "made": 9,
+      "storage": 137,
+      "oreCeiling": 121
+    },
+    {
+      "site": [
+        44,
+        -71
+      ],
+      "drill": [
+        42,
+        -71
+      ],
+      "firstCharge": 1814,
+      "tick": 85004,
+      "taken": 32,
+      "before": 33,
+      "after": 6,
+      "made": 5,
+      "storage": 143,
+      "oreCeiling": 122
+    },
+    {
+      "site": [
+        44,
+        -69
+      ],
+      "drill": [
+        42,
+        -69
+      ],
+      "firstCharge": 1812,
+      "tick": 84988,
+      "taken": 32,
+      "before": 33,
+      "after": 6,
+      "made": 5,
+      "storage": 143,
+      "oreCeiling": 122
+    },
+    {
+      "site": [
+        44,
+        -67
+      ],
+      "drill": [
+        42,
+        -67
+      ],
+      "firstCharge": 1813,
+      "tick": 84996,
+      "taken": 32,
+      "before": 33,
+      "after": 6,
+      "made": 5,
+      "storage": 143,
+      "oreCeiling": 122
+    },
+    {
+      "site": [
+        44,
+        -65
+      ],
+      "drill": [
+        42,
+        -65
+      ],
+      "firstCharge": 1815,
+      "tick": 85012,
+      "taken": 32,
+      "before": 34,
+      "after": 7,
+      "made": 5,
+      "storage": 142,
+      "oreCeiling": 122
+    },
+    {
+      "site": [
+        32,
+        -63
+      ],
+      "drill": [
+        30,
+        -63
+      ],
+      "firstCharge": 1797,
+      "tick": 84274,
+      "taken": 36,
+      "before": 39,
+      "after": 12,
+      "made": 9,
+      "storage": 137,
+      "oreCeiling": 121
+    }
+  ],
+  "original": {
+    "siteData": {
+      "copper-plate": [
+        [
+          [
+            -21,
+            -71
+          ],
+          151,
+          false,
+          151,
+          14
+        ],
+        [
+          [
+            -21,
+            -68
+          ],
+          151,
+          false,
+          151,
+          14
+        ],
+        [
+          [
+            -20,
+            -65
+          ],
+          151,
+          false,
+          152,
+          14
+        ],
+        [
+          [
+            -15,
+            -80
+          ],
+          151,
+          false,
+          165,
+          14
+        ],
+        [
+          [
+            -15,
+            -71
+          ],
+          151,
+          false,
+          166,
+          14
+        ],
+        [
+          [
+            -15,
+            -68
+          ],
+          151,
+          false,
+          166,
+          14
+        ],
+        [
+          [
+            -15,
+            -65
+          ],
+          151,
+          false,
+          166,
+          14
+        ],
+        [
+          [
+            -7,
+            -81
+          ],
+          151,
+          true,
+          36,
+          17
+        ],
+        [
+          [
+            -7,
+            -78
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            -7,
+            -75
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            -7,
+            -72
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            -7,
+            -69
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            -7,
+            -66
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            -20,
+            -62
+          ],
+          151,
+          false,
+          152,
+          14
+        ],
+        [
+          [
+            -15,
+            -63
+          ],
+          151,
+          false,
+          152,
+          14
+        ],
+        [
+          [
+            -15,
+            -60
+          ],
+          151,
+          false,
+          152,
+          14
+        ],
+        [
+          [
+            -7,
+            -63
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            1,
+            -76
+          ],
+          104,
+          false,
+          103,
+          9
+        ],
+        [
+          [
+            1,
+            -74
+          ],
+          104,
+          false,
+          103,
+          9
+        ],
+        [
+          [
+            1,
+            -72
+          ],
+          104,
+          false,
+          103,
+          9
+        ],
+        [
+          [
+            1,
+            -70
+          ],
+          103,
+          false,
+          102,
+          9
+        ],
+        [
+          [
+            1,
+            -68
+          ],
+          102,
+          false,
+          101,
+          9
+        ],
+        [
+          [
+            1,
+            -66
+          ],
+          102,
+          false,
+          101,
+          9
+        ],
+        [
+          [
+            1,
+            -64
+          ],
+          102,
+          false,
+          101,
+          9
+        ],
+        [
+          [
+            1,
+            -62
+          ],
+          102,
+          false,
+          101,
+          9
+        ]
+      ],
+      "iron-plate": [
+        [
+          [
+            24,
+            -77
+          ],
+          147,
+          false,
+          146,
+          15
+        ],
+        [
+          [
+            26,
+            -81
+          ],
+          147,
+          false,
+          146,
+          15
+        ],
+        [
+          [
+            26,
+            -75
+          ],
+          151,
+          true,
+          44,
+          15
+        ],
+        [
+          [
+            26,
+            -73
+          ],
+          151,
+          true,
+          100,
+          14
+        ],
+        [
+          [
+            26,
+            -71
+          ],
+          151,
+          true,
+          100,
+          14
+        ],
+        [
+          [
+            26,
+            -69
+          ],
+          151,
+          true,
+          100,
+          14
+        ],
+        [
+          [
+            26,
+            -67
+          ],
+          151,
+          true,
+          100,
+          14
+        ],
+        [
+          [
+            26,
+            -65
+          ],
+          151,
+          true,
+          100,
+          15
+        ],
+        [
+          [
+            29,
+            -77
+          ],
+          147,
+          false,
+          146,
+          15
+        ],
+        [
+          [
+            31,
+            -85
+          ],
+          147,
+          false,
+          146,
+          15
+        ],
+        [
+          [
+            31,
+            -83
+          ],
+          147,
+          false,
+          146,
+          15
+        ],
+        [
+          [
+            26,
+            -63
+          ],
+          138,
+          false,
+          137,
+          11
+        ],
+        [
+          [
+            26,
+            -61
+          ],
+          131,
+          false,
+          130,
+          11
+        ],
+        [
+          [
+            32,
+            -75
+          ],
+          138,
+          false,
+          137,
+          10
+        ],
+        [
+          [
+            32,
+            -73
+          ],
+          138,
+          false,
+          137,
+          10
+        ],
+        [
+          [
+            32,
+            -71
+          ],
+          138,
+          false,
+          137,
+          10
+        ],
+        [
+          [
+            32,
+            -69
+          ],
+          138,
+          false,
+          137,
+          10
+        ],
+        [
+          [
+            32,
+            -67
+          ],
+          138,
+          false,
+          137,
+          10
+        ],
+        [
+          [
+            32,
+            -65
+          ],
+          137,
+          false,
+          136,
+          10
+        ],
+        [
+          [
+            34,
+            -87
+          ],
+          147,
+          false,
+          146,
+          15
+        ],
+        [
+          [
+            37,
+            -82
+          ],
+          147,
+          false,
+          146,
+          15
+        ],
+        [
+          [
+            37,
+            -79
+          ],
+          150,
+          false,
+          149,
+          14
+        ],
+        [
+          [
+            37,
+            -76
+          ],
+          150,
+          false,
+          149,
+          14
+        ],
+        [
+          [
+            37,
+            -73
+          ],
+          150,
+          false,
+          149,
+          14
+        ],
+        [
+          [
+            37,
+            -70
+          ],
+          150,
+          false,
+          149,
+          14
+        ],
+        [
+          [
+            37,
+            -67
+          ],
+          150,
+          false,
+          149,
+          14
+        ],
+        [
+          [
+            39,
+            -81
+          ],
+          151,
+          false,
+          150,
+          12
+        ],
+        [
+          [
+            39,
+            -79
+          ],
+          151,
+          false,
+          151,
+          12
+        ],
+        [
+          [
+            40,
+            -89
+          ],
+          151,
+          false,
+          150,
+          12
+        ],
+        [
+          [
+            40,
+            -71
+          ],
+          151,
+          false,
+          151,
+          12
+        ],
+        [
+          [
+            43,
+            -90
+          ],
+          151,
+          false,
+          150,
+          12
+        ],
+        [
+          [
+            42,
+            -82
+          ],
+          151,
+          false,
+          150,
+          12
+        ],
+        [
+          [
+            42,
+            -77
+          ],
+          151,
+          false,
+          150,
+          12
+        ],
+        [
+          [
+            43,
+            -73
+          ],
+          151,
+          false,
+          151,
+          12
+        ],
+        [
+          [
+            44,
+            -71
+          ],
+          143,
+          false,
+          142,
+          11
+        ],
+        [
+          [
+            44,
+            -69
+          ],
+          143,
+          false,
+          142,
+          11
+        ],
+        [
+          [
+            44,
+            -67
+          ],
+          143,
+          false,
+          142,
+          11
+        ],
+        [
+          [
+            44,
+            -65
+          ],
+          142,
+          false,
+          141,
+          11
+        ],
+        [
+          [
+            55,
+            -87
+          ],
+          134,
+          false,
+          133,
+          13
+        ],
+        [
+          [
+            55,
+            -84
+          ],
+          134,
+          false,
+          133,
+          13
+        ],
+        [
+          [
+            55,
+            -81
+          ],
+          142,
+          false,
+          141,
+          14
+        ],
+        [
+          [
+            55,
+            -78
+          ],
+          142,
+          false,
+          141,
+          14
+        ],
+        [
+          [
+            55,
+            -75
+          ],
+          142,
+          false,
+          141,
+          14
+        ],
+        [
+          [
+            55,
+            -72
+          ],
+          141,
+          false,
+          140,
+          14
+        ],
+        [
+          [
+            55,
+            -69
+          ],
+          141,
+          false,
+          140,
+          14
+        ],
+        [
+          [
+            55,
+            -66
+          ],
+          140,
+          false,
+          139,
+          14
+        ],
+        [
+          [
+            58,
+            -65
+          ],
+          151,
+          false,
+          164,
+          14
+        ],
+        [
+          [
+            32,
+            -63
+          ],
+          137,
+          false,
+          136,
+          10
+        ],
+        [
+          [
+            37,
+            -64
+          ],
+          150,
+          false,
+          149,
+          14
+        ],
+        [
+          [
+            37,
+            -61
+          ],
+          150,
+          false,
+          149,
+          14
+        ],
+        [
+          [
+            37,
+            -58
+          ],
+          150,
+          false,
+          149,
+          14
+        ],
+        [
+          [
+            36,
+            -52
+          ],
+          151,
+          false,
+          162,
+          14
+        ],
+        [
+          [
+            39,
+            -63
+          ],
+          151,
+          false,
+          152,
+          12
+        ],
+        [
+          [
+            39,
+            -53
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            42,
+            -59
+          ],
+          151,
+          false,
+          162,
+          14
+        ],
+        [
+          [
+            42,
+            -54
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            44,
+            -63
+          ],
+          151,
+          false,
+          152,
+          12
+        ],
+        [
+          [
+            45,
+            -52
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            46,
+            -63
+          ],
+          124,
+          false,
+          123,
+          13
+        ],
+        [
+          [
+            47,
+            -61
+          ],
+          137,
+          false,
+          136,
+          13
+        ],
+        [
+          [
+            47,
+            -58
+          ],
+          137,
+          false,
+          136,
+          13
+        ],
+        [
+          [
+            49,
+            -63
+          ],
+          124,
+          false,
+          123,
+          13
+        ],
+        [
+          [
+            48,
+            -52
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            50,
+            -55
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            52,
+            -60
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            55,
+            -63
+          ],
+          140,
+          false,
+          139,
+          13
+        ],
+        [
+          [
+            55,
+            -57
+          ],
+          151,
+          false,
+          164,
+          14
+        ]
+      ]
+    },
+    "sampledThrough": 1856,
+    "lastPaid": 86370,
+    "remainingBuilds": 12,
+    "ceiling": {
+      "copper-plate": 3390,
+      "iron-plate": 9737
+    },
+    "assumptions": "Only for the observed state at 24 minutes with the same feeds and stated remaining transfers. Generous allowances for an in-process item and active fuel. Any adjacent inserter relaxes both stock constraints. New buildings are counted separately."
+  },
+  "loss": 223,
+  "rationale": "13 adjacent direct-burner sites had no ore and no fuel in their drills at 82800. Allow one partial mining cycle and one additional item per lane. Subtract actual intervening production including collected plates. Assume no fuel stoppage after first recharge. Keep one-item storage bonuses on all other sites. Static output ceilings, no win credit.",
+  "signedPrice": {
+    "maximumSlots": [
+      79,
+      2561
+    ],
+    "unspentOutput": {
+      "iron-plate": 5280,
+      "copper-plate": 592
+    },
+    "chargedWithdrawals": {
+      "iron-plate": 2609,
+      "electronic-circuit": 292,
+      "copper-plate": 992,
+      "stone": 156,
+      "coal": 3331,
+      "iron-gear-wheel": 400,
+      "inserter": 156
+    },
+    "deposits": {
+      "coal": 3371,
+      "iron-gear-wheel": 393,
+      "copper-plate": 237,
+      "inserter": 204,
+      "transport-belt": 204,
+      "iron-plate": 756,
+      "electronic-circuit": 156
+    },
+    "hand": [
+      [
+        1394,
+        "iron-gear-wheel",
+        98,
+        49.0
+      ],
+      [
+        1394,
+        "electric-mining-drill",
+        20,
+        40
+      ],
+      [
+        1395,
+        "iron-gear-wheel",
+        57,
+        28.5
+      ],
+      [
+        1453,
+        "stone-furnace",
+        20,
+        10.0
+      ],
+      [
+        1454,
+        "small-electric-pole",
+        3,
+        1.5
+      ],
+      [
+        1566,
+        "iron-gear-wheel",
+        10,
+        5.0
+      ],
+      [
+        1567,
+        "small-electric-pole",
+        4,
+        2.0
+      ],
+      [
+        1568,
+        "stone-furnace",
+        4,
+        2.0
+      ],
+      [
+        1619,
+        "electric-mining-drill",
+        4,
+        8
+      ],
+      [
+        1620,
+        "assembling-machine-1",
+        3,
+        1.5
+      ],
+      [
+        1621,
+        "inserter",
+        51,
+        25.5
+      ],
+      [
+        1622,
+        "transport-belt",
+        24,
+        12.0
+      ],
+      [
+        1645,
+        "iron-gear-wheel",
+        48,
+        24.0
+      ],
+      [
+        1721,
+        "iron-gear-wheel",
+        79,
+        39.5
+      ],
+      [
+        1722,
+        "small-electric-pole",
+        3,
+        1.5
+      ],
+      [
+        1725,
+        "stone-furnace",
+        12,
+        6.0
+      ],
+      [
+        1758,
+        "transport-belt",
+        17,
+        8.5
+      ],
+      [
+        1759,
+        "electric-mining-drill",
+        10,
+        20
+      ],
+      [
+        1760,
+        "inserter",
+        12,
+        6.0
+      ],
+      [
+        1838,
+        "stone-furnace",
+        1,
+        0.5
+      ],
+      [
+        1839,
+        "pipe",
+        4,
+        2.0
+      ],
+      [
+        1839,
+        "boiler",
+        1,
+        0.5
+      ],
+      [
+        1840,
+        "iron-gear-wheel",
+        16,
+        8.0
+      ],
+      [
+        1840,
+        "pipe",
+        10,
+        5.0
+      ],
+      [
+        1840,
+        "steam-engine",
+        2,
+        1.0
+      ],
+      [
+        1841,
+        "iron-chest",
+        1,
+        0.5
+      ],
+      [
+        1842,
+        "iron-gear-wheel",
+        1,
+        0.5
+      ],
+      [
+        1842,
+        "burner-inserter",
+        1,
+        0.5
+      ],
+      [
+        1843,
+        "pipe",
+        4,
+        2.0
+      ],
+      [
+        1844,
+        "iron-gear-wheel",
+        10,
+        5.0
+      ],
+      [
+        1844,
+        "assembling-machine-1",
+        2,
+        1.0
+      ],
+      [
+        1845,
+        "small-electric-pole",
+        1,
+        0.5
+      ],
+      [
+        1846,
+        "iron-gear-wheel",
+        40,
+        20.0
+      ],
+      [
+        1846,
+        "assembling-machine-1",
+        8,
+        4.0
+      ],
+      [
+        1847,
+        "iron-gear-wheel",
+        8,
+        4.0
+      ],
+      [
+        1847,
+        "inserter",
+        8,
+        4.0
+      ],
+      [
+        1848,
+        "small-electric-pole",
+        3,
+        1.5
+      ],
+      [
+        2006,
+        "iron-gear-wheel",
+        40,
+        20.0
+      ],
+      [
+        2006,
+        "iron-gear-wheel",
+        8,
+        4.0
+      ],
+      [
+        2006,
+        "transport-belt",
+        8,
+        4.0
+      ],
+      [
+        2006,
+        "lab",
+        4,
+        8
+      ],
+      [
+        2017,
+        "transport-belt",
+        25,
+        12.5
+      ],
+      [
+        2018,
+        "iron-gear-wheel",
+        7,
+        3.5
+      ],
+      [
+        2103,
+        "transport-belt",
+        25,
+        12.5
+      ],
+      [
+        2104,
+        "iron-gear-wheel",
+        25,
+        12.5
+      ],
+      [
+        2234,
+        "transport-belt",
+        28,
+        14.0
+      ],
+      [
+        2235,
+        "iron-gear-wheel",
+        34,
+        17.0
+      ]
+    ],
+    "handSeconds": 459.0,
+    "ledger": {
+      "north": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 10,
+        "stone-furnace": 10,
+        "wood": 14,
+        "coal": 40,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 636,
+        "copper-plate": 10,
+        "iron-gear-wheel": 2,
+        "copper-cable": 81,
+        "electronic-circuit": 122,
+        "firearm-magazine": 10
+      },
+      "drills": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 30,
+        "stone-furnace": 10,
+        "wood": 14,
+        "coal": 40,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 10,
+        "iron-gear-wheel": 57,
+        "copper-cable": 81,
+        "electronic-circuit": 62,
+        "firearm-magazine": 10
+      },
+      "splitEC": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 30,
+        "stone-furnace": 10,
+        "wood": 14,
+        "coal": 40,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 10,
+        "iron-gear-wheel": 57,
+        "copper-cable": 81,
+        "electronic-circuit": 182,
+        "firearm-magazine": 10
+      },
+      "copper10": {
+        "transport-belt": 1,
+        "small-electric-pole": 1,
+        "electric-mining-drill": 20,
+        "wood": 14,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 81,
+        "electronic-circuit": 182,
+        "firearm-magazine": 10
+      },
+      "stone": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 20,
+        "stone-furnace": 20,
+        "wood": 11,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 75,
+        "electronic-circuit": 182,
+        "firearm-magazine": 10
+      },
+      "coal": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 20,
+        "stone-furnace": 20,
+        "wood": 11,
+        "coal": 704,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 75,
+        "electronic-circuit": 182,
+        "firearm-magazine": 10
+      },
+      "steam0": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 20,
+        "stone-furnace": 20,
+        "wood": 11,
+        "coal": 520,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 75,
+        "electronic-circuit": 182,
+        "firearm-magazine": 10
+      },
+      "oldCu": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 20,
+        "stone-furnace": 20,
+        "wood": 11,
+        "coal": 496,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 75,
+        "electronic-circuit": 182,
+        "firearm-magazine": 10
+      },
+      "extraEC": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 20,
+        "stone-furnace": 20,
+        "wood": 11,
+        "coal": 496,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 75,
+        "electronic-circuit": 242,
+        "firearm-magazine": 10
+      },
+      "oldFe": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 20,
+        "stone-furnace": 20,
+        "wood": 11,
+        "coal": 409,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 75,
+        "electronic-circuit": 242,
+        "firearm-magazine": 10
+      },
+      "northCoal": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 20,
+        "stone-furnace": 20,
+        "wood": 11,
+        "coal": 388,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 75,
+        "electronic-circuit": 242,
+        "firearm-magazine": 10
+      },
+      "x37": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 20,
+        "stone-furnace": 20,
+        "wood": 11,
+        "coal": 324,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 430,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 75,
+        "electronic-circuit": 242,
+        "firearm-magazine": 10
+      },
+      "red": {
+        "transport-belt": 1,
+        "small-electric-pole": 15,
+        "electric-mining-drill": 20,
+        "stone-furnace": 24,
+        "wood": 7,
+        "coal": 324,
+        "stone": 11,
+        "iron-ore": 1,
+        "iron-plate": 410,
+        "copper-plate": 1,
+        "iron-gear-wheel": 110,
+        "copper-cable": 67,
+        "electronic-circuit": 242,
+        "firearm-magazine": 10
+      },
+      "spine": {
+        "transport-belt": 1,
+        "small-electric-pole": 11,
+        "electric-mining-drill": 20,
+        "stone-furnace": 24,
+        "wood": 7,
+        "coal": 324,
+        "stone": 11,
+        "iron-ore": 1,
+        "iron-plate": 410,
+        "copper-plate": 1,
+        "iron-gear-wheel": 110,
+        "copper-cable": 67,
+        "electronic-circuit": 242,
+        "firearm-magazine": 10
+      },
+      "new10": {
+        "transport-belt": 1,
+        "small-electric-pole": 9,
+        "electric-mining-drill": 10,
+        "stone-furnace": 14,
+        "wood": 7,
+        "coal": 234,
+        "stone": 11,
+        "iron-ore": 1,
+        "iron-plate": 410,
+        "copper-plate": 1,
+        "iron-gear-wheel": 110,
+        "copper-cable": 67,
+        "electronic-circuit": 242,
+        "firearm-magazine": 10
+      },
+      "steam": {
+        "transport-belt": 49,
+        "small-electric-pole": 9,
+        "electric-mining-drill": 14,
+        "stone-furnace": 14,
+        "wood": 7,
+        "coal": 276,
+        "stone": 11,
+        "iron-ore": 1,
+        "iron-plate": 268,
+        "copper-plate": 49,
+        "copper-cable": 67,
+        "electronic-circuit": 170,
+        "firearm-magazine": 10,
+        "assembling-machine-1": 3,
+        "inserter": 51
+      },
+      "east": {
+        "transport-belt": 49,
+        "small-electric-pole": 8,
+        "electric-mining-drill": 10,
+        "stone-furnace": 10,
+        "wood": 7,
+        "coal": 215,
+        "stone": 11,
+        "iron-ore": 1,
+        "iron-plate": 564,
+        "copper-plate": 49,
+        "iron-gear-wheel": 48,
+        "copper-cable": 67,
+        "electronic-circuit": 170,
+        "firearm-magazine": 10,
+        "assembling-machine-1": 3,
+        "inserter": 51
+      },
+      "new20": {
+        "transport-belt": 49,
+        "small-electric-pole": 5,
+        "wood": 7,
+        "coal": 135,
+        "stone": 11,
+        "iron-ore": 1,
+        "iron-plate": 564,
+        "copper-plate": 49,
+        "iron-gear-wheel": 48,
+        "copper-cable": 67,
+        "electronic-circuit": 170,
+        "firearm-magazine": 10,
+        "assembling-machine-1": 3,
+        "inserter": 51
+      },
+      "gear": {
+        "transport-belt": 1,
+        "small-electric-pole": 3,
+        "wood": 7,
+        "coal": 135,
+        "stone": 11,
+        "iron-ore": 1,
+        "iron-plate": 364,
+        "copper-plate": 1,
+        "copper-cable": 67,
+        "electronic-circuit": 170,
+        "firearm-magazine": 10
+      },
+      "replenish": {
+        "transport-belt": 35,
+        "small-electric-pole": 9,
+        "electric-mining-drill": 10,
+        "stone-furnace": 12,
+        "wood": 4,
+        "coal": 549,
+        "stone": 7,
+        "iron-ore": 1,
+        "iron-plate": 821,
+        "copper-plate": 497,
+        "copper-cable": 61,
+        "electronic-circuit": 128,
+        "firearm-magazine": 10,
+        "inserter": 12
+      },
+      "steamCapital": {
+        "transport-belt": 35,
+        "small-electric-pole": 9,
+        "electric-mining-drill": 10,
+        "stone-furnace": 12,
+        "wood": 4,
+        "coal": 549,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 740,
+        "copper-plate": 497,
+        "copper-cable": 61,
+        "electronic-circuit": 128,
+        "firearm-magazine": 10,
+        "inserter": 12,
+        "pipe": 4,
+        "boiler": 1,
+        "steam-engine": 2,
+        "iron-chest": 1,
+        "burner-inserter": 1
+      },
+      "capital": {
+        "transport-belt": 35,
+        "small-electric-pole": 17,
+        "electric-mining-drill": 10,
+        "stone-furnace": 12,
+        "coal": 549,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 526,
+        "copper-plate": 497,
+        "copper-cable": 53,
+        "electronic-circuit": 90,
+        "firearm-magazine": 10,
+        "assembling-machine-1": 10,
+        "inserter": 20,
+        "pipe": 4,
+        "boiler": 1,
+        "steam-engine": 2,
+        "iron-chest": 1,
+        "burner-inserter": 1
+      },
+      "firstClear": {
+        "transport-belt": 35,
+        "small-electric-pole": 17,
+        "electric-mining-drill": 10,
+        "stone-furnace": 12,
+        "coal": 549,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 526,
+        "copper-plate": 497,
+        "copper-cable": 53,
+        "electronic-circuit": 90,
+        "firearm-magazine": 10,
+        "assembling-machine-1": 10,
+        "inserter": 20,
+        "pipe": 4,
+        "boiler": 1,
+        "steam-engine": 2,
+        "iron-chest": 1,
+        "burner-inserter": 1
+      },
+      "service": {
+        "small-electric-pole": 10,
+        "coal": 306,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 1380,
+        "copper-plate": 497,
+        "copper-cable": 53,
+        "electronic-circuit": 202,
+        "firearm-magazine": 10,
+        "assembling-machine-1": 10,
+        "inserter": 8,
+        "pipe": 4,
+        "boiler": 1,
+        "steam-engine": 2,
+        "iron-chest": 1,
+        "burner-inserter": 1
+      },
+      "arm": {
+        "transport-belt": 50,
+        "small-electric-pole": 9,
+        "coal": 66,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 987,
+        "copper-plate": 497,
+        "iron-gear-wheel": 32,
+        "copper-cable": 53,
+        "electronic-circuit": 112,
+        "firearm-magazine": 10,
+        "assembling-machine-1": 8,
+        "inserter": 8,
+        "pipe": 4,
+        "boiler": 1,
+        "steam-engine": 2,
+        "iron-chest": 1,
+        "burner-inserter": 1,
+        "lab": 4
+      },
+      "steam5": {
+        "transport-belt": 50,
+        "small-electric-pole": 9,
+        "coal": 2,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 987,
+        "copper-plate": 497,
+        "iron-gear-wheel": 32,
+        "copper-cable": 53,
+        "electronic-circuit": 112,
+        "firearm-magazine": 10,
+        "assembling-machine-1": 8,
+        "inserter": 8,
+        "lab": 4
+      },
+      "lab": {
+        "transport-belt": 50,
+        "small-electric-pole": 2,
+        "coal": 2,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 662,
+        "copper-plate": 465,
+        "iron-gear-wheel": 50,
+        "copper-cable": 53,
+        "electronic-circuit": 62,
+        "firearm-magazine": 10
+      },
+      "west": {
+        "transport-belt": 50,
+        "small-electric-pole": 2,
+        "coal": 426,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 662,
+        "copper-plate": 865,
+        "iron-gear-wheel": 50,
+        "copper-cable": 53,
+        "electronic-circuit": 62,
+        "firearm-magazine": 10
+      },
+      "takeNew": {
+        "transport-belt": 50,
+        "small-electric-pole": 2,
+        "coal": 336,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 662,
+        "copper-plate": 865,
+        "iron-gear-wheel": 50,
+        "copper-cable": 53,
+        "electronic-circuit": 62,
+        "firearm-magazine": 10
+      },
+      "more": {
+        "small-electric-pole": 2,
+        "coal": 26,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 510,
+        "copper-plate": 765,
+        "copper-cable": 53,
+        "electronic-circuit": 6,
+        "firearm-magazine": 10
+      },
+      "reload": {
+        "small-electric-pole": 2,
+        "coal": 536,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 510,
+        "copper-plate": 765,
+        "copper-cable": 53,
+        "electronic-circuit": 6,
+        "firearm-magazine": 10
+      },
+      "takeAgain": {
+        "small-electric-pole": 2,
+        "coal": 476,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 510,
+        "copper-plate": 765,
+        "copper-cable": 53,
+        "electronic-circuit": 6,
+        "firearm-magazine": 10
+      },
+      "stoke": {
+        "small-electric-pole": 2,
+        "coal": 49,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 510,
+        "copper-plate": 765,
+        "copper-cable": 53,
+        "electronic-circuit": 6,
+        "firearm-magazine": 10
+      },
+      "final": {
+        "small-electric-pole": 2,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 510,
+        "copper-plate": 765,
+        "copper-cable": 53,
+        "electronic-circuit": 6,
+        "firearm-magazine": 10
+      }
+    },
+    "conditionalClosingBag": {
+      "small-electric-pole": 2,
+      "stone": 2,
+      "iron-ore": 1,
+      "iron-plate": 510,
+      "copper-plate": 765,
+      "copper-cable": 53,
+      "electronic-circuit": 6,
+      "firearm-magazine": 10
+    }
+  },
+  "changes": [
+    [
+      2374,
+      [
+        34,
+        -87
+      ],
+      62,
+      66
+    ],
+    [
+      2376,
+      [
+        24,
+        -77
+      ],
+      62,
+      66
+    ],
+    [
+      2378,
+      [
+        29,
+        -77
+      ],
+      62,
+      66
+    ],
+    [
+      2380,
+      [
+        31,
+        -85
+      ],
+      62,
+      66
+    ],
+    [
+      2382,
+      [
+        31,
+        -83
+      ],
+      62,
+      66
+    ],
+    [
+      2384,
+      [
+        26,
+        -81
+      ],
+      62,
+      66
+    ],
+    [
+      2386,
+      [
+        37,
+        -82
+      ],
+      62,
+      66
+    ],
+    [
+      2412,
+      [
+        55,
+        -87
+      ],
+      52,
+      64
+    ],
+    [
+      2414,
+      [
+        55,
+        -84
+      ],
+      52,
+      64
+    ],
+    [
+      2416,
+      [
+        55,
+        -81
+      ],
+      52,
+      64
+    ],
+    [
+      2418,
+      [
+        55,
+        -78
+      ],
+      52,
+      64
+    ],
+    [
+      2420,
+      [
+        55,
+        -75
+      ],
+      52,
+      64
+    ],
+    [
+      2422,
+      [
+        55,
+        -72
+      ],
+      52,
+      64
+    ],
+    [
+      2424,
+      [
+        55,
+        -69
+      ],
+      52,
+      64
+    ],
+    [
+      2426,
+      [
+        55,
+        -66
+      ],
+      52,
+      64
+    ],
+    [
+      2428,
+      [
+        55,
+        -63
+      ],
+      52,
+      64
+    ],
+    [
+      2430,
+      [
+        46,
+        -63
+      ],
+      52,
+      79
+    ],
+    [
+      2432,
+      [
+        49,
+        -63
+      ],
+      52,
+      79
+    ],
+    [
+      2434,
+      [
+        47,
+        -61
+      ],
+      52,
+      66
+    ],
+    [
+      2436,
+      [
+        47,
+        -58
+      ],
+      52,
+      66
+    ],
+    [
+      2438,
+      [
+        37,
+        -79
+      ],
+      72,
+      73
+    ],
+    [
+      2440,
+      [
+        37,
+        -76
+      ],
+      72,
+      73
+    ],
+    [
+      2442,
+      [
+        37,
+        -73
+      ],
+      72,
+      73
+    ],
+    [
+      2444,
+      [
+        37,
+        -70
+      ],
+      72,
+      73
+    ],
+    [
+      2446,
+      [
+        37,
+        -67
+      ],
+      72,
+      73
+    ],
+    [
+      2448,
+      [
+        37,
+        -64
+      ],
+      72,
+      73
+    ],
+    [
+      2450,
+      [
+        37,
+        -61
+      ],
+      72,
+      73
+    ],
+    [
+      2452,
+      [
+        37,
+        -58
+      ],
+      72,
+      73
+    ]
+  ],
+  "extraUnspent": 226,
+  "addedRoom": 211,
+  "orders": 2564,
+  "control": "checkpoint-pm9ukts8",
+  "firstChange": 1893,
+  "raw": 88078,
+  "proposedHash": "b6162df4745f48f3e92bcd182fac04ea3659193180a58155ab6681a795280be2",
+  "gate": {
+    "sha": "b6162df4745f48f3e92bcd182fac04ea3659193180a58155ab6681a795280be2",
+    "outcome": "diagnostic only",
+    "full": {
+      "status": "no launch order",
+      "orders": 2564,
+      "win": false,
+      "secondsAvailable": 8987.483333333334,
+      "targetSecondsAvailable": 7099.45,
+      "canBeatReplayByTimeBoundOnly": false,
+      "boundsTicks": {
+        "commands": 2564,
+        "forcedHand": null,
+        "movement": null
+      },
+      "combined": {
+        "minimumTicks": 2564,
+        "earliestTick": 3315,
+        "rulesOutRecord": false,
+        "rulesOut150": false
+      },
+      "recordBound": {
+        "status": "no launch order",
+        "orders": 2564,
+        "win": false
+      }
+    },
+    "remaining": {
+      "status": "no launch order",
+      "orders": 671,
+      "win": false,
+      "secondsAvailable": 7532.033333333334,
+      "targetSecondsAvailable": 5644.0,
+      "canBeatReplayByTimeBoundOnly": false,
+      "boundsTicks": {
+        "commands": 671,
+        "forcedHand": null,
+        "movement": null
+      },
+      "combined": {
+        "minimumTicks": 671,
+        "earliestTick": 88749,
+        "rulesOutRecord": false,
+        "rulesOut150": false
+      },
+      "recordBound": {
+        "status": "no launch order",
+        "orders": 671,
+        "win": false
+      }
+    },
+    "movementChecked": false,
+    "hypotheticalHandSecondsAfterRemovingTop": {}
+  },
+  "oldMaximum": 19820,
+  "adjustedMaximum": 20031,
+  "neededFrom12": 1511,
+  "productiveStartLimitFor12": 91024,
+  "limit": "Move 1893 south by one tile. Enlarge 28 existing independent pickups only. Original 12 unplaced furnaces receive no initial item. Additional plates fund nothing. Report activation times and actual service. Optimistic ceiling, not a forecast of realized gain."
+}

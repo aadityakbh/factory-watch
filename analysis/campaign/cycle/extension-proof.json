@@ -1,0 +1,4157 @@
+{
+  "data": {
+    "id": "checkpoint-ho_29b5l",
+    "samples": {
+      "39600": {
+        "tick": 39600,
+        "step": 758,
+        "iron": 2201,
+        "copper": 592,
+        "red": 37,
+        "coal": 1014,
+        "drills": 0,
+        "fuel": 54,
+        "installed": 0,
+        "mining": 0,
+        "powered": 0,
+        "gears": 411,
+        "wire": 538,
+        "circuits": 105,
+        "steel": false,
+        "research": "electric-mining-drill",
+        "progress": 0.9874666666664357,
+        "steam": 4,
+        "mandatory": 100.0,
+        "workingFurnaces": 21
+      },
+      "43200": {
+        "tick": 43200,
+        "step": 800,
+        "iron": 2442,
+        "copper": 712,
+        "red": 55,
+        "coal": 1164,
+        "drills": 8,
+        "fuel": 41,
+        "installed": 0,
+        "mining": 0,
+        "powered": 0,
+        "gears": 509,
+        "wire": 682,
+        "circuits": 123,
+        "steel": false,
+        "research": "steel-processing",
+        "progress": 0.3674666666666922,
+        "steam": 4,
+        "mandatory": 191.8667,
+        "workingFurnaces": 17
+      },
+      "46800": {
+        "tick": 46800,
+        "step": 956,
+        "iron": 2864,
+        "copper": 772,
+        "red": 73,
+        "coal": 1314,
+        "drills": 17,
+        "fuel": 23,
+        "installed": 14,
+        "mining": 13,
+        "powered": 14,
+        "gears": 573,
+        "wire": 790,
+        "circuits": 185,
+        "steel": false,
+        "research": "steel-processing",
+        "progress": 0.7274666666666567,
+        "steam": 4,
+        "mandatory": 281.8667,
+        "workingFurnaces": 29
+      },
+      "50400": {
+        "tick": 50400,
+        "step": 1015,
+        "iron": 3336,
+        "copper": 896,
+        "red": 88,
+        "coal": 1464,
+        "drills": 17,
+        "fuel": 9,
+        "installed": 17,
+        "mining": 17,
+        "powered": 17,
+        "gears": 573,
+        "wire": 810,
+        "circuits": 185,
+        "steel": true,
+        "research": "logistics",
+        "progress": 0.12288888888888949,
+        "steam": 4,
+        "mandatory": 386.8667,
+        "workingFurnaces": 28
+      },
+      "54000": {
+        "tick": 54000,
+        "step": 1082,
+        "iron": 3673,
+        "copper": 1078,
+        "red": 100,
+        "coal": 1614,
+        "drills": 29,
+        "fuel": 9,
+        "installed": 17,
+        "mining": 16,
+        "powered": 17,
+        "gears": 658,
+        "wire": 968,
+        "circuits": 252,
+        "steel": true,
+        "research": "logistics",
+        "progress": 0.7228888888889833,
+        "steam": 4,
+        "mandatory": 566.8667,
+        "workingFurnaces": 19
+      },
+      "57600": {
+        "tick": 57600,
+        "step": 1122,
+        "iron": 3892,
+        "copper": 1137,
+        "red": 115,
+        "coal": 1796,
+        "drills": 37,
+        "fuel": 10,
+        "installed": 21,
+        "mining": 19,
+        "powered": 21,
+        "gears": 663,
+        "wire": 1208,
+        "circuits": 259,
+        "steel": true,
+        "research": "gun-turret",
+        "progress": 0.9686666666667367,
+        "steam": 4,
+        "mandatory": 650.0,
+        "workingFurnaces": 15
+      },
+      "61200": {
+        "tick": 61200,
+        "step": 1200,
+        "iron": 4077,
+        "copper": 1267,
+        "red": 145,
+        "coal": 2066,
+        "drills": 37,
+        "fuel": 14,
+        "installed": 21,
+        "mining": 12,
+        "powered": 21,
+        "gears": 681,
+        "wire": 1238,
+        "circuits": 259,
+        "steel": true,
+        "research": "logistic-science-pack",
+        "progress": 0.37831111111120097,
+        "steam": 6,
+        "mandatory": 791.8667,
+        "workingFurnaces": 20
+      },
+      "64800": {
+        "tick": 64800,
+        "step": 1314,
+        "iron": 4377,
+        "copper": 1399,
+        "red": 163,
+        "coal": 2336,
+        "drills": 37,
+        "fuel": 14,
+        "installed": 37,
+        "mining": 32,
+        "powered": 37,
+        "gears": 754,
+        "wire": 1456,
+        "circuits": 358,
+        "steel": true,
+        "research": "logistic-science-pack",
+        "progress": 0.6183111111110358,
+        "steam": 6,
+        "mandatory": 881.8667,
+        "workingFurnaces": 39
+      },
+      "68400": {
+        "tick": 68400,
+        "step": 1345,
+        "iron": 4961,
+        "copper": 1429,
+        "red": 181,
+        "coal": 2606,
+        "drills": 41,
+        "fuel": 19,
+        "installed": 37,
+        "mining": 29,
+        "powered": 37,
+        "gears": 808,
+        "wire": 1604,
+        "circuits": 379,
+        "steel": true,
+        "research": "logistic-science-pack",
+        "progress": 0.8583111111108194,
+        "steam": 8,
+        "mandatory": 971.8667,
+        "workingFurnaces": 31
+      },
+      "72000": {
+        "tick": 72000,
+        "step": 1454,
+        "iron": 5483,
+        "copper": 1688,
+        "red": 190,
+        "coal": 2876,
+        "drills": 51,
+        "fuel": 19,
+        "installed": 41,
+        "mining": 39,
+        "powered": 41,
+        "gears": 887,
+        "wire": 1604,
+        "circuits": 379,
+        "steel": true,
+        "research": "-",
+        "progress": 0,
+        "steam": 8,
+        "mandatory": 625,
+        "workingFurnaces": 40
+      },
+      "75600": {
+        "tick": 75600,
+        "step": 1565,
+        "iron": 6120,
+        "copper": 1966,
+        "red": 190,
+        "coal": 3146,
+        "drills": 51,
+        "fuel": 20,
+        "installed": 51,
+        "mining": 45,
+        "powered": 51,
+        "gears": 969,
+        "wire": 1604,
+        "circuits": 379,
+        "steel": true,
+        "research": "-",
+        "progress": 0,
+        "steam": 8,
+        "mandatory": 625,
+        "workingFurnaces": 50
+      },
+      "79200": {
+        "tick": 79200,
+        "step": 1598,
+        "iron": 6859,
+        "copper": 2173,
+        "red": 196,
+        "coal": 3416,
+        "drills": 51,
+        "fuel": 20,
+        "installed": 51,
+        "mining": 44,
+        "powered": 51,
+        "gears": 969,
+        "wire": 1604,
+        "circuits": 379,
+        "steel": true,
+        "research": "engine",
+        "progress": 0.04405555555555868,
+        "steam": 8,
+        "mandatory": 1091.0833,
+        "workingFurnaces": 47
+      },
+      "82800": {
+        "tick": 82800,
+        "step": 1598,
+        "iron": 7359,
+        "copper": 2194,
+        "red": 208,
+        "coal": 3686,
+        "drills": 51,
+        "fuel": 19,
+        "installed": 51,
+        "mining": 23,
+        "powered": 51,
+        "gears": 969,
+        "wire": 1604,
+        "circuits": 379,
+        "steel": true,
+        "research": "engine",
+        "progress": 0.16405555555557744,
+        "steam": 8,
+        "mandatory": 1271.0833,
+        "workingFurnaces": 17
+      },
+      "86400": {
+        "tick": 86400,
+        "step": 1598,
+        "iron": 7447,
+        "copper": 2194,
+        "red": 220,
+        "coal": 3848,
+        "drills": 51,
+        "fuel": 20,
+        "installed": 51,
+        "mining": 8,
+        "powered": 51,
+        "gears": 969,
+        "wire": 1604,
+        "circuits": 379,
+        "steel": true,
+        "research": "engine",
+        "progress": 0.2840555555555962,
+        "steam": 8,
+        "mandatory": 1451.0833,
+        "workingFurnaces": 0
+      }
+    },
+    "wall": 13.713,
+    "sha": "3145af5ef57e9ebad05355127bc685759047e2532033c3144ba6cd4e616b28ee",
+    "decision": "ed3c7b0f252d784e08f7de6673b3004f98c7d60aec3e9c955109a387a86c9092",
+    "state": "passed",
+    "reason": "",
+    "end": 86400,
+    "status": {
+      "11": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 21,
+          "no_ingredients": 6
+        },
+        "boiler": {
+          "working": 2
+        },
+        "electric-mining-drill": {},
+        "assembling-machine-1": {
+          "working": 6,
+          "full_output": 3
+        }
+      },
+      "12": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 17,
+          "no_ingredients": 10
+        },
+        "boiler": {
+          "working": 2
+        },
+        "electric-mining-drill": {},
+        "assembling-machine-1": {
+          "working": 8,
+          "full_output": 1
+        }
+      },
+      "13": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 29,
+          "no_ingredients": 14
+        },
+        "boiler": {
+          "working": 2
+        },
+        "electric-mining-drill": {
+          "working": 13,
+          "waiting_for_space_in_destination": 1
+        },
+        "assembling-machine-1": {
+          "full_output": 6,
+          "working": 3
+        }
+      },
+      "14": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 28,
+          "no_ingredients": 18
+        },
+        "boiler": {
+          "working": 2
+        },
+        "electric-mining-drill": {
+          "working": 17
+        },
+        "assembling-machine-1": {
+          "full_output": 2,
+          "item_ingredient_shortage": 4,
+          "working": 3
+        }
+      },
+      "15": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 19,
+          "no_fuel": 4,
+          "no_ingredients": 23
+        },
+        "boiler": {
+          "working": 2
+        },
+        "electric-mining-drill": {
+          "working": 16,
+          "waiting_for_space_in_destination": 1
+        },
+        "assembling-machine-1": {
+          "working": 9
+        }
+      },
+      "16": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 15,
+          "no_ingredients": 27,
+          "no_fuel": 4
+        },
+        "boiler": {
+          "working": 2
+        },
+        "electric-mining-drill": {
+          "working": 19,
+          "waiting_for_space_in_destination": 2
+        },
+        "assembling-machine-1": {
+          "working": 5,
+          "full_output": 4
+        }
+      },
+      "17": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 20,
+          "no_ingredients": 15,
+          "no_fuel": 11
+        },
+        "boiler": {
+          "working": 3
+        },
+        "electric-mining-drill": {
+          "working": 12,
+          "waiting_for_space_in_destination": 9
+        },
+        "assembling-machine-1": {
+          "full_output": 2,
+          "item_ingredient_shortage": 4,
+          "working": 3
+        }
+      },
+      "18": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 39,
+          "no_ingredients": 23
+        },
+        "boiler": {
+          "working": 3
+        },
+        "electric-mining-drill": {
+          "working": 32,
+          "waiting_for_space_in_destination": 5
+        },
+        "assembling-machine-1": {
+          "working": 7,
+          "full_output": 2
+        }
+      },
+      "19": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "no_fuel": 7,
+          "no_ingredients": 24,
+          "working": 31
+        },
+        "boiler": {
+          "working": 4
+        },
+        "electric-mining-drill": {
+          "working": 29,
+          "waiting_for_space_in_destination": 8
+        },
+        "assembling-machine-1": {
+          "full_output": 6,
+          "working": 3
+        }
+      },
+      "20": {
+        "lab": {
+          "no_research_in_progress": 3
+        },
+        "stone-furnace": {
+          "working": 40,
+          "no_ingredients": 26
+        },
+        "boiler": {
+          "working": 4
+        },
+        "electric-mining-drill": {
+          "working": 39,
+          "waiting_for_space_in_destination": 2
+        },
+        "assembling-machine-1": {
+          "full_output": 6,
+          "working": 3
+        }
+      },
+      "21": {
+        "lab": {
+          "no_research_in_progress": 3
+        },
+        "stone-furnace": {
+          "working": 50,
+          "no_ingredients": 28
+        },
+        "boiler": {
+          "working": 4
+        },
+        "electric-mining-drill": {
+          "working": 45,
+          "waiting_for_space_in_destination": 6
+        },
+        "assembling-machine-1": {
+          "full_output": 6,
+          "working": 3
+        }
+      },
+      "22": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "working": 47,
+          "no_ingredients": 27,
+          "no_fuel": 3,
+          "full_output": 1
+        },
+        "boiler": {
+          "working": 4
+        },
+        "electric-mining-drill": {
+          "working": 44,
+          "waiting_for_space_in_destination": 7
+        },
+        "assembling-machine-1": {
+          "full_output": 4,
+          "item_ingredient_shortage": 2,
+          "working": 6
+        }
+      },
+      "23": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "no_fuel": 32,
+          "no_ingredients": 27,
+          "full_output": 2,
+          "working": 17
+        },
+        "boiler": {
+          "working": 4
+        },
+        "electric-mining-drill": {
+          "working": 23,
+          "waiting_for_space_in_destination": 28
+        },
+        "assembling-machine-1": {
+          "full_output": 4,
+          "item_ingredient_shortage": 2,
+          "working": 6
+        }
+      },
+      "24": {
+        "lab": {
+          "working": 3
+        },
+        "stone-furnace": {
+          "no_fuel": 49,
+          "no_ingredients": 27,
+          "full_output": 2
+        },
+        "boiler": {
+          "working": 4
+        },
+        "electric-mining-drill": {
+          "working": 8,
+          "waiting_for_space_in_destination": 43
+        },
+        "assembling-machine-1": {
+          "full_output": 4,
+          "item_ingredient_shortage": 2,
+          "working": 6
+        }
+      }
+    }
+  },
+  "firstNew": 994,
+  "lastComplete": 1597,
+  "lastTick": 77199,
+  "inventory": {
+    "transport-belt": 1,
+    "small-electric-pole": 1,
+    "wood": 14,
+    "coal": 141,
+    "iron-ore": 1,
+    "iron-plate": 429,
+    "copper-plate": 71,
+    "iron-gear-wheel": 24,
+    "electronic-circuit": 72,
+    "firearm-magazine": 10
+  },
+  "pending": null,
+  "terminal": {
+    "step": 1597,
+    "why": null,
+    "event": "done",
+    "raw_tick": 77199
+  },
+  "physical": {
+    "small-electric-pole": 37,
+    "iron-chest": 4,
+    "electric-mining-drill": 34,
+    "pipe": 8,
+    "boiler": 2,
+    "burner-inserter": 2,
+    "steam-engine": 4,
+    "stone-furnace": 32,
+    "transport-belt": 35,
+    "inserter": 15,
+    "assembling-machine-1": 3
+  },
+  "transfers": [
+    [
+      994,
+      49849,
+      "extract",
+      "copper-plate",
+      18,
+      18,
+      true
+    ],
+    [
+      995,
+      49883,
+      "extract",
+      "copper-plate",
+      34,
+      34,
+      true
+    ],
+    [
+      996,
+      49917,
+      "extract",
+      "copper-plate",
+      34,
+      34,
+      true
+    ],
+    [
+      997,
+      49951,
+      "extract",
+      "copper-plate",
+      34,
+      34,
+      true
+    ],
+    [
+      998,
+      49985,
+      "extract",
+      "copper-plate",
+      34,
+      34,
+      true
+    ],
+    [
+      999,
+      50019,
+      "extract",
+      "copper-plate",
+      34,
+      34,
+      true
+    ],
+    [
+      1000,
+      50053,
+      "extract",
+      "copper-plate",
+      34,
+      34,
+      true
+    ],
+    [
+      1001,
+      50087,
+      "extract",
+      "copper-plate",
+      34,
+      34,
+      true
+    ],
+    [
+      1003,
+      50261,
+      "extract",
+      "iron-gear-wheel",
+      30,
+      30,
+      true
+    ],
+    [
+      1004,
+      50262,
+      "extract",
+      "iron-gear-wheel",
+      30,
+      30,
+      true
+    ],
+    [
+      1005,
+      50263,
+      "extract",
+      "electronic-circuit",
+      27,
+      27,
+      true
+    ],
+    [
+      1006,
+      50264,
+      "extract",
+      "electronic-circuit",
+      27,
+      27,
+      true
+    ],
+    [
+      1007,
+      50323,
+      "insert",
+      "iron-gear-wheel",
+      12,
+      -12,
+      true
+    ],
+    [
+      1008,
+      50335,
+      "insert",
+      "copper-plate",
+      12,
+      -12,
+      true
+    ],
+    [
+      1009,
+      50347,
+      "insert",
+      "iron-gear-wheel",
+      12,
+      -12,
+      true
+    ],
+    [
+      1010,
+      50359,
+      "insert",
+      "copper-plate",
+      12,
+      -12,
+      true
+    ],
+    [
+      1011,
+      50371,
+      "insert",
+      "iron-gear-wheel",
+      12,
+      -12,
+      true
+    ],
+    [
+      1012,
+      50383,
+      "insert",
+      "copper-plate",
+      12,
+      -12,
+      true
+    ],
+    [
+      1015,
+      50538,
+      "extract",
+      "iron-plate",
+      40,
+      40,
+      true
+    ],
+    [
+      1016,
+      50578,
+      "extract",
+      "iron-plate",
+      40,
+      40,
+      true
+    ],
+    [
+      1017,
+      50618,
+      "extract",
+      "iron-plate",
+      40,
+      40,
+      true
+    ],
+    [
+      1018,
+      50658,
+      "extract",
+      "iron-plate",
+      40,
+      40,
+      true
+    ],
+    [
+      1019,
+      50698,
+      "extract",
+      "iron-plate",
+      40,
+      40,
+      true
+    ],
+    [
+      1020,
+      50738,
+      "extract",
+      "iron-plate",
+      40,
+      40,
+      true
+    ],
+    [
+      1021,
+      50778,
+      "extract",
+      "iron-plate",
+      40,
+      40,
+      true
+    ],
+    [
+      1022,
+      50818,
+      "extract",
+      "iron-plate",
+      40,
+      40,
+      true
+    ],
+    [
+      1023,
+      50820,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1024,
+      50822,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1025,
+      50824,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1026,
+      50826,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1027,
+      50828,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1028,
+      50830,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1029,
+      50832,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1030,
+      50834,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1031,
+      50844,
+      "insert",
+      "coal",
+      1,
+      -1,
+      true
+    ],
+    [
+      1032,
+      50845,
+      "insert",
+      "coal",
+      1,
+      -1,
+      true
+    ],
+    [
+      1037,
+      51151,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1038,
+      51162,
+      "extract",
+      "iron-plate",
+      11,
+      11,
+      true
+    ],
+    [
+      1039,
+      51164,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1040,
+      51169,
+      "extract",
+      "iron-plate",
+      5,
+      5,
+      true
+    ],
+    [
+      1041,
+      51171,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1042,
+      51182,
+      "extract",
+      "iron-plate",
+      11,
+      11,
+      true
+    ],
+    [
+      1043,
+      51184,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1044,
+      51195,
+      "extract",
+      "iron-plate",
+      11,
+      11,
+      true
+    ],
+    [
+      1045,
+      51252,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1046,
+      51260,
+      "extract",
+      "iron-plate",
+      8,
+      8,
+      true
+    ],
+    [
+      1047,
+      51262,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1048,
+      51273,
+      "extract",
+      "iron-plate",
+      11,
+      11,
+      true
+    ],
+    [
+      1049,
+      51275,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1050,
+      51286,
+      "extract",
+      "iron-plate",
+      11,
+      11,
+      true
+    ],
+    [
+      1051,
+      51288,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1052,
+      51297,
+      "extract",
+      "iron-plate",
+      9,
+      9,
+      true
+    ],
+    [
+      1053,
+      51354,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1054,
+      51365,
+      "extract",
+      "iron-plate",
+      11,
+      11,
+      true
+    ],
+    [
+      1055,
+      51367,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1056,
+      51378,
+      "extract",
+      "iron-plate",
+      11,
+      11,
+      true
+    ],
+    [
+      1057,
+      51380,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1058,
+      51390,
+      "extract",
+      "iron-plate",
+      10,
+      10,
+      true
+    ],
+    [
+      1059,
+      51391,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1060,
+      51402,
+      "extract",
+      "iron-plate",
+      11,
+      11,
+      true
+    ],
+    [
+      1062,
+      51858,
+      "extract",
+      "copper-cable",
+      96,
+      96,
+      true
+    ],
+    [
+      1063,
+      51954,
+      "extract",
+      "copper-cable",
+      96,
+      96,
+      true
+    ],
+    [
+      1064,
+      52053,
+      "insert",
+      "copper-plate",
+      99,
+      -99,
+      true
+    ],
+    [
+      1065,
+      52152,
+      "insert",
+      "copper-plate",
+      99,
+      -99,
+      true
+    ],
+    [
+      1066,
+      52248,
+      "insert",
+      "copper-cable",
+      96,
+      -96,
+      true
+    ],
+    [
+      1067,
+      52280,
+      "insert",
+      "iron-plate",
+      32,
+      -32,
+      true
+    ],
+    [
+      1068,
+      52281,
+      "insert",
+      "copper-cable",
+      96,
+      -96,
+      true
+    ],
+    [
+      1069,
+      52313,
+      "insert",
+      "iron-plate",
+      32,
+      -32,
+      true
+    ],
+    [
+      1070,
+      52373,
+      "insert",
+      "iron-plate",
+      60,
+      -60,
+      true
+    ],
+    [
+      1071,
+      52433,
+      "insert",
+      "iron-plate",
+      60,
+      -60,
+      true
+    ],
+    [
+      1072,
+      53177,
+      "extract",
+      "coal",
+      18,
+      18,
+      true
+    ],
+    [
+      1073,
+      53195,
+      "extract",
+      "coal",
+      18,
+      18,
+      true
+    ],
+    [
+      1074,
+      53213,
+      "extract",
+      "coal",
+      18,
+      18,
+      true
+    ],
+    [
+      1075,
+      53231,
+      "extract",
+      "coal",
+      18,
+      18,
+      true
+    ],
+    [
+      1076,
+      53249,
+      "extract",
+      "coal",
+      18,
+      18,
+      true
+    ],
+    [
+      1077,
+      53267,
+      "extract",
+      "coal",
+      18,
+      18,
+      true
+    ],
+    [
+      1078,
+      53285,
+      "extract",
+      "coal",
+      18,
+      18,
+      true
+    ],
+    [
+      1079,
+      53303,
+      "extract",
+      "coal",
+      18,
+      18,
+      true
+    ],
+    [
+      1080,
+      53321,
+      "extract",
+      "coal",
+      18,
+      18,
+      true
+    ],
+    [
+      1081,
+      53339,
+      "extract",
+      "coal",
+      18,
+      18,
+      true
+    ],
+    [
+      1082,
+      54643,
+      "insert",
+      "coal",
+      90,
+      -90,
+      true
+    ],
+    [
+      1083,
+      54645,
+      "insert",
+      "coal",
+      90,
+      -90,
+      true
+    ],
+    [
+      1084,
+      55974,
+      "extract",
+      "stone",
+      45,
+      45,
+      true
+    ],
+    [
+      1085,
+      56019,
+      "extract",
+      "stone",
+      45,
+      45,
+      true
+    ],
+    [
+      1104,
+      56755,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1105,
+      56781,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1106,
+      56807,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1107,
+      56833,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1108,
+      56859,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1109,
+      56885,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1110,
+      56911,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1111,
+      56937,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1112,
+      56963,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1113,
+      56989,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1114,
+      57422,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1115,
+      57458,
+      "extract",
+      "copper-plate",
+      36,
+      36,
+      true
+    ],
+    [
+      1116,
+      57461,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1117,
+      57497,
+      "extract",
+      "copper-plate",
+      36,
+      36,
+      true
+    ],
+    [
+      1118,
+      57500,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1119,
+      57536,
+      "extract",
+      "copper-plate",
+      36,
+      36,
+      true
+    ],
+    [
+      1120,
+      57539,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1121,
+      57575,
+      "extract",
+      "copper-plate",
+      36,
+      36,
+      true
+    ],
+    [
+      1122,
+      57639,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1123,
+      57659,
+      "extract",
+      "copper-plate",
+      20,
+      20,
+      true
+    ],
+    [
+      1124,
+      57662,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1125,
+      57682,
+      "extract",
+      "copper-plate",
+      20,
+      20,
+      true
+    ],
+    [
+      1126,
+      57685,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1127,
+      57705,
+      "extract",
+      "copper-plate",
+      20,
+      20,
+      true
+    ],
+    [
+      1128,
+      57933,
+      "extract",
+      "copper-plate",
+      5,
+      5,
+      true
+    ],
+    [
+      1129,
+      57938,
+      "extract",
+      "copper-plate",
+      5,
+      5,
+      true
+    ],
+    [
+      1130,
+      57943,
+      "extract",
+      "copper-plate",
+      5,
+      5,
+      true
+    ],
+    [
+      1131,
+      57948,
+      "extract",
+      "copper-plate",
+      5,
+      5,
+      true
+    ],
+    [
+      1132,
+      57953,
+      "extract",
+      "copper-plate",
+      5,
+      5,
+      true
+    ],
+    [
+      1133,
+      57958,
+      "extract",
+      "copper-plate",
+      5,
+      5,
+      true
+    ],
+    [
+      1134,
+      57963,
+      "extract",
+      "copper-plate",
+      5,
+      5,
+      true
+    ],
+    [
+      1135,
+      57968,
+      "extract",
+      "copper-plate",
+      5,
+      5,
+      true
+    ],
+    [
+      1136,
+      58168,
+      "extract",
+      "iron-gear-wheel",
+      30,
+      30,
+      true
+    ],
+    [
+      1137,
+      58169,
+      "extract",
+      "iron-gear-wheel",
+      30,
+      30,
+      true
+    ],
+    [
+      1138,
+      58236,
+      "insert",
+      "iron-gear-wheel",
+      20,
+      -20,
+      true
+    ],
+    [
+      1139,
+      58256,
+      "insert",
+      "copper-plate",
+      20,
+      -20,
+      true
+    ],
+    [
+      1140,
+      58276,
+      "insert",
+      "iron-gear-wheel",
+      20,
+      -20,
+      true
+    ],
+    [
+      1141,
+      58296,
+      "insert",
+      "copper-plate",
+      20,
+      -20,
+      true
+    ],
+    [
+      1142,
+      58297,
+      "insert",
+      "iron-gear-wheel",
+      20,
+      -20,
+      true
+    ],
+    [
+      1143,
+      58317,
+      "insert",
+      "copper-plate",
+      20,
+      -20,
+      true
+    ],
+    [
+      1144,
+      58366,
+      "extract",
+      "electronic-circuit",
+      32,
+      32,
+      true
+    ],
+    [
+      1145,
+      58367,
+      "extract",
+      "electronic-circuit",
+      32,
+      32,
+      true
+    ],
+    [
+      1146,
+      58544,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1147,
+      58546,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1148,
+      58548,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1149,
+      58550,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1150,
+      58552,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1151,
+      58554,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1152,
+      58556,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1153,
+      58558,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1154,
+      58561,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1155,
+      58564,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1156,
+      58567,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1157,
+      58570,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1158,
+      58573,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1159,
+      58576,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1160,
+      58579,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1161,
+      58580,
+      "insert",
+      "coal",
+      1,
+      -1,
+      true
+    ],
+    [
+      1162,
+      58581,
+      "insert",
+      "coal",
+      1,
+      -1,
+      true
+    ],
+    [
+      1163,
+      58582,
+      "insert",
+      "coal",
+      1,
+      -1,
+      true
+    ],
+    [
+      1164,
+      58583,
+      "insert",
+      "coal",
+      1,
+      -1,
+      true
+    ],
+    [
+      1165,
+      58584,
+      "insert",
+      "coal",
+      1,
+      -1,
+      true
+    ],
+    [
+      1166,
+      58585,
+      "insert",
+      "coal",
+      1,
+      -1,
+      true
+    ],
+    [
+      1167,
+      58586,
+      "insert",
+      "coal",
+      1,
+      -1,
+      true
+    ],
+    [
+      1168,
+      58588,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1169,
+      58590,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1170,
+      58592,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1171,
+      58594,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1172,
+      58596,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1173,
+      58598,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1174,
+      58600,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1175,
+      58602,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1176,
+      58660,
+      "extract",
+      "iron-plate",
+      58,
+      58,
+      true
+    ],
+    [
+      1177,
+      58718,
+      "extract",
+      "iron-plate",
+      58,
+      58,
+      true
+    ],
+    [
+      1178,
+      58776,
+      "extract",
+      "iron-plate",
+      58,
+      58,
+      true
+    ],
+    [
+      1179,
+      58834,
+      "extract",
+      "iron-plate",
+      58,
+      58,
+      true
+    ],
+    [
+      1180,
+      58892,
+      "extract",
+      "iron-plate",
+      58,
+      58,
+      true
+    ],
+    [
+      1181,
+      58950,
+      "extract",
+      "iron-plate",
+      58,
+      58,
+      true
+    ],
+    [
+      1182,
+      59008,
+      "extract",
+      "iron-plate",
+      58,
+      58,
+      true
+    ],
+    [
+      1196,
+      60322,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1197,
+      60329,
+      "insert",
+      "coal",
+      56,
+      -56,
+      true
+    ],
+    [
+      1200,
+      61260,
+      "extract",
+      "copper-cable",
+      180,
+      180,
+      true
+    ],
+    [
+      1201,
+      61440,
+      "extract",
+      "copper-cable",
+      180,
+      180,
+      true
+    ],
+    [
+      1202,
+      61528,
+      "insert",
+      "copper-plate",
+      88,
+      -88,
+      true
+    ],
+    [
+      1203,
+      61616,
+      "insert",
+      "copper-plate",
+      88,
+      -88,
+      true
+    ],
+    [
+      1204,
+      61796,
+      "insert",
+      "copper-cable",
+      180,
+      -180,
+      true
+    ],
+    [
+      1205,
+      61856,
+      "insert",
+      "iron-plate",
+      60,
+      -60,
+      true
+    ],
+    [
+      1206,
+      61857,
+      "insert",
+      "copper-cable",
+      180,
+      -180,
+      true
+    ],
+    [
+      1207,
+      61917,
+      "insert",
+      "iron-plate",
+      60,
+      -60,
+      true
+    ],
+    [
+      1208,
+      61977,
+      "insert",
+      "iron-plate",
+      60,
+      -60,
+      true
+    ],
+    [
+      1209,
+      62037,
+      "insert",
+      "iron-plate",
+      60,
+      -60,
+      true
+    ],
+    [
+      1220,
+      62802,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1223,
+      62812,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1226,
+      62822,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1229,
+      62832,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1232,
+      62842,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1235,
+      62852,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1237,
+      63001,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1239,
+      63044,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1240,
+      63064,
+      "extract",
+      "iron-plate",
+      20,
+      20,
+      true
+    ],
+    [
+      1241,
+      63067,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1242,
+      63079,
+      "extract",
+      "iron-plate",
+      12,
+      12,
+      true
+    ],
+    [
+      1243,
+      63082,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1244,
+      63102,
+      "extract",
+      "iron-plate",
+      20,
+      20,
+      true
+    ],
+    [
+      1245,
+      63105,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1246,
+      63125,
+      "extract",
+      "iron-plate",
+      20,
+      20,
+      true
+    ],
+    [
+      1247,
+      63183,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1248,
+      63202,
+      "extract",
+      "iron-plate",
+      19,
+      19,
+      true
+    ],
+    [
+      1249,
+      63205,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1250,
+      63225,
+      "extract",
+      "iron-plate",
+      20,
+      20,
+      true
+    ],
+    [
+      1251,
+      63228,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1252,
+      63248,
+      "extract",
+      "iron-plate",
+      20,
+      20,
+      true
+    ],
+    [
+      1253,
+      63251,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1254,
+      63270,
+      "extract",
+      "iron-plate",
+      19,
+      19,
+      true
+    ],
+    [
+      1255,
+      63328,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1256,
+      63349,
+      "extract",
+      "iron-plate",
+      21,
+      21,
+      true
+    ],
+    [
+      1257,
+      63352,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1258,
+      63373,
+      "extract",
+      "iron-plate",
+      21,
+      21,
+      true
+    ],
+    [
+      1259,
+      63376,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1260,
+      63395,
+      "extract",
+      "iron-plate",
+      19,
+      19,
+      true
+    ],
+    [
+      1261,
+      63398,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1262,
+      63419,
+      "extract",
+      "iron-plate",
+      21,
+      21,
+      true
+    ],
+    [
+      1263,
+      63522,
+      "extract",
+      "iron-plate",
+      44,
+      44,
+      true
+    ],
+    [
+      1264,
+      63566,
+      "extract",
+      "iron-plate",
+      44,
+      44,
+      true
+    ],
+    [
+      1265,
+      63610,
+      "extract",
+      "iron-plate",
+      44,
+      44,
+      true
+    ],
+    [
+      1266,
+      63654,
+      "extract",
+      "iron-plate",
+      44,
+      44,
+      true
+    ],
+    [
+      1267,
+      63659,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1268,
+      63662,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1269,
+      63665,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1270,
+      63668,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1271,
+      63669,
+      "insert",
+      "coal",
+      1,
+      -1,
+      true
+    ],
+    [
+      1272,
+      63670,
+      "insert",
+      "coal",
+      1,
+      -1,
+      true
+    ],
+    [
+      1273,
+      63671,
+      "insert",
+      "coal",
+      1,
+      -1,
+      true
+    ],
+    [
+      1274,
+      63672,
+      "insert",
+      "coal",
+      1,
+      -1,
+      true
+    ],
+    [
+      1283,
+      63986,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1286,
+      63996,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1289,
+      64006,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1292,
+      64016,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1295,
+      64026,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1298,
+      64129,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1301,
+      64139,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1304,
+      64211,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1307,
+      64221,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1314,
+      64854,
+      "extract",
+      "stone",
+      40,
+      40,
+      true
+    ],
+    [
+      1315,
+      64894,
+      "extract",
+      "stone",
+      40,
+      40,
+      true
+    ],
+    [
+      1318,
+      65344,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1319,
+      65370,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1320,
+      65396,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1321,
+      65422,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1322,
+      65448,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1323,
+      65474,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1324,
+      65500,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1325,
+      65526,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1326,
+      65552,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1327,
+      65578,
+      "extract",
+      "coal",
+      26,
+      26,
+      true
+    ],
+    [
+      1328,
+      65717,
+      "extract",
+      "coal",
+      125,
+      125,
+      true
+    ],
+    [
+      1329,
+      65744,
+      "extract",
+      "coal",
+      125,
+      125,
+      true
+    ],
+    [
+      1330,
+      67079,
+      "insert",
+      "coal",
+      70,
+      -70,
+      true
+    ],
+    [
+      1331,
+      67100,
+      "insert",
+      "coal",
+      70,
+      -70,
+      true
+    ],
+    [
+      1332,
+      67268,
+      "insert",
+      "coal",
+      70,
+      -70,
+      true
+    ],
+    [
+      1341,
+      67461,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1342,
+      67482,
+      "insert",
+      "coal",
+      70,
+      -70,
+      true
+    ],
+    [
+      1347,
+      68509,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1351,
+      68583,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1355,
+      68656,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1358,
+      68666,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1360,
+      68949,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1361,
+      68972,
+      "extract",
+      "copper-plate",
+      23,
+      23,
+      true
+    ],
+    [
+      1362,
+      68976,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1363,
+      68999,
+      "extract",
+      "copper-plate",
+      23,
+      23,
+      true
+    ],
+    [
+      1364,
+      69003,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1365,
+      69026,
+      "extract",
+      "copper-plate",
+      23,
+      23,
+      true
+    ],
+    [
+      1366,
+      69090,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1367,
+      69113,
+      "extract",
+      "copper-plate",
+      23,
+      23,
+      true
+    ],
+    [
+      1368,
+      69117,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1369,
+      69140,
+      "extract",
+      "copper-plate",
+      23,
+      23,
+      true
+    ],
+    [
+      1370,
+      69144,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1371,
+      69167,
+      "extract",
+      "copper-plate",
+      23,
+      23,
+      true
+    ],
+    [
+      1372,
+      69171,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1373,
+      69194,
+      "extract",
+      "copper-plate",
+      23,
+      23,
+      true
+    ],
+    [
+      1374,
+      69300,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1375,
+      69302,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1376,
+      69305,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1377,
+      69307,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1378,
+      69310,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1379,
+      69312,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1380,
+      69315,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1381,
+      69317,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1382,
+      69320,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1383,
+      69322,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1384,
+      69325,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1385,
+      69327,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1386,
+      69330,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1387,
+      69332,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1388,
+      69335,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1389,
+      69337,
+      "insert",
+      "coal",
+      2,
+      -2,
+      true
+    ],
+    [
+      1390,
+      69537,
+      "extract",
+      "iron-gear-wheel",
+      30,
+      30,
+      true
+    ],
+    [
+      1391,
+      69538,
+      "extract",
+      "iron-gear-wheel",
+      30,
+      30,
+      true
+    ],
+    [
+      1392,
+      69593,
+      "extract",
+      "electronic-circuit",
+      55,
+      55,
+      true
+    ],
+    [
+      1393,
+      69648,
+      "extract",
+      "electronic-circuit",
+      55,
+      55,
+      true
+    ],
+    [
+      1394,
+      69713,
+      "insert",
+      "iron-gear-wheel",
+      18,
+      -18,
+      true
+    ],
+    [
+      1395,
+      69731,
+      "insert",
+      "copper-plate",
+      18,
+      -18,
+      true
+    ],
+    [
+      1396,
+      69749,
+      "insert",
+      "iron-gear-wheel",
+      18,
+      -18,
+      true
+    ],
+    [
+      1397,
+      69767,
+      "insert",
+      "copper-plate",
+      18,
+      -18,
+      true
+    ],
+    [
+      1398,
+      69785,
+      "insert",
+      "iron-gear-wheel",
+      18,
+      -18,
+      true
+    ],
+    [
+      1399,
+      69803,
+      "insert",
+      "copper-plate",
+      18,
+      -18,
+      true
+    ],
+    [
+      1400,
+      69910,
+      "insert",
+      "iron-plate",
+      60,
+      -60,
+      true
+    ],
+    [
+      1401,
+      69970,
+      "insert",
+      "iron-plate",
+      60,
+      -60,
+      true
+    ],
+    [
+      1402,
+      70392,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1403,
+      70416,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1404,
+      70419,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1405,
+      70431,
+      "extract",
+      "iron-plate",
+      12,
+      12,
+      true
+    ],
+    [
+      1406,
+      70434,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1407,
+      70458,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1408,
+      70461,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1409,
+      70485,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1410,
+      70543,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1411,
+      70567,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1412,
+      70570,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1413,
+      70594,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1414,
+      70597,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1415,
+      70621,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1416,
+      70624,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1417,
+      70648,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1418,
+      70706,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1419,
+      70730,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1420,
+      70733,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1421,
+      70757,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1422,
+      70760,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1423,
+      70784,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1424,
+      70787,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1425,
+      70811,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1426,
+      71204,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1427,
+      71207,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1428,
+      71231,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1429,
+      71234,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1430,
+      71258,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1431,
+      71261,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1432,
+      71285,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1433,
+      71288,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1434,
+      71312,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1435,
+      71315,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1436,
+      71339,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1437,
+      71342,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1438,
+      71506,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1439,
+      71509,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1440,
+      71664,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1441,
+      71667,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1442,
+      71691,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1443,
+      71694,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1444,
+      71782,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1445,
+      71785,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1446,
+      71809,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1447,
+      71812,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1448,
+      71930,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1449,
+      71933,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1450,
+      71957,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1451,
+      71960,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1452,
+      71984,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1453,
+      71987,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1454,
+      72011,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1455,
+      72014,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1456,
+      72038,
+      "extract",
+      "iron-plate",
+      24,
+      24,
+      true
+    ],
+    [
+      1457,
+      72041,
+      "insert",
+      "coal",
+      3,
+      -3,
+      true
+    ],
+    [
+      1518,
+      72883,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1521,
+      72893,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1524,
+      72903,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1527,
+      72913,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1530,
+      72923,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1533,
+      72933,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1536,
+      72943,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1539,
+      72953,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1542,
+      72963,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1545,
+      72973,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1548,
+      72983,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1551,
+      72992,
+      "insert",
+      "coal",
+      4,
+      -4,
+      true
+    ],
+    [
+      1553,
+      73917,
+      "extract",
+      "coal",
+      24,
+      24,
+      true
+    ],
+    [
+      1554,
+      73941,
+      "extract",
+      "coal",
+      24,
+      24,
+      true
+    ],
+    [
+      1555,
+      73965,
+      "extract",
+      "coal",
+      24,
+      24,
+      true
+    ],
+    [
+      1556,
+      73989,
+      "extract",
+      "coal",
+      24,
+      24,
+      true
+    ],
+    [
+      1557,
+      74013,
+      "extract",
+      "coal",
+      24,
+      24,
+      true
+    ],
+    [
+      1558,
+      74037,
+      "extract",
+      "coal",
+      24,
+      24,
+      true
+    ],
+    [
+      1559,
+      74061,
+      "extract",
+      "coal",
+      24,
+      24,
+      true
+    ],
+    [
+      1560,
+      74085,
+      "extract",
+      "coal",
+      24,
+      24,
+      true
+    ],
+    [
+      1561,
+      74109,
+      "extract",
+      "coal",
+      24,
+      24,
+      true
+    ],
+    [
+      1562,
+      74133,
+      "extract",
+      "coal",
+      24,
+      24,
+      true
+    ],
+    [
+      1563,
+      74267,
+      "extract",
+      "coal",
+      112,
+      112,
+      true
+    ],
+    [
+      1564,
+      74281,
+      "extract",
+      "coal",
+      112,
+      112,
+      true
+    ],
+    [
+      1565,
+      75742,
+      "insert",
+      "coal",
+      85,
+      -85,
+      true
+    ],
+    [
+      1566,
+      75778,
+      "insert",
+      "coal",
+      85,
+      -85,
+      true
+    ],
+    [
+      1567,
+      75966,
+      "insert",
+      "coal",
+      85,
+      -85,
+      true
+    ],
+    [
+      1568,
+      76172,
+      "insert",
+      "coal",
+      85,
+      -85,
+      true
+    ],
+    [
+      1569,
+      76888,
+      "extract",
+      "iron-gear-wheel",
+      30,
+      30,
+      true
+    ],
+    [
+      1570,
+      76889,
+      "extract",
+      "iron-gear-wheel",
+      30,
+      30,
+      true
+    ],
+    [
+      1571,
+      76950,
+      "insert",
+      "iron-gear-wheel",
+      12,
+      -12,
+      true
+    ],
+    [
+      1572,
+      76962,
+      "insert",
+      "copper-plate",
+      12,
+      -12,
+      true
+    ],
+    [
+      1573,
+      76974,
+      "insert",
+      "iron-gear-wheel",
+      12,
+      -12,
+      true
+    ],
+    [
+      1574,
+      76986,
+      "insert",
+      "copper-plate",
+      12,
+      -12,
+      true
+    ],
+    [
+      1575,
+      76998,
+      "insert",
+      "iron-gear-wheel",
+      12,
+      -12,
+      true
+    ],
+    [
+      1576,
+      77010,
+      "insert",
+      "copper-plate",
+      12,
+      -12,
+      true
+    ],
+    [
+      1584,
+      77077,
+      "insert",
+      "inserter",
+      16,
+      -16,
+      true
+    ],
+    [
+      1585,
+      77093,
+      "insert",
+      "transport-belt",
+      16,
+      -16,
+      true
+    ],
+    [
+      1587,
+      77110,
+      "insert",
+      "inserter",
+      16,
+      -16,
+      true
+    ],
+    [
+      1588,
+      77126,
+      "insert",
+      "transport-belt",
+      16,
+      -16,
+      true
+    ],
+    [
+      1593,
+      77180,
+      "insert",
+      "inserter",
+      16,
+      -16,
+      true
+    ],
+    [
+      1594,
+      77196,
+      "insert",
+      "transport-belt",
+      16,
+      -16,
+      true
+    ]
+  ],
+  "check": []
+}

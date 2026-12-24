@@ -1,0 +1,316 @@
+{
+  "source": "checkpoint-pm9ukts8",
+  "sourceHash": "c3a5c64079602598683ad8d5ced52678acb5da151a3743ef2cb47525a646f219",
+  "sha": "b6162df4745f48f3e92bcd182fac04ea3659193180a58155ab6681a795280be2",
+  "orders": 2564,
+  "adjustments": [
+    {
+      "step": 2374,
+      "site": [
+        34,
+        -87
+      ],
+      "before": 62,
+      "requested": 66,
+      "spaceAdded": 4
+    },
+    {
+      "step": 2376,
+      "site": [
+        24,
+        -77
+      ],
+      "before": 62,
+      "requested": 66,
+      "spaceAdded": 4
+    },
+    {
+      "step": 2378,
+      "site": [
+        29,
+        -77
+      ],
+      "before": 62,
+      "requested": 66,
+      "spaceAdded": 4
+    },
+    {
+      "step": 2380,
+      "site": [
+        31,
+        -85
+      ],
+      "before": 62,
+      "requested": 66,
+      "spaceAdded": 4
+    },
+    {
+      "step": 2382,
+      "site": [
+        31,
+        -83
+      ],
+      "before": 62,
+      "requested": 66,
+      "spaceAdded": 4
+    },
+    {
+      "step": 2384,
+      "site": [
+        26,
+        -81
+      ],
+      "before": 62,
+      "requested": 66,
+      "spaceAdded": 4
+    },
+    {
+      "step": 2386,
+      "site": [
+        37,
+        -82
+      ],
+      "before": 62,
+      "requested": 66,
+      "spaceAdded": 4
+    },
+    {
+      "step": 2412,
+      "site": [
+        55,
+        -87
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 12
+    },
+    {
+      "step": 2414,
+      "site": [
+        55,
+        -84
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 12
+    },
+    {
+      "step": 2416,
+      "site": [
+        55,
+        -81
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 9
+    },
+    {
+      "step": 2418,
+      "site": [
+        55,
+        -78
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 9
+    },
+    {
+      "step": 2420,
+      "site": [
+        55,
+        -75
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 9
+    },
+    {
+      "step": 2422,
+      "site": [
+        55,
+        -72
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 10
+    },
+    {
+      "step": 2424,
+      "site": [
+        55,
+        -69
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 10
+    },
+    {
+      "step": 2426,
+      "site": [
+        55,
+        -66
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 11
+    },
+    {
+      "step": 2428,
+      "site": [
+        55,
+        -63
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 11
+    },
+    {
+      "step": 2430,
+      "site": [
+        46,
+        -63
+      ],
+      "before": 52,
+      "requested": 79,
+      "spaceAdded": 27
+    },
+    {
+      "step": 2432,
+      "site": [
+        49,
+        -63
+      ],
+      "before": 52,
+      "requested": 79,
+      "spaceAdded": 27
+    },
+    {
+      "step": 2434,
+      "site": [
+        47,
+        -61
+      ],
+      "before": 52,
+      "requested": 66,
+      "spaceAdded": 14
+    },
+    {
+      "step": 2436,
+      "site": [
+        47,
+        -58
+      ],
+      "before": 52,
+      "requested": 66,
+      "spaceAdded": 14
+    },
+    {
+      "step": 2438,
+      "site": [
+        37,
+        -79
+      ],
+      "before": 72,
+      "requested": 73,
+      "spaceAdded": 1
+    },
+    {
+      "step": 2440,
+      "site": [
+        37,
+        -76
+      ],
+      "before": 72,
+      "requested": 73,
+      "spaceAdded": 1
+    },
+    {
+      "step": 2442,
+      "site": [
+        37,
+        -73
+      ],
+      "before": 72,
+      "requested": 73,
+      "spaceAdded": 1
+    },
+    {
+      "step": 2444,
+      "site": [
+        37,
+        -70
+      ],
+      "before": 72,
+      "requested": 73,
+      "spaceAdded": 1
+    },
+    {
+      "step": 2446,
+      "site": [
+        37,
+        -67
+      ],
+      "before": 72,
+      "requested": 73,
+      "spaceAdded": 1
+    },
+    {
+      "step": 2448,
+      "site": [
+        37,
+        -64
+      ],
+      "before": 72,
+      "requested": 73,
+      "spaceAdded": 1
+    },
+    {
+      "step": 2450,
+      "site": [
+        37,
+        -61
+      ],
+      "before": 72,
+      "requested": 73,
+      "spaceAdded": 1
+    },
+    {
+      "step": 2452,
+      "site": [
+        37,
+        -58
+      ],
+      "before": 72,
+      "requested": 73,
+      "spaceAdded": 1
+    }
+  ],
+  "slots": [
+    79,
+    2561
+  ],
+  "extraIronUnspent": 226,
+  "addedRoom": 211,
+  "meanLimit": 91024,
+  "neededFrom12": 1511,
+  "oldMax": 19820,
+  "newMax": 20031,
+  "copperLimit": 6608,
+  "exampleFailureDespiteMeetingMean": {
+    "mean": 91024.0,
+    "meanLimit": 91024,
+    "optimisticPlates": 1500,
+    "required": 1511,
+    "headroom": -11,
+    "passesNecessary": false
+  },
+  "exampleJustEnough": {
+    "mean": 91024.0,
+    "meanLimit": 91024,
+    "optimisticPlates": 1511,
+    "required": 1511,
+    "headroom": 0,
+    "passesNecessary": true
+  },
+  "disposition": "Offline only. Native trial, activation times, reachability, every late output, 300 gear and 156 inserter withdrawals and four new labs remain unverified. To reject a late activation schedule compute each full 192-tick cycle separately. A passing ceiling cannot establish actual output."
+}

@@ -1,0 +1,1322 @@
+{
+  "source": "checkpoint-pm9ukts8",
+  "sourceHash": "c3a5c64079602598683ad8d5ced52678acb5da151a3743ef2cb47525a646f219",
+  "sha": "b6162df4745f48f3e92bcd182fac04ea3659193180a58155ab6681a795280be2",
+  "orders": 2564,
+  "adjustments": [
+    {
+      "step": 2374,
+      "site": [
+        34,
+        -87
+      ],
+      "before": 62,
+      "requested": 66,
+      "spaceAdded": 4
+    },
+    {
+      "step": 2376,
+      "site": [
+        24,
+        -77
+      ],
+      "before": 62,
+      "requested": 66,
+      "spaceAdded": 4
+    },
+    {
+      "step": 2378,
+      "site": [
+        29,
+        -77
+      ],
+      "before": 62,
+      "requested": 66,
+      "spaceAdded": 4
+    },
+    {
+      "step": 2380,
+      "site": [
+        31,
+        -85
+      ],
+      "before": 62,
+      "requested": 66,
+      "spaceAdded": 4
+    },
+    {
+      "step": 2382,
+      "site": [
+        31,
+        -83
+      ],
+      "before": 62,
+      "requested": 66,
+      "spaceAdded": 4
+    },
+    {
+      "step": 2384,
+      "site": [
+        26,
+        -81
+      ],
+      "before": 62,
+      "requested": 66,
+      "spaceAdded": 4
+    },
+    {
+      "step": 2386,
+      "site": [
+        37,
+        -82
+      ],
+      "before": 62,
+      "requested": 66,
+      "spaceAdded": 4
+    },
+    {
+      "step": 2412,
+      "site": [
+        55,
+        -87
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 12
+    },
+    {
+      "step": 2414,
+      "site": [
+        55,
+        -84
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 12
+    },
+    {
+      "step": 2416,
+      "site": [
+        55,
+        -81
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 9
+    },
+    {
+      "step": 2418,
+      "site": [
+        55,
+        -78
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 9
+    },
+    {
+      "step": 2420,
+      "site": [
+        55,
+        -75
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 9
+    },
+    {
+      "step": 2422,
+      "site": [
+        55,
+        -72
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 10
+    },
+    {
+      "step": 2424,
+      "site": [
+        55,
+        -69
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 10
+    },
+    {
+      "step": 2426,
+      "site": [
+        55,
+        -66
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 11
+    },
+    {
+      "step": 2428,
+      "site": [
+        55,
+        -63
+      ],
+      "before": 52,
+      "requested": 64,
+      "spaceAdded": 11
+    },
+    {
+      "step": 2430,
+      "site": [
+        46,
+        -63
+      ],
+      "before": 52,
+      "requested": 79,
+      "spaceAdded": 27
+    },
+    {
+      "step": 2432,
+      "site": [
+        49,
+        -63
+      ],
+      "before": 52,
+      "requested": 79,
+      "spaceAdded": 27
+    },
+    {
+      "step": 2434,
+      "site": [
+        47,
+        -61
+      ],
+      "before": 52,
+      "requested": 66,
+      "spaceAdded": 14
+    },
+    {
+      "step": 2436,
+      "site": [
+        47,
+        -58
+      ],
+      "before": 52,
+      "requested": 66,
+      "spaceAdded": 14
+    },
+    {
+      "step": 2438,
+      "site": [
+        37,
+        -79
+      ],
+      "before": 72,
+      "requested": 73,
+      "spaceAdded": 1
+    },
+    {
+      "step": 2440,
+      "site": [
+        37,
+        -76
+      ],
+      "before": 72,
+      "requested": 73,
+      "spaceAdded": 1
+    },
+    {
+      "step": 2442,
+      "site": [
+        37,
+        -73
+      ],
+      "before": 72,
+      "requested": 73,
+      "spaceAdded": 1
+    },
+    {
+      "step": 2444,
+      "site": [
+        37,
+        -70
+      ],
+      "before": 72,
+      "requested": 73,
+      "spaceAdded": 1
+    },
+    {
+      "step": 2446,
+      "site": [
+        37,
+        -67
+      ],
+      "before": 72,
+      "requested": 73,
+      "spaceAdded": 1
+    },
+    {
+      "step": 2448,
+      "site": [
+        37,
+        -64
+      ],
+      "before": 72,
+      "requested": 73,
+      "spaceAdded": 1
+    },
+    {
+      "step": 2450,
+      "site": [
+        37,
+        -61
+      ],
+      "before": 72,
+      "requested": 73,
+      "spaceAdded": 1
+    },
+    {
+      "step": 2452,
+      "site": [
+        37,
+        -58
+      ],
+      "before": 72,
+      "requested": 73,
+      "spaceAdded": 1
+    }
+  ],
+  "slots": [
+    79,
+    2561
+  ],
+  "extraIronUnspent": 226,
+  "addedRoom": 211,
+  "meanLimit": 91024,
+  "neededFrom12": 1511,
+  "oldMax": 19820,
+  "newMax": 20031,
+  "copperLimit": 6608,
+  "exampleFailureDespiteMeetingMean": {
+    "mean": 91024.0,
+    "meanLimit": 91024,
+    "optimisticPlates": 1500,
+    "required": 1511,
+    "headroom": -11,
+    "passesNecessary": false
+  },
+  "exampleJustEnough": {
+    "mean": 91024.0,
+    "meanLimit": 91024,
+    "optimisticPlates": 1511,
+    "required": 1511,
+    "headroom": 0,
+    "passesNecessary": true
+  },
+  "disposition": "Offline only. Native trial, activation times, reachability, every late output, 300 gear and 156 inserter withdrawals and four new labs remain unverified. To reject a late activation schedule compute each full 192-tick cycle separately. A passing ceiling cannot establish actual output.",
+  "spans": {
+    "north": [
+      1387,
+      1393
+    ],
+    "drills": [
+      1394,
+      1395
+    ],
+    "splitEC": [
+      1396,
+      1410
+    ],
+    "copper10": [
+      1411,
+      1450
+    ],
+    "stone": [
+      1451,
+      1454
+    ],
+    "coal": [
+      1455,
+      1466
+    ],
+    "steam0": [
+      1467,
+      1477
+    ],
+    "oldCu": [
+      1478,
+      1493
+    ],
+    "extraEC": [
+      1494,
+      1496
+    ],
+    "oldFe": [
+      1497,
+      1534
+    ],
+    "northCoal": [
+      1535,
+      1541
+    ],
+    "x37": [
+      1542,
+      1557
+    ],
+    "red": [
+      1558,
+      1568
+    ],
+    "spine": [
+      1569,
+      1572
+    ],
+    "new10": [
+      1573,
+      1604
+    ],
+    "steam": [
+      1605,
+      1626
+    ],
+    "east": [
+      1627,
+      1658
+    ],
+    "new20": [
+      1659,
+      1691
+    ],
+    "gear": [
+      1692,
+      1720
+    ],
+    "replenish": [
+      1721,
+      1837
+    ],
+    "steamCapital": [
+      1838,
+      1843
+    ],
+    "capital": [
+      1844,
+      1848
+    ],
+    "firstClear": [
+      1849,
+      1868
+    ],
+    "service": [
+      1869,
+      2000
+    ],
+    "arm": [
+      2001,
+      2022
+    ],
+    "steam5": [
+      2023,
+      2033
+    ],
+    "lab": [
+      2034,
+      2104
+    ],
+    "west": [
+      2105,
+      2155
+    ],
+    "takeNew": [
+      2156,
+      2195
+    ],
+    "more": [
+      2196,
+      2270
+    ],
+    "reload": [
+      2271,
+      2282
+    ],
+    "takeAgain": [
+      2283,
+      2322
+    ],
+    "stoke": [
+      2323,
+      2452
+    ],
+    "final": [
+      2453,
+      2563
+    ]
+  },
+  "tag": "zs124-hotore",
+  "control": "checkpoint-pm9ukts8",
+  "firstDiff": 1893,
+  "matchedTick": 88078,
+  "price": {
+    "maximumSlots": [
+      79,
+      2561
+    ],
+    "unspentOutput": {
+      "iron-plate": 5280,
+      "copper-plate": 592
+    },
+    "chargedWithdrawals": {
+      "iron-plate": 2609,
+      "electronic-circuit": 292,
+      "copper-plate": 992,
+      "stone": 156,
+      "coal": 3331,
+      "iron-gear-wheel": 400,
+      "inserter": 156
+    },
+    "deposits": {
+      "coal": 3371,
+      "iron-gear-wheel": 393,
+      "copper-plate": 237,
+      "inserter": 204,
+      "transport-belt": 204,
+      "iron-plate": 756,
+      "electronic-circuit": 156
+    },
+    "hand": [
+      [
+        1394,
+        "iron-gear-wheel",
+        98,
+        49.0
+      ],
+      [
+        1394,
+        "electric-mining-drill",
+        20,
+        40
+      ],
+      [
+        1395,
+        "iron-gear-wheel",
+        57,
+        28.5
+      ],
+      [
+        1453,
+        "stone-furnace",
+        20,
+        10.0
+      ],
+      [
+        1454,
+        "small-electric-pole",
+        3,
+        1.5
+      ],
+      [
+        1566,
+        "iron-gear-wheel",
+        10,
+        5.0
+      ],
+      [
+        1567,
+        "small-electric-pole",
+        4,
+        2.0
+      ],
+      [
+        1568,
+        "stone-furnace",
+        4,
+        2.0
+      ],
+      [
+        1619,
+        "electric-mining-drill",
+        4,
+        8
+      ],
+      [
+        1620,
+        "assembling-machine-1",
+        3,
+        1.5
+      ],
+      [
+        1621,
+        "inserter",
+        51,
+        25.5
+      ],
+      [
+        1622,
+        "transport-belt",
+        24,
+        12.0
+      ],
+      [
+        1645,
+        "iron-gear-wheel",
+        48,
+        24.0
+      ],
+      [
+        1721,
+        "iron-gear-wheel",
+        79,
+        39.5
+      ],
+      [
+        1722,
+        "small-electric-pole",
+        3,
+        1.5
+      ],
+      [
+        1725,
+        "stone-furnace",
+        12,
+        6.0
+      ],
+      [
+        1758,
+        "transport-belt",
+        17,
+        8.5
+      ],
+      [
+        1759,
+        "electric-mining-drill",
+        10,
+        20
+      ],
+      [
+        1760,
+        "inserter",
+        12,
+        6.0
+      ],
+      [
+        1838,
+        "stone-furnace",
+        1,
+        0.5
+      ],
+      [
+        1839,
+        "pipe",
+        4,
+        2.0
+      ],
+      [
+        1839,
+        "boiler",
+        1,
+        0.5
+      ],
+      [
+        1840,
+        "iron-gear-wheel",
+        16,
+        8.0
+      ],
+      [
+        1840,
+        "pipe",
+        10,
+        5.0
+      ],
+      [
+        1840,
+        "steam-engine",
+        2,
+        1.0
+      ],
+      [
+        1841,
+        "iron-chest",
+        1,
+        0.5
+      ],
+      [
+        1842,
+        "iron-gear-wheel",
+        1,
+        0.5
+      ],
+      [
+        1842,
+        "burner-inserter",
+        1,
+        0.5
+      ],
+      [
+        1843,
+        "pipe",
+        4,
+        2.0
+      ],
+      [
+        1844,
+        "iron-gear-wheel",
+        10,
+        5.0
+      ],
+      [
+        1844,
+        "assembling-machine-1",
+        2,
+        1.0
+      ],
+      [
+        1845,
+        "small-electric-pole",
+        1,
+        0.5
+      ],
+      [
+        1846,
+        "iron-gear-wheel",
+        40,
+        20.0
+      ],
+      [
+        1846,
+        "assembling-machine-1",
+        8,
+        4.0
+      ],
+      [
+        1847,
+        "iron-gear-wheel",
+        8,
+        4.0
+      ],
+      [
+        1847,
+        "inserter",
+        8,
+        4.0
+      ],
+      [
+        1848,
+        "small-electric-pole",
+        3,
+        1.5
+      ],
+      [
+        2006,
+        "iron-gear-wheel",
+        40,
+        20.0
+      ],
+      [
+        2006,
+        "iron-gear-wheel",
+        8,
+        4.0
+      ],
+      [
+        2006,
+        "transport-belt",
+        8,
+        4.0
+      ],
+      [
+        2006,
+        "lab",
+        4,
+        8
+      ],
+      [
+        2017,
+        "transport-belt",
+        25,
+        12.5
+      ],
+      [
+        2018,
+        "iron-gear-wheel",
+        7,
+        3.5
+      ],
+      [
+        2103,
+        "transport-belt",
+        25,
+        12.5
+      ],
+      [
+        2104,
+        "iron-gear-wheel",
+        25,
+        12.5
+      ],
+      [
+        2234,
+        "transport-belt",
+        28,
+        14.0
+      ],
+      [
+        2235,
+        "iron-gear-wheel",
+        34,
+        17.0
+      ]
+    ],
+    "handSeconds": 459.0,
+    "ledger": {
+      "north": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 10,
+        "stone-furnace": 10,
+        "wood": 14,
+        "coal": 40,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 636,
+        "copper-plate": 10,
+        "iron-gear-wheel": 2,
+        "copper-cable": 81,
+        "electronic-circuit": 122,
+        "firearm-magazine": 10
+      },
+      "drills": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 30,
+        "stone-furnace": 10,
+        "wood": 14,
+        "coal": 40,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 10,
+        "iron-gear-wheel": 57,
+        "copper-cable": 81,
+        "electronic-circuit": 62,
+        "firearm-magazine": 10
+      },
+      "splitEC": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 30,
+        "stone-furnace": 10,
+        "wood": 14,
+        "coal": 40,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 10,
+        "iron-gear-wheel": 57,
+        "copper-cable": 81,
+        "electronic-circuit": 182,
+        "firearm-magazine": 10
+      },
+      "copper10": {
+        "transport-belt": 1,
+        "small-electric-pole": 1,
+        "electric-mining-drill": 20,
+        "wood": 14,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 81,
+        "electronic-circuit": 182,
+        "firearm-magazine": 10
+      },
+      "stone": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 20,
+        "stone-furnace": 20,
+        "wood": 11,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 75,
+        "electronic-circuit": 182,
+        "firearm-magazine": 10
+      },
+      "coal": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 20,
+        "stone-furnace": 20,
+        "wood": 11,
+        "coal": 704,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 75,
+        "electronic-circuit": 182,
+        "firearm-magazine": 10
+      },
+      "steam0": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 20,
+        "stone-furnace": 20,
+        "wood": 11,
+        "coal": 520,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 75,
+        "electronic-circuit": 182,
+        "firearm-magazine": 10
+      },
+      "oldCu": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 20,
+        "stone-furnace": 20,
+        "wood": 11,
+        "coal": 496,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 75,
+        "electronic-circuit": 182,
+        "firearm-magazine": 10
+      },
+      "extraEC": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 20,
+        "stone-furnace": 20,
+        "wood": 11,
+        "coal": 496,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 75,
+        "electronic-circuit": 242,
+        "firearm-magazine": 10
+      },
+      "oldFe": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 20,
+        "stone-furnace": 20,
+        "wood": 11,
+        "coal": 409,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 75,
+        "electronic-circuit": 242,
+        "firearm-magazine": 10
+      },
+      "northCoal": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 20,
+        "stone-furnace": 20,
+        "wood": 11,
+        "coal": 388,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 126,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 75,
+        "electronic-circuit": 242,
+        "firearm-magazine": 10
+      },
+      "x37": {
+        "transport-belt": 1,
+        "small-electric-pole": 7,
+        "electric-mining-drill": 20,
+        "stone-furnace": 20,
+        "wood": 11,
+        "coal": 324,
+        "stone": 31,
+        "iron-ore": 1,
+        "iron-plate": 430,
+        "copper-plate": 58,
+        "iron-gear-wheel": 57,
+        "copper-cable": 75,
+        "electronic-circuit": 242,
+        "firearm-magazine": 10
+      },
+      "red": {
+        "transport-belt": 1,
+        "small-electric-pole": 15,
+        "electric-mining-drill": 20,
+        "stone-furnace": 24,
+        "wood": 7,
+        "coal": 324,
+        "stone": 11,
+        "iron-ore": 1,
+        "iron-plate": 410,
+        "copper-plate": 1,
+        "iron-gear-wheel": 110,
+        "copper-cable": 67,
+        "electronic-circuit": 242,
+        "firearm-magazine": 10
+      },
+      "spine": {
+        "transport-belt": 1,
+        "small-electric-pole": 11,
+        "electric-mining-drill": 20,
+        "stone-furnace": 24,
+        "wood": 7,
+        "coal": 324,
+        "stone": 11,
+        "iron-ore": 1,
+        "iron-plate": 410,
+        "copper-plate": 1,
+        "iron-gear-wheel": 110,
+        "copper-cable": 67,
+        "electronic-circuit": 242,
+        "firearm-magazine": 10
+      },
+      "new10": {
+        "transport-belt": 1,
+        "small-electric-pole": 9,
+        "electric-mining-drill": 10,
+        "stone-furnace": 14,
+        "wood": 7,
+        "coal": 234,
+        "stone": 11,
+        "iron-ore": 1,
+        "iron-plate": 410,
+        "copper-plate": 1,
+        "iron-gear-wheel": 110,
+        "copper-cable": 67,
+        "electronic-circuit": 242,
+        "firearm-magazine": 10
+      },
+      "steam": {
+        "transport-belt": 49,
+        "small-electric-pole": 9,
+        "electric-mining-drill": 14,
+        "stone-furnace": 14,
+        "wood": 7,
+        "coal": 276,
+        "stone": 11,
+        "iron-ore": 1,
+        "iron-plate": 268,
+        "copper-plate": 49,
+        "copper-cable": 67,
+        "electronic-circuit": 170,
+        "firearm-magazine": 10,
+        "assembling-machine-1": 3,
+        "inserter": 51
+      },
+      "east": {
+        "transport-belt": 49,
+        "small-electric-pole": 8,
+        "electric-mining-drill": 10,
+        "stone-furnace": 10,
+        "wood": 7,
+        "coal": 215,
+        "stone": 11,
+        "iron-ore": 1,
+        "iron-plate": 564,
+        "copper-plate": 49,
+        "iron-gear-wheel": 48,
+        "copper-cable": 67,
+        "electronic-circuit": 170,
+        "firearm-magazine": 10,
+        "assembling-machine-1": 3,
+        "inserter": 51
+      },
+      "new20": {
+        "transport-belt": 49,
+        "small-electric-pole": 5,
+        "wood": 7,
+        "coal": 135,
+        "stone": 11,
+        "iron-ore": 1,
+        "iron-plate": 564,
+        "copper-plate": 49,
+        "iron-gear-wheel": 48,
+        "copper-cable": 67,
+        "electronic-circuit": 170,
+        "firearm-magazine": 10,
+        "assembling-machine-1": 3,
+        "inserter": 51
+      },
+      "gear": {
+        "transport-belt": 1,
+        "small-electric-pole": 3,
+        "wood": 7,
+        "coal": 135,
+        "stone": 11,
+        "iron-ore": 1,
+        "iron-plate": 364,
+        "copper-plate": 1,
+        "copper-cable": 67,
+        "electronic-circuit": 170,
+        "firearm-magazine": 10
+      },
+      "replenish": {
+        "transport-belt": 35,
+        "small-electric-pole": 9,
+        "electric-mining-drill": 10,
+        "stone-furnace": 12,
+        "wood": 4,
+        "coal": 549,
+        "stone": 7,
+        "iron-ore": 1,
+        "iron-plate": 821,
+        "copper-plate": 497,
+        "copper-cable": 61,
+        "electronic-circuit": 128,
+        "firearm-magazine": 10,
+        "inserter": 12
+      },
+      "steamCapital": {
+        "transport-belt": 35,
+        "small-electric-pole": 9,
+        "electric-mining-drill": 10,
+        "stone-furnace": 12,
+        "wood": 4,
+        "coal": 549,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 740,
+        "copper-plate": 497,
+        "copper-cable": 61,
+        "electronic-circuit": 128,
+        "firearm-magazine": 10,
+        "inserter": 12,
+        "pipe": 4,
+        "boiler": 1,
+        "steam-engine": 2,
+        "iron-chest": 1,
+        "burner-inserter": 1
+      },
+      "capital": {
+        "transport-belt": 35,
+        "small-electric-pole": 17,
+        "electric-mining-drill": 10,
+        "stone-furnace": 12,
+        "coal": 549,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 526,
+        "copper-plate": 497,
+        "copper-cable": 53,
+        "electronic-circuit": 90,
+        "firearm-magazine": 10,
+        "assembling-machine-1": 10,
+        "inserter": 20,
+        "pipe": 4,
+        "boiler": 1,
+        "steam-engine": 2,
+        "iron-chest": 1,
+        "burner-inserter": 1
+      },
+      "firstClear": {
+        "transport-belt": 35,
+        "small-electric-pole": 17,
+        "electric-mining-drill": 10,
+        "stone-furnace": 12,
+        "coal": 549,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 526,
+        "copper-plate": 497,
+        "copper-cable": 53,
+        "electronic-circuit": 90,
+        "firearm-magazine": 10,
+        "assembling-machine-1": 10,
+        "inserter": 20,
+        "pipe": 4,
+        "boiler": 1,
+        "steam-engine": 2,
+        "iron-chest": 1,
+        "burner-inserter": 1
+      },
+      "service": {
+        "small-electric-pole": 10,
+        "coal": 306,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 1380,
+        "copper-plate": 497,
+        "copper-cable": 53,
+        "electronic-circuit": 202,
+        "firearm-magazine": 10,
+        "assembling-machine-1": 10,
+        "inserter": 8,
+        "pipe": 4,
+        "boiler": 1,
+        "steam-engine": 2,
+        "iron-chest": 1,
+        "burner-inserter": 1
+      },
+      "arm": {
+        "transport-belt": 50,
+        "small-electric-pole": 9,
+        "coal": 66,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 987,
+        "copper-plate": 497,
+        "iron-gear-wheel": 32,
+        "copper-cable": 53,
+        "electronic-circuit": 112,
+        "firearm-magazine": 10,
+        "assembling-machine-1": 8,
+        "inserter": 8,
+        "pipe": 4,
+        "boiler": 1,
+        "steam-engine": 2,
+        "iron-chest": 1,
+        "burner-inserter": 1,
+        "lab": 4
+      },
+      "steam5": {
+        "transport-belt": 50,
+        "small-electric-pole": 9,
+        "coal": 2,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 987,
+        "copper-plate": 497,
+        "iron-gear-wheel": 32,
+        "copper-cable": 53,
+        "electronic-circuit": 112,
+        "firearm-magazine": 10,
+        "assembling-machine-1": 8,
+        "inserter": 8,
+        "lab": 4
+      },
+      "lab": {
+        "transport-belt": 50,
+        "small-electric-pole": 2,
+        "coal": 2,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 662,
+        "copper-plate": 465,
+        "iron-gear-wheel": 50,
+        "copper-cable": 53,
+        "electronic-circuit": 62,
+        "firearm-magazine": 10
+      },
+      "west": {
+        "transport-belt": 50,
+        "small-electric-pole": 2,
+        "coal": 426,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 662,
+        "copper-plate": 865,
+        "iron-gear-wheel": 50,
+        "copper-cable": 53,
+        "electronic-circuit": 62,
+        "firearm-magazine": 10
+      },
+      "takeNew": {
+        "transport-belt": 50,
+        "small-electric-pole": 2,
+        "coal": 336,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 662,
+        "copper-plate": 865,
+        "iron-gear-wheel": 50,
+        "copper-cable": 53,
+        "electronic-circuit": 62,
+        "firearm-magazine": 10
+      },
+      "more": {
+        "small-electric-pole": 2,
+        "coal": 26,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 510,
+        "copper-plate": 765,
+        "copper-cable": 53,
+        "electronic-circuit": 6,
+        "firearm-magazine": 10
+      },
+      "reload": {
+        "small-electric-pole": 2,
+        "coal": 536,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 510,
+        "copper-plate": 765,
+        "copper-cable": 53,
+        "electronic-circuit": 6,
+        "firearm-magazine": 10
+      },
+      "takeAgain": {
+        "small-electric-pole": 2,
+        "coal": 476,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 510,
+        "copper-plate": 765,
+        "copper-cable": 53,
+        "electronic-circuit": 6,
+        "firearm-magazine": 10
+      },
+      "stoke": {
+        "small-electric-pole": 2,
+        "coal": 49,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 510,
+        "copper-plate": 765,
+        "copper-cable": 53,
+        "electronic-circuit": 6,
+        "firearm-magazine": 10
+      },
+      "final": {
+        "small-electric-pole": 2,
+        "stone": 2,
+        "iron-ore": 1,
+        "iron-plate": 510,
+        "copper-plate": 765,
+        "copper-cable": 53,
+        "electronic-circuit": 6,
+        "firearm-magazine": 10
+      }
+    },
+    "conditionalClosingBag": {
+      "small-electric-pole": 2,
+      "stone": 2,
+      "iron-ore": 1,
+      "iron-plate": 510,
+      "copper-plate": 765,
+      "copper-cable": 53,
+      "electronic-circuit": 6,
+      "firearm-magazine": 10
+    }
+  },
+  "terminalIfPaid": {
+    "small-electric-pole": 2,
+    "stone": 2,
+    "iron-ore": 1,
+    "iron-plate": 5790,
+    "copper-plate": 1357,
+    "copper-cable": 53,
+    "electronic-circuit": 6,
+    "firearm-magazine": 10
+  },
+  "prediction": "Require the drill to place. Record all twelve furnace build, fuel, feed and productive clocks as observable. Screen 1511 plates with whole cycles, mean start by 91024. Verify 400 gear and 156 arm receipts, 120 circuits by 72000 plus 60 more, 19850 iron and 6468 copper by 32, compare required lab seconds vs Nearbank 4059.983 and Stoke. Stop on unpaid requests. No extension."
+}

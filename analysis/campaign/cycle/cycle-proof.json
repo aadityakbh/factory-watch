@@ -1,0 +1,9108 @@
+{
+  "targetBeat": 426719,
+  "absoluteLimit": 540000,
+  "autonomousVictory": false,
+  "integration": {
+    "tag": "zs124-hotweave",
+    "source90": "e07bbe9e0e48622d52ec03815e2c23e9280df049fd385d63ecb79c0fc6f038c4",
+    "sha": "66fa143569afcd264339b26e521a9930e4cb6aa9a7f2a82b7a05b2cc5d5dfb7d",
+    "orders": 2535,
+    "firstChange": 1387,
+    "matchedThrough": 63037,
+    "conservativeLateSlots": 77,
+    "capacity": {
+      "furnaces": [
+        79,
+        25
+      ],
+      "minimumPlates24": [
+        8000,
+        2718
+      ],
+      "fullDutyOnly": true
+    }
+  },
+  "trialCount": 1,
+  "trials": [
+    {
+      "id": "checkpoint-jjfy1gkn",
+      "label": "zs90-nearbank",
+      "state": "passed",
+      "wall": 78.351,
+      "reason": "",
+      "last": 353960,
+      "paid": {},
+      "total": 0,
+      "payments": [],
+      "byDeadline": false,
+      "sha256": "17e391f622cb1ea7360e3b7df79eb77a0f3583eba6ef018b4de6465c66849671",
+      "dry": [
+        64800
+      ],
+      "samples": {
+        "54000": {
+          "iron": 3963,
+          "copper": 1188,
+          "circuits": 253,
+          "red": 74,
+          "installed": 37,
+          "mining": 37,
+          "mandatory": 295.0,
+          "workingFurnaces": 41,
+          "dryFurnaces": 0
+        },
+        "57600": {
+          "iron": 4554,
+          "copper": 1279,
+          "circuits": 369,
+          "red": 89,
+          "installed": 37,
+          "mining": 34,
+          "mandatory": 386.95,
+          "workingFurnaces": 24,
+          "dryFurnaces": 7
+        },
+        "61200": {
+          "iron": 4994,
+          "copper": 1491,
+          "circuits": 369,
+          "red": 101,
+          "installed": 51,
+          "mining": 49,
+          "mandatory": 566.95,
+          "workingFurnaces": 43,
+          "dryFurnaces": 0
+        },
+        "64800": {
+          "iron": 5744,
+          "copper": 1789,
+          "circuits": 443,
+          "red": 116,
+          "installed": 51,
+          "mining": 44,
+          "mandatory": 650.0,
+          "workingFurnaces": 59,
+          "dryFurnaces": 0
+        },
+        "68400": {
+          "iron": 6434,
+          "copper": 2038,
+          "circuits": 481,
+          "red": 137,
+          "installed": 61,
+          "mining": 50,
+          "mandatory": 753.45,
+          "workingFurnaces": 55,
+          "dryFurnaces": 0
+        },
+        "72000": {
+          "iron": 7401,
+          "copper": 2352,
+          "circuits": 545,
+          "red": 155,
+          "installed": 61,
+          "mining": 49,
+          "mandatory": 843.45,
+          "workingFurnaces": 70,
+          "dryFurnaces": 0
+        },
+        "75600": {
+          "iron": 8401,
+          "copper": 2657,
+          "circuits": 545,
+          "red": 173,
+          "installed": 61,
+          "mining": 52,
+          "mandatory": 933.4,
+          "workingFurnaces": 65,
+          "dryFurnaces": 3
+        },
+        "79200": {
+          "iron": 8995,
+          "copper": 2966,
+          "circuits": 599,
+          "red": 191,
+          "installed": 61,
+          "mining": 30,
+          "mandatory": 1023.4,
+          "workingFurnaces": 54,
+          "dryFurnaces": 24
+        },
+        "82800": {
+          "iron": 9893,
+          "copper": 3399,
+          "circuits": 702,
+          "red": 191,
+          "installed": 61,
+          "mining": 49,
+          "mandatory": 1031.033,
+          "workingFurnaces": 78,
+          "dryFurnaces": 4
+        },
+        "86400": {
+          "iron": 10882,
+          "copper": 3758,
+          "circuits": 896,
+          "red": 211,
+          "installed": 61,
+          "mining": 28,
+          "mandatory": 1326.117,
+          "workingFurnaces": 68,
+          "dryFurnaces": 4
+        },
+        "90000": {
+          "iron": 11653,
+          "copper": 4004,
+          "circuits": 998,
+          "red": 231,
+          "installed": 65,
+          "mining": 39,
+          "mandatory": 1626.117,
+          "workingFurnaces": 53,
+          "dryFurnaces": 12
+        },
+        "93600": {
+          "iron": 12469,
+          "copper": 4412,
+          "circuits": 1103,
+          "red": 251,
+          "installed": 85,
+          "mining": 72,
+          "mandatory": 1926.117,
+          "workingFurnaces": 109,
+          "dryFurnaces": 0
+        },
+        "97200": {
+          "iron": 13878,
+          "copper": 4853,
+          "circuits": 1240,
+          "red": 271,
+          "installed": 85,
+          "mining": 76,
+          "mandatory": 2226.044,
+          "workingFurnaces": 106,
+          "dryFurnaces": 0
+        },
+        "100800": {
+          "iron": 15100,
+          "copper": 5105,
+          "circuits": 1464,
+          "red": 291,
+          "installed": 85,
+          "mining": 49,
+          "mandatory": 2525.567,
+          "workingFurnaces": 60,
+          "dryFurnaces": 24
+        },
+        "104400": {
+          "iron": 15924,
+          "copper": 5317,
+          "circuits": 1652,
+          "red": 311,
+          "installed": 85,
+          "mining": 57,
+          "mandatory": 2825.567,
+          "workingFurnaces": 67,
+          "dryFurnaces": 39
+        },
+        "108000": {
+          "iron": 17111,
+          "copper": 5760,
+          "circuits": 1838,
+          "red": 331,
+          "installed": 85,
+          "mining": 70,
+          "mandatory": 3125.567,
+          "workingFurnaces": 108,
+          "dryFurnaces": 0
+        },
+        "111600": {
+          "iron": 18524,
+          "copper": 6182,
+          "circuits": 1958,
+          "red": 355,
+          "installed": 85,
+          "mining": 60,
+          "mandatory": 3463.533,
+          "workingFurnaces": 110,
+          "dryFurnaces": 4
+        },
+        "115200": {
+          "iron": 19850,
+          "copper": 6468,
+          "circuits": 2078,
+          "red": 392,
+          "installed": 85,
+          "mining": 34,
+          "mandatory": 4059.983,
+          "workingFurnaces": 85,
+          "dryFurnaces": 14
+        }
+      }
+    },
+    {
+      "id": "checkpoint-pccfyvor",
+      "label": "zs124-stoke",
+      "state": "passed",
+      "wall": 15.145,
+      "reason": "",
+      "last": 111435,
+      "paid": {
+        "9": 40,
+        "15": 40,
+        "21": 40
+      },
+      "total": 120,
+      "payments": [
+        [
+          63527,
+          9,
+          8
+        ],
+        [
+          63535,
+          15,
+          8
+        ],
+        [
+          63543,
+          21,
+          8
+        ],
+        [
+          63592,
+          9,
+          8
+        ],
+        [
+          63600,
+          15,
+          8
+        ],
+        [
+          63608,
+          21,
+          8
+        ],
+        [
+          64432,
+          9,
+          8
+        ],
+        [
+          64440,
+          15,
+          8
+        ],
+        [
+          64448,
+          21,
+          8
+        ],
+        [
+          65272,
+          9,
+          8
+        ],
+        [
+          65280,
+          15,
+          8
+        ],
+        [
+          65288,
+          21,
+          8
+        ],
+        [
+          66112,
+          9,
+          8
+        ],
+        [
+          66120,
+          15,
+          8
+        ],
+        [
+          66128,
+          21,
+          8
+        ]
+      ],
+      "byDeadline": true,
+      "sha256": "98ce322620f7f1429363a0bccebdfc46a747c0d9a82880c934d323e61a82f2b1",
+      "dry": [],
+      "samples": {
+        "54000": {
+          "iron": 3963,
+          "copper": 1188,
+          "circuits": 253,
+          "red": 74,
+          "installed": 37,
+          "mining": 37,
+          "mandatory": 295.0,
+          "workingFurnaces": 41,
+          "dryFurnaces": 0
+        },
+        "57600": {
+          "iron": 4554,
+          "copper": 1279,
+          "circuits": 369,
+          "red": 89,
+          "installed": 37,
+          "mining": 34,
+          "mandatory": 386.95,
+          "workingFurnaces": 24,
+          "dryFurnaces": 7
+        },
+        "61200": {
+          "iron": 4922,
+          "copper": 1374,
+          "circuits": 369,
+          "red": 101,
+          "installed": 37,
+          "mining": 26,
+          "mandatory": 566.95,
+          "workingFurnaces": 23,
+          "dryFurnaces": 8
+        },
+        "64800": {
+          "iron": 5145,
+          "copper": 1504,
+          "circuits": 555,
+          "red": 116,
+          "installed": 37,
+          "mining": 19,
+          "mandatory": 650.0,
+          "workingFurnaces": 20,
+          "dryFurnaces": 16
+        },
+        "68400": {
+          "iron": 5384,
+          "copper": 1710,
+          "circuits": 673,
+          "red": 140,
+          "installed": 47,
+          "mining": 23,
+          "mandatory": 772.05,
+          "workingFurnaces": 30,
+          "dryFurnaces": 16
+        },
+        "72000": {
+          "iron": 5603,
+          "copper": 2029,
+          "circuits": 776,
+          "red": 158,
+          "installed": 47,
+          "mining": 26,
+          "mandatory": 862.05,
+          "workingFurnaces": 30,
+          "dryFurnaces": 16
+        },
+        "75600": {
+          "iron": 5841,
+          "copper": 2346,
+          "circuits": 878,
+          "red": 176,
+          "installed": 47,
+          "mining": 23,
+          "mandatory": 952.05,
+          "workingFurnaces": 29,
+          "dryFurnaces": 16
+        },
+        "79200": {
+          "iron": 6250,
+          "copper": 2565,
+          "circuits": 981,
+          "red": 191,
+          "installed": 51,
+          "mining": 37,
+          "mandatory": 1025,
+          "workingFurnaces": 33,
+          "dryFurnaces": 17
+        },
+        "82800": {
+          "iron": 6739,
+          "copper": 2812,
+          "circuits": 1084,
+          "red": 203,
+          "installed": 51,
+          "mining": 29,
+          "mandatory": 1196.167,
+          "workingFurnaces": 56,
+          "dryFurnaces": 7
+        },
+        "86400": {
+          "iron": 7600,
+          "copper": 3249,
+          "circuits": 1188,
+          "red": 215,
+          "installed": 61,
+          "mining": 45,
+          "mandatory": 1376.167,
+          "workingFurnaces": 79,
+          "dryFurnaces": 0
+        },
+        "90000": {
+          "iron": 8638,
+          "copper": 3689,
+          "circuits": 1290,
+          "red": 227,
+          "installed": 61,
+          "mining": 46,
+          "mandatory": 1556.167,
+          "workingFurnaces": 79,
+          "dryFurnaces": 0
+        },
+        "93600": {
+          "iron": 9523,
+          "copper": 3907,
+          "circuits": 1393,
+          "red": 239,
+          "installed": 61,
+          "mining": 42,
+          "mandatory": 1736.167,
+          "workingFurnaces": 55,
+          "dryFurnaces": 2
+        },
+        "97200": {
+          "iron": 10280,
+          "copper": 4224,
+          "circuits": 1481,
+          "red": 239,
+          "installed": 61,
+          "mining": 31,
+          "mandatory": 1745.0,
+          "workingFurnaces": 53,
+          "dryFurnaces": 0
+        },
+        "100800": {
+          "iron": 10885,
+          "copper": 4545,
+          "circuits": 1577,
+          "red": 267,
+          "installed": 61,
+          "mining": 28,
+          "mandatory": 2099.0,
+          "workingFurnaces": 40,
+          "dryFurnaces": 0
+        },
+        "104400": {
+          "iron": 11649,
+          "copper": 4971,
+          "circuits": 1664,
+          "red": 289,
+          "installed": 61,
+          "mining": 33,
+          "mandatory": 2452.6,
+          "workingFurnaces": 79,
+          "dryFurnaces": 0
+        },
+        "108000": {
+          "iron": 12683,
+          "copper": 5352,
+          "circuits": 1751,
+          "red": 317,
+          "installed": 61,
+          "mining": 39,
+          "mandatory": 2872.6,
+          "workingFurnaces": 72,
+          "dryFurnaces": 0
+        },
+        "111600": {
+          "iron": 13638,
+          "copper": 5617,
+          "circuits": 1839,
+          "red": 339,
+          "installed": 61,
+          "mining": 40,
+          "mandatory": 3196.533,
+          "workingFurnaces": 62,
+          "dryFurnaces": 0
+        },
+        "115200": {
+          "iron": 14477,
+          "copper": 5870,
+          "circuits": 1927,
+          "red": 367,
+          "installed": 61,
+          "mining": 38,
+          "mandatory": 3615.017,
+          "workingFurnaces": 59,
+          "dryFurnaces": 0
+        }
+      }
+    },
+    {
+      "id": "checkpoint-h382eqjb",
+      "label": "zs124-hotweave",
+      "state": "cut",
+      "wall": 9.947,
+      "reason": "approach",
+      "last": 87372,
+      "paid": {
+        "9": 60,
+        "15": 60,
+        "21": 60
+      },
+      "total": 180,
+      "payments": [
+        [
+          64197,
+          9,
+          8
+        ],
+        [
+          64205,
+          15,
+          8
+        ],
+        [
+          64213,
+          21,
+          8
+        ],
+        [
+          64221,
+          9,
+          8
+        ],
+        [
+          64229,
+          15,
+          8
+        ],
+        [
+          64237,
+          21,
+          8
+        ],
+        [
+          64432,
+          9,
+          8
+        ],
+        [
+          64440,
+          15,
+          8
+        ],
+        [
+          64448,
+          21,
+          8
+        ],
+        [
+          65272,
+          9,
+          8
+        ],
+        [
+          65280,
+          15,
+          8
+        ],
+        [
+          65288,
+          21,
+          8
+        ],
+        [
+          66112,
+          9,
+          8
+        ],
+        [
+          66120,
+          15,
+          8
+        ],
+        [
+          66128,
+          21,
+          8
+        ],
+        [
+          71386,
+          9,
+          20
+        ],
+        [
+          71406,
+          15,
+          20
+        ],
+        [
+          71426,
+          21,
+          20
+        ]
+      ],
+      "byDeadline": true,
+      "sha256": "66fa143569afcd264339b26e521a9930e4cb6aa9a7f2a82b7a05b2cc5d5dfb7d",
+      "dry": [],
+      "samples": {
+        "54000": {
+          "iron": 3963,
+          "copper": 1188,
+          "circuits": 253,
+          "red": 74,
+          "installed": 37,
+          "mining": 37,
+          "mandatory": 295.0,
+          "workingFurnaces": 41,
+          "dryFurnaces": 0
+        },
+        "57600": {
+          "iron": 4554,
+          "copper": 1279,
+          "circuits": 369,
+          "red": 89,
+          "installed": 37,
+          "mining": 34,
+          "mandatory": 386.95,
+          "workingFurnaces": 24,
+          "dryFurnaces": 7
+        },
+        "61200": {
+          "iron": 4922,
+          "copper": 1374,
+          "circuits": 369,
+          "red": 101,
+          "installed": 37,
+          "mining": 26,
+          "mandatory": 566.95,
+          "workingFurnaces": 23,
+          "dryFurnaces": 8
+        },
+        "64800": {
+          "iron": 5145,
+          "copper": 1504,
+          "circuits": 555,
+          "red": 116,
+          "installed": 37,
+          "mining": 19,
+          "mandatory": 650.0,
+          "workingFurnaces": 20,
+          "dryFurnaces": 16
+        },
+        "68400": {
+          "iron": 5384,
+          "copper": 1710,
+          "circuits": 673,
+          "red": 140,
+          "installed": 47,
+          "mining": 23,
+          "mandatory": 772.05,
+          "workingFurnaces": 30,
+          "dryFurnaces": 16
+        },
+        "72000": {
+          "iron": 5581,
+          "copper": 2050,
+          "circuits": 776,
+          "red": 158,
+          "installed": 47,
+          "mining": 21,
+          "mandatory": 862.05,
+          "workingFurnaces": 38,
+          "dryFurnaces": 24
+        },
+        "75600": {
+          "iron": 6159,
+          "copper": 2450,
+          "circuits": 878,
+          "red": 167,
+          "installed": 57,
+          "mining": 42,
+          "mandatory": 910.0,
+          "workingFurnaces": 46,
+          "dryFurnaces": 9
+        },
+        "79200": {
+          "iron": 6753,
+          "copper": 2669,
+          "circuits": 981,
+          "red": 185,
+          "installed": 61,
+          "mining": 49,
+          "mandatory": 1000.0,
+          "workingFurnaces": 50,
+          "dryFurnaces": 10
+        },
+        "82800": {
+          "iron": 7632,
+          "copper": 2814,
+          "circuits": 1084,
+          "red": 197,
+          "installed": 71,
+          "mining": 54,
+          "mandatory": 1120.167,
+          "workingFurnaces": 63,
+          "dryFurnaces": 7
+        },
+        "86400": {
+          "iron": 8572,
+          "copper": 3219,
+          "circuits": 1188,
+          "red": 209,
+          "installed": 71,
+          "mining": 54,
+          "mandatory": 1300.167,
+          "workingFurnaces": 73,
+          "dryFurnaces": 7
+        }
+      }
+    }
+  ],
+  "screen": {
+    "sha": "1e7495d472d2f9d9a1ec36b6f95eaebe6dcd4ed0b597e8b1eed06984dc819417",
+    "outcome": "reject",
+    "full": {
+      "status": "cannot fit",
+      "orders": 132735,
+      "startTick": 751,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2022991,
+      "handSeconds": 33704.0,
+      "lastBarrier": 132619,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8910,
+        "iron-gear-wheel": 7056.0,
+        "rail": 4005.0,
+        "pipe": 3451.5,
+        "electric-furnace": 2670,
+        "inserter": 2562.5,
+        "iron-stick": 2005.5,
+        "transport-belt": 1143.5,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "electric-mining-drill": 214,
+        "advanced-circuit": 138,
+        "copper-cable": 91.5,
+        "lab": 78,
+        "burner-mining-drill": 72,
+        "steel-furnace": 72,
+        "small-electric-pole": 57.5,
+        "gun-turret": 56,
+        "automation-science-pack": 50,
+        "firearm-magazine": 50,
+        "electronic-circuit": 49.0,
+        "iron-chest": 42.5,
+        "assembling-machine-1": 38.5,
+        "chemical-plant": 35,
+        "oil-refinery": 24,
+        "assembling-machine-2": 21.0,
+        "production-science-pack": 21,
+        "pumpjack": 20,
+        "pipe-to-ground": 16.0,
+        "storage-tank": 12,
+        "steam-engine": 7.0,
+        "burner-inserter": 7.0,
+        "boiler": 3.5,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5,
+        "offshore-pump": 1.0,
+        "long-handed-inserter": 0.5
+      },
+      "secondsAvailable": 8987.483333333334,
+      "targetSecondsAvailable": 7099.45,
+      "canBeatReplayByTimeBoundOnly": false,
+      "travel": {
+        "sha256": "1e7495d472d2f9d9a1ec36b6f95eaebe6dcd4ed0b597e8b1eed06984dc819417",
+        "offset": 0,
+        "clock": 751,
+        "driverChecked": true,
+        "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+        "launchStep": 132734,
+        "scope": "necessary travel only, no win credit",
+        "moves": {
+          "transfers": 124015,
+          "stands": 123995,
+          "unknownStands": 20,
+          "distanceFloorTiles": 1636412,
+          "minimumTicks": 6651699,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 535134
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 133713
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 93517
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "electronic-circuit",
+              "tiles": 88062
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 82716
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "advanced-circuit",
+              "tiles": 52828
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 46863
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "coal",
+              "tiles": 42039
+            }
+          ]
+        },
+        "withoutSevenRecipes": {
+          "transfers": 118559,
+          "stands": 118545,
+          "unknownStands": 14,
+          "distanceFloorTiles": 1615679,
+          "minimumTicks": 6563671,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 535134
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 133991
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 93537
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "electronic-circuit",
+              "tiles": 88062
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 82835
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "advanced-circuit",
+              "tiles": 52828
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 50674
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "coal",
+              "tiles": 43480
+            }
+          ]
+        },
+        "coalOnly": {
+          "transfers": 16594,
+          "stands": 16587,
+          "unknownStands": 7,
+          "distanceFloorTiles": 879829,
+          "minimumTicks": 3529969,
+          "remainingTicksToBeat": 425967,
+          "remainingTicksToCap": 539249,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 879829
+            }
+          ]
+        }
+      },
+      "coalAction": "Require direct steam coal feed or a recompiled, repriced coal schedule",
+      "boundsTicks": {
+        "commands": 132735,
+        "forcedHand": 2022240,
+        "movement": 6651699
+      },
+      "combined": {
+        "minimumTicks": 6651699,
+        "earliestTick": 6652450,
+        "rulesOutRecord": true,
+        "rulesOut150": true
+      }
+    },
+    "remaining": {
+      "status": "cannot fit",
+      "orders": 124504,
+      "startTick": 353978,
+      "throughTick": 540000,
+      "win": false,
+      "earliestPossibleTick": 2215988,
+      "handSeconds": 31033.5,
+      "lastBarrier": 132619,
+      "unconfirmedSeconds": 30,
+      "forcedByItem": {
+        "productivity-module": 8910,
+        "iron-gear-wheel": 6446.0,
+        "rail": 4005.0,
+        "pipe": 3342.0,
+        "electric-furnace": 2670,
+        "iron-stick": 2005.5,
+        "inserter": 1900.5,
+        "transport-belt": 950.5,
+        "productivity-module-2": 480,
+        "productivity-module-3": 240,
+        "production-science-pack": 21,
+        "chemical-plant": 15,
+        "electronic-circuit": 10.0,
+        "storage-tank": 9,
+        "oil-refinery": 8,
+        "assembling-machine-1": 5.5,
+        "assembling-machine-2": 5.5,
+        "copper-cable": 5.0,
+        "pipe-to-ground": 2.0,
+        "medium-electric-pole": 1.5,
+        "steel-chest": 1.5
+      },
+      "secondsAvailable": 3100.366666666667,
+      "targetSecondsAvailable": 1212.3333333333333,
+      "canBeatReplayByTimeBoundOnly": false,
+      "travel": {
+        "sha256": "1e7495d472d2f9d9a1ec36b6f95eaebe6dcd4ed0b597e8b1eed06984dc819417",
+        "offset": 8231,
+        "clock": 353978,
+        "driverChecked": true,
+        "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+        "launchStep": 132734,
+        "scope": "necessary travel only, no win credit",
+        "moves": {
+          "transfers": 117740,
+          "stands": 117740,
+          "unknownStands": 0,
+          "distanceFloorTiles": 1615185,
+          "minimumTicks": 6561039,
+          "remainingTicksToBeat": 72740,
+          "remainingTicksToCap": 186022,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 531328
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 133271
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 92986
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "electronic-circuit",
+              "tiles": 87984
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 82132
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "advanced-circuit",
+              "tiles": 52677
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 46863
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "coal",
+              "tiles": 41934
+            }
+          ]
+        },
+        "withoutSevenRecipes": {
+          "transfers": 112858,
+          "stands": 112858,
+          "unknownStands": 0,
+          "distanceFloorTiles": 1595070,
+          "minimumTicks": 6476029,
+          "remainingTicksToBeat": 72740,
+          "remainingTicksToCap": 186022,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 531328
+            },
+            {
+              "before": "copper-plate",
+              "after": "copper-plate",
+              "tiles": 133271
+            },
+            {
+              "before": "iron-plate",
+              "after": "coal",
+              "tiles": 92986
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "electronic-circuit",
+              "tiles": 87984
+            },
+            {
+              "before": "iron-plate",
+              "after": "iron-plate",
+              "tiles": 82132
+            },
+            {
+              "before": "advanced-circuit",
+              "after": "advanced-circuit",
+              "tiles": 52677
+            },
+            {
+              "before": "steel-plate",
+              "after": "coal",
+              "tiles": 50629
+            },
+            {
+              "before": "electronic-circuit",
+              "after": "coal",
+              "tiles": 43375
+            }
+          ]
+        },
+        "coalOnly": {
+          "transfers": 14441,
+          "stands": 14441,
+          "unknownStands": 0,
+          "distanceFloorTiles": 869831,
+          "minimumTicks": 3487978,
+          "remainingTicksToBeat": 72740,
+          "remainingTicksToCap": 186022,
+          "rulesOutRecord": true,
+          "rulesOut150": true,
+          "largestTransitions": [
+            {
+              "before": "coal",
+              "after": "coal",
+              "tiles": 869831
+            }
+          ]
+        }
+      },
+      "coalAction": "Require direct steam coal feed or a recompiled, repriced coal schedule",
+      "boundsTicks": {
+        "commands": 124504,
+        "forcedHand": 1862010,
+        "movement": 6561039
+      },
+      "combined": {
+        "minimumTicks": 6561039,
+        "earliestTick": 6915017,
+        "rulesOutRecord": true,
+        "rulesOut150": true
+      }
+    },
+    "movementChecked": true,
+    "hypotheticalHandSecondsAfterRemovingTop": {
+      "5": 7611.5,
+      "7": 3043.5
+    }
+  },
+  "stokeCapacity": {
+    "iron": {
+      "identified": 59,
+      "totalFurnaces": 84,
+      "needed": 12250,
+      "shortEvenWithBonus": 3341,
+      "extraFromMinute": {
+        "24": 23,
+        "25": 26,
+        "26": 31
+      }
+    },
+    "copper": {
+      "identified": 25,
+      "totalFurnaces": 84,
+      "needed": 3219,
+      "shortEvenWithBonus": 0,
+      "extraFromMinute": {
+        "24": 0,
+        "25": 0,
+        "26": 0
+      }
+    },
+    "unclassified": 0
+  },
+  "earlyReview": {
+    "control": "checkpoint-pccfyvor",
+    "proposal": "aef01e55ffd3e9c756f22b94aff76a90b876659ef3919e27f4f6e835ae08cb7f",
+    "asSeparateRunOnly": true,
+    "ironDebit": 192,
+    "minimumIron": 106,
+    "idleTicks": [
+      75600,
+      79200,
+      82800,
+      86400
+    ],
+    "nominalAM1SecondsPerMachine": 48,
+    "windowSeconds": 128.08333333333334,
+    "gearsDue": 96,
+    "maximumImplicitHandReductionSeconds": 48,
+    "selection": "Decline as a standalone replacement. It tests earlier lab availability but adds no iron smelting. The two gear machines are already charged in the integrated route. Never add the 96 on top of those receipts."
+  },
+  "alternative": {
+    "control": "checkpoint-jjfy1gkn",
+    "sha": "17e391f622cb1ea7360e3b7df79eb77a0f3583eba6ef018b4de6465c66849671",
+    "scope": "Conditional oil timing option only for owner 124. No execution or game credit.",
+    "keepThroughStep": 3227,
+    "keepThroughTick": 125181,
+    "estimatedSampledPeak": 79,
+    "alternative": "After the 84 coal deposit at 3227, queue 36 pipes. Leave the 48 at 3296 and both underground pipe crafts unchanged. Temporary debit 36 iron, recovered at 3800 through fewer implicit crafts. Check the free slot at execution.",
+    "ironReserve": 258,
+    "oldDebit": 122,
+    "newDebit": 86,
+    "addedTransfers": 0,
+    "addedOrders": 1,
+    "addedCapital": 0,
+    "earlierHandSeconds": 18.0,
+    "nominalSlackTicks": 601,
+    "netCraftTimeSaved": 0,
+    "missingPumpjacks": [
+      [
+        4125,
+        147838,
+        148037
+      ],
+      [
+        4126,
+        148038,
+        148338
+      ]
+    ],
+    "observedWaitTicks": 499,
+    "test": "Only with separate scheduling. Preserve every sample through 32m and 95 inserters before step 3241, confirm expenditure restored at 3800. Measure the fourth pumpjack against 148338 and mandatory research at 42m. Never assume the delay was recovered."
+  },
+  "chosen": "checkpoint-jjfy1gkn",
+  "gates": [
+    {
+      "title": "Smallest chest pickup by 20m",
+      "actual": 60,
+      "minimum": 40,
+      "status": "pass"
+    },
+    {
+      "title": "No sampled boiler outages through 20m",
+      "actual": 1,
+      "minimum": 1,
+      "status": "pass"
+    },
+    {
+      "title": "20m circuits",
+      "actual": 776,
+      "minimum": 545,
+      "status": "pass"
+    },
+    {
+      "title": "20m mandatory",
+      "actual": 862.05,
+      "minimum": 843.45,
+      "status": "pass"
+    },
+    {
+      "title": "20m iron",
+      "actual": 5581,
+      "minimum": 7401,
+      "status": "fail"
+    },
+    {
+      "title": "20m copper",
+      "actual": 2050,
+      "minimum": 2352,
+      "status": "fail"
+    },
+    {
+      "title": "24m circuits",
+      "actual": 1188,
+      "minimum": 1046,
+      "status": "pass"
+    },
+    {
+      "title": "24m mandatory",
+      "actual": 1300.167,
+      "minimum": 1326.117,
+      "status": "fail"
+    },
+    {
+      "title": "24m iron",
+      "actual": 8572,
+      "minimum": 10882,
+      "status": "fail"
+    },
+    {
+      "title": "24m copper",
+      "actual": 3219,
+      "minimum": 3758,
+      "status": "fail"
+    },
+    {
+      "title": "32m circuits",
+      "actual": null,
+      "minimum": 2078,
+      "status": "unmeasured"
+    },
+    {
+      "title": "32m mandatory",
+      "actual": null,
+      "minimum": 4059.983,
+      "status": "unmeasured"
+    },
+    {
+      "title": "32m iron",
+      "actual": null,
+      "minimum": 19850,
+      "status": "unmeasured"
+    },
+    {
+      "title": "32m copper",
+      "actual": null,
+      "minimum": 6468,
+      "status": "unmeasured"
+    }
+  ],
+  "receipts": {
+    "verifiedThrough": 1794,
+    "tick": 84071,
+    "lastEvent": {
+      "step": 1795,
+      "raw_tick": 87372,
+      "action": "insert",
+      "event": "blocked",
+      "why": "approach"
+    },
+    "unpaid": {
+      "index": 1795,
+      "order": {
+        "entity": {
+          "x": 42,
+          "y": -69
+        },
+        "item": "coal",
+        "count": 6
+      },
+      "action": "insert",
+      "phase": "replenish"
+    },
+    "creditedExtractions": {
+      "iron-plate": 1011,
+      "electronic-circuit": 180,
+      "copper-plate": 496,
+      "stone": 156,
+      "coal": 1716,
+      "iron-gear-wheel": 100
+    },
+    "drainSites": 0,
+    "minNewPlateDrain": 0,
+    "totalNewPlateDrain": 0,
+    "short": [],
+    "unreconciled": [],
+    "billSatisfied": false
+  },
+  "ownCapacity": {
+    "iron": {
+      "identified": 67,
+      "totalFurnaces": 92,
+      "needed": 11278,
+      "shortEvenWithBonus": 1161,
+      "extraFromMinute": {
+        "24": 9,
+        "25": 10,
+        "26": 11
+      }
+    },
+    "copper": {
+      "identified": 25,
+      "totalFurnaces": 92,
+      "needed": 3249,
+      "shortEvenWithBonus": 0,
+      "extraFromMinute": {
+        "24": 0,
+        "25": 0,
+        "26": 0
+      }
+    },
+    "unclassified": 0
+  },
+  "status": "Reject promotion",
+  "repair": {
+    "scope": "Static stance screen only. No native retry, no trajectory credit. Cardinal walks through tile centers, own structures, no terrain, trees or pathfinder simulation. Treat observed step 1795 as the confirmed failure.",
+    "control": "checkpoint-h382eqjb",
+    "controlHash": "66fa143569afcd264339b26e521a9930e4cb6aa9a7f2a82b7a05b2cc5d5dfb7d",
+    "poseOnlyHash": "86cc757747bbd1d0828ff357ed5721c5ddf4156979fc17e85cab1f65d16f2665",
+    "blockedTile": [
+      37,
+      -68
+    ],
+    "island": [
+      [
+        37,
+        -68
+      ],
+      [
+        38,
+        -68
+      ]
+    ],
+    "boundary": {
+      "(36, -68)": [
+        "electric-mining-drill",
+        837
+      ],
+      "(37, -67)": [
+        "stone-furnace",
+        832
+      ],
+      "(37, -69)": [
+        "stone-furnace",
+        835
+      ],
+      "(39, -68)": [
+        "electric-mining-drill",
+        1597
+      ],
+      "(38, -67)": [
+        "stone-furnace",
+        832
+      ],
+      "(38, -69)": [
+        "stone-furnace",
+        835
+      ]
+    },
+    "changed": [
+      [
+        1795,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        3.536
+      ],
+      [
+        1796,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        4.301
+      ],
+      [
+        1797,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        3.808
+      ],
+      [
+        1798,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        5.701
+      ],
+      [
+        1799,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        1.581
+      ],
+      [
+        1800,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        2.915
+      ],
+      [
+        1801,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        2.121
+      ],
+      [
+        1802,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        4.743
+      ],
+      [
+        1836,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          46.5,
+          -66.5
+        ],
+        7.906
+      ],
+      [
+        1837,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          46.5,
+          -66.5
+        ],
+        4.743
+      ],
+      [
+        1848,
+        [
+          51.5,
+          -62.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        2.0
+      ],
+      [
+        1849,
+        [
+          48.5,
+          -62.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        2.236
+      ],
+      [
+        1960,
+        [
+          51.5,
+          -62.5
+        ],
+        [
+          52.5,
+          -57.5
+        ],
+        4.528
+      ],
+      [
+        1961,
+        [
+          51.5,
+          -62.5
+        ],
+        [
+          52.5,
+          -57.5
+        ],
+        4.528
+      ],
+      [
+        1970,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          33.5,
+          -60.5
+        ],
+        7.106
+      ],
+      [
+        1971,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          33.5,
+          -60.5
+        ],
+        7.106
+      ],
+      [
+        1972,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          33.5,
+          -60.5
+        ],
+        5.148
+      ],
+      [
+        1973,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          33.5,
+          -60.5
+        ],
+        5.148
+      ],
+      [
+        1974,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          33.5,
+          -60.5
+        ],
+        4.528
+      ],
+      [
+        1975,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          33.5,
+          -60.5
+        ],
+        4.528
+      ],
+      [
+        1976,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          33.5,
+          -60.5
+        ],
+        5.701
+      ],
+      [
+        1977,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          33.5,
+          -60.5
+        ],
+        5.701
+      ],
+      [
+        2151,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          46.5,
+          -66.5
+        ],
+        7.906
+      ],
+      [
+        2152,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          46.5,
+          -66.5
+        ],
+        7.906
+      ],
+      [
+        2153,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          46.5,
+          -66.5
+        ],
+        4.743
+      ],
+      [
+        2154,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          46.5,
+          -66.5
+        ],
+        4.743
+      ],
+      [
+        2278,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          46.5,
+          -66.5
+        ],
+        7.906
+      ],
+      [
+        2279,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          46.5,
+          -66.5
+        ],
+        7.906
+      ],
+      [
+        2280,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          46.5,
+          -66.5
+        ],
+        4.743
+      ],
+      [
+        2281,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          46.5,
+          -66.5
+        ],
+        4.743
+      ],
+      [
+        2336,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        3.536
+      ],
+      [
+        2337,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        4.301
+      ],
+      [
+        2338,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        3.808
+      ],
+      [
+        2339,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        5.701
+      ],
+      [
+        2340,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        1.581
+      ],
+      [
+        2341,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        2.915
+      ],
+      [
+        2342,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        2.121
+      ],
+      [
+        2343,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        4.743
+      ],
+      [
+        2406,
+        [
+          51.5,
+          -62.5
+        ],
+        [
+          52.5,
+          -57.5
+        ],
+        4.528
+      ],
+      [
+        2407,
+        [
+          51.5,
+          -62.5
+        ],
+        [
+          52.5,
+          -57.5
+        ],
+        4.528
+      ],
+      [
+        2416,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          33.5,
+          -60.5
+        ],
+        7.106
+      ],
+      [
+        2417,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          33.5,
+          -60.5
+        ],
+        7.106
+      ],
+      [
+        2418,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          33.5,
+          -60.5
+        ],
+        5.148
+      ],
+      [
+        2419,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          33.5,
+          -60.5
+        ],
+        5.148
+      ],
+      [
+        2420,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          33.5,
+          -60.5
+        ],
+        4.528
+      ],
+      [
+        2421,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          33.5,
+          -60.5
+        ],
+        4.528
+      ],
+      [
+        2422,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          33.5,
+          -60.5
+        ],
+        5.701
+      ],
+      [
+        2423,
+        [
+          40.5,
+          -60.5
+        ],
+        [
+          33.5,
+          -60.5
+        ],
+        5.701
+      ],
+      [
+        2523,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        3.536
+      ],
+      [
+        2524,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        4.301
+      ],
+      [
+        2525,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        3.808
+      ],
+      [
+        2526,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        5.701
+      ],
+      [
+        2527,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        1.581
+      ],
+      [
+        2528,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        1.581
+      ],
+      [
+        2529,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        2.915
+      ],
+      [
+        2530,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        2.915
+      ],
+      [
+        2531,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        2.121
+      ],
+      [
+        2532,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        2.121
+      ],
+      [
+        2533,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        4.743
+      ],
+      [
+        2534,
+        [
+          37.5,
+          -67.5
+        ],
+        [
+          46.5,
+          -68.5
+        ],
+        4.743
+      ]
+    ],
+    "unresolved": []
+  },
+  "outputCapacity": {
+    "siteData": {
+      "copper-plate": [
+        [
+          [
+            -21,
+            -71
+          ],
+          151,
+          false,
+          151,
+          14
+        ],
+        [
+          [
+            -21,
+            -68
+          ],
+          151,
+          false,
+          151,
+          14
+        ],
+        [
+          [
+            -20,
+            -65
+          ],
+          151,
+          false,
+          152,
+          14
+        ],
+        [
+          [
+            -15,
+            -80
+          ],
+          151,
+          false,
+          165,
+          14
+        ],
+        [
+          [
+            -15,
+            -71
+          ],
+          151,
+          false,
+          166,
+          14
+        ],
+        [
+          [
+            -15,
+            -68
+          ],
+          151,
+          false,
+          166,
+          14
+        ],
+        [
+          [
+            -15,
+            -65
+          ],
+          151,
+          false,
+          166,
+          14
+        ],
+        [
+          [
+            -7,
+            -81
+          ],
+          151,
+          true,
+          36,
+          17
+        ],
+        [
+          [
+            -7,
+            -78
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            -7,
+            -75
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            -7,
+            -72
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            -7,
+            -69
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            -7,
+            -66
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            -20,
+            -62
+          ],
+          151,
+          false,
+          152,
+          14
+        ],
+        [
+          [
+            -15,
+            -63
+          ],
+          151,
+          false,
+          152,
+          14
+        ],
+        [
+          [
+            -15,
+            -60
+          ],
+          151,
+          false,
+          152,
+          14
+        ],
+        [
+          [
+            -7,
+            -63
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            1,
+            -76
+          ],
+          78,
+          false,
+          77,
+          8
+        ],
+        [
+          [
+            1,
+            -74
+          ],
+          78,
+          false,
+          77,
+          8
+        ],
+        [
+          [
+            1,
+            -72
+          ],
+          77,
+          false,
+          76,
+          8
+        ],
+        [
+          [
+            1,
+            -70
+          ],
+          77,
+          false,
+          76,
+          8
+        ],
+        [
+          [
+            1,
+            -68
+          ],
+          76,
+          false,
+          75,
+          8
+        ],
+        [
+          [
+            1,
+            -66
+          ],
+          76,
+          false,
+          75,
+          8
+        ],
+        [
+          [
+            1,
+            -64
+          ],
+          76,
+          false,
+          75,
+          8
+        ],
+        [
+          [
+            1,
+            -62
+          ],
+          76,
+          false,
+          75,
+          8
+        ]
+      ],
+      "iron-plate": [
+        [
+          [
+            24,
+            -77
+          ],
+          141,
+          false,
+          140,
+          16
+        ],
+        [
+          [
+            26,
+            -81
+          ],
+          141,
+          false,
+          140,
+          16
+        ],
+        [
+          [
+            26,
+            -75
+          ],
+          151,
+          true,
+          44,
+          15
+        ],
+        [
+          [
+            26,
+            -73
+          ],
+          151,
+          true,
+          100,
+          14
+        ],
+        [
+          [
+            26,
+            -71
+          ],
+          151,
+          true,
+          100,
+          14
+        ],
+        [
+          [
+            26,
+            -69
+          ],
+          151,
+          true,
+          100,
+          14
+        ],
+        [
+          [
+            26,
+            -67
+          ],
+          151,
+          true,
+          100,
+          14
+        ],
+        [
+          [
+            26,
+            -65
+          ],
+          151,
+          true,
+          100,
+          15
+        ],
+        [
+          [
+            29,
+            -77
+          ],
+          141,
+          false,
+          140,
+          16
+        ],
+        [
+          [
+            31,
+            -85
+          ],
+          141,
+          false,
+          140,
+          16
+        ],
+        [
+          [
+            31,
+            -83
+          ],
+          141,
+          false,
+          140,
+          16
+        ],
+        [
+          [
+            26,
+            -63
+          ],
+          96,
+          false,
+          95,
+          10
+        ],
+        [
+          [
+            26,
+            -61
+          ],
+          89,
+          false,
+          88,
+          9
+        ],
+        [
+          [
+            32,
+            -75
+          ],
+          101,
+          false,
+          100,
+          8
+        ],
+        [
+          [
+            32,
+            -73
+          ],
+          101,
+          false,
+          100,
+          8
+        ],
+        [
+          [
+            32,
+            -71
+          ],
+          101,
+          false,
+          100,
+          8
+        ],
+        [
+          [
+            32,
+            -69
+          ],
+          101,
+          false,
+          100,
+          8
+        ],
+        [
+          [
+            32,
+            -67
+          ],
+          101,
+          false,
+          100,
+          8
+        ],
+        [
+          [
+            32,
+            -65
+          ],
+          100,
+          false,
+          99,
+          8
+        ],
+        [
+          [
+            34,
+            -87
+          ],
+          141,
+          false,
+          140,
+          16
+        ],
+        [
+          [
+            37,
+            -82
+          ],
+          141,
+          false,
+          140,
+          16
+        ],
+        [
+          [
+            37,
+            -79
+          ],
+          130,
+          false,
+          129,
+          14
+        ],
+        [
+          [
+            37,
+            -76
+          ],
+          130,
+          false,
+          129,
+          14
+        ],
+        [
+          [
+            37,
+            -73
+          ],
+          130,
+          false,
+          129,
+          14
+        ],
+        [
+          [
+            37,
+            -70
+          ],
+          130,
+          false,
+          129,
+          14
+        ],
+        [
+          [
+            37,
+            -67
+          ],
+          130,
+          false,
+          129,
+          14
+        ],
+        [
+          [
+            39,
+            -81
+          ],
+          151,
+          false,
+          150,
+          12
+        ],
+        [
+          [
+            39,
+            -79
+          ],
+          151,
+          false,
+          151,
+          12
+        ],
+        [
+          [
+            40,
+            -89
+          ],
+          151,
+          false,
+          150,
+          12
+        ],
+        [
+          [
+            40,
+            -71
+          ],
+          151,
+          false,
+          151,
+          12
+        ],
+        [
+          [
+            43,
+            -90
+          ],
+          151,
+          false,
+          150,
+          12
+        ],
+        [
+          [
+            42,
+            -82
+          ],
+          151,
+          false,
+          150,
+          12
+        ],
+        [
+          [
+            42,
+            -77
+          ],
+          151,
+          false,
+          150,
+          12
+        ],
+        [
+          [
+            43,
+            -73
+          ],
+          151,
+          false,
+          151,
+          12
+        ],
+        [
+          [
+            44,
+            -71
+          ],
+          116,
+          false,
+          115,
+          10
+        ],
+        [
+          [
+            44,
+            -69
+          ],
+          116,
+          false,
+          115,
+          10
+        ],
+        [
+          [
+            44,
+            -67
+          ],
+          116,
+          false,
+          115,
+          10
+        ],
+        [
+          [
+            44,
+            -65
+          ],
+          115,
+          false,
+          114,
+          10
+        ],
+        [
+          [
+            55,
+            -87
+          ],
+          134,
+          false,
+          133,
+          13
+        ],
+        [
+          [
+            55,
+            -84
+          ],
+          134,
+          false,
+          133,
+          13
+        ],
+        [
+          [
+            55,
+            -81
+          ],
+          142,
+          false,
+          141,
+          14
+        ],
+        [
+          [
+            55,
+            -78
+          ],
+          142,
+          false,
+          141,
+          14
+        ],
+        [
+          [
+            55,
+            -75
+          ],
+          142,
+          false,
+          141,
+          14
+        ],
+        [
+          [
+            55,
+            -72
+          ],
+          141,
+          false,
+          140,
+          14
+        ],
+        [
+          [
+            55,
+            -69
+          ],
+          141,
+          false,
+          140,
+          14
+        ],
+        [
+          [
+            55,
+            -66
+          ],
+          140,
+          false,
+          139,
+          14
+        ],
+        [
+          [
+            58,
+            -65
+          ],
+          151,
+          false,
+          164,
+          14
+        ],
+        [
+          [
+            32,
+            -63
+          ],
+          101,
+          false,
+          100,
+          8
+        ],
+        [
+          [
+            37,
+            -64
+          ],
+          130,
+          false,
+          129,
+          14
+        ],
+        [
+          [
+            37,
+            -61
+          ],
+          130,
+          false,
+          129,
+          14
+        ],
+        [
+          [
+            37,
+            -58
+          ],
+          130,
+          false,
+          129,
+          14
+        ],
+        [
+          [
+            36,
+            -52
+          ],
+          151,
+          false,
+          162,
+          14
+        ],
+        [
+          [
+            39,
+            -63
+          ],
+          151,
+          false,
+          152,
+          12
+        ],
+        [
+          [
+            39,
+            -53
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            42,
+            -59
+          ],
+          151,
+          false,
+          162,
+          14
+        ],
+        [
+          [
+            42,
+            -54
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            44,
+            -63
+          ],
+          151,
+          false,
+          152,
+          12
+        ],
+        [
+          [
+            45,
+            -52
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            46,
+            -63
+          ],
+          124,
+          false,
+          123,
+          13
+        ],
+        [
+          [
+            47,
+            -61
+          ],
+          137,
+          false,
+          136,
+          13
+        ],
+        [
+          [
+            47,
+            -58
+          ],
+          137,
+          false,
+          136,
+          13
+        ],
+        [
+          [
+            49,
+            -63
+          ],
+          124,
+          false,
+          123,
+          13
+        ],
+        [
+          [
+            48,
+            -52
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            50,
+            -55
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            52,
+            -60
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            55,
+            -63
+          ],
+          140,
+          false,
+          139,
+          13
+        ],
+        [
+          [
+            55,
+            -57
+          ],
+          151,
+          false,
+          164,
+          14
+        ]
+      ]
+    },
+    "sampledThrough": 1794,
+    "lastPaid": 84071,
+    "remainingBuilds": 12,
+    "ceiling": {
+      "copper-plate": 3181,
+      "iron-plate": 9085
+    },
+    "assumptions": "Only for the observed state at 24 minutes with the same feeds and stated remaining transfers. Generous allowances for an in-process item and active fuel. Any adjacent inserter relaxes both stock constraints. New buildings are counted separately."
+  },
+  "platesInNewFurnaces": 983,
+  "latest": {
+    "id": "checkpoint-pm9ukts8",
+    "label": "zs124-hotclear",
+    "state": "cut",
+    "wall": 11.907,
+    "reason": "cannot_build:electric-mining-drill",
+    "last": 88198,
+    "paid": {
+      "9": 60,
+      "15": 60,
+      "21": 60
+    },
+    "total": 180,
+    "payments": [
+      [
+        64197,
+        9,
+        8
+      ],
+      [
+        64205,
+        15,
+        8
+      ],
+      [
+        64213,
+        21,
+        8
+      ],
+      [
+        64221,
+        9,
+        8
+      ],
+      [
+        64229,
+        15,
+        8
+      ],
+      [
+        64237,
+        21,
+        8
+      ],
+      [
+        64432,
+        9,
+        8
+      ],
+      [
+        64440,
+        15,
+        8
+      ],
+      [
+        64448,
+        21,
+        8
+      ],
+      [
+        65272,
+        9,
+        8
+      ],
+      [
+        65280,
+        15,
+        8
+      ],
+      [
+        65288,
+        21,
+        8
+      ],
+      [
+        66112,
+        9,
+        8
+      ],
+      [
+        66120,
+        15,
+        8
+      ],
+      [
+        66128,
+        21,
+        8
+      ],
+      [
+        71386,
+        9,
+        20
+      ],
+      [
+        71406,
+        15,
+        20
+      ],
+      [
+        71426,
+        21,
+        20
+      ]
+    ],
+    "byDeadline": true,
+    "sha256": "c3a5c64079602598683ad8d5ced52678acb5da151a3743ef2cb47525a646f219",
+    "dry": [],
+    "samples": {
+      "54000": {
+        "iron": 3963,
+        "copper": 1188,
+        "circuits": 253,
+        "red": 74,
+        "installed": 37,
+        "mining": 37,
+        "mandatory": 295.0,
+        "workingFurnaces": 41,
+        "dryFurnaces": 0
+      },
+      "57600": {
+        "iron": 4554,
+        "copper": 1279,
+        "circuits": 369,
+        "red": 89,
+        "installed": 37,
+        "mining": 34,
+        "mandatory": 386.95,
+        "workingFurnaces": 24,
+        "dryFurnaces": 7
+      },
+      "61200": {
+        "iron": 4922,
+        "copper": 1374,
+        "circuits": 369,
+        "red": 101,
+        "installed": 37,
+        "mining": 26,
+        "mandatory": 566.95,
+        "workingFurnaces": 23,
+        "dryFurnaces": 8
+      },
+      "64800": {
+        "iron": 5145,
+        "copper": 1504,
+        "circuits": 555,
+        "red": 116,
+        "installed": 37,
+        "mining": 19,
+        "mandatory": 650.0,
+        "workingFurnaces": 20,
+        "dryFurnaces": 16
+      },
+      "68400": {
+        "iron": 5384,
+        "copper": 1710,
+        "circuits": 673,
+        "red": 140,
+        "installed": 47,
+        "mining": 23,
+        "mandatory": 772.05,
+        "workingFurnaces": 30,
+        "dryFurnaces": 16
+      },
+      "72000": {
+        "iron": 5581,
+        "copper": 2050,
+        "circuits": 776,
+        "red": 158,
+        "installed": 47,
+        "mining": 21,
+        "mandatory": 862.05,
+        "workingFurnaces": 38,
+        "dryFurnaces": 24
+      },
+      "75600": {
+        "iron": 6159,
+        "copper": 2450,
+        "circuits": 878,
+        "red": 167,
+        "installed": 57,
+        "mining": 42,
+        "mandatory": 910.0,
+        "workingFurnaces": 46,
+        "dryFurnaces": 9
+      },
+      "79200": {
+        "iron": 6753,
+        "copper": 2669,
+        "circuits": 981,
+        "red": 185,
+        "installed": 61,
+        "mining": 49,
+        "mandatory": 1000.0,
+        "workingFurnaces": 50,
+        "dryFurnaces": 10
+      },
+      "82800": {
+        "iron": 7632,
+        "copper": 2814,
+        "circuits": 1084,
+        "red": 197,
+        "installed": 71,
+        "mining": 54,
+        "mandatory": 1120.167,
+        "workingFurnaces": 63,
+        "dryFurnaces": 7
+      },
+      "86400": {
+        "iron": 8614,
+        "copper": 3218,
+        "circuits": 1188,
+        "red": 209,
+        "installed": 71,
+        "mining": 59,
+        "mandatory": 1300.167,
+        "workingFurnaces": 85,
+        "dryFurnaces": 0
+      }
+    }
+  },
+  "latestReceipts": {
+    "verifiedThrough": 1892,
+    "tick": 88078,
+    "lastEvent": {
+      "step": 1893,
+      "raw_tick": 88198,
+      "action": "build",
+      "event": "blocked",
+      "why": "cannot_build:electric-mining-drill"
+    },
+    "unpaid": {
+      "index": 1893,
+      "order": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 45,
+          "y": -77
+        },
+        "direction": 4
+      },
+      "action": "build",
+      "phase": "service"
+    },
+    "creditedExtractions": {
+      "iron-plate": 2195,
+      "electronic-circuit": 180,
+      "copper-plate": 592,
+      "stone": 156,
+      "coal": 1716,
+      "iron-gear-wheel": 100
+    },
+    "drainSites": 20,
+    "minNewPlateDrain": 14,
+    "totalNewPlateDrain": 440,
+    "short": [],
+    "unreconciled": [],
+    "billSatisfied": false
+  },
+  "latestCapacity": {
+    "siteData": {
+      "copper-plate": [
+        [
+          [
+            -21,
+            -71
+          ],
+          151,
+          false,
+          151,
+          14
+        ],
+        [
+          [
+            -21,
+            -68
+          ],
+          151,
+          false,
+          151,
+          14
+        ],
+        [
+          [
+            -20,
+            -65
+          ],
+          151,
+          false,
+          152,
+          14
+        ],
+        [
+          [
+            -15,
+            -80
+          ],
+          151,
+          false,
+          165,
+          14
+        ],
+        [
+          [
+            -15,
+            -71
+          ],
+          151,
+          false,
+          166,
+          14
+        ],
+        [
+          [
+            -15,
+            -68
+          ],
+          151,
+          false,
+          166,
+          14
+        ],
+        [
+          [
+            -15,
+            -65
+          ],
+          151,
+          false,
+          166,
+          14
+        ],
+        [
+          [
+            -7,
+            -81
+          ],
+          151,
+          true,
+          36,
+          17
+        ],
+        [
+          [
+            -7,
+            -78
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            -7,
+            -75
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            -7,
+            -72
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            -7,
+            -69
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            -7,
+            -66
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            -20,
+            -62
+          ],
+          151,
+          false,
+          152,
+          14
+        ],
+        [
+          [
+            -15,
+            -63
+          ],
+          151,
+          false,
+          152,
+          14
+        ],
+        [
+          [
+            -15,
+            -60
+          ],
+          151,
+          false,
+          152,
+          14
+        ],
+        [
+          [
+            -7,
+            -63
+          ],
+          151,
+          true,
+          100,
+          16
+        ],
+        [
+          [
+            1,
+            -76
+          ],
+          104,
+          false,
+          103,
+          9
+        ],
+        [
+          [
+            1,
+            -74
+          ],
+          104,
+          false,
+          103,
+          9
+        ],
+        [
+          [
+            1,
+            -72
+          ],
+          104,
+          false,
+          103,
+          9
+        ],
+        [
+          [
+            1,
+            -70
+          ],
+          103,
+          false,
+          102,
+          9
+        ],
+        [
+          [
+            1,
+            -68
+          ],
+          102,
+          false,
+          101,
+          9
+        ],
+        [
+          [
+            1,
+            -66
+          ],
+          102,
+          false,
+          101,
+          9
+        ],
+        [
+          [
+            1,
+            -64
+          ],
+          102,
+          false,
+          101,
+          9
+        ],
+        [
+          [
+            1,
+            -62
+          ],
+          102,
+          false,
+          101,
+          9
+        ]
+      ],
+      "iron-plate": [
+        [
+          [
+            24,
+            -77
+          ],
+          147,
+          false,
+          146,
+          15
+        ],
+        [
+          [
+            26,
+            -81
+          ],
+          147,
+          false,
+          146,
+          15
+        ],
+        [
+          [
+            26,
+            -75
+          ],
+          151,
+          true,
+          44,
+          15
+        ],
+        [
+          [
+            26,
+            -73
+          ],
+          151,
+          true,
+          100,
+          14
+        ],
+        [
+          [
+            26,
+            -71
+          ],
+          151,
+          true,
+          100,
+          14
+        ],
+        [
+          [
+            26,
+            -69
+          ],
+          151,
+          true,
+          100,
+          14
+        ],
+        [
+          [
+            26,
+            -67
+          ],
+          151,
+          true,
+          100,
+          14
+        ],
+        [
+          [
+            26,
+            -65
+          ],
+          151,
+          true,
+          100,
+          15
+        ],
+        [
+          [
+            29,
+            -77
+          ],
+          147,
+          false,
+          146,
+          15
+        ],
+        [
+          [
+            31,
+            -85
+          ],
+          147,
+          false,
+          146,
+          15
+        ],
+        [
+          [
+            31,
+            -83
+          ],
+          147,
+          false,
+          146,
+          15
+        ],
+        [
+          [
+            26,
+            -63
+          ],
+          138,
+          false,
+          137,
+          11
+        ],
+        [
+          [
+            26,
+            -61
+          ],
+          131,
+          false,
+          130,
+          11
+        ],
+        [
+          [
+            32,
+            -75
+          ],
+          138,
+          false,
+          137,
+          10
+        ],
+        [
+          [
+            32,
+            -73
+          ],
+          138,
+          false,
+          137,
+          10
+        ],
+        [
+          [
+            32,
+            -71
+          ],
+          138,
+          false,
+          137,
+          10
+        ],
+        [
+          [
+            32,
+            -69
+          ],
+          138,
+          false,
+          137,
+          10
+        ],
+        [
+          [
+            32,
+            -67
+          ],
+          138,
+          false,
+          137,
+          10
+        ],
+        [
+          [
+            32,
+            -65
+          ],
+          137,
+          false,
+          136,
+          10
+        ],
+        [
+          [
+            34,
+            -87
+          ],
+          147,
+          false,
+          146,
+          15
+        ],
+        [
+          [
+            37,
+            -82
+          ],
+          147,
+          false,
+          146,
+          15
+        ],
+        [
+          [
+            37,
+            -79
+          ],
+          150,
+          false,
+          149,
+          14
+        ],
+        [
+          [
+            37,
+            -76
+          ],
+          150,
+          false,
+          149,
+          14
+        ],
+        [
+          [
+            37,
+            -73
+          ],
+          150,
+          false,
+          149,
+          14
+        ],
+        [
+          [
+            37,
+            -70
+          ],
+          150,
+          false,
+          149,
+          14
+        ],
+        [
+          [
+            37,
+            -67
+          ],
+          150,
+          false,
+          149,
+          14
+        ],
+        [
+          [
+            39,
+            -81
+          ],
+          151,
+          false,
+          150,
+          12
+        ],
+        [
+          [
+            39,
+            -79
+          ],
+          151,
+          false,
+          151,
+          12
+        ],
+        [
+          [
+            40,
+            -89
+          ],
+          151,
+          false,
+          150,
+          12
+        ],
+        [
+          [
+            40,
+            -71
+          ],
+          151,
+          false,
+          151,
+          12
+        ],
+        [
+          [
+            43,
+            -90
+          ],
+          151,
+          false,
+          150,
+          12
+        ],
+        [
+          [
+            42,
+            -82
+          ],
+          151,
+          false,
+          150,
+          12
+        ],
+        [
+          [
+            42,
+            -77
+          ],
+          151,
+          false,
+          150,
+          12
+        ],
+        [
+          [
+            43,
+            -73
+          ],
+          151,
+          false,
+          151,
+          12
+        ],
+        [
+          [
+            44,
+            -71
+          ],
+          143,
+          false,
+          142,
+          11
+        ],
+        [
+          [
+            44,
+            -69
+          ],
+          143,
+          false,
+          142,
+          11
+        ],
+        [
+          [
+            44,
+            -67
+          ],
+          143,
+          false,
+          142,
+          11
+        ],
+        [
+          [
+            44,
+            -65
+          ],
+          142,
+          false,
+          141,
+          11
+        ],
+        [
+          [
+            55,
+            -87
+          ],
+          134,
+          false,
+          133,
+          13
+        ],
+        [
+          [
+            55,
+            -84
+          ],
+          134,
+          false,
+          133,
+          13
+        ],
+        [
+          [
+            55,
+            -81
+          ],
+          142,
+          false,
+          141,
+          14
+        ],
+        [
+          [
+            55,
+            -78
+          ],
+          142,
+          false,
+          141,
+          14
+        ],
+        [
+          [
+            55,
+            -75
+          ],
+          142,
+          false,
+          141,
+          14
+        ],
+        [
+          [
+            55,
+            -72
+          ],
+          141,
+          false,
+          140,
+          14
+        ],
+        [
+          [
+            55,
+            -69
+          ],
+          141,
+          false,
+          140,
+          14
+        ],
+        [
+          [
+            55,
+            -66
+          ],
+          140,
+          false,
+          139,
+          14
+        ],
+        [
+          [
+            58,
+            -65
+          ],
+          151,
+          false,
+          164,
+          14
+        ],
+        [
+          [
+            32,
+            -63
+          ],
+          137,
+          false,
+          136,
+          10
+        ],
+        [
+          [
+            37,
+            -64
+          ],
+          150,
+          false,
+          149,
+          14
+        ],
+        [
+          [
+            37,
+            -61
+          ],
+          150,
+          false,
+          149,
+          14
+        ],
+        [
+          [
+            37,
+            -58
+          ],
+          150,
+          false,
+          149,
+          14
+        ],
+        [
+          [
+            36,
+            -52
+          ],
+          151,
+          false,
+          162,
+          14
+        ],
+        [
+          [
+            39,
+            -63
+          ],
+          151,
+          false,
+          152,
+          12
+        ],
+        [
+          [
+            39,
+            -53
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            42,
+            -59
+          ],
+          151,
+          false,
+          162,
+          14
+        ],
+        [
+          [
+            42,
+            -54
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            44,
+            -63
+          ],
+          151,
+          false,
+          152,
+          12
+        ],
+        [
+          [
+            45,
+            -52
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            46,
+            -63
+          ],
+          124,
+          false,
+          123,
+          13
+        ],
+        [
+          [
+            47,
+            -61
+          ],
+          137,
+          false,
+          136,
+          13
+        ],
+        [
+          [
+            47,
+            -58
+          ],
+          137,
+          false,
+          136,
+          13
+        ],
+        [
+          [
+            49,
+            -63
+          ],
+          124,
+          false,
+          123,
+          13
+        ],
+        [
+          [
+            48,
+            -52
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            50,
+            -55
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            52,
+            -60
+          ],
+          151,
+          false,
+          163,
+          14
+        ],
+        [
+          [
+            55,
+            -63
+          ],
+          140,
+          false,
+          139,
+          13
+        ],
+        [
+          [
+            55,
+            -57
+          ],
+          151,
+          false,
+          164,
+          14
+        ]
+      ]
+    },
+    "sampledThrough": 1856,
+    "lastPaid": 86370,
+    "remainingBuilds": 12,
+    "ceiling": {
+      "copper-plate": 3390,
+      "iron-plate": 9737
+    },
+    "assumptions": "Only for the observed state at 24 minutes with the same feeds and stated remaining transfers. Generous allowances for an in-process item and active fuel. Any adjacent inserter relaxes both stock constraints. New buildings are counted separately."
+  },
+  "latestRepair": {
+    "scope": "Offline only. No automatic run. All orders, quantities, admission and guards unchanged except the one walking endpoint.",
+    "source": "checkpoint-pm9ukts8",
+    "sourceSha": "c3a5c64079602598683ad8d5ced52678acb5da151a3743ef2cb47525a646f219",
+    "sha": "31b39a1b34097cc81c865c086f3c73caaa3eab26210500945b08dde2367e9cad",
+    "change": 1893,
+    "lastMatched": 88078,
+    "old": {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 45,
+          "y": -77
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 4,
+        "actual_center": {
+          "x": 46.5,
+          "y": -75.5
+        }
+      },
+      "observed_position": {
+        "x": 46.5,
+        "y": -74.5
+      },
+      "step": 1893
+    },
+    "new": {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 45,
+          "y": -77
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 4,
+        "actual_center": {
+          "x": 46.5,
+          "y": -75.5
+        }
+      },
+      "observed_position": {
+        "x": 46.5,
+        "y": -73.5
+      },
+      "step": 1893
+    },
+    "postPlacementConnectedForSteps": [
+      1893,
+      1900
+    ],
+    "newIronBuilds": [
+      1921,
+      1924,
+      1927,
+      1930,
+      1933,
+      1936,
+      1939,
+      1942,
+      1945,
+      1948,
+      1951,
+      1954
+    ],
+    "checkedBuildCount": 569,
+    "explicitStands": 555,
+    "fallbackPaidPositionSteps": [
+      663,
+      667,
+      671,
+      672,
+      673,
+      674,
+      752,
+      753,
+      755,
+      756,
+      885,
+      887,
+      1418,
+      1422
+    ],
+    "selfOccupancyBefore": [
+      1893
+    ],
+    "selfOccupancyAfter": [],
+    "requiredMeanProductiveStart": 91216.0,
+    "productiveGate": "Fail this production target if the 12 new furnaces average a first productive start after 91216. Require 1499 additional completed iron plates. Use actual withdrawals and timings once available.",
+    "oreAdjusted": {
+      "sites": [
+        {
+          "drill": [
+            28,
+            -63
+          ],
+          "furnace": [
+            26,
+            -63
+          ],
+          "refuel": 84118,
+          "withinWindowMade": 9,
+          "withdrawn": 42,
+          "nominalOreLimit": 122,
+          "storageLimit": 138,
+          "reduction": 16
+        },
+        {
+          "drill": [
+            28,
+            -61
+          ],
+          "furnace": [
+            26,
+            -61
+          ],
+          "refuel": 84126,
+          "withinWindowMade": 9,
+          "withdrawn": 42,
+          "nominalOreLimit": 122,
+          "storageLimit": 131,
+          "reduction": 9
+        },
+        {
+          "drill": [
+            30,
+            -75
+          ],
+          "furnace": [
+            32,
+            -75
+          ],
+          "refuel": 84226,
+          "withinWindowMade": 9,
+          "withdrawn": 36,
+          "nominalOreLimit": 122,
+          "storageLimit": 138,
+          "reduction": 16
+        },
+        {
+          "drill": [
+            30,
+            -73
+          ],
+          "furnace": [
+            32,
+            -73
+          ],
+          "refuel": 84234,
+          "withinWindowMade": 9,
+          "withdrawn": 36,
+          "nominalOreLimit": 122,
+          "storageLimit": 138,
+          "reduction": 16
+        },
+        {
+          "drill": [
+            30,
+            -71
+          ],
+          "furnace": [
+            32,
+            -71
+          ],
+          "refuel": 84242,
+          "withinWindowMade": 9,
+          "withdrawn": 36,
+          "nominalOreLimit": 121,
+          "storageLimit": 138,
+          "reduction": 17
+        },
+        {
+          "drill": [
+            30,
+            -69
+          ],
+          "furnace": [
+            32,
+            -69
+          ],
+          "refuel": 84250,
+          "withinWindowMade": 9,
+          "withdrawn": 36,
+          "nominalOreLimit": 121,
+          "storageLimit": 138,
+          "reduction": 17
+        },
+        {
+          "drill": [
+            30,
+            -67
+          ],
+          "furnace": [
+            32,
+            -67
+          ],
+          "refuel": 84258,
+          "withinWindowMade": 9,
+          "withdrawn": 36,
+          "nominalOreLimit": 121,
+          "storageLimit": 138,
+          "reduction": 17
+        },
+        {
+          "drill": [
+            30,
+            -65
+          ],
+          "furnace": [
+            32,
+            -65
+          ],
+          "refuel": 84266,
+          "withinWindowMade": 9,
+          "withdrawn": 36,
+          "nominalOreLimit": 121,
+          "storageLimit": 137,
+          "reduction": 16
+        },
+        {
+          "drill": [
+            30,
+            -63
+          ],
+          "furnace": [
+            32,
+            -63
+          ],
+          "refuel": 84274,
+          "withinWindowMade": 9,
+          "withdrawn": 36,
+          "nominalOreLimit": 121,
+          "storageLimit": 137,
+          "reduction": 16
+        },
+        {
+          "drill": [
+            42,
+            -69
+          ],
+          "furnace": [
+            44,
+            -69
+          ],
+          "refuel": 84988,
+          "withinWindowMade": 5,
+          "withdrawn": 32,
+          "nominalOreLimit": 122,
+          "storageLimit": 143,
+          "reduction": 21
+        },
+        {
+          "drill": [
+            42,
+            -67
+          ],
+          "furnace": [
+            44,
+            -67
+          ],
+          "refuel": 84996,
+          "withinWindowMade": 5,
+          "withdrawn": 32,
+          "nominalOreLimit": 122,
+          "storageLimit": 143,
+          "reduction": 21
+        },
+        {
+          "drill": [
+            42,
+            -71
+          ],
+          "furnace": [
+            44,
+            -71
+          ],
+          "refuel": 85004,
+          "withinWindowMade": 5,
+          "withdrawn": 32,
+          "nominalOreLimit": 122,
+          "storageLimit": 143,
+          "reduction": 21
+        },
+        {
+          "drill": [
+            42,
+            -65
+          ],
+          "furnace": [
+            44,
+            -65
+          ],
+          "refuel": 85012,
+          "withinWindowMade": 5,
+          "withdrawn": 32,
+          "nominalOreLimit": 122,
+          "storageLimit": 142,
+          "reduction": 20
+        }
+      ],
+      "reduction": 223,
+      "requiredIronFromFuture": 1722,
+      "meanFirstProductiveBy": 87648.0,
+      "noInitialCredit": 19820,
+      "grantOneEach": 19832,
+      "assumptions": "Nominal 0.25 ore per second, no additional ore source, observed empty inputs and unpowered burner at minute 23, two extra ore per drill allowed. An earlier fuel or feed intervention invalidates this forecast. Reprice its actual state."
+    },
+    "roomAndFuelAt24": {
+      "siteData": {
+        "copper-plate": [
+          [
+            [
+              -21,
+              -71
+            ],
+            151,
+            false,
+            151,
+            14
+          ],
+          [
+            [
+              -21,
+              -68
+            ],
+            151,
+            false,
+            151,
+            14
+          ],
+          [
+            [
+              -20,
+              -65
+            ],
+            151,
+            false,
+            152,
+            14
+          ],
+          [
+            [
+              -15,
+              -80
+            ],
+            151,
+            false,
+            165,
+            14
+          ],
+          [
+            [
+              -15,
+              -71
+            ],
+            151,
+            false,
+            166,
+            14
+          ],
+          [
+            [
+              -15,
+              -68
+            ],
+            151,
+            false,
+            166,
+            14
+          ],
+          [
+            [
+              -15,
+              -65
+            ],
+            151,
+            false,
+            166,
+            14
+          ],
+          [
+            [
+              -7,
+              -81
+            ],
+            151,
+            true,
+            36,
+            17
+          ],
+          [
+            [
+              -7,
+              -78
+            ],
+            151,
+            true,
+            100,
+            16
+          ],
+          [
+            [
+              -7,
+              -75
+            ],
+            151,
+            true,
+            100,
+            16
+          ],
+          [
+            [
+              -7,
+              -72
+            ],
+            151,
+            true,
+            100,
+            16
+          ],
+          [
+            [
+              -7,
+              -69
+            ],
+            151,
+            true,
+            100,
+            16
+          ],
+          [
+            [
+              -7,
+              -66
+            ],
+            151,
+            true,
+            100,
+            16
+          ],
+          [
+            [
+              -20,
+              -62
+            ],
+            151,
+            false,
+            152,
+            14
+          ],
+          [
+            [
+              -15,
+              -63
+            ],
+            151,
+            false,
+            152,
+            14
+          ],
+          [
+            [
+              -15,
+              -60
+            ],
+            151,
+            false,
+            152,
+            14
+          ],
+          [
+            [
+              -7,
+              -63
+            ],
+            151,
+            true,
+            100,
+            16
+          ],
+          [
+            [
+              1,
+              -76
+            ],
+            104,
+            false,
+            103,
+            9
+          ],
+          [
+            [
+              1,
+              -74
+            ],
+            104,
+            false,
+            103,
+            9
+          ],
+          [
+            [
+              1,
+              -72
+            ],
+            104,
+            false,
+            103,
+            9
+          ],
+          [
+            [
+              1,
+              -70
+            ],
+            103,
+            false,
+            102,
+            9
+          ],
+          [
+            [
+              1,
+              -68
+            ],
+            102,
+            false,
+            101,
+            9
+          ],
+          [
+            [
+              1,
+              -66
+            ],
+            102,
+            false,
+            101,
+            9
+          ],
+          [
+            [
+              1,
+              -64
+            ],
+            102,
+            false,
+            101,
+            9
+          ],
+          [
+            [
+              1,
+              -62
+            ],
+            102,
+            false,
+            101,
+            9
+          ]
+        ],
+        "iron-plate": [
+          [
+            [
+              24,
+              -77
+            ],
+            147,
+            false,
+            146,
+            15
+          ],
+          [
+            [
+              26,
+              -81
+            ],
+            147,
+            false,
+            146,
+            15
+          ],
+          [
+            [
+              26,
+              -75
+            ],
+            151,
+            true,
+            44,
+            15
+          ],
+          [
+            [
+              26,
+              -73
+            ],
+            151,
+            true,
+            100,
+            14
+          ],
+          [
+            [
+              26,
+              -71
+            ],
+            151,
+            true,
+            100,
+            14
+          ],
+          [
+            [
+              26,
+              -69
+            ],
+            151,
+            true,
+            100,
+            14
+          ],
+          [
+            [
+              26,
+              -67
+            ],
+            151,
+            true,
+            100,
+            14
+          ],
+          [
+            [
+              26,
+              -65
+            ],
+            151,
+            true,
+            100,
+            15
+          ],
+          [
+            [
+              29,
+              -77
+            ],
+            147,
+            false,
+            146,
+            15
+          ],
+          [
+            [
+              31,
+              -85
+            ],
+            147,
+            false,
+            146,
+            15
+          ],
+          [
+            [
+              31,
+              -83
+            ],
+            147,
+            false,
+            146,
+            15
+          ],
+          [
+            [
+              26,
+              -63
+            ],
+            138,
+            false,
+            137,
+            11
+          ],
+          [
+            [
+              26,
+              -61
+            ],
+            131,
+            false,
+            130,
+            11
+          ],
+          [
+            [
+              32,
+              -75
+            ],
+            138,
+            false,
+            137,
+            10
+          ],
+          [
+            [
+              32,
+              -73
+            ],
+            138,
+            false,
+            137,
+            10
+          ],
+          [
+            [
+              32,
+              -71
+            ],
+            138,
+            false,
+            137,
+            10
+          ],
+          [
+            [
+              32,
+              -69
+            ],
+            138,
+            false,
+            137,
+            10
+          ],
+          [
+            [
+              32,
+              -67
+            ],
+            138,
+            false,
+            137,
+            10
+          ],
+          [
+            [
+              32,
+              -65
+            ],
+            137,
+            false,
+            136,
+            10
+          ],
+          [
+            [
+              34,
+              -87
+            ],
+            147,
+            false,
+            146,
+            15
+          ],
+          [
+            [
+              37,
+              -82
+            ],
+            147,
+            false,
+            146,
+            15
+          ],
+          [
+            [
+              37,
+              -79
+            ],
+            150,
+            false,
+            149,
+            14
+          ],
+          [
+            [
+              37,
+              -76
+            ],
+            150,
+            false,
+            149,
+            14
+          ],
+          [
+            [
+              37,
+              -73
+            ],
+            150,
+            false,
+            149,
+            14
+          ],
+          [
+            [
+              37,
+              -70
+            ],
+            150,
+            false,
+            149,
+            14
+          ],
+          [
+            [
+              37,
+              -67
+            ],
+            150,
+            false,
+            149,
+            14
+          ],
+          [
+            [
+              39,
+              -81
+            ],
+            151,
+            false,
+            150,
+            12
+          ],
+          [
+            [
+              39,
+              -79
+            ],
+            151,
+            false,
+            151,
+            12
+          ],
+          [
+            [
+              40,
+              -89
+            ],
+            151,
+            false,
+            150,
+            12
+          ],
+          [
+            [
+              40,
+              -71
+            ],
+            151,
+            false,
+            151,
+            12
+          ],
+          [
+            [
+              43,
+              -90
+            ],
+            151,
+            false,
+            150,
+            12
+          ],
+          [
+            [
+              42,
+              -82
+            ],
+            151,
+            false,
+            150,
+            12
+          ],
+          [
+            [
+              42,
+              -77
+            ],
+            151,
+            false,
+            150,
+            12
+          ],
+          [
+            [
+              43,
+              -73
+            ],
+            151,
+            false,
+            151,
+            12
+          ],
+          [
+            [
+              44,
+              -71
+            ],
+            143,
+            false,
+            142,
+            11
+          ],
+          [
+            [
+              44,
+              -69
+            ],
+            143,
+            false,
+            142,
+            11
+          ],
+          [
+            [
+              44,
+              -67
+            ],
+            143,
+            false,
+            142,
+            11
+          ],
+          [
+            [
+              44,
+              -65
+            ],
+            142,
+            false,
+            141,
+            11
+          ],
+          [
+            [
+              55,
+              -87
+            ],
+            134,
+            false,
+            133,
+            13
+          ],
+          [
+            [
+              55,
+              -84
+            ],
+            134,
+            false,
+            133,
+            13
+          ],
+          [
+            [
+              55,
+              -81
+            ],
+            142,
+            false,
+            141,
+            14
+          ],
+          [
+            [
+              55,
+              -78
+            ],
+            142,
+            false,
+            141,
+            14
+          ],
+          [
+            [
+              55,
+              -75
+            ],
+            142,
+            false,
+            141,
+            14
+          ],
+          [
+            [
+              55,
+              -72
+            ],
+            141,
+            false,
+            140,
+            14
+          ],
+          [
+            [
+              55,
+              -69
+            ],
+            141,
+            false,
+            140,
+            14
+          ],
+          [
+            [
+              55,
+              -66
+            ],
+            140,
+            false,
+            139,
+            14
+          ],
+          [
+            [
+              58,
+              -65
+            ],
+            151,
+            false,
+            164,
+            14
+          ],
+          [
+            [
+              32,
+              -63
+            ],
+            137,
+            false,
+            136,
+            10
+          ],
+          [
+            [
+              37,
+              -64
+            ],
+            150,
+            false,
+            149,
+            14
+          ],
+          [
+            [
+              37,
+              -61
+            ],
+            150,
+            false,
+            149,
+            14
+          ],
+          [
+            [
+              37,
+              -58
+            ],
+            150,
+            false,
+            149,
+            14
+          ],
+          [
+            [
+              36,
+              -52
+            ],
+            151,
+            false,
+            162,
+            14
+          ],
+          [
+            [
+              39,
+              -63
+            ],
+            151,
+            false,
+            152,
+            12
+          ],
+          [
+            [
+              39,
+              -53
+            ],
+            151,
+            false,
+            163,
+            14
+          ],
+          [
+            [
+              42,
+              -59
+            ],
+            151,
+            false,
+            162,
+            14
+          ],
+          [
+            [
+              42,
+              -54
+            ],
+            151,
+            false,
+            163,
+            14
+          ],
+          [
+            [
+              44,
+              -63
+            ],
+            151,
+            false,
+            152,
+            12
+          ],
+          [
+            [
+              45,
+              -52
+            ],
+            151,
+            false,
+            163,
+            14
+          ],
+          [
+            [
+              46,
+              -63
+            ],
+            124,
+            false,
+            123,
+            13
+          ],
+          [
+            [
+              47,
+              -61
+            ],
+            137,
+            false,
+            136,
+            13
+          ],
+          [
+            [
+              47,
+              -58
+            ],
+            137,
+            false,
+            136,
+            13
+          ],
+          [
+            [
+              49,
+              -63
+            ],
+            124,
+            false,
+            123,
+            13
+          ],
+          [
+            [
+              48,
+              -52
+            ],
+            151,
+            false,
+            163,
+            14
+          ],
+          [
+            [
+              50,
+              -55
+            ],
+            151,
+            false,
+            163,
+            14
+          ],
+          [
+            [
+              52,
+              -60
+            ],
+            151,
+            false,
+            163,
+            14
+          ],
+          [
+            [
+              55,
+              -63
+            ],
+            140,
+            false,
+            139,
+            13
+          ],
+          [
+            [
+              55,
+              -57
+            ],
+            151,
+            false,
+            164,
+            14
+          ]
+        ]
+      },
+      "sampledThrough": 1856,
+      "lastPaid": 86370,
+      "remainingBuilds": 12,
+      "ceiling": {
+        "copper-plate": 3390,
+        "iron-plate": 9737
+      },
+      "assumptions": "Only for the observed state at 24 minutes with the same feeds and stated remaining transfers. Generous allowances for an in-process item and active fuel. Any adjacent inserter relaxes both stock constraints. New buildings are counted separately."
+    },
+    "ceilingAt24": {
+      "iron-plate": 20163,
+      "copper-plate": 6608
+    },
+    "ironStillRequiredFromFuture": 1499,
+    "ironMaximumAtLastPaid": 20043,
+    "simultaneousLatestNoInitialCredit": 91200,
+    "target": 19850,
+    "screen": {
+      "sha": "31b39a1b34097cc81c865c086f3c73caaa3eab26210500945b08dde2367e9cad",
+      "outcome": "diagnostic only",
+      "full": {
+        "status": "no launch order",
+        "orders": 2564,
+        "win": false,
+        "secondsAvailable": 8987.483333333334,
+        "targetSecondsAvailable": 7099.45,
+        "canBeatReplayByTimeBoundOnly": false,
+        "boundsTicks": {
+          "commands": 2564,
+          "forcedHand": null,
+          "movement": null
+        },
+        "combined": {
+          "minimumTicks": 2564,
+          "earliestTick": 3315,
+          "rulesOutRecord": false,
+          "rulesOut150": false
+        }
+      },
+      "remaining": {
+        "status": "no launch order",
+        "orders": 671,
+        "win": false,
+        "secondsAvailable": 7532.033333333334,
+        "targetSecondsAvailable": 5644.0,
+        "canBeatReplayByTimeBoundOnly": false,
+        "boundsTicks": {
+          "commands": 671,
+          "forcedHand": null,
+          "movement": null
+        },
+        "combined": {
+          "minimumTicks": 671,
+          "earliestTick": 88749,
+          "rulesOutRecord": false,
+          "rulesOut150": false
+        }
+      },
+      "movementChecked": false,
+      "hypotheticalHandSecondsAfterRemovingTop": {}
+    },
+    "limitations": "Perfect ore, power and utilisation. A stance-only change misses both ore-adjusted ceilings. The 24m storage estimate gives existing furnaces an extra item. The 12 new furnaces receive no initial credit in the productive start gate. Any adjacent inserter treated as unlimited service. The simultaneous timing is only a bound, not a requirement for staggered activation. Recompute from observed cells. Placement and navigation require real execution."
+  },
+  "earlierPlatePickups": {
+    "copper-plate": 96,
+    "iron-plate": 464
+  },
+  "futureIronRequired": 1499,
+  "latestMeanEffectiveStart": 91216.0,
+  "actualOutcome": "Keep Nearbank. Reject promotion for both trials. Repair steps only under existing guards.",
+  "power": {
+    "source": "checkpoint-aejxfkeu",
+    "sha256": "1e7495d472d2f9d9a1ec36b6f95eaebe6dcd4ed0b597e8b1eed06984dc819417",
+    "scope": "Offline geometry, treasury and logistics comparison only. No credited time, transfers or new engine test.",
+    "tailDry": [
+      288000,
+      338400,
+      342000,
+      345600,
+      349200,
+      352800,
+      356400
+    ],
+    "observations": [
+      [
+        194400,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        198000,
+        8,
+        [
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        201600,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        205200,
+        8,
+        [
+          5,
+          5,
+          4,
+          5,
+          5,
+          5,
+          4
+        ]
+      ],
+      [
+        208800,
+        8,
+        [
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        212400,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        216000,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          4,
+          4,
+          4
+        ]
+      ],
+      [
+        219600,
+        8,
+        [
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        223200,
+        8,
+        [
+          5,
+          4,
+          5,
+          4,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        226800,
+        8,
+        [
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        230400,
+        8,
+        [
+          5,
+          5,
+          4,
+          5,
+          5,
+          5,
+          4
+        ]
+      ],
+      [
+        234000,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          4,
+          4,
+          4
+        ]
+      ],
+      [
+        237600,
+        8,
+        [
+          5,
+          4,
+          5,
+          4,
+          4,
+          4,
+          5
+        ]
+      ],
+      [
+        241200,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        244800,
+        8,
+        [
+          5,
+          4,
+          5,
+          4,
+          4,
+          4,
+          5
+        ]
+      ],
+      [
+        248400,
+        8,
+        [
+          5,
+          4,
+          5,
+          5,
+          4,
+          4,
+          5
+        ]
+      ],
+      [
+        252000,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        255600,
+        8,
+        [
+          5,
+          5,
+          4,
+          5,
+          5,
+          5,
+          4
+        ]
+      ],
+      [
+        259200,
+        8,
+        [
+          5,
+          5,
+          4,
+          5,
+          5,
+          5,
+          4
+        ]
+      ],
+      [
+        262800,
+        8,
+        [
+          5,
+          5,
+          4,
+          5,
+          5,
+          5,
+          4
+        ]
+      ],
+      [
+        266400,
+        8,
+        [
+          5,
+          5,
+          4,
+          5,
+          5,
+          5,
+          4
+        ]
+      ],
+      [
+        270000,
+        8,
+        [
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        273600,
+        8,
+        [
+          5,
+          4,
+          5,
+          4,
+          4,
+          4,
+          5
+        ]
+      ],
+      [
+        277200,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        280800,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        284400,
+        8,
+        [
+          5,
+          4,
+          5,
+          4,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        288000,
+        8,
+        [
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          0
+        ]
+      ],
+      [
+        291600,
+        8,
+        [
+          5,
+          5,
+          4,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        295200,
+        8,
+        [
+          5,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        298800,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          4,
+          4,
+          5
+        ]
+      ],
+      [
+        302400,
+        8,
+        [
+          5,
+          4,
+          5,
+          4,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        306000,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        309600,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        313200,
+        8,
+        [
+          5,
+          4,
+          5,
+          5,
+          4,
+          4,
+          4
+        ]
+      ],
+      [
+        316800,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        320400,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        324000,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        327600,
+        8,
+        [
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        331200,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        334800,
+        8,
+        [
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          5
+        ]
+      ],
+      [
+        338400,
+        8,
+        [
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          0
+        ]
+      ],
+      [
+        342000,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          4,
+          4,
+          0
+        ]
+      ],
+      [
+        345600,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          0
+        ]
+      ],
+      [
+        349200,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          0
+        ]
+      ],
+      [
+        352800,
+        8,
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          0
+        ]
+      ],
+      [
+        356400,
+        8,
+        [
+          5,
+          4,
+          5,
+          4,
+          5,
+          5,
+          0
+        ]
+      ]
+    ],
+    "baselineManualAfterBelt": [
+      [
+        5415,
+        190173,
+        469
+      ],
+      [
+        5416,
+        190185,
+        110
+      ],
+      [
+        5417,
+        190357,
+        70
+      ],
+      [
+        5418,
+        190538,
+        60
+      ],
+      [
+        5424,
+        190714,
+        60
+      ],
+      [
+        5429,
+        190913,
+        60
+      ],
+      [
+        5430,
+        191080,
+        60
+      ],
+      [
+        7504,
+        288340,
+        192
+      ]
+    ],
+    "equipment": {
+      "reuseThrough": 5364,
+      "oldBeltCount": 36,
+      "newBeltCount": 47,
+      "extraBelts": 11,
+      "spare": 1,
+      "addedIron": 18,
+      "temporaryGearFloor": 14,
+      "projectedIronFloor": 31,
+      "projectedPeakSlotsAndStep": [
+        79,
+        7304
+      ],
+      "extraQueueSeconds": 6,
+      "price": "Before original 5167 craft six extra gears and raise the two belt batches there to eight. Keep all seven original one-coal primes on their relocated arms. Preserve the original starter deposits. No unscheduled use of spare belt.",
+      "geometry": "From (-26,7) follow the ordered tiles south. Each arm takes from the west and drops east into an existing boiler. Preserve all seven chest-fed arms. Verify direction, rotation, reach and power in the engine.",
+      "orderedBeltAnchors": [
+        [
+          -26,
+          7
+        ],
+        [
+          -26,
+          8
+        ],
+        [
+          -27,
+          8
+        ],
+        [
+          -27,
+          9
+        ],
+        [
+          -27,
+          10
+        ],
+        [
+          -27,
+          11
+        ],
+        [
+          -27,
+          12
+        ],
+        [
+          -26,
+          12
+        ],
+        [
+          -26,
+          13
+        ],
+        [
+          -27,
+          13
+        ],
+        [
+          -27,
+          14
+        ],
+        [
+          -27,
+          15
+        ],
+        [
+          -27,
+          16
+        ],
+        [
+          -27,
+          17
+        ],
+        [
+          -26,
+          17
+        ],
+        [
+          -26,
+          18
+        ],
+        [
+          -27,
+          18
+        ],
+        [
+          -27,
+          19
+        ],
+        [
+          -27,
+          20
+        ],
+        [
+          -27,
+          21
+        ],
+        [
+          -27,
+          22
+        ],
+        [
+          -27,
+          23
+        ],
+        [
+          -27,
+          24
+        ],
+        [
+          -26,
+          24
+        ],
+        [
+          -26,
+          25
+        ],
+        [
+          -27,
+          25
+        ],
+        [
+          -27,
+          26
+        ],
+        [
+          -27,
+          27
+        ],
+        [
+          -27,
+          28
+        ],
+        [
+          -27,
+          29
+        ],
+        [
+          -27,
+          30
+        ],
+        [
+          -27,
+          31
+        ],
+        [
+          -27,
+          32
+        ],
+        [
+          -26,
+          32
+        ],
+        [
+          -26,
+          33
+        ],
+        [
+          -27,
+          33
+        ],
+        [
+          -27,
+          34
+        ],
+        [
+          -27,
+          35
+        ],
+        [
+          -27,
+          36
+        ],
+        [
+          -27,
+          37
+        ],
+        [
+          -27,
+          38
+        ],
+        [
+          -26,
+          38
+        ],
+        [
+          -26,
+          39
+        ],
+        [
+          -27,
+          39
+        ],
+        [
+          -27,
+          40
+        ],
+        [
+          -27,
+          41
+        ],
+        [
+          -27,
+          42
+        ],
+        [
+          -26,
+          42
+        ]
+      ],
+      "burnerArms": [
+        [
+          -25,
+          7,
+          -26,
+          7,
+          -24,
+          7
+        ],
+        [
+          -25,
+          12,
+          -26,
+          12,
+          -24,
+          12
+        ],
+        [
+          -25,
+          17,
+          -26,
+          17,
+          -24,
+          17
+        ],
+        [
+          -25,
+          24,
+          -26,
+          24,
+          -24,
+          24
+        ],
+        [
+          -25,
+          32,
+          -26,
+          32,
+          -24,
+          32
+        ],
+        [
+          -25,
+          38,
+          -26,
+          38,
+          -24,
+          38
+        ],
+        [
+          -25,
+          42,
+          -26,
+          42,
+          -24,
+          42
+        ]
+      ],
+      "maxCenterDistance": 7.2801,
+      "stands": [
+        [
+          -27,
+          8,
+          [
+            -28.5,
+            9.5
+          ],
+          2.2361
+        ],
+        [
+          -27,
+          9,
+          [
+            -28.5,
+            9.5
+          ],
+          2.0
+        ],
+        [
+          -27,
+          10,
+          [
+            -28.5,
+            9.5
+          ],
+          2.2361
+        ],
+        [
+          -27,
+          11,
+          [
+            -28.5,
+            9.5
+          ],
+          2.8284
+        ],
+        [
+          -27,
+          12,
+          [
+            -29.5,
+            10.5
+          ],
+          3.6056
+        ],
+        [
+          -27,
+          13,
+          [
+            -29.5,
+            10.5
+          ],
+          4.2426
+        ],
+        [
+          -27,
+          14,
+          [
+            -29.5,
+            10.5
+          ],
+          5.0
+        ],
+        [
+          -27,
+          15,
+          [
+            -28.5,
+            20.5
+          ],
+          5.3852
+        ],
+        [
+          -27,
+          16,
+          [
+            -28.5,
+            20.5
+          ],
+          4.4721
+        ],
+        [
+          -27,
+          17,
+          [
+            -28.5,
+            20.5
+          ],
+          3.6056
+        ],
+        [
+          -27,
+          18,
+          [
+            -28.5,
+            20.5
+          ],
+          2.8284
+        ],
+        [
+          -27,
+          19,
+          [
+            -28.5,
+            20.5
+          ],
+          2.2361
+        ],
+        [
+          -27,
+          20,
+          [
+            -28.5,
+            20.5
+          ],
+          2.0
+        ],
+        [
+          -27,
+          21,
+          [
+            -28.5,
+            20.5
+          ],
+          2.2361
+        ],
+        [
+          -27,
+          22,
+          [
+            -28.5,
+            20.5
+          ],
+          2.8284
+        ],
+        [
+          -27,
+          23,
+          [
+            -28.5,
+            20.5
+          ],
+          3.6056
+        ],
+        [
+          -27,
+          24,
+          [
+            -28.5,
+            20.5
+          ],
+          4.4721
+        ],
+        [
+          -27,
+          25,
+          [
+            -28.5,
+            20.5
+          ],
+          5.3852
+        ],
+        [
+          -27,
+          26,
+          [
+            -28.5,
+            20.5
+          ],
+          6.3246
+        ],
+        [
+          -27,
+          27,
+          [
+            -28.5,
+            20.5
+          ],
+          7.2801
+        ],
+        [
+          -27,
+          28,
+          [
+            -20.5,
+            26.5
+          ],
+          6.3246
+        ],
+        [
+          -27,
+          29,
+          [
+            -28.5,
+            36.5
+          ],
+          7.2801
+        ],
+        [
+          -27,
+          30,
+          [
+            -28.5,
+            36.5
+          ],
+          6.3246
+        ],
+        [
+          -27,
+          31,
+          [
+            -28.5,
+            36.5
+          ],
+          5.3852
+        ],
+        [
+          -27,
+          32,
+          [
+            -28.5,
+            36.5
+          ],
+          4.4721
+        ],
+        [
+          -27,
+          33,
+          [
+            -28.5,
+            36.5
+          ],
+          3.6056
+        ],
+        [
+          -27,
+          34,
+          [
+            -28.5,
+            36.5
+          ],
+          2.8284
+        ],
+        [
+          -27,
+          35,
+          [
+            -28.5,
+            36.5
+          ],
+          2.2361
+        ],
+        [
+          -27,
+          36,
+          [
+            -28.5,
+            36.5
+          ],
+          2.0
+        ],
+        [
+          -27,
+          37,
+          [
+            -28.5,
+            36.5
+          ],
+          2.2361
+        ],
+        [
+          -27,
+          38,
+          [
+            -28.5,
+            36.5
+          ],
+          2.8284
+        ],
+        [
+          -27,
+          39,
+          [
+            -28.5,
+            36.5
+          ],
+          3.6056
+        ],
+        [
+          -27,
+          40,
+          [
+            -28.5,
+            36.5
+          ],
+          4.4721
+        ],
+        [
+          -27,
+          41,
+          [
+            -28.5,
+            36.5
+          ],
+          5.3852
+        ],
+        [
+          -27,
+          42,
+          [
+            -28.5,
+            36.5
+          ],
+          6.3246
+        ],
+        [
+          -26,
+          8,
+          [
+            -28.5,
+            9.5
+          ],
+          3.1623
+        ],
+        [
+          -26,
+          12,
+          [
+            -28.5,
+            9.5
+          ],
+          4.2426
+        ],
+        [
+          -26,
+          13,
+          [
+            -29.5,
+            10.5
+          ],
+          5.0
+        ],
+        [
+          -26,
+          17,
+          [
+            -28.5,
+            20.5
+          ],
+          4.2426
+        ],
+        [
+          -26,
+          18,
+          [
+            -28.5,
+            20.5
+          ],
+          3.6056
+        ],
+        [
+          -26,
+          24,
+          [
+            -28.5,
+            20.5
+          ],
+          5.0
+        ],
+        [
+          -26,
+          25,
+          [
+            -28.5,
+            20.5
+          ],
+          5.831
+        ],
+        [
+          -26,
+          32,
+          [
+            -28.5,
+            36.5
+          ],
+          5.0
+        ],
+        [
+          -26,
+          33,
+          [
+            -28.5,
+            36.5
+          ],
+          4.2426
+        ],
+        [
+          -26,
+          38,
+          [
+            -28.5,
+            36.5
+          ],
+          3.6056
+        ],
+        [
+          -26,
+          39,
+          [
+            -28.5,
+            36.5
+          ],
+          4.2426
+        ],
+        [
+          -26,
+          42,
+          [
+            -28.5,
+            36.5
+          ],
+          6.7082
+        ],
+        [
+          -25,
+          7,
+          [
+            -28.5,
+            9.5
+          ],
+          4.4721
+        ],
+        [
+          -25,
+          12,
+          [
+            -28.5,
+            9.5
+          ],
+          5.0
+        ],
+        [
+          -25,
+          17,
+          [
+            -28.5,
+            20.5
+          ],
+          5.0
+        ],
+        [
+          -25,
+          24,
+          [
+            -28.5,
+            20.5
+          ],
+          5.6569
+        ],
+        [
+          -25,
+          32,
+          [
+            -28.5,
+            36.5
+          ],
+          5.6569
+        ],
+        [
+          -25,
+          38,
+          [
+            -28.5,
+            36.5
+          ],
+          4.4721
+        ],
+        [
+          -25,
+          42,
+          [
+            -28.5,
+            36.5
+          ],
+          7.2111
+        ]
+      ]
+    },
+    "suffix": {
+      "steamDeposits": 2352,
+      "steamPaidIfExecuted": 211470,
+      "westernPickups": 2609,
+      "otherCoal": 49533,
+      "westernNeededIfSteamIndependent": 495,
+      "otherCoalPeak": 206,
+      "ordersRemovedConditionally": 4466,
+      "residualTravel": {
+        "transfers": 113274,
+        "stands": 113274,
+        "unknownStands": 0,
+        "distanceFloorTiles": 1086375,
+        "minimumTicks": 4443407,
+        "remainingTicksToBeat": 72740,
+        "remainingTicksToCap": 186022,
+        "rulesOutRecord": true,
+        "rulesOut150": true,
+        "largestTransitions": [
+          {
+            "before": "copper-plate",
+            "after": "copper-plate",
+            "tiles": 133271
+          },
+          {
+            "before": "iron-plate",
+            "after": "coal",
+            "tiles": 90570
+          },
+          {
+            "before": "electronic-circuit",
+            "after": "electronic-circuit",
+            "tiles": 87984
+          },
+          {
+            "before": "iron-plate",
+            "after": "iron-plate",
+            "tiles": 82132
+          },
+          {
+            "before": "advanced-circuit",
+            "after": "advanced-circuit",
+            "tiles": 52677
+          },
+          {
+            "before": "steel-plate",
+            "after": "coal",
+            "tiles": 45347
+          },
+          {
+            "before": "electronic-circuit",
+            "after": "coal",
+            "tiles": 40178
+          },
+          {
+            "before": "coal",
+            "after": "coal",
+            "tiles": 33474
+          }
+        ]
+      },
+      "startingTravel": {
+        "transfers": 117740,
+        "stands": 117740,
+        "unknownStands": 0,
+        "distanceFloorTiles": 1615185,
+        "minimumTicks": 6561039,
+        "remainingTicksToBeat": 72740,
+        "remainingTicksToCap": 186022,
+        "rulesOutRecord": true,
+        "rulesOut150": true,
+        "largestTransitions": [
+          {
+            "before": "coal",
+            "after": "coal",
+            "tiles": 531328
+          },
+          {
+            "before": "copper-plate",
+            "after": "copper-plate",
+            "tiles": 133271
+          },
+          {
+            "before": "iron-plate",
+            "after": "coal",
+            "tiles": 92986
+          },
+          {
+            "before": "electronic-circuit",
+            "after": "electronic-circuit",
+            "tiles": 87984
+          },
+          {
+            "before": "iron-plate",
+            "after": "iron-plate",
+            "tiles": 82132
+          },
+          {
+            "before": "advanced-circuit",
+            "after": "advanced-circuit",
+            "tiles": 52677
+          },
+          {
+            "before": "steel-plate",
+            "after": "coal",
+            "tiles": 46863
+          },
+          {
+            "before": "electronic-circuit",
+            "after": "coal",
+            "tiles": 41934
+          }
+        ]
+      },
+      "fixedOtherCoalPickups": [
+        [
+          8549,
+          100
+        ],
+        [
+          8966,
+          100
+        ],
+        [
+          9220,
+          100
+        ],
+        [
+          9761,
+          100
+        ],
+        [
+          10122,
+          100
+        ],
+        [
+          10414,
+          100
+        ],
+        [
+          10652,
+          100
+        ],
+        [
+          10812,
+          100
+        ],
+        [
+          11250,
+          100
+        ],
+        [
+          11465,
+          100
+        ],
+        [
+          11689,
+          100
+        ],
+        [
+          11952,
+          100
+        ],
+        [
+          12157,
+          100
+        ],
+        [
+          12392,
+          100
+        ],
+        [
+          12807,
+          100
+        ],
+        [
+          13004,
+          100
+        ],
+        [
+          13216,
+          100
+        ],
+        [
+          13452,
+          100
+        ],
+        [
+          13889,
+          100
+        ],
+        [
+          13932,
+          100
+        ],
+        [
+          14346,
+          100
+        ],
+        [
+          14649,
+          100
+        ],
+        [
+          14874,
+          100
+        ],
+        [
+          15207,
+          100
+        ],
+        [
+          15299,
+          100
+        ],
+        [
+          15713,
+          100
+        ],
+        [
+          15978,
+          100
+        ],
+        [
+          16163,
+          100
+        ],
+        [
+          16401,
+          100
+        ],
+        [
+          16606,
+          100
+        ],
+        [
+          17072,
+          100
+        ],
+        [
+          17290,
+          100
+        ],
+        [
+          17482,
+          100
+        ],
+        [
+          17726,
+          100
+        ],
+        [
+          17876,
+          100
+        ],
+        [
+          18171,
+          100
+        ],
+        [
+          18289,
+          100
+        ],
+        [
+          18736,
+          100
+        ],
+        [
+          18990,
+          100
+        ],
+        [
+          19216,
+          100
+        ],
+        [
+          19489,
+          100
+        ],
+        [
+          19667,
+          100
+        ],
+        [
+          20152,
+          100
+        ],
+        [
+          20390,
+          100
+        ],
+        [
+          20618,
+          100
+        ],
+        [
+          20855,
+          100
+        ],
+        [
+          21488,
+          100
+        ],
+        [
+          21738,
+          100
+        ],
+        [
+          22018,
+          100
+        ],
+        [
+          22338,
+          100
+        ],
+        [
+          22954,
+          100
+        ],
+        [
+          23181,
+          100
+        ],
+        [
+          23840,
+          100
+        ],
+        [
+          24183,
+          100
+        ],
+        [
+          24585,
+          100
+        ],
+        [
+          24988,
+          100
+        ],
+        [
+          25288,
+          100
+        ],
+        [
+          25641,
+          100
+        ],
+        [
+          25989,
+          100
+        ],
+        [
+          26541,
+          100
+        ],
+        [
+          27048,
+          100
+        ],
+        [
+          27402,
+          100
+        ],
+        [
+          27745,
+          100
+        ],
+        [
+          28112,
+          100
+        ],
+        [
+          28509,
+          100
+        ],
+        [
+          28816,
+          100
+        ],
+        [
+          29169,
+          100
+        ],
+        [
+          29668,
+          100
+        ],
+        [
+          29962,
+          100
+        ],
+        [
+          30386,
+          100
+        ],
+        [
+          30781,
+          100
+        ],
+        [
+          31060,
+          100
+        ],
+        [
+          31325,
+          100
+        ],
+        [
+          31936,
+          100
+        ],
+        [
+          32166,
+          100
+        ],
+        [
+          32461,
+          100
+        ],
+        [
+          32726,
+          100
+        ],
+        [
+          33429,
+          100
+        ],
+        [
+          33787,
+          100
+        ],
+        [
+          34244,
+          100
+        ],
+        [
+          34515,
+          100
+        ],
+        [
+          35035,
+          100
+        ],
+        [
+          35369,
+          100
+        ],
+        [
+          35751,
+          100
+        ],
+        [
+          36037,
+          100
+        ],
+        [
+          36445,
+          100
+        ],
+        [
+          36765,
+          100
+        ],
+        [
+          37155,
+          100
+        ],
+        [
+          37506,
+          100
+        ],
+        [
+          37838,
+          100
+        ],
+        [
+          38191,
+          100
+        ],
+        [
+          38487,
+          100
+        ],
+        [
+          38970,
+          100
+        ],
+        [
+          39132,
+          100
+        ],
+        [
+          39327,
+          100
+        ],
+        [
+          39636,
+          100
+        ],
+        [
+          39740,
+          100
+        ],
+        [
+          40134,
+          100
+        ],
+        [
+          40324,
+          100
+        ],
+        [
+          40499,
+          100
+        ],
+        [
+          40733,
+          100
+        ],
+        [
+          40919,
+          100
+        ],
+        [
+          41302,
+          100
+        ],
+        [
+          41552,
+          100
+        ],
+        [
+          41726,
+          100
+        ],
+        [
+          41920,
+          100
+        ],
+        [
+          42093,
+          100
+        ],
+        [
+          42322,
+          100
+        ],
+        [
+          42495,
+          100
+        ],
+        [
+          42891,
+          100
+        ],
+        [
+          43166,
+          100
+        ],
+        [
+          43373,
+          100
+        ],
+        [
+          43689,
+          100
+        ],
+        [
+          43780,
+          100
+        ],
+        [
+          44265,
+          100
+        ],
+        [
+          44444,
+          100
+        ],
+        [
+          44657,
+          100
+        ],
+        [
+          44917,
+          100
+        ],
+        [
+          45030,
+          100
+        ],
+        [
+          45478,
+          100
+        ],
+        [
+          45614,
+          100
+        ],
+        [
+          45807,
+          100
+        ],
+        [
+          46014,
+          100
+        ],
+        [
+          46215,
+          100
+        ],
+        [
+          46530,
+          100
+        ],
+        [
+          46604,
+          100
+        ],
+        [
+          47031,
+          100
+        ],
+        [
+          47239,
+          100
+        ],
+        [
+          47466,
+          100
+        ],
+        [
+          47735,
+          100
+        ],
+        [
+          47937,
+          100
+        ],
+        [
+          48339,
+          100
+        ],
+        [
+          48558,
+          100
+        ],
+        [
+          48751,
+          100
+        ],
+        [
+          48895,
+          100
+        ],
+        [
+          49293,
+          100
+        ],
+        [
+          49465,
+          100
+        ],
+        [
+          49687,
+          100
+        ],
+        [
+          49881,
+          100
+        ],
+        [
+          50193,
+          100
+        ],
+        [
+          50305,
+          100
+        ],
+        [
+          50709,
+          100
+        ],
+        [
+          50907,
+          100
+        ],
+        [
+          51079,
+          100
+        ],
+        [
+          51256,
+          100
+        ],
+        [
+          51629,
+          100
+        ],
+        [
+          51854,
+          100
+        ],
+        [
+          52091,
+          100
+        ],
+        [
+          52334,
+          100
+        ],
+        [
+          52471,
+          100
+        ],
+        [
+          52902,
+          100
+        ],
+        [
+          53102,
+          100
+        ],
+        [
+          53403,
+          100
+        ],
+        [
+          53523,
+          100
+        ],
+        [
+          53765,
+          100
+        ],
+        [
+          54142,
+          100
+        ],
+        [
+          54362,
+          100
+        ],
+        [
+          54604,
+          100
+        ],
+        [
+          54830,
+          100
+        ],
+        [
+          55011,
+          100
+        ],
+        [
+          55392,
+          100
+        ],
+        [
+          55551,
+          100
+        ],
+        [
+          55765,
+          100
+        ],
+        [
+          55942,
+          100
+        ],
+        [
+          56373,
+          100
+        ],
+        [
+          56523,
+          100
+        ],
+        [
+          56765,
+          100
+        ],
+        [
+          56975,
+          100
+        ],
+        [
+          57166,
+          100
+        ],
+        [
+          57339,
+          100
+        ],
+        [
+          57823,
+          100
+        ],
+        [
+          58048,
+          100
+        ],
+        [
+          58232,
+          100
+        ],
+        [
+          58402,
+          100
+        ],
+        [
+          58878,
+          100
+        ],
+        [
+          59119,
+          100
+        ],
+        [
+          59267,
+          100
+        ],
+        [
+          59480,
+          100
+        ],
+        [
+          59831,
+          100
+        ],
+        [
+          60052,
+          100
+        ],
+        [
+          60277,
+          100
+        ],
+        [
+          60438,
+          100
+        ],
+        [
+          60657,
+          100
+        ],
+        [
+          60905,
+          100
+        ],
+        [
+          61076,
+          100
+        ],
+        [
+          61470,
+          100
+        ],
+        [
+          61622,
+          100
+        ],
+        [
+          61972,
+          100
+        ],
+        [
+          62008,
+          100
+        ],
+        [
+          62478,
+          100
+        ],
+        [
+          62691,
+          100
+        ],
+        [
+          62863,
+          100
+        ],
+        [
+          63050,
+          100
+        ],
+        [
+          63410,
+          100
+        ],
+        [
+          63634,
+          100
+        ],
+        [
+          63874,
+          100
+        ],
+        [
+          64116,
+          100
+        ],
+        [
+          64290,
+          100
+        ],
+        [
+          64480,
+          100
+        ],
+        [
+          64851,
+          100
+        ],
+        [
+          65074,
+          100
+        ],
+        [
+          65322,
+          100
+        ],
+        [
+          65539,
+          100
+        ],
+        [
+          65948,
+          100
+        ],
+        [
+          66129,
+          100
+        ],
+        [
+          66337,
+          100
+        ],
+        [
+          66621,
+          100
+        ],
+        [
+          66729,
+          100
+        ],
+        [
+          67143,
+          100
+        ],
+        [
+          67339,
+          100
+        ],
+        [
+          67540,
+          100
+        ],
+        [
+          67697,
+          100
+        ],
+        [
+          68051,
+          100
+        ],
+        [
+          68159,
+          100
+        ],
+        [
+          68530,
+          100
+        ],
+        [
+          68760,
+          100
+        ],
+        [
+          68938,
+          100
+        ],
+        [
+          69114,
+          100
+        ],
+        [
+          69548,
+          100
+        ],
+        [
+          69706,
+          100
+        ],
+        [
+          69929,
+          100
+        ],
+        [
+          70195,
+          100
+        ],
+        [
+          70317,
+          100
+        ],
+        [
+          70738,
+          100
+        ],
+        [
+          70906,
+          100
+        ],
+        [
+          71128,
+          100
+        ],
+        [
+          71366,
+          100
+        ],
+        [
+          71628,
+          100
+        ],
+        [
+          72000,
+          100
+        ],
+        [
+          72202,
+          100
+        ],
+        [
+          72392,
+          100
+        ],
+        [
+          72685,
+          100
+        ],
+        [
+          72813,
+          100
+        ],
+        [
+          73206,
+          100
+        ],
+        [
+          73406,
+          100
+        ],
+        [
+          73607,
+          100
+        ],
+        [
+          73805,
+          100
+        ],
+        [
+          74228,
+          100
+        ],
+        [
+          74377,
+          100
+        ],
+        [
+          74611,
+          100
+        ],
+        [
+          74833,
+          100
+        ],
+        [
+          75003,
+          100
+        ],
+        [
+          75195,
+          100
+        ],
+        [
+          75602,
+          100
+        ],
+        [
+          75906,
+          100
+        ],
+        [
+          76059,
+          100
+        ],
+        [
+          76260,
+          100
+        ],
+        [
+          76711,
+          100
+        ],
+        [
+          76872,
+          100
+        ],
+        [
+          77103,
+          100
+        ],
+        [
+          77336,
+          100
+        ],
+        [
+          77526,
+          100
+        ],
+        [
+          77908,
+          100
+        ],
+        [
+          78079,
+          100
+        ],
+        [
+          78276,
+          100
+        ],
+        [
+          78511,
+          100
+        ],
+        [
+          78768,
+          100
+        ],
+        [
+          78912,
+          100
+        ],
+        [
+          79277,
+          100
+        ],
+        [
+          79478,
+          100
+        ],
+        [
+          79683,
+          100
+        ],
+        [
+          79929,
+          100
+        ],
+        [
+          80318,
+          100
+        ],
+        [
+          80463,
+          100
+        ],
+        [
+          80678,
+          100
+        ],
+        [
+          80908,
+          100
+        ],
+        [
+          81268,
+          100
+        ],
+        [
+          81483,
+          100
+        ],
+        [
+          81660,
+          100
+        ],
+        [
+          81979,
+          100
+        ],
+        [
+          82130,
+          100
+        ],
+        [
+          82340,
+          100
+        ],
+        [
+          82690,
+          100
+        ],
+        [
+          82927,
+          100
+        ],
+        [
+          83167,
+          100
+        ],
+        [
+          83400,
+          100
+        ],
+        [
+          83585,
+          100
+        ],
+        [
+          83984,
+          100
+        ],
+        [
+          84221,
+          100
+        ],
+        [
+          84479,
+          100
+        ],
+        [
+          84600,
+          100
+        ],
+        [
+          84989,
+          100
+        ],
+        [
+          85189,
+          100
+        ],
+        [
+          85375,
+          100
+        ],
+        [
+          85566,
+          100
+        ],
+        [
+          85914,
+          100
+        ],
+        [
+          85990,
+          100
+        ],
+        [
+          86385,
+          100
+        ],
+        [
+          86623,
+          100
+        ],
+        [
+          86813,
+          100
+        ],
+        [
+          86972,
+          100
+        ],
+        [
+          87433,
+          100
+        ],
+        [
+          87689,
+          100
+        ],
+        [
+          87859,
+          100
+        ],
+        [
+          88051,
+          100
+        ],
+        [
+          88467,
+          100
+        ],
+        [
+          88637,
+          100
+        ],
+        [
+          88872,
+          100
+        ],
+        [
+          89125,
+          100
+        ],
+        [
+          89268,
+          100
+        ],
+        [
+          89642,
+          100
+        ],
+        [
+          89835,
+          100
+        ],
+        [
+          90055,
+          100
+        ],
+        [
+          90215,
+          100
+        ],
+        [
+          90546,
+          100
+        ],
+        [
+          90679,
+          100
+        ],
+        [
+          91055,
+          100
+        ],
+        [
+          91261,
+          100
+        ],
+        [
+          91449,
+          100
+        ],
+        [
+          91620,
+          100
+        ],
+        [
+          92060,
+          100
+        ],
+        [
+          92219,
+          100
+        ],
+        [
+          92456,
+          100
+        ],
+        [
+          92692,
+          100
+        ],
+        [
+          92857,
+          100
+        ],
+        [
+          93056,
+          100
+        ],
+        [
+          93427,
+          100
+        ],
+        [
+          93650,
+          100
+        ],
+        [
+          93895,
+          100
+        ],
+        [
+          94110,
+          100
+        ],
+        [
+          94516,
+          100
+        ],
+        [
+          94699,
+          100
+        ],
+        [
+          94948,
+          100
+        ],
+        [
+          95191,
+          100
+        ],
+        [
+          95343,
+          100
+        ],
+        [
+          95742,
+          100
+        ],
+        [
+          95923,
+          100
+        ],
+        [
+          96129,
+          100
+        ],
+        [
+          96375,
+          100
+        ],
+        [
+          96746,
+          100
+        ],
+        [
+          96914,
+          100
+        ],
+        [
+          97132,
+          100
+        ],
+        [
+          97336,
+          100
+        ],
+        [
+          97684,
+          100
+        ],
+        [
+          97739,
+          100
+        ],
+        [
+          98171,
+          100
+        ],
+        [
+          98402,
+          100
+        ],
+        [
+          98592,
+          100
+        ],
+        [
+          98775,
+          100
+        ],
+        [
+          99236,
+          100
+        ],
+        [
+          99397,
+          100
+        ],
+        [
+          99667,
+          100
+        ],
+        [
+          99837,
+          100
+        ],
+        [
+          100050,
+          100
+        ],
+        [
+          100201,
+          100
+        ],
+        [
+          100662,
+          100
+        ],
+        [
+          100907,
+          100
+        ],
+        [
+          101057,
+          100
+        ],
+        [
+          101261,
+          100
+        ],
+        [
+          101442,
+          100
+        ],
+        [
+          101829,
+          100
+        ],
+        [
+          102005,
+          100
+        ],
+        [
+          102212,
+          100
+        ],
+        [
+          102442,
+          100
+        ],
+        [
+          102821,
+          100
+        ],
+        [
+          103011,
+          100
+        ],
+        [
+          103233,
+          100
+        ],
+        [
+          103412,
+          100
+        ],
+        [
+          103764,
+          100
+        ],
+        [
+          103792,
+          100
+        ],
+        [
+          104225,
+          100
+        ],
+        [
+          104481,
+          100
+        ],
+        [
+          104635,
+          100
+        ],
+        [
+          104835,
+          100
+        ],
+        [
+          105276,
+          100
+        ],
+        [
+          105453,
+          100
+        ],
+        [
+          105708,
+          100
+        ],
+        [
+          105912,
+          100
+        ],
+        [
+          106114,
+          100
+        ],
+        [
+          106484,
+          100
+        ],
+        [
+          106721,
+          100
+        ],
+        [
+          106975,
+          100
+        ],
+        [
+          107115,
+          100
+        ],
+        [
+          107339,
+          100
+        ],
+        [
+          107693,
+          100
+        ],
+        [
+          107886,
+          100
+        ],
+        [
+          108028,
+          100
+        ],
+        [
+          108129,
+          100
+        ],
+        [
+          108302,
+          100
+        ],
+        [
+          108634,
+          100
+        ],
+        [
+          108671,
+          100
+        ],
+        [
+          108789,
+          100
+        ],
+        [
+          109015,
+          100
+        ],
+        [
+          109335,
+          100
+        ],
+        [
+          109492,
+          100
+        ],
+        [
+          109712,
+          100
+        ],
+        [
+          109881,
+          100
+        ],
+        [
+          109996,
+          100
+        ],
+        [
+          110191,
+          100
+        ],
+        [
+          110476,
+          100
+        ],
+        [
+          110603,
+          100
+        ],
+        [
+          110862,
+          100
+        ],
+        [
+          111282,
+          100
+        ],
+        [
+          111397,
+          100
+        ],
+        [
+          111479,
+          100
+        ],
+        [
+          111773,
+          100
+        ],
+        [
+          112026,
+          100
+        ],
+        [
+          112243,
+          100
+        ],
+        [
+          112395,
+          100
+        ],
+        [
+          112499,
+          100
+        ],
+        [
+          112577,
+          100
+        ],
+        [
+          112868,
+          100
+        ],
+        [
+          113137,
+          100
+        ],
+        [
+          113517,
+          100
+        ],
+        [
+          113604,
+          100
+        ],
+        [
+          113692,
+          100
+        ],
+        [
+          114000,
+          100
+        ],
+        [
+          114243,
+          100
+        ],
+        [
+          114595,
+          100
+        ],
+        [
+          114618,
+          100
+        ],
+        [
+          114794,
+          100
+        ],
+        [
+          115099,
+          100
+        ],
+        [
+          115352,
+          100
+        ],
+        [
+          115595,
+          100
+        ],
+        [
+          115725,
+          100
+        ],
+        [
+          115826,
+          100
+        ],
+        [
+          115918,
+          100
+        ],
+        [
+          116278,
+          100
+        ],
+        [
+          116524,
+          100
+        ],
+        [
+          116873,
+          100
+        ],
+        [
+          116965,
+          100
+        ],
+        [
+          117188,
+          100
+        ],
+        [
+          117405,
+          100
+        ],
+        [
+          117673,
+          100
+        ],
+        [
+          117917,
+          100
+        ],
+        [
+          118001,
+          100
+        ],
+        [
+          118105,
+          100
+        ],
+        [
+          118338,
+          100
+        ],
+        [
+          118618,
+          100
+        ],
+        [
+          119024,
+          100
+        ],
+        [
+          119113,
+          100
+        ],
+        [
+          119225,
+          100
+        ],
+        [
+          119467,
+          100
+        ],
+        [
+          119703,
+          100
+        ],
+        [
+          119959,
+          100
+        ],
+        [
+          120145,
+          100
+        ],
+        [
+          120321,
+          100
+        ],
+        [
+          120595,
+          100
+        ],
+        [
+          120811,
+          100
+        ],
+        [
+          121064,
+          100
+        ],
+        [
+          121237,
+          100
+        ],
+        [
+          121338,
+          100
+        ],
+        [
+          121430,
+          100
+        ],
+        [
+          121704,
+          100
+        ],
+        [
+          121921,
+          100
+        ],
+        [
+          122165,
+          100
+        ],
+        [
+          122455,
+          100
+        ],
+        [
+          122532,
+          100
+        ],
+        [
+          122825,
+          100
+        ],
+        [
+          123043,
+          100
+        ],
+        [
+          123256,
+          100
+        ],
+        [
+          123446,
+          100
+        ],
+        [
+          123553,
+          100
+        ],
+        [
+          123646,
+          100
+        ],
+        [
+          123987,
+          100
+        ],
+        [
+          124203,
+          100
+        ],
+        [
+          124604,
+          100
+        ],
+        [
+          124707,
+          100
+        ],
+        [
+          124927,
+          100
+        ],
+        [
+          125154,
+          100
+        ],
+        [
+          125413,
+          100
+        ],
+        [
+          125663,
+          100
+        ],
+        [
+          125730,
+          100
+        ],
+        [
+          126084,
+          100
+        ],
+        [
+          126294,
+          100
+        ],
+        [
+          126531,
+          100
+        ],
+        [
+          126770,
+          100
+        ],
+        [
+          126854,
+          100
+        ],
+        [
+          126963,
+          100
+        ],
+        [
+          127196,
+          100
+        ],
+        [
+          127448,
+          100
+        ],
+        [
+          127636,
+          100
+        ],
+        [
+          127951,
+          100
+        ],
+        [
+          128059,
+          100
+        ],
+        [
+          128289,
+          100
+        ],
+        [
+          128579,
+          100
+        ],
+        [
+          128797,
+          100
+        ],
+        [
+          128989,
+          100
+        ],
+        [
+          129092,
+          100
+        ],
+        [
+          129274,
+          100
+        ],
+        [
+          129526,
+          100
+        ],
+        [
+          129776,
+          100
+        ],
+        [
+          130121,
+          100
+        ],
+        [
+          130223,
+          100
+        ],
+        [
+          130427,
+          100
+        ],
+        [
+          130663,
+          100
+        ],
+        [
+          130903,
+          100
+        ],
+        [
+          131199,
+          100
+        ],
+        [
+          131242,
+          100
+        ],
+        [
+          131517,
+          100
+        ],
+        [
+          131756,
+          100
+        ],
+        [
+          131984,
+          100
+        ],
+        [
+          132257,
+          100
+        ],
+        [
+          132348,
+          100
+        ],
+        [
+          132490,
+          30
+        ]
+      ]
+    },
+    "localProcessor": {
+      "electronic-circuit": 33560,
+      "advanced-circuit": 3356
+    }
+  }
+}

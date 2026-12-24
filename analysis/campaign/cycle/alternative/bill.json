@@ -1,0 +1,137 @@
+{
+  "base": "a0864376502af108084ff6a2ede8eff32b1a5f3347c6e4f4fcbd89a50ff09dc4",
+  "baseOrders": 994,
+  "startTick": 49605,
+  "stageSteps": {
+    "allInputsReserved": 1007,
+    "drillsQueued": 1008,
+    "coal": 1014,
+    "production": 1036,
+    "proofPickup": 1037
+  },
+  "drawsAt46800And50400": [
+    [
+      907,
+      14,
+      -48,
+      "electronic-circuit",
+      27,
+      [
+        27,
+        27
+      ]
+    ],
+    [
+      908,
+      11,
+      -48,
+      "electronic-circuit",
+      27,
+      [
+        27,
+        27
+      ]
+    ],
+    [
+      910,
+      14,
+      -53,
+      "iron-gear-wheel",
+      30,
+      [
+        30,
+        30
+      ]
+    ],
+    [
+      911,
+      17,
+      -48,
+      "iron-gear-wheel",
+      30,
+      [
+        30,
+        30
+      ]
+    ],
+    [
+      767,
+      11,
+      -53,
+      "copper-cable",
+      36,
+      [
+        96,
+        96
+      ]
+    ],
+    [
+      701,
+      26,
+      -71,
+      "iron-plate",
+      40,
+      [
+        40,
+        55
+      ]
+    ],
+    [
+      702,
+      26,
+      -69,
+      "iron-plate",
+      40,
+      [
+        44,
+        59
+      ]
+    ],
+    [
+      703,
+      26,
+      -67,
+      "iron-plate",
+      40,
+      [
+        46,
+        55
+      ]
+    ],
+    [
+      704,
+      26,
+      -65,
+      "iron-plate",
+      40,
+      [
+        46,
+        58
+      ]
+    ],
+    [
+      705,
+      26,
+      -63,
+      "iron-plate",
+      40,
+      [
+        44,
+        49
+      ]
+    ]
+  ],
+  "handSeconds": 48.0,
+  "beforeOutputPickup": {
+    "transport-belt": 31,
+    "wood": 4,
+    "coal": 5,
+    "iron-ore": 1,
+    "iron-plate": 6,
+    "copper-plate": 3,
+    "firearm-magazine": 10,
+    "electric-mining-drill": 20
+  },
+  "planSHA256": "63fc0930d7a2b4927f410047c21cacc2f72350d89be3179c678f7c9b52c6eed8",
+  "orders": 1038
+}

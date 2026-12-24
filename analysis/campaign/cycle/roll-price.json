@@ -1,0 +1,260 @@
+{
+  "sha": "3145af5ef57e9ebad05355127bc685759047e2532033c3144ba6cd4e616b28ee",
+  "summary": "diagnostic only",
+  "verifiedVersion": true,
+  "latest": 86400,
+  "minimumTicks": {
+    "commands": 604,
+    "committedBeforeBarrier": 300,
+    "transferMovement": 7915
+  },
+  "remaining": 36795,
+  "ruledOut": false,
+  "firstSteam": {
+    "step": 1082,
+    "earliestFromTravel": 50990,
+    "amount": 90
+  },
+  "priceRowsChecked": [
+    994,
+    995,
+    996,
+    997,
+    998,
+    999,
+    1000,
+    1001,
+    1003,
+    1004,
+    1005,
+    1006,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020,
+    1021,
+    1022,
+    1038,
+    1040,
+    1042,
+    1044,
+    1046,
+    1048,
+    1050,
+    1052,
+    1054,
+    1056,
+    1058,
+    1060,
+    1062,
+    1063
+  ],
+  "differentFromRoll": [],
+  "explicitHandSecondsExcludingResizable": 131.0,
+  "byRecipe": {
+    "electronic-circuit": 5.0,
+    "inserter": 27.5,
+    "small-electric-pole": 9.0,
+    "electric-mining-drill": 68,
+    "iron-chest": 1.0,
+    "burner-inserter": 1.0,
+    "boiler": 1.0,
+    "steam-engine": 2.0,
+    "pipe": 4.0,
+    "assembling-machine-1": 1.5,
+    "transport-belt": 11.0
+  },
+  "requestedFurnaces": 34,
+  "travelForReviewedShortDriver": {
+    "sha256": "3145af5ef57e9ebad05355127bc685759047e2532033c3144ba6cd4e616b28ee",
+    "offset": 994,
+    "clock": 49605,
+    "driverChecked": false,
+    "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+    "launchStep": null,
+    "scope": "necessary travel only, no win credit",
+    "moves": {
+      "transfers": 390,
+      "stands": 388,
+      "unknownStands": 2,
+      "distanceFloorTiles": 1888,
+      "minimumTicks": 7915,
+      "remainingTicksToBeat": 377113,
+      "remainingTicksToCap": 490395,
+      "rulesOutRecord": false,
+      "rulesOut150": false,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 800
+        },
+        {
+          "before": "iron-plate",
+          "after": "coal",
+          "tiles": 307
+        },
+        {
+          "before": "coal",
+          "after": "stone",
+          "tiles": 191
+        },
+        {
+          "before": "stone",
+          "after": "coal",
+          "tiles": 114
+        },
+        {
+          "before": "coal",
+          "after": "iron-gear-wheel",
+          "tiles": 105
+        },
+        {
+          "before": "coal",
+          "after": "copper-cable",
+          "tiles": 92
+        },
+        {
+          "before": "coal",
+          "after": "iron-plate",
+          "tiles": 49
+        },
+        {
+          "before": "copper-plate",
+          "after": "iron-gear-wheel",
+          "tiles": 41
+        }
+      ]
+    },
+    "withoutSevenRecipes": {
+      "transfers": 367,
+      "stands": 365,
+      "unknownStands": 2,
+      "distanceFloorTiles": 1882,
+      "minimumTicks": 7870,
+      "remainingTicksToBeat": 377113,
+      "remainingTicksToCap": 490395,
+      "rulesOutRecord": false,
+      "rulesOut150": false,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 800
+        },
+        {
+          "before": "iron-plate",
+          "after": "coal",
+          "tiles": 307
+        },
+        {
+          "before": "coal",
+          "after": "stone",
+          "tiles": 191
+        },
+        {
+          "before": "stone",
+          "after": "coal",
+          "tiles": 114
+        },
+        {
+          "before": "coal",
+          "after": "copper-cable",
+          "tiles": 92
+        },
+        {
+          "before": "coal",
+          "after": "copper-plate",
+          "tiles": 89
+        },
+        {
+          "before": "coal",
+          "after": "iron-plate",
+          "tiles": 49
+        },
+        {
+          "before": "copper-plate",
+          "after": "copper-plate",
+          "tiles": 39
+        }
+      ]
+    },
+    "coalOnly": {
+      "transfers": 219,
+      "stands": 217,
+      "unknownStands": 2,
+      "distanceFloorTiles": 1601,
+      "minimumTicks": 6608,
+      "remainingTicksToBeat": 377113,
+      "remainingTicksToCap": 490395,
+      "rulesOutRecord": false,
+      "rulesOut150": false,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 1601
+        }
+      ]
+    }
+  },
+  "gate": {
+    "sha": "3145af5ef57e9ebad05355127bc685759047e2532033c3144ba6cd4e616b28ee",
+    "outcome": "diagnostic only",
+    "full": {
+      "status": "no launch order",
+      "orders": 1598,
+      "win": false,
+      "secondsAvailable": 8987.483333333334,
+      "targetSecondsAvailable": 7099.45,
+      "canBeatReplayByTimeBoundOnly": false,
+      "boundsTicks": {
+        "commands": 1598,
+        "forcedHand": null,
+        "movement": null
+      },
+      "combined": {
+        "minimumTicks": 1598,
+        "earliestTick": 2349,
+        "rulesOutRecord": false,
+        "rulesOut150": false
+      }
+    },
+    "remaining": {
+      "status": "no launch order",
+      "orders": 604,
+      "win": false,
+      "secondsAvailable": 8173.25,
+      "targetSecondsAvailable": 6285.216666666666,
+      "canBeatReplayByTimeBoundOnly": false,
+      "boundsTicks": {
+        "commands": 604,
+        "forcedHand": null,
+        "movement": null
+      },
+      "combined": {
+        "minimumTicks": 604,
+        "earliestTick": 50209,
+        "rulesOutRecord": false,
+        "rulesOut150": false
+      }
+    },
+    "movementChecked": false,
+    "hypotheticalHandSecondsAfterRemovingTop": {}
+  },
+  "pricedHandSeconds": 286.5,
+  "conditionalClosing": {
+    "transport-belt": 1,
+    "small-electric-pole": 1,
+    "wood": 14,
+    "iron-ore": 1,
+    "iron-plate": 429,
+    "copper-plate": 71,
+    "firearm-magazine": 10,
+    "coal": 141,
+    "iron-gear-wheel": 24,
+    "electronic-circuit": 72
+  }
+}

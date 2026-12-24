@@ -1,0 +1,5819 @@
+{
+  "checkpoint-jjfy1gkn": {
+    "book": {
+      "confirmed": {
+        "iron-gear-wheel": 322
+      },
+      "payments": [
+        [
+          1629,
+          71814,
+          "iron-gear-wheel",
+          25
+        ],
+        [
+          1630,
+          71839,
+          "iron-gear-wheel",
+          25
+        ],
+        [
+          1796,
+          78427,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          1797,
+          78428,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          1958,
+          82378,
+          "iron-gear-wheel",
+          36
+        ],
+        [
+          1959,
+          82414,
+          "iron-gear-wheel",
+          36
+        ],
+        [
+          2384,
+          94862,
+          "iron-gear-wheel",
+          3
+        ],
+        [
+          2638,
+          104301,
+          "iron-gear-wheel",
+          69
+        ],
+        [
+          2832,
+          109114,
+          "iron-gear-wheel",
+          28
+        ]
+      ],
+      "lastCompleted": 2930,
+      "lastTick": 115183,
+      "mismatched": [],
+      "unaudited": [
+        [
+          1549,
+          50,
+          50
+        ],
+        [
+          1550,
+          50,
+          50
+        ],
+        [
+          2368,
+          100,
+          100
+        ],
+        [
+          2925,
+          69,
+          69
+        ]
+      ],
+      "stock": {
+        "iron-plate": 2551,
+        "copper-plate": 1058,
+        "coal": 594,
+        "copper-cable": 400,
+        "iron-gear-wheel": 69,
+        "electronic-circuit": 195,
+        "inserter": 60
+      },
+      "coal": {
+        "extract": 4886,
+        "insert": 4292
+      },
+      "labBuilds": [
+        [
+          1804,
+          78596
+        ],
+        [
+          1812,
+          78768
+        ],
+        [
+          2839,
+          109408
+        ],
+        [
+          2840,
+          109411
+        ],
+        [
+          2841,
+          109414
+        ],
+        [
+          2842,
+          109417
+        ],
+        [
+          2843,
+          109420
+        ],
+        [
+          2844,
+          109423
+        ],
+        [
+          2845,
+          109426
+        ],
+        [
+          2846,
+          109428
+        ]
+      ],
+      "redScienceCharges": [
+        [
+          62771,
+          1415,
+          "iron-gear-wheel",
+          12
+        ],
+        [
+          62783,
+          1416,
+          "copper-plate",
+          12
+        ],
+        [
+          62795,
+          1417,
+          "iron-gear-wheel",
+          12
+        ],
+        [
+          62807,
+          1418,
+          "copper-plate",
+          12
+        ],
+        [
+          62819,
+          1419,
+          "iron-gear-wheel",
+          12
+        ],
+        [
+          62831,
+          1420,
+          "copper-plate",
+          12
+        ],
+        [
+          69821,
+          1559,
+          "iron-gear-wheel",
+          20
+        ],
+        [
+          69841,
+          1560,
+          "copper-plate",
+          20
+        ],
+        [
+          69861,
+          1561,
+          "iron-gear-wheel",
+          20
+        ],
+        [
+          69881,
+          1562,
+          "copper-plate",
+          20
+        ],
+        [
+          69901,
+          1563,
+          "iron-gear-wheel",
+          20
+        ],
+        [
+          69921,
+          1564,
+          "copper-plate",
+          20
+        ],
+        [
+          82481,
+          1962,
+          "iron-gear-wheel",
+          24
+        ],
+        [
+          82505,
+          1963,
+          "copper-plate",
+          24
+        ],
+        [
+          82529,
+          1964,
+          "iron-gear-wheel",
+          24
+        ],
+        [
+          82553,
+          1965,
+          "copper-plate",
+          24
+        ],
+        [
+          82554,
+          1966,
+          "iron-gear-wheel",
+          24
+        ],
+        [
+          82578,
+          1967,
+          "copper-plate",
+          24
+        ],
+        [
+          94184,
+          2370,
+          "iron-gear-wheel",
+          27
+        ],
+        [
+          94211,
+          2371,
+          "copper-plate",
+          27
+        ],
+        [
+          94238,
+          2372,
+          "iron-gear-wheel",
+          27
+        ],
+        [
+          94265,
+          2373,
+          "copper-plate",
+          27
+        ],
+        [
+          94292,
+          2374,
+          "iron-gear-wheel",
+          27
+        ],
+        [
+          94319,
+          2375,
+          "copper-plate",
+          27
+        ]
+      ],
+      "status": {
+        "18": {
+          "boiler": {
+            "working": 3,
+            "no_fuel": 1
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 59,
+            "no_ingredients": 15
+          }
+        },
+        "19": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 55,
+            "no_ingredients": 29
+          }
+        },
+        "20": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 70,
+            "no_ingredients": 14
+          }
+        },
+        "21": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 65,
+            "no_fuel": 3,
+            "no_ingredients": 16
+          }
+        },
+        "22": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "missing_science_packs": 2,
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 54,
+            "no_ingredients": 6,
+            "no_fuel": 24
+          }
+        },
+        "23": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "missing_science_packs": 2,
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 78,
+            "no_fuel": 4,
+            "no_ingredients": 2
+          }
+        },
+        "24": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "working": 5
+          },
+          "stone-furnace": {
+            "working": 68,
+            "no_fuel": 4,
+            "no_ingredients": 20
+          }
+        },
+        "25": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "working": 5
+          },
+          "stone-furnace": {
+            "working": 53,
+            "no_fuel": 12,
+            "no_ingredients": 27
+          }
+        },
+        "26": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "working": 5
+          },
+          "stone-furnace": {
+            "working": 109,
+            "no_ingredients": 3
+          }
+        },
+        "27": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "working": 5
+          },
+          "stone-furnace": {
+            "working": 106,
+            "no_ingredients": 6
+          }
+        },
+        "28": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "working": 5
+          },
+          "stone-furnace": {
+            "no_fuel": 24,
+            "working": 60,
+            "no_ingredients": 28
+          }
+        },
+        "29": {
+          "boiler": {
+            "working": 6
+          },
+          "lab": {
+            "working": 5
+          },
+          "stone-furnace": {
+            "working": 67,
+            "no_fuel": 39,
+            "no_ingredients": 6
+          }
+        },
+        "30": {
+          "boiler": {
+            "working": 6
+          },
+          "lab": {
+            "working": 5
+          },
+          "stone-furnace": {
+            "working": 108,
+            "no_ingredients": 4
+          }
+        },
+        "31": {
+          "boiler": {
+            "working": 6
+          },
+          "lab": {
+            "working": 7,
+            "missing_science_packs": 6
+          },
+          "stone-furnace": {
+            "working": 110,
+            "no_fuel": 4,
+            "no_ingredients": 8
+          }
+        },
+        "32": {
+          "boiler": {
+            "working": 6
+          },
+          "lab": {
+            "working": 11,
+            "missing_science_packs": 2
+          },
+          "stone-furnace": {
+            "working": 85,
+            "no_fuel": 14,
+            "no_ingredients": 18,
+            "full_output": 5
+          }
+        }
+      },
+      "cost": {
+        "source": "checkpoint-jjfy1gkn",
+        "startExclusive": 72000,
+        "endInclusive": 115199,
+        "delta": 751,
+        "clocks": {
+          "approach": 30764,
+          "done": 1293,
+          "transferring": 7954,
+          "short": 957,
+          "selecting": 283,
+          "clearing": 239,
+          "missing_item": 1044,
+          "full": 30,
+          "transfer_blocked": 294,
+          "out_of_reach": 68,
+          "mining": 272,
+          "arrived": 1
+        },
+        "approach": {
+          "copper-plate": 4106,
+          "stone": 621,
+          "coal": 13031,
+          "pipe": 316,
+          "small-electric-pole": 1915,
+          "iron-gear-wheel": 1313,
+          "lab": 99,
+          "assembling-machine-1": 110,
+          "iron-plate": 4114,
+          "set-recipe": 144,
+          "copper-cable": 104,
+          "inserter": 1448,
+          "stone-furnace": 584,
+          "iron-chest": 99,
+          "steel-plate": 420,
+          "electronic-circuit": 992,
+          "transport-belt": 382,
+          "mine": 423,
+          "move": 543
+        },
+        "transfers": {
+          "coal": 3167,
+          "stone": 110,
+          "copper-plate": 1032,
+          "iron-plate": 1901,
+          "iron-gear-wheel": 369,
+          "inserter": 287,
+          "transport-belt": 354,
+          "copper-cable": 612,
+          "electronic-circuit": 122
+        },
+        "otherTop": [
+          [
+            "short",
+            "inserter",
+            606
+          ],
+          [
+            "missing_item",
+            "stone-furnace",
+            507
+          ],
+          [
+            "missing_item",
+            "iron-chest",
+            372
+          ],
+          [
+            "short",
+            "coal",
+            351
+          ],
+          [
+            "transfer_blocked",
+            "iron-plate",
+            294
+          ],
+          [
+            "mining",
+            "mine",
+            272
+          ],
+          [
+            "missing_item",
+            "inserter",
+            103
+          ],
+          [
+            "selecting",
+            "inserter",
+            83
+          ],
+          [
+            "clearing",
+            "inserter",
+            76
+          ],
+          [
+            "out_of_reach",
+            "mine",
+            68
+          ]
+        ],
+        "byMinute": {
+          "21": {
+            "approach": 3061,
+            "done": 33,
+            "transferring": 155,
+            "short": 351
+          },
+          "22": {
+            "approach": 2535,
+            "selecting": 67,
+            "clearing": 60,
+            "done": 189,
+            "transferring": 687,
+            "missing_item": 62
+          },
+          "23": {
+            "approach": 2811,
+            "transferring": 660,
+            "done": 113,
+            "selecting": 8,
+            "clearing": 8
+          },
+          "24": {
+            "transferring": 1066,
+            "done": 88,
+            "approach": 1820,
+            "selecting": 35,
+            "clearing": 27,
+            "missing_item": 240,
+            "full": 30,
+            "transfer_blocked": 294
+          },
+          "25": {
+            "transferring": 374,
+            "done": 25,
+            "approach": 3187,
+            "selecting": 8,
+            "clearing": 6
+          },
+          "26": {
+            "approach": 2889,
+            "done": 259,
+            "transferring": 363,
+            "selecting": 45,
+            "clearing": 44
+          },
+          "27": {
+            "approach": 1416,
+            "done": 135,
+            "transferring": 1713,
+            "selecting": 44,
+            "clearing": 36,
+            "missing_item": 256
+          },
+          "28": {
+            "approach": 2418,
+            "short": 606,
+            "transferring": 557,
+            "done": 19
+          },
+          "29": {
+            "approach": 2669,
+            "transferring": 777,
+            "done": 144,
+            "selecting": 7,
+            "clearing": 3
+          },
+          "30": {
+            "approach": 2663,
+            "transferring": 294,
+            "done": 154,
+            "selecting": 19,
+            "clearing": 17,
+            "out_of_reach": 68,
+            "mining": 272,
+            "missing_item": 113
+          },
+          "31": {
+            "missing_item": 373,
+            "selecting": 50,
+            "done": 117,
+            "transferring": 927,
+            "approach": 2094,
+            "clearing": 38,
+            "arrived": 1
+          },
+          "32": {
+            "approach": 3201,
+            "transferring": 381,
+            "done": 17
+          }
+        },
+        "longestApproach": [
+          {
+            "step": 2914,
+            "ticks": 1669,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 41
+              },
+              "item": "coal",
+              "count": 92
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 40.5
+            }
+          },
+          {
+            "step": 2496,
+            "ticks": 1633,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 41
+              },
+              "item": "coal",
+              "count": 66
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 40.5
+            }
+          },
+          {
+            "step": 2078,
+            "ticks": 1604,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 41
+              },
+              "item": "coal",
+              "count": 74
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 40.5
+            }
+          },
+          {
+            "step": 1666,
+            "ticks": 1403,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 41
+              },
+              "item": "coal",
+              "count": 62
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 40.5
+            }
+          },
+          {
+            "step": 1684,
+            "ticks": 947,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": -21,
+                "y": -71
+              },
+              "item": "copper-plate",
+              "count": "all"
+            },
+            "stand": {
+              "x": -15.5,
+              "y": -66.5
+            }
+          },
+          {
+            "step": 2083,
+            "ticks": 943,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": -15,
+                "y": -80
+              },
+              "item": "copper-plate",
+              "count": "all"
+            },
+            "stand": {
+              "x": -16.5,
+              "y": -77
+            }
+          },
+          {
+            "step": 2920,
+            "ticks": 785,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": -29,
+                "y": -54
+              },
+              "item": "electronic-circuit",
+              "count": 123
+            },
+            "stand": {
+              "x": -30.5,
+              "y": -47.5
+            }
+          },
+          {
+            "step": 2513,
+            "ticks": 777,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -10,
+                "y": -49
+              },
+              "item": "iron-plate",
+              "count": 100
+            },
+            "stand": {
+              "x": -10.5,
+              "y": -50.5
+            }
+          },
+          {
+            "step": 2899,
+            "ticks": 543,
+            "command": "move",
+            "request": {
+              "x": -20,
+              "y": -80
+            },
+            "stand": {
+              "x": -20,
+              "y": -80
+            }
+          },
+          {
+            "step": 2237,
+            "ticks": 531,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 55,
+                "y": -63
+              },
+              "item": "iron-plate",
+              "count": "all"
+            },
+            "stand": {
+              "x": 59.5,
+              "y": -64.5
+            }
+          }
+        ],
+        "longestTransfer": [
+          {
+            "step": 2378,
+            "ticks": 179,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": 11,
+                "y": -48
+              },
+              "item": "copper-cable",
+              "count": 180
+            },
+            "stand": {
+              "x": 14.5,
+              "y": -50.5
+            }
+          },
+          {
+            "step": 2380,
+            "ticks": 179,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": 14,
+                "y": -48
+              },
+              "item": "copper-cable",
+              "count": 180
+            },
+            "stand": {
+              "x": 14.5,
+              "y": -50.5
+            }
+          },
+          {
+            "step": 2920,
+            "ticks": 122,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": -29,
+                "y": -54
+              },
+              "item": "electronic-circuit",
+              "count": 123
+            },
+            "stand": {
+              "x": -30.5,
+              "y": -47.5
+            }
+          },
+          {
+            "step": 1970,
+            "ticks": 119,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": 11,
+                "y": -48
+              },
+              "item": "copper-cable",
+              "count": 120
+            },
+            "stand": {
+              "x": 14.5,
+              "y": -50.5
+            }
+          },
+          {
+            "step": 1972,
+            "ticks": 119,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": 14,
+                "y": -48
+              },
+              "item": "copper-cable",
+              "count": 120
+            },
+            "stand": {
+              "x": 14.5,
+              "y": -50.5
+            }
+          },
+          {
+            "step": 2833,
+            "ticks": 93,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": 14,
+                "y": -53
+              },
+              "item": "iron-plate",
+              "count": 94
+            },
+            "stand": {
+              "x": 14.5,
+              "y": -50.5
+            }
+          },
+          {
+            "step": 2040,
+            "ticks": 80,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -6,
+                "y": -56
+              },
+              "item": "iron-plate",
+              "count": 180
+            },
+            "stand": {
+              "x": -10.5,
+              "y": -50.5
+            }
+          },
+          {
+            "step": 2045,
+            "ticks": 80,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -12,
+                "y": -56
+              },
+              "item": "iron-plate",
+              "count": 180
+            },
+            "stand": {
+              "x": -10.5,
+              "y": -50.5
+            }
+          },
+          {
+            "step": 2481,
+            "ticks": 79,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -28,
+                "y": -60
+              },
+              "item": "iron-plate",
+              "count": 80
+            },
+            "stand": {
+              "x": -24.5,
+              "y": -60.5
+            }
+          },
+          {
+            "step": 2019,
+            "ticks": 72,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": 21,
+                "y": -51
+              },
+              "item": "copper-plate",
+              "count": 172
+            },
+            "stand": {
+              "x": 14.5,
+              "y": -50.5
+            }
+          }
+        ]
+      }
+    },
+    "trial": {
+      "id": "checkpoint-jjfy1gkn",
+      "label": "zs90-nearbank",
+      "state": "passed",
+      "wall": 78.351,
+      "reason": "",
+      "last": 353960,
+      "paid": {},
+      "total": 0,
+      "payments": [],
+      "byDeadline": false,
+      "sha256": "17e391f622cb1ea7360e3b7df79eb77a0f3583eba6ef018b4de6465c66849671",
+      "dry": [
+        64800
+      ],
+      "samples": {
+        "54000": {
+          "iron": 3963,
+          "copper": 1188,
+          "circuits": 253,
+          "red": 74,
+          "installed": 37,
+          "mining": 37,
+          "mandatory": 295.0,
+          "workingFurnaces": 41,
+          "dryFurnaces": 0
+        },
+        "57600": {
+          "iron": 4554,
+          "copper": 1279,
+          "circuits": 369,
+          "red": 89,
+          "installed": 37,
+          "mining": 34,
+          "mandatory": 386.95,
+          "workingFurnaces": 24,
+          "dryFurnaces": 7
+        },
+        "61200": {
+          "iron": 4994,
+          "copper": 1491,
+          "circuits": 369,
+          "red": 101,
+          "installed": 51,
+          "mining": 49,
+          "mandatory": 566.95,
+          "workingFurnaces": 43,
+          "dryFurnaces": 0
+        },
+        "64800": {
+          "iron": 5744,
+          "copper": 1789,
+          "circuits": 443,
+          "red": 116,
+          "installed": 51,
+          "mining": 44,
+          "mandatory": 650.0,
+          "workingFurnaces": 59,
+          "dryFurnaces": 0
+        },
+        "68400": {
+          "iron": 6434,
+          "copper": 2038,
+          "circuits": 481,
+          "red": 137,
+          "installed": 61,
+          "mining": 50,
+          "mandatory": 753.45,
+          "workingFurnaces": 55,
+          "dryFurnaces": 0
+        },
+        "72000": {
+          "iron": 7401,
+          "copper": 2352,
+          "circuits": 545,
+          "red": 155,
+          "installed": 61,
+          "mining": 49,
+          "mandatory": 843.45,
+          "workingFurnaces": 70,
+          "dryFurnaces": 0
+        },
+        "75600": {
+          "iron": 8401,
+          "copper": 2657,
+          "circuits": 545,
+          "red": 173,
+          "installed": 61,
+          "mining": 52,
+          "mandatory": 933.4,
+          "workingFurnaces": 65,
+          "dryFurnaces": 3
+        },
+        "79200": {
+          "iron": 8995,
+          "copper": 2966,
+          "circuits": 599,
+          "red": 191,
+          "installed": 61,
+          "mining": 30,
+          "mandatory": 1023.4,
+          "workingFurnaces": 54,
+          "dryFurnaces": 24
+        },
+        "82800": {
+          "iron": 9893,
+          "copper": 3399,
+          "circuits": 702,
+          "red": 191,
+          "installed": 61,
+          "mining": 49,
+          "mandatory": 1031.033,
+          "workingFurnaces": 78,
+          "dryFurnaces": 4
+        },
+        "86400": {
+          "iron": 10882,
+          "copper": 3758,
+          "circuits": 896,
+          "red": 211,
+          "installed": 61,
+          "mining": 28,
+          "mandatory": 1326.117,
+          "workingFurnaces": 68,
+          "dryFurnaces": 4
+        },
+        "90000": {
+          "iron": 11653,
+          "copper": 4004,
+          "circuits": 998,
+          "red": 231,
+          "installed": 65,
+          "mining": 39,
+          "mandatory": 1626.117,
+          "workingFurnaces": 53,
+          "dryFurnaces": 12
+        },
+        "93600": {
+          "iron": 12469,
+          "copper": 4412,
+          "circuits": 1103,
+          "red": 251,
+          "installed": 85,
+          "mining": 72,
+          "mandatory": 1926.117,
+          "workingFurnaces": 109,
+          "dryFurnaces": 0
+        },
+        "97200": {
+          "iron": 13878,
+          "copper": 4853,
+          "circuits": 1240,
+          "red": 271,
+          "installed": 85,
+          "mining": 76,
+          "mandatory": 2226.044,
+          "workingFurnaces": 106,
+          "dryFurnaces": 0
+        },
+        "100800": {
+          "iron": 15100,
+          "copper": 5105,
+          "circuits": 1464,
+          "red": 291,
+          "installed": 85,
+          "mining": 49,
+          "mandatory": 2525.567,
+          "workingFurnaces": 60,
+          "dryFurnaces": 24
+        },
+        "104400": {
+          "iron": 15924,
+          "copper": 5317,
+          "circuits": 1652,
+          "red": 311,
+          "installed": 85,
+          "mining": 57,
+          "mandatory": 2825.567,
+          "workingFurnaces": 67,
+          "dryFurnaces": 39
+        },
+        "108000": {
+          "iron": 17111,
+          "copper": 5760,
+          "circuits": 1838,
+          "red": 331,
+          "installed": 85,
+          "mining": 70,
+          "mandatory": 3125.567,
+          "workingFurnaces": 108,
+          "dryFurnaces": 0
+        },
+        "111600": {
+          "iron": 18524,
+          "copper": 6182,
+          "circuits": 1958,
+          "red": 355,
+          "installed": 85,
+          "mining": 60,
+          "mandatory": 3463.533,
+          "workingFurnaces": 110,
+          "dryFurnaces": 4
+        },
+        "115200": {
+          "iron": 19850,
+          "copper": 6468,
+          "circuits": 2078,
+          "red": 392,
+          "installed": 85,
+          "mining": 34,
+          "mandatory": 4059.983,
+          "workingFurnaces": 85,
+          "dryFurnaces": 14
+        }
+      }
+    },
+    "comparedWith": {},
+    "requiredWorkRates": [
+      [
+        19,
+        20,
+        90.0,
+        1.5
+      ],
+      [
+        20,
+        22,
+        179.95,
+        1.4996
+      ],
+      [
+        22,
+        24,
+        302.717,
+        2.5226
+      ],
+      [
+        24,
+        26,
+        600.0,
+        5.0
+      ],
+      [
+        26,
+        28,
+        599.45,
+        4.9954
+      ],
+      [
+        28,
+        30,
+        600.0,
+        5.0
+      ],
+      [
+        30,
+        32,
+        934.416,
+        7.7868
+      ],
+      [
+        24,
+        32,
+        2733.866,
+        5.6956
+      ]
+    ]
+  },
+  "checkpoint-gmecbo2y": {
+    "book": {
+      "confirmed": {
+        "iron-gear-wheel": 400,
+        "inserter": 156
+      },
+      "payments": [
+        [
+          1564,
+          73338,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          1565,
+          73339,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          2007,
+          92307,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          2008,
+          92308,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          2069,
+          96044,
+          "inserter",
+          25
+        ],
+        [
+          2070,
+          96045,
+          "inserter",
+          25
+        ],
+        [
+          2093,
+          96915,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          2094,
+          96916,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          2196,
+          102394,
+          "inserter",
+          25
+        ],
+        [
+          2197,
+          102395,
+          "inserter",
+          25
+        ],
+        [
+          2226,
+          103344,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          2227,
+          103345,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          2241,
+          105772,
+          "inserter",
+          28
+        ],
+        [
+          2242,
+          105773,
+          "inserter",
+          28
+        ]
+      ],
+      "lastCompleted": 2428,
+      "lastTick": 114982,
+      "mismatched": [],
+      "unaudited": [],
+      "stock": {
+        "iron-plate": 4292,
+        "copper-plate": 877,
+        "coal": 97,
+        "copper-cable": 53,
+        "iron-gear-wheel": 0,
+        "electronic-circuit": 6,
+        "inserter": 0
+      },
+      "coal": {
+        "extract": 3364,
+        "insert": 3267
+      },
+      "labBuilds": [
+        [
+          2042,
+          95653
+        ],
+        [
+          2049,
+          95699
+        ],
+        [
+          2056,
+          95747
+        ],
+        [
+          2063,
+          95819
+        ]
+      ],
+      "redScienceCharges": [
+        [
+          62091,
+          1365,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          62107,
+          1366,
+          "copper-plate",
+          16
+        ],
+        [
+          62123,
+          1367,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          62139,
+          1368,
+          "copper-plate",
+          16
+        ],
+        [
+          62155,
+          1369,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          62171,
+          1370,
+          "copper-plate",
+          16
+        ],
+        [
+          73211,
+          1558,
+          "iron-gear-wheel",
+          19
+        ],
+        [
+          73230,
+          1559,
+          "copper-plate",
+          19
+        ],
+        [
+          73249,
+          1560,
+          "iron-gear-wheel",
+          19
+        ],
+        [
+          73268,
+          1561,
+          "copper-plate",
+          19
+        ],
+        [
+          73269,
+          1562,
+          "iron-gear-wheel",
+          19
+        ],
+        [
+          73288,
+          1563,
+          "copper-plate",
+          19
+        ],
+        [
+          80280,
+          1713,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          80296,
+          1714,
+          "copper-plate",
+          16
+        ],
+        [
+          80312,
+          1715,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          80328,
+          1716,
+          "copper-plate",
+          16
+        ],
+        [
+          80329,
+          1717,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          80345,
+          1718,
+          "copper-plate",
+          16
+        ],
+        [
+          102676,
+          2204,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          102682,
+          2205,
+          "copper-plate",
+          6
+        ],
+        [
+          102688,
+          2206,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          102694,
+          2207,
+          "copper-plate",
+          6
+        ],
+        [
+          102700,
+          2208,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          102706,
+          2209,
+          "copper-plate",
+          6
+        ],
+        [
+          106069,
+          2249,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          106075,
+          2250,
+          "copper-plate",
+          6
+        ],
+        [
+          106081,
+          2251,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          106087,
+          2252,
+          "copper-plate",
+          6
+        ],
+        [
+          106093,
+          2253,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          106099,
+          2254,
+          "copper-plate",
+          6
+        ]
+      ],
+      "status": {
+        "18": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 20,
+            "no_ingredients": 22,
+            "no_fuel": 16
+          }
+        },
+        "19": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 30,
+            "no_ingredients": 22,
+            "no_fuel": 16
+          }
+        },
+        "20": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 38,
+            "no_ingredients": 6,
+            "no_fuel": 24
+          }
+        },
+        "21": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "missing_science_packs": 3
+          },
+          "stone-furnace": {
+            "working": 46,
+            "full_output": 1,
+            "no_ingredients": 22,
+            "no_fuel": 9
+          }
+        },
+        "22": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "missing_science_packs": 3
+          },
+          "stone-furnace": {
+            "no_fuel": 10,
+            "working": 50,
+            "no_ingredients": 22
+          }
+        },
+        "23": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 63,
+            "no_ingredients": 22,
+            "no_fuel": 7
+          }
+        },
+        "24": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 85,
+            "no_ingredients": 7
+          }
+        },
+        "25": {
+          "boiler": {
+            "no_fuel": 2,
+            "working": 2
+          },
+          "lab": {
+            "low_power": 3
+          },
+          "stone-furnace": {
+            "working": 97,
+            "no_ingredients": 7
+          }
+        },
+        "26": {
+          "boiler": {
+            "no_fuel": 1,
+            "working": 3
+          },
+          "lab": {
+            "low_power": 3
+          },
+          "stone-furnace": {
+            "no_fuel": 16,
+            "working": 74,
+            "no_ingredients": 14
+          }
+        },
+        "27": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "missing_science_packs": 4,
+            "working": 3
+          },
+          "stone-furnace": {
+            "no_fuel": 17,
+            "no_ingredients": 23,
+            "working": 64
+          }
+        },
+        "28": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "working": 7
+          },
+          "stone-furnace": {
+            "working": 76,
+            "no_ingredients": 23,
+            "no_fuel": 3,
+            "full_output": 2
+          }
+        },
+        "29": {
+          "boiler": {
+            "working": 2,
+            "no_fuel": 3
+          },
+          "lab": {
+            "working": 7
+          },
+          "stone-furnace": {
+            "working": 53,
+            "no_ingredients": 23,
+            "full_output": 28
+          }
+        },
+        "30": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "working": 7
+          },
+          "stone-furnace": {
+            "working": 44,
+            "no_ingredients": 23,
+            "full_output": 37
+          }
+        },
+        "31": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "working": 7
+          },
+          "stone-furnace": {
+            "working": 52,
+            "full_output": 36,
+            "no_ingredients": 16
+          }
+        },
+        "32": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "working": 7
+          },
+          "stone-furnace": {
+            "full_output": 22,
+            "working": 77,
+            "no_ingredients": 5
+          }
+        }
+      },
+      "cost": {
+        "source": "checkpoint-gmecbo2y",
+        "startExclusive": 72000,
+        "endInclusive": 115199,
+        "delta": 751,
+        "clocks": {
+          "approach": 29714,
+          "transferring": 11001,
+          "done": 894,
+          "selecting": 181,
+          "clearing": 166,
+          "locked": 21,
+          "finishing_handcrafts": 1222
+        },
+        "approach": {
+          "coal": 16462,
+          "iron-plate": 4257,
+          "iron-gear-wheel": 855,
+          "small-electric-pole": 2596,
+          "stone-furnace": 203,
+          "copper-plate": 642,
+          "assembling-machine-1": 163,
+          "stone": 394,
+          "transport-belt": 726,
+          "electric-mining-drill": 126,
+          "electronic-circuit": 188,
+          "pipe": 160,
+          "inserter": 2942
+        },
+        "transfers": {
+          "coal": 2876,
+          "iron-plate": 6080,
+          "iron-gear-wheel": 309,
+          "copper-plate": 1229,
+          "inserter": 144,
+          "transport-belt": 159,
+          "stone": 54,
+          "electronic-circuit": 150
+        },
+        "otherTop": [
+          [
+            "finishing_handcrafts",
+            "small-electric-pole",
+            727
+          ],
+          [
+            "finishing_handcrafts",
+            "transport-belt",
+            495
+          ],
+          [
+            "selecting",
+            "stone-furnace",
+            36
+          ],
+          [
+            "selecting",
+            "transport-belt",
+            35
+          ],
+          [
+            "clearing",
+            "stone-furnace",
+            34
+          ],
+          [
+            "selecting",
+            "electric-mining-drill",
+            34
+          ],
+          [
+            "clearing",
+            "transport-belt",
+            34
+          ],
+          [
+            "clearing",
+            "electric-mining-drill",
+            32
+          ],
+          [
+            "selecting",
+            "small-electric-pole",
+            27
+          ],
+          [
+            "clearing",
+            "small-electric-pole",
+            27
+          ]
+        ],
+        "byMinute": {
+          "21": {
+            "approach": 2640,
+            "transferring": 820,
+            "done": 88,
+            "selecting": 26,
+            "clearing": 26
+          },
+          "22": {
+            "approach": 3107,
+            "transferring": 439,
+            "done": 36,
+            "selecting": 9,
+            "clearing": 9
+          },
+          "23": {
+            "approach": 2385,
+            "selecting": 31,
+            "clearing": 28,
+            "done": 98,
+            "transferring": 1037,
+            "locked": 21
+          },
+          "24": {
+            "transferring": 1318,
+            "done": 100,
+            "finishing_handcrafts": 495,
+            "approach": 1687
+          },
+          "25": {
+            "approach": 2622,
+            "transferring": 706,
+            "done": 124,
+            "selecting": 76,
+            "clearing": 72
+          },
+          "26": {
+            "approach": 2854,
+            "transferring": 699,
+            "done": 41,
+            "selecting": 3,
+            "clearing": 3
+          },
+          "27": {
+            "approach": 2438,
+            "transferring": 288,
+            "done": 83,
+            "selecting": 36,
+            "clearing": 28,
+            "finishing_handcrafts": 727
+          },
+          "28": {
+            "approach": 2300,
+            "transferring": 1233,
+            "done": 67
+          },
+          "29": {
+            "approach": 2778,
+            "transferring": 756,
+            "done": 66
+          },
+          "30": {
+            "approach": 2957,
+            "transferring": 598,
+            "done": 45
+          },
+          "31": {
+            "approach": 2308,
+            "transferring": 1228,
+            "done": 64
+          },
+          "32": {
+            "approach": 1638,
+            "transferring": 1879,
+            "done": 82
+          }
+        },
+        "longestApproach": [
+          {
+            "step": 1623,
+            "ticks": 1362,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 41
+              },
+              "item": "coal",
+              "count": 52
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 40.5
+            }
+          },
+          {
+            "step": 2283,
+            "ticks": 971,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": 43,
+                "y": -90
+              },
+              "item": "coal",
+              "count": 3
+            },
+            "stand": {
+              "x": 44.5,
+              "y": -81.5
+            }
+          },
+          {
+            "step": 2034,
+            "ticks": 908,
+            "command": "build",
+            "request": {
+              "name": "small-electric-pole",
+              "anchor": {
+                "x": 17,
+                "y": -61
+              },
+              "direction": 0
+            },
+            "stand": {
+              "x": 11.5,
+              "y": -61.5
+            }
+          },
+          {
+            "step": 2241,
+            "ticks": 871,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 17,
+                "y": -52
+              },
+              "item": "inserter",
+              "count": 28
+            },
+            "stand": {
+              "x": 14.5,
+              "y": -50.5
+            }
+          },
+          {
+            "step": 1627,
+            "ticks": 856,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 47,
+                "y": -61
+              },
+              "item": "iron-plate",
+              "count": 42
+            },
+            "stand": {
+              "x": 41.5,
+              "y": -56.5
+            }
+          },
+          {
+            "step": 2019,
+            "ticks": 856,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 41
+              },
+              "item": "coal",
+              "count": 60
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 40.5
+            }
+          },
+          {
+            "step": 2236,
+            "ticks": 839,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 41
+              },
+              "item": "coal",
+              "count": 62
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 40.5
+            }
+          },
+          {
+            "step": 1991,
+            "ticks": 744,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 37,
+                "y": -67
+              },
+              "item": "iron-plate",
+              "count": 55
+            },
+            "stand": {
+              "x": 33.5,
+              "y": -60.5
+            }
+          },
+          {
+            "step": 2105,
+            "ticks": 733,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": -64,
+                "y": -85
+              },
+              "item": "coal",
+              "count": 26
+            },
+            "stand": {
+              "x": -59.12890625,
+              "y": -80.08203125
+            }
+          },
+          {
+            "step": 2323,
+            "ticks": 694,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -1,
+                "y": -62
+              },
+              "item": "coal",
+              "count": 7
+            },
+            "stand": {
+              "x": -2.5,
+              "y": -67.5
+            }
+          }
+        ],
+        "longestTransfer": [
+          {
+            "step": 2374,
+            "ticks": 65,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 34,
+                "y": -87
+              },
+              "item": "iron-plate",
+              "count": 66
+            },
+            "stand": {
+              "x": 30.5,
+              "y": -81.5
+            }
+          },
+          {
+            "step": 2376,
+            "ticks": 65,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 24,
+                "y": -77
+              },
+              "item": "iron-plate",
+              "count": 66
+            },
+            "stand": {
+              "x": 30.5,
+              "y": -81.5
+            }
+          },
+          {
+            "step": 2378,
+            "ticks": 65,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 29,
+                "y": -77
+              },
+              "item": "iron-plate",
+              "count": 66
+            },
+            "stand": {
+              "x": 30.5,
+              "y": -81.5
+            }
+          },
+          {
+            "step": 2380,
+            "ticks": 65,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 31,
+                "y": -85
+              },
+              "item": "iron-plate",
+              "count": 66
+            },
+            "stand": {
+              "x": 30.5,
+              "y": -81.5
+            }
+          },
+          {
+            "step": 2382,
+            "ticks": 65,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 31,
+                "y": -83
+              },
+              "item": "iron-plate",
+              "count": 66
+            },
+            "stand": {
+              "x": 30.5,
+              "y": -81.5
+            }
+          },
+          {
+            "step": 2384,
+            "ticks": 65,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 26,
+                "y": -81
+              },
+              "item": "iron-plate",
+              "count": 66
+            },
+            "stand": {
+              "x": 30.5,
+              "y": -81.5
+            }
+          },
+          {
+            "step": 2386,
+            "ticks": 65,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 37,
+                "y": -82
+              },
+              "item": "iron-plate",
+              "count": 66
+            },
+            "stand": {
+              "x": 30.5,
+              "y": -81.5
+            }
+          },
+          {
+            "step": 2412,
+            "ticks": 63,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 55,
+                "y": -87
+              },
+              "item": "iron-plate",
+              "count": 64
+            },
+            "stand": {
+              "x": 59.5,
+              "y": -82.5
+            }
+          },
+          {
+            "step": 2414,
+            "ticks": 63,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 55,
+                "y": -84
+              },
+              "item": "iron-plate",
+              "count": 64
+            },
+            "stand": {
+              "x": 59.5,
+              "y": -82.5
+            }
+          },
+          {
+            "step": 2416,
+            "ticks": 63,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 55,
+                "y": -81
+              },
+              "item": "iron-plate",
+              "count": 64
+            },
+            "stand": {
+              "x": 58.5,
+              "y": -75.5
+            }
+          }
+        ]
+      }
+    },
+    "trial": {
+      "id": "checkpoint-gmecbo2y",
+      "label": "zs124-hotore",
+      "state": "cut",
+      "wall": 16.371,
+      "reason": "approach",
+      "last": 115200,
+      "paid": {
+        "9": 60,
+        "15": 60,
+        "21": 60
+      },
+      "total": 180,
+      "payments": [
+        [
+          64197,
+          9,
+          8
+        ],
+        [
+          64205,
+          15,
+          8
+        ],
+        [
+          64213,
+          21,
+          8
+        ],
+        [
+          64221,
+          9,
+          8
+        ],
+        [
+          64229,
+          15,
+          8
+        ],
+        [
+          64237,
+          21,
+          8
+        ],
+        [
+          64432,
+          9,
+          8
+        ],
+        [
+          64440,
+          15,
+          8
+        ],
+        [
+          64448,
+          21,
+          8
+        ],
+        [
+          65272,
+          9,
+          8
+        ],
+        [
+          65280,
+          15,
+          8
+        ],
+        [
+          65288,
+          21,
+          8
+        ],
+        [
+          66112,
+          9,
+          8
+        ],
+        [
+          66120,
+          15,
+          8
+        ],
+        [
+          66128,
+          21,
+          8
+        ],
+        [
+          71386,
+          9,
+          20
+        ],
+        [
+          71406,
+          15,
+          20
+        ],
+        [
+          71426,
+          21,
+          20
+        ]
+      ],
+      "byDeadline": true,
+      "sha256": "b6162df4745f48f3e92bcd182fac04ea3659193180a58155ab6681a795280be2",
+      "dry": [
+        90000,
+        93600,
+        104400
+      ],
+      "samples": {
+        "54000": {
+          "iron": 3963,
+          "copper": 1188,
+          "circuits": 253,
+          "red": 74,
+          "installed": 37,
+          "mining": 37,
+          "mandatory": 295.0,
+          "workingFurnaces": 41,
+          "dryFurnaces": 0
+        },
+        "57600": {
+          "iron": 4554,
+          "copper": 1279,
+          "circuits": 369,
+          "red": 89,
+          "installed": 37,
+          "mining": 34,
+          "mandatory": 386.95,
+          "workingFurnaces": 24,
+          "dryFurnaces": 7
+        },
+        "61200": {
+          "iron": 4922,
+          "copper": 1374,
+          "circuits": 369,
+          "red": 101,
+          "installed": 37,
+          "mining": 26,
+          "mandatory": 566.95,
+          "workingFurnaces": 23,
+          "dryFurnaces": 8
+        },
+        "64800": {
+          "iron": 5145,
+          "copper": 1504,
+          "circuits": 555,
+          "red": 116,
+          "installed": 37,
+          "mining": 19,
+          "mandatory": 650.0,
+          "workingFurnaces": 20,
+          "dryFurnaces": 16
+        },
+        "68400": {
+          "iron": 5384,
+          "copper": 1710,
+          "circuits": 673,
+          "red": 140,
+          "installed": 47,
+          "mining": 23,
+          "mandatory": 772.05,
+          "workingFurnaces": 30,
+          "dryFurnaces": 16
+        },
+        "72000": {
+          "iron": 5581,
+          "copper": 2050,
+          "circuits": 776,
+          "red": 158,
+          "installed": 47,
+          "mining": 21,
+          "mandatory": 862.05,
+          "workingFurnaces": 38,
+          "dryFurnaces": 24
+        },
+        "75600": {
+          "iron": 6159,
+          "copper": 2450,
+          "circuits": 878,
+          "red": 167,
+          "installed": 57,
+          "mining": 42,
+          "mandatory": 910.0,
+          "workingFurnaces": 46,
+          "dryFurnaces": 9
+        },
+        "79200": {
+          "iron": 6753,
+          "copper": 2669,
+          "circuits": 981,
+          "red": 185,
+          "installed": 61,
+          "mining": 49,
+          "mandatory": 1000.0,
+          "workingFurnaces": 50,
+          "dryFurnaces": 10
+        },
+        "82800": {
+          "iron": 7632,
+          "copper": 2814,
+          "circuits": 1084,
+          "red": 197,
+          "installed": 71,
+          "mining": 54,
+          "mandatory": 1120.167,
+          "workingFurnaces": 63,
+          "dryFurnaces": 7
+        },
+        "86400": {
+          "iron": 8614,
+          "copper": 3218,
+          "circuits": 1188,
+          "red": 209,
+          "installed": 71,
+          "mining": 59,
+          "mandatory": 1300.167,
+          "workingFurnaces": 85,
+          "dryFurnaces": 0
+        },
+        "90000": {
+          "iron": 9855,
+          "copper": 3658,
+          "circuits": 1284,
+          "red": 221,
+          "installed": 81,
+          "mining": 0,
+          "mandatory": 1461.696,
+          "workingFurnaces": 97,
+          "dryFurnaces": 0
+        },
+        "93600": {
+          "iron": 11086,
+          "copper": 3984,
+          "circuits": 1340,
+          "red": 226,
+          "installed": 81,
+          "mining": 0,
+          "mandatory": 1539.336,
+          "workingFurnaces": 74,
+          "dryFurnaces": 16
+        },
+        "97200": {
+          "iron": 12377,
+          "copper": 4090,
+          "circuits": 1409,
+          "red": 238,
+          "installed": 81,
+          "mining": 52,
+          "mandatory": 1716.096,
+          "workingFurnaces": 64,
+          "dryFurnaces": 17
+        },
+        "100800": {
+          "iron": 13387,
+          "copper": 4225,
+          "circuits": 1418,
+          "red": 266,
+          "installed": 81,
+          "mining": 60,
+          "mandatory": 2126.862,
+          "workingFurnaces": 76,
+          "dryFurnaces": 3
+        },
+        "104400": {
+          "iron": 14269,
+          "copper": 4542,
+          "circuits": 1515,
+          "red": 293,
+          "installed": 81,
+          "mining": 38,
+          "mandatory": 2540.3,
+          "workingFurnaces": 53,
+          "dryFurnaces": 0
+        },
+        "108000": {
+          "iron": 14948,
+          "copper": 4862,
+          "circuits": 1608,
+          "red": 321,
+          "installed": 81,
+          "mining": 29,
+          "mandatory": 2960.3,
+          "workingFurnaces": 44,
+          "dryFurnaces": 0
+        },
+        "111600": {
+          "iron": 15394,
+          "copper": 5183,
+          "circuits": 1696,
+          "red": 349,
+          "installed": 81,
+          "mining": 33,
+          "mandatory": 3380.3,
+          "workingFurnaces": 52,
+          "dryFurnaces": 0
+        },
+        "115200": {
+          "iron": 16253,
+          "copper": 5517,
+          "circuits": 1784,
+          "red": 377,
+          "installed": 81,
+          "mining": 38,
+          "mandatory": 3800.3,
+          "workingFurnaces": 77,
+          "dryFurnaces": 0
+        }
+      }
+    },
+    "comparedWith": {
+      "checkpoint-jjfy1gkn": {
+        "firstOrderChange": 1166,
+        "firstDriverEventChange": 54610,
+        "researchDelta": [
+          [
+            15,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ],
+          [
+            17,
+            0.0
+          ],
+          [
+            18,
+            0.0
+          ],
+          [
+            19,
+            18.6
+          ],
+          [
+            20,
+            18.6
+          ],
+          [
+            21,
+            -23.4
+          ],
+          [
+            22,
+            -23.4
+          ],
+          [
+            23,
+            89.134
+          ],
+          [
+            24,
+            -25.95
+          ],
+          [
+            25,
+            -164.421
+          ],
+          [
+            26,
+            -386.781
+          ],
+          [
+            27,
+            -509.948
+          ],
+          [
+            28,
+            -398.705
+          ],
+          [
+            29,
+            -285.267
+          ],
+          [
+            30,
+            -165.267
+          ],
+          [
+            31,
+            -83.233
+          ],
+          [
+            32,
+            -259.683
+          ]
+        ],
+        "firstMeasuredResearchChange": [
+          19,
+          18.6
+        ]
+      }
+    },
+    "requiredWorkRates": [
+      [
+        19,
+        20,
+        90.0,
+        1.5
+      ],
+      [
+        20,
+        22,
+        137.95,
+        1.1496
+      ],
+      [
+        22,
+        24,
+        300.167,
+        2.5014
+      ],
+      [
+        24,
+        26,
+        239.169,
+        1.9931
+      ],
+      [
+        26,
+        28,
+        587.526,
+        4.8961
+      ],
+      [
+        28,
+        30,
+        833.438,
+        6.9453
+      ],
+      [
+        30,
+        32,
+        840.0,
+        7.0
+      ],
+      [
+        24,
+        32,
+        2500.133,
+        5.2086
+      ]
+    ]
+  },
+  "checkpoint-pccfyvor": {
+    "book": {
+      "confirmed": {
+        "iron-gear-wheel": 100
+      },
+      "payments": [
+        [
+          1490,
+          71761,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          1491,
+          71762,
+          "iron-gear-wheel",
+          50
+        ]
+      ],
+      "lastCompleted": 2219,
+      "lastTick": 111435,
+      "mismatched": [],
+      "unaudited": [],
+      "stock": {
+        "iron-plate": 3928,
+        "copper-plate": 669,
+        "coal": 100,
+        "copper-cable": 61,
+        "iron-gear-wheel": 0,
+        "electronic-circuit": 12,
+        "inserter": 0
+      },
+      "coal": {
+        "extract": 3170,
+        "insert": 3070
+      },
+      "labBuilds": [
+        [
+          1832,
+          90942
+        ],
+        [
+          1839,
+          90989
+        ],
+        [
+          1846,
+          91037
+        ],
+        [
+          1853,
+          91109
+        ]
+      ],
+      "redScienceCharges": [
+        [
+          62091,
+          1365,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          62107,
+          1366,
+          "copper-plate",
+          16
+        ],
+        [
+          62123,
+          1367,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          62139,
+          1368,
+          "copper-plate",
+          16
+        ],
+        [
+          62155,
+          1369,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          62171,
+          1370,
+          "copper-plate",
+          16
+        ],
+        [
+          71633,
+          1484,
+          "iron-gear-wheel",
+          19
+        ],
+        [
+          71652,
+          1485,
+          "copper-plate",
+          19
+        ],
+        [
+          71671,
+          1486,
+          "iron-gear-wheel",
+          19
+        ],
+        [
+          71690,
+          1487,
+          "copper-plate",
+          19
+        ],
+        [
+          71691,
+          1488,
+          "iron-gear-wheel",
+          19
+        ],
+        [
+          71710,
+          1489,
+          "copper-plate",
+          19
+        ],
+        [
+          78760,
+          1582,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          78776,
+          1583,
+          "copper-plate",
+          16
+        ],
+        [
+          78792,
+          1584,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          78808,
+          1585,
+          "copper-plate",
+          16
+        ],
+        [
+          78809,
+          1586,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          78825,
+          1587,
+          "copper-plate",
+          16
+        ],
+        [
+          103622,
+          2080,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          103628,
+          2081,
+          "copper-plate",
+          6
+        ],
+        [
+          103634,
+          2082,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          103640,
+          2083,
+          "copper-plate",
+          6
+        ],
+        [
+          103646,
+          2084,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          103652,
+          2085,
+          "copper-plate",
+          6
+        ],
+        [
+          110981,
+          2198,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          110987,
+          2199,
+          "copper-plate",
+          6
+        ],
+        [
+          110993,
+          2200,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          110999,
+          2201,
+          "copper-plate",
+          6
+        ],
+        [
+          111005,
+          2202,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          111011,
+          2203,
+          "copper-plate",
+          6
+        ]
+      ],
+      "status": {
+        "18": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 20,
+            "no_ingredients": 22,
+            "no_fuel": 16
+          }
+        },
+        "19": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 30,
+            "no_ingredients": 22,
+            "no_fuel": 16
+          }
+        },
+        "20": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 30,
+            "no_ingredients": 22,
+            "no_fuel": 16
+          }
+        },
+        "21": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 29,
+            "full_output": 1,
+            "no_ingredients": 22,
+            "no_fuel": 16
+          }
+        },
+        "22": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "missing_science_packs": 3
+          },
+          "stone-furnace": {
+            "no_fuel": 17,
+            "working": 33,
+            "no_ingredients": 22
+          }
+        },
+        "23": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 56,
+            "no_ingredients": 9,
+            "no_fuel": 7
+          }
+        },
+        "24": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 79,
+            "no_ingredients": 5
+          }
+        },
+        "25": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 79,
+            "no_ingredients": 5
+          }
+        },
+        "26": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "missing_science_packs": 4,
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 55,
+            "no_fuel": 2,
+            "no_ingredients": 27
+          }
+        },
+        "27": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "missing_science_packs": 7
+          },
+          "stone-furnace": {
+            "working": 53,
+            "no_ingredients": 23,
+            "full_output": 8
+          }
+        },
+        "28": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 7
+          },
+          "stone-furnace": {
+            "working": 40,
+            "no_ingredients": 23,
+            "full_output": 21
+          }
+        },
+        "29": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 7
+          },
+          "stone-furnace": {
+            "working": 79,
+            "no_ingredients": 5
+          }
+        },
+        "30": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 7
+          },
+          "stone-furnace": {
+            "full_output": 7,
+            "working": 72,
+            "no_ingredients": 5
+          }
+        },
+        "31": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 5,
+            "missing_science_packs": 2
+          },
+          "stone-furnace": {
+            "full_output": 20,
+            "working": 62,
+            "no_ingredients": 2
+          }
+        },
+        "32": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 7
+          },
+          "stone-furnace": {
+            "full_output": 23,
+            "working": 59,
+            "no_ingredients": 2
+          }
+        }
+      },
+      "cost": {
+        "source": "checkpoint-pccfyvor",
+        "startExclusive": 72000,
+        "endInclusive": 111434,
+        "delta": 751,
+        "clocks": {
+          "approach": 25423,
+          "transferring": 6107,
+          "done": 724,
+          "selecting": 124,
+          "clearing": 113,
+          "locked": 668,
+          "finishing_handcrafts": 6253,
+          "out_of_reach": 22
+        },
+        "approach": {
+          "copper-plate": 276,
+          "coal": 18290,
+          "iron-plate": 1723,
+          "small-electric-pole": 1974,
+          "stone-furnace": 58,
+          "assembling-machine-1": 164,
+          "iron-gear-wheel": 138,
+          "stone": 381,
+          "transport-belt": 309,
+          "electric-mining-drill": 176,
+          "electronic-circuit": 220,
+          "inserter": 1714
+        },
+        "transfers": {
+          "copper-plate": 983,
+          "coal": 3049,
+          "iron-plate": 1601,
+          "inserter": 144,
+          "transport-belt": 159,
+          "iron-gear-wheel": 123,
+          "stone": 48
+        },
+        "otherTop": [
+          [
+            "finishing_handcrafts",
+            "inserter",
+            3641
+          ],
+          [
+            "finishing_handcrafts",
+            "small-electric-pole",
+            2091
+          ],
+          [
+            "locked",
+            "set-recipe",
+            668
+          ],
+          [
+            "finishing_handcrafts",
+            "transport-belt",
+            521
+          ],
+          [
+            "selecting",
+            "transport-belt",
+            35
+          ],
+          [
+            "clearing",
+            "transport-belt",
+            34
+          ],
+          [
+            "selecting",
+            "inserter",
+            23
+          ],
+          [
+            "selecting",
+            "small-electric-pole",
+            21
+          ],
+          [
+            "clearing",
+            "inserter",
+            21
+          ],
+          [
+            "clearing",
+            "small-electric-pole",
+            20
+          ]
+        ],
+        "byMinute": {
+          "21": {
+            "approach": 3124,
+            "transferring": 454,
+            "done": 22
+          },
+          "22": {
+            "approach": 2007,
+            "transferring": 813,
+            "done": 73,
+            "selecting": 21,
+            "clearing": 18,
+            "locked": 668
+          },
+          "23": {
+            "approach": 2112,
+            "transferring": 895,
+            "done": 72,
+            "finishing_handcrafts": 521
+          },
+          "24": {
+            "approach": 1948,
+            "transferring": 1330,
+            "done": 152,
+            "selecting": 76,
+            "clearing": 72,
+            "out_of_reach": 22
+          },
+          "25": {
+            "approach": 2286,
+            "done": 10,
+            "transferring": 20,
+            "finishing_handcrafts": 1284
+          },
+          "26": {
+            "finishing_handcrafts": 807,
+            "selecting": 27,
+            "clearing": 23,
+            "done": 74,
+            "approach": 1889,
+            "transferring": 780
+          },
+          "27": {
+            "transferring": 250,
+            "done": 30,
+            "approach": 706,
+            "finishing_handcrafts": 2614
+          },
+          "28": {
+            "transferring": 436,
+            "done": 24,
+            "approach": 3140
+          },
+          "29": {
+            "approach": 2805,
+            "transferring": 439,
+            "done": 153,
+            "finishing_handcrafts": 203
+          },
+          "30": {
+            "approach": 3242,
+            "transferring": 332,
+            "done": 26
+          },
+          "31": {
+            "approach": 2164,
+            "transferring": 358,
+            "done": 88,
+            "finishing_handcrafts": 824
+          }
+        },
+        "longestApproach": [
+          {
+            "step": 1513,
+            "ticks": 1379,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 41
+              },
+              "item": "coal",
+              "count": 46
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 40.5
+            }
+          },
+          {
+            "step": 2117,
+            "ticks": 1340,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 41
+              },
+              "item": "coal",
+              "count": 26
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 40.5
+            }
+          },
+          {
+            "step": 1942,
+            "ticks": 1136,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": -64,
+                "y": -85
+              },
+              "item": "coal",
+              "count": 38
+            },
+            "stand": {
+              "x": -59.12890625,
+              "y": -80.08203125
+            }
+          },
+          {
+            "step": 2121,
+            "ticks": 1038,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -21,
+                "y": -71
+              },
+              "item": "coal",
+              "count": 4
+            },
+            "stand": {
+              "x": -15.5,
+              "y": -66.5
+            }
+          },
+          {
+            "step": 1820,
+            "ticks": 1027,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 41
+              },
+              "item": "coal",
+              "count": 55
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 40.5
+            }
+          },
+          {
+            "step": 1938,
+            "ticks": 996,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 41
+              },
+              "item": "coal",
+              "count": 60
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 40.5
+            }
+          },
+          {
+            "step": 1517,
+            "ticks": 919,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 37,
+                "y": -79
+              },
+              "item": "iron-plate",
+              "count": 30
+            },
+            "stand": {
+              "x": 40.5,
+              "y": -71.5
+            }
+          },
+          {
+            "step": 1824,
+            "ticks": 829,
+            "command": "build",
+            "request": {
+              "name": "small-electric-pole",
+              "anchor": {
+                "x": 17,
+                "y": -61
+              },
+              "direction": 0
+            },
+            "stand": {
+              "x": 11.5,
+              "y": -61.5
+            }
+          },
+          {
+            "step": 1952,
+            "ticks": 639,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -1,
+                "y": -62
+              },
+              "item": "coal",
+              "count": 7
+            },
+            "stand": {
+              "x": -2.5,
+              "y": -67.5
+            }
+          },
+          {
+            "step": 1862,
+            "ticks": 566,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": -64,
+                "y": -85
+              },
+              "item": "coal",
+              "count": 26
+            },
+            "stand": {
+              "x": -59.12890625,
+              "y": -80.08203125
+            }
+          }
+        ],
+        "longestTransfer": [
+          {
+            "step": 1513,
+            "ticks": 45,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 41
+              },
+              "item": "coal",
+              "count": 46
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 40.5
+            }
+          },
+          {
+            "step": 1514,
+            "ticks": 45,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 37
+              },
+              "item": "coal",
+              "count": 46
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 40.5
+            }
+          },
+          {
+            "step": 1515,
+            "ticks": 45,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 31
+              },
+              "item": "coal",
+              "count": 46
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 34.5
+            }
+          },
+          {
+            "step": 1516,
+            "ticks": 45,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 23
+              },
+              "item": "coal",
+              "count": 46
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 26.5
+            }
+          },
+          {
+            "step": 1529,
+            "ticks": 43,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 55,
+                "y": -63
+              },
+              "item": "iron-plate",
+              "count": 44
+            },
+            "stand": {
+              "x": 51.5,
+              "y": -61.5
+            }
+          },
+          {
+            "step": 1531,
+            "ticks": 43,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 55,
+                "y": -66
+              },
+              "item": "iron-plate",
+              "count": 44
+            },
+            "stand": {
+              "x": 51.5,
+              "y": -61.5
+            }
+          },
+          {
+            "step": 1533,
+            "ticks": 43,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 55,
+                "y": -69
+              },
+              "item": "iron-plate",
+              "count": 44
+            },
+            "stand": {
+              "x": 51.5,
+              "y": -75.5
+            }
+          },
+          {
+            "step": 1535,
+            "ticks": 43,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 55,
+                "y": -72
+              },
+              "item": "iron-plate",
+              "count": 44
+            },
+            "stand": {
+              "x": 51.5,
+              "y": -75.5
+            }
+          },
+          {
+            "step": 1537,
+            "ticks": 43,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 55,
+                "y": -75
+              },
+              "item": "iron-plate",
+              "count": 44
+            },
+            "stand": {
+              "x": 51.5,
+              "y": -75.5
+            }
+          },
+          {
+            "step": 1539,
+            "ticks": 43,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 55,
+                "y": -78
+              },
+              "item": "iron-plate",
+              "count": 44
+            },
+            "stand": {
+              "x": 51.5,
+              "y": -75.5
+            }
+          }
+        ]
+      }
+    },
+    "trial": {
+      "id": "checkpoint-pccfyvor",
+      "label": "zs124-stoke",
+      "state": "passed",
+      "wall": 15.145,
+      "reason": "",
+      "last": 111435,
+      "paid": {
+        "9": 40,
+        "15": 40,
+        "21": 40
+      },
+      "total": 120,
+      "payments": [
+        [
+          63527,
+          9,
+          8
+        ],
+        [
+          63535,
+          15,
+          8
+        ],
+        [
+          63543,
+          21,
+          8
+        ],
+        [
+          63592,
+          9,
+          8
+        ],
+        [
+          63600,
+          15,
+          8
+        ],
+        [
+          63608,
+          21,
+          8
+        ],
+        [
+          64432,
+          9,
+          8
+        ],
+        [
+          64440,
+          15,
+          8
+        ],
+        [
+          64448,
+          21,
+          8
+        ],
+        [
+          65272,
+          9,
+          8
+        ],
+        [
+          65280,
+          15,
+          8
+        ],
+        [
+          65288,
+          21,
+          8
+        ],
+        [
+          66112,
+          9,
+          8
+        ],
+        [
+          66120,
+          15,
+          8
+        ],
+        [
+          66128,
+          21,
+          8
+        ]
+      ],
+      "byDeadline": true,
+      "sha256": "98ce322620f7f1429363a0bccebdfc46a747c0d9a82880c934d323e61a82f2b1",
+      "dry": [],
+      "samples": {
+        "54000": {
+          "iron": 3963,
+          "copper": 1188,
+          "circuits": 253,
+          "red": 74,
+          "installed": 37,
+          "mining": 37,
+          "mandatory": 295.0,
+          "workingFurnaces": 41,
+          "dryFurnaces": 0
+        },
+        "57600": {
+          "iron": 4554,
+          "copper": 1279,
+          "circuits": 369,
+          "red": 89,
+          "installed": 37,
+          "mining": 34,
+          "mandatory": 386.95,
+          "workingFurnaces": 24,
+          "dryFurnaces": 7
+        },
+        "61200": {
+          "iron": 4922,
+          "copper": 1374,
+          "circuits": 369,
+          "red": 101,
+          "installed": 37,
+          "mining": 26,
+          "mandatory": 566.95,
+          "workingFurnaces": 23,
+          "dryFurnaces": 8
+        },
+        "64800": {
+          "iron": 5145,
+          "copper": 1504,
+          "circuits": 555,
+          "red": 116,
+          "installed": 37,
+          "mining": 19,
+          "mandatory": 650.0,
+          "workingFurnaces": 20,
+          "dryFurnaces": 16
+        },
+        "68400": {
+          "iron": 5384,
+          "copper": 1710,
+          "circuits": 673,
+          "red": 140,
+          "installed": 47,
+          "mining": 23,
+          "mandatory": 772.05,
+          "workingFurnaces": 30,
+          "dryFurnaces": 16
+        },
+        "72000": {
+          "iron": 5603,
+          "copper": 2029,
+          "circuits": 776,
+          "red": 158,
+          "installed": 47,
+          "mining": 26,
+          "mandatory": 862.05,
+          "workingFurnaces": 30,
+          "dryFurnaces": 16
+        },
+        "75600": {
+          "iron": 5841,
+          "copper": 2346,
+          "circuits": 878,
+          "red": 176,
+          "installed": 47,
+          "mining": 23,
+          "mandatory": 952.05,
+          "workingFurnaces": 29,
+          "dryFurnaces": 16
+        },
+        "79200": {
+          "iron": 6250,
+          "copper": 2565,
+          "circuits": 981,
+          "red": 191,
+          "installed": 51,
+          "mining": 37,
+          "mandatory": 1025,
+          "workingFurnaces": 33,
+          "dryFurnaces": 17
+        },
+        "82800": {
+          "iron": 6739,
+          "copper": 2812,
+          "circuits": 1084,
+          "red": 203,
+          "installed": 51,
+          "mining": 29,
+          "mandatory": 1196.167,
+          "workingFurnaces": 56,
+          "dryFurnaces": 7
+        },
+        "86400": {
+          "iron": 7600,
+          "copper": 3249,
+          "circuits": 1188,
+          "red": 215,
+          "installed": 61,
+          "mining": 45,
+          "mandatory": 1376.167,
+          "workingFurnaces": 79,
+          "dryFurnaces": 0
+        },
+        "90000": {
+          "iron": 8638,
+          "copper": 3689,
+          "circuits": 1290,
+          "red": 227,
+          "installed": 61,
+          "mining": 46,
+          "mandatory": 1556.167,
+          "workingFurnaces": 79,
+          "dryFurnaces": 0
+        },
+        "93600": {
+          "iron": 9523,
+          "copper": 3907,
+          "circuits": 1393,
+          "red": 239,
+          "installed": 61,
+          "mining": 42,
+          "mandatory": 1736.167,
+          "workingFurnaces": 55,
+          "dryFurnaces": 2
+        },
+        "97200": {
+          "iron": 10280,
+          "copper": 4224,
+          "circuits": 1481,
+          "red": 239,
+          "installed": 61,
+          "mining": 31,
+          "mandatory": 1745.0,
+          "workingFurnaces": 53,
+          "dryFurnaces": 0
+        },
+        "100800": {
+          "iron": 10885,
+          "copper": 4545,
+          "circuits": 1577,
+          "red": 267,
+          "installed": 61,
+          "mining": 28,
+          "mandatory": 2099.0,
+          "workingFurnaces": 40,
+          "dryFurnaces": 0
+        },
+        "104400": {
+          "iron": 11649,
+          "copper": 4971,
+          "circuits": 1664,
+          "red": 289,
+          "installed": 61,
+          "mining": 33,
+          "mandatory": 2452.6,
+          "workingFurnaces": 79,
+          "dryFurnaces": 0
+        },
+        "108000": {
+          "iron": 12683,
+          "copper": 5352,
+          "circuits": 1751,
+          "red": 317,
+          "installed": 61,
+          "mining": 39,
+          "mandatory": 2872.6,
+          "workingFurnaces": 72,
+          "dryFurnaces": 0
+        },
+        "111600": {
+          "iron": 13638,
+          "copper": 5617,
+          "circuits": 1839,
+          "red": 339,
+          "installed": 61,
+          "mining": 40,
+          "mandatory": 3196.533,
+          "workingFurnaces": 62,
+          "dryFurnaces": 0
+        },
+        "115200": {
+          "iron": 14477,
+          "copper": 5870,
+          "circuits": 1927,
+          "red": 367,
+          "installed": 61,
+          "mining": 38,
+          "mandatory": 3615.017,
+          "workingFurnaces": 59,
+          "dryFurnaces": 0
+        }
+      }
+    },
+    "comparedWith": {
+      "checkpoint-jjfy1gkn": {
+        "firstOrderChange": 1166,
+        "firstDriverEventChange": 54610,
+        "researchDelta": [
+          [
+            15,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ],
+          [
+            17,
+            0.0
+          ],
+          [
+            18,
+            0.0
+          ],
+          [
+            19,
+            18.6
+          ],
+          [
+            20,
+            18.6
+          ],
+          [
+            21,
+            18.65
+          ],
+          [
+            22,
+            1.6
+          ],
+          [
+            23,
+            165.134
+          ],
+          [
+            24,
+            50.05
+          ],
+          [
+            25,
+            -69.95
+          ],
+          [
+            26,
+            -189.95
+          ],
+          [
+            27,
+            -481.044
+          ],
+          [
+            28,
+            -426.567
+          ],
+          [
+            29,
+            -372.967
+          ],
+          [
+            30,
+            -252.967
+          ],
+          [
+            31,
+            -267.0
+          ],
+          [
+            32,
+            -444.966
+          ]
+        ],
+        "firstMeasuredResearchChange": [
+          19,
+          18.6
+        ]
+      },
+      "checkpoint-gmecbo2y": {
+        "firstOrderChange": 1387,
+        "firstDriverEventChange": 63038,
+        "researchDelta": [
+          [
+            15,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ],
+          [
+            17,
+            0.0
+          ],
+          [
+            18,
+            0.0
+          ],
+          [
+            19,
+            0.0
+          ],
+          [
+            20,
+            0.0
+          ],
+          [
+            21,
+            42.05
+          ],
+          [
+            22,
+            25.0
+          ],
+          [
+            23,
+            76.0
+          ],
+          [
+            24,
+            76.0
+          ],
+          [
+            25,
+            94.471
+          ],
+          [
+            26,
+            196.831
+          ],
+          [
+            27,
+            28.904
+          ],
+          [
+            28,
+            -27.862
+          ],
+          [
+            29,
+            -87.7
+          ],
+          [
+            30,
+            -87.7
+          ],
+          [
+            31,
+            -183.767
+          ],
+          [
+            32,
+            -185.283
+          ]
+        ],
+        "firstMeasuredResearchChange": [
+          21,
+          42.05
+        ]
+      }
+    },
+    "requiredWorkRates": [
+      [
+        19,
+        20,
+        90.0,
+        1.5
+      ],
+      [
+        20,
+        22,
+        162.95,
+        1.3579
+      ],
+      [
+        22,
+        24,
+        351.167,
+        2.9264
+      ],
+      [
+        24,
+        26,
+        360.0,
+        3.0
+      ],
+      [
+        26,
+        28,
+        362.833,
+        3.0236
+      ],
+      [
+        28,
+        30,
+        773.6,
+        6.4467
+      ],
+      [
+        30,
+        32,
+        742.417,
+        6.1868
+      ],
+      [
+        24,
+        32,
+        2238.85,
+        4.6643
+      ]
+    ]
+  },
+  "checkpoint-yle31ksc": {
+    "book": {
+      "confirmed": {
+        "iron-gear-wheel": 400,
+        "inserter": 156
+      },
+      "payments": [
+        [
+          1503,
+          71728,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          1504,
+          71729,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          1741,
+          81297,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          1742,
+          81298,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          1824,
+          85494,
+          "inserter",
+          25
+        ],
+        [
+          1825,
+          85495,
+          "inserter",
+          25
+        ],
+        [
+          2103,
+          99270,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          2104,
+          99271,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          2206,
+          104715,
+          "inserter",
+          25
+        ],
+        [
+          2207,
+          104716,
+          "inserter",
+          25
+        ],
+        [
+          2236,
+          105665,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          2237,
+          105666,
+          "iron-gear-wheel",
+          50
+        ],
+        [
+          2251,
+          108093,
+          "inserter",
+          28
+        ],
+        [
+          2252,
+          108094,
+          "inserter",
+          28
+        ]
+      ],
+      "lastCompleted": 2387,
+      "lastTick": 115181,
+      "mismatched": [],
+      "unaudited": [],
+      "stock": {
+        "iron-plate": 2762,
+        "copper-plate": 877,
+        "coal": 245,
+        "copper-cable": 53,
+        "iron-gear-wheel": 0,
+        "electronic-circuit": 6,
+        "inserter": 0
+      },
+      "coal": {
+        "extract": 3492,
+        "insert": 3247
+      },
+      "labBuilds": [
+        [
+          1797,
+          85106
+        ],
+        [
+          1804,
+          85152
+        ],
+        [
+          1811,
+          85199
+        ],
+        [
+          1818,
+          85270
+        ]
+      ],
+      "redScienceCharges": [
+        [
+          62091,
+          1365,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          62107,
+          1366,
+          "copper-plate",
+          16
+        ],
+        [
+          62123,
+          1367,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          62139,
+          1368,
+          "copper-plate",
+          16
+        ],
+        [
+          62155,
+          1369,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          62171,
+          1370,
+          "copper-plate",
+          16
+        ],
+        [
+          71600,
+          1497,
+          "iron-gear-wheel",
+          19
+        ],
+        [
+          71619,
+          1498,
+          "copper-plate",
+          19
+        ],
+        [
+          71638,
+          1499,
+          "iron-gear-wheel",
+          19
+        ],
+        [
+          71657,
+          1500,
+          "copper-plate",
+          19
+        ],
+        [
+          71658,
+          1501,
+          "iron-gear-wheel",
+          19
+        ],
+        [
+          71677,
+          1502,
+          "copper-plate",
+          19
+        ],
+        [
+          81169,
+          1729,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          81185,
+          1730,
+          "copper-plate",
+          16
+        ],
+        [
+          81201,
+          1731,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          81217,
+          1732,
+          "copper-plate",
+          16
+        ],
+        [
+          81218,
+          1733,
+          "iron-gear-wheel",
+          16
+        ],
+        [
+          81234,
+          1734,
+          "copper-plate",
+          16
+        ],
+        [
+          104997,
+          2214,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          105003,
+          2215,
+          "copper-plate",
+          6
+        ],
+        [
+          105009,
+          2216,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          105015,
+          2217,
+          "copper-plate",
+          6
+        ],
+        [
+          105021,
+          2218,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          105027,
+          2219,
+          "copper-plate",
+          6
+        ],
+        [
+          108390,
+          2259,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          108396,
+          2260,
+          "copper-plate",
+          6
+        ],
+        [
+          108402,
+          2261,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          108408,
+          2262,
+          "copper-plate",
+          6
+        ],
+        [
+          108414,
+          2263,
+          "iron-gear-wheel",
+          6
+        ],
+        [
+          108420,
+          2264,
+          "copper-plate",
+          6
+        ]
+      ],
+      "status": {
+        "18": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 20,
+            "no_ingredients": 22,
+            "no_fuel": 16
+          }
+        },
+        "19": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 30,
+            "no_ingredients": 22,
+            "no_fuel": 16
+          }
+        },
+        "20": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 30,
+            "no_ingredients": 14,
+            "no_fuel": 24
+          }
+        },
+        "21": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 56,
+            "full_output": 1,
+            "no_ingredients": 21
+          }
+        },
+        "22": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "no_research_in_progress": 3
+          },
+          "stone-furnace": {
+            "no_fuel": 10,
+            "working": 48,
+            "no_ingredients": 22
+          }
+        },
+        "23": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 3
+          },
+          "stone-furnace": {
+            "no_fuel": 17,
+            "working": 53,
+            "no_ingredients": 22
+          }
+        },
+        "24": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "missing_science_packs": 4,
+            "working": 3
+          },
+          "stone-furnace": {
+            "working": 66,
+            "no_ingredients": 19,
+            "no_fuel": 7
+          }
+        },
+        "25": {
+          "boiler": {
+            "working": 4
+          },
+          "lab": {
+            "working": 7
+          },
+          "stone-furnace": {
+            "working": 77,
+            "no_ingredients": 4,
+            "no_fuel": 11
+          }
+        },
+        "26": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "working": 7
+          },
+          "stone-furnace": {
+            "working": 56,
+            "no_fuel": 19,
+            "no_ingredients": 9,
+            "full_output": 8
+          }
+        },
+        "27": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "missing_science_packs": 4,
+            "working": 3
+          },
+          "stone-furnace": {
+            "no_fuel": 18,
+            "no_ingredients": 9,
+            "working": 69,
+            "full_output": 8
+          }
+        },
+        "28": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "missing_science_packs": 4,
+            "working": 3
+          },
+          "stone-furnace": {
+            "no_fuel": 27,
+            "no_ingredients": 27,
+            "working": 50
+          }
+        },
+        "29": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "missing_science_packs": 7
+          },
+          "stone-furnace": {
+            "working": 82,
+            "no_ingredients": 22
+          }
+        },
+        "30": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "working": 7
+          },
+          "stone-furnace": {
+            "working": 63,
+            "no_ingredients": 22,
+            "full_output": 19
+          }
+        },
+        "31": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "working": 7
+          },
+          "stone-furnace": {
+            "working": 44,
+            "no_ingredients": 22,
+            "full_output": 38
+          }
+        },
+        "32": {
+          "boiler": {
+            "working": 5
+          },
+          "lab": {
+            "working": 7
+          },
+          "stone-furnace": {
+            "full_output": 36,
+            "working": 57,
+            "no_ingredients": 11
+          }
+        }
+      },
+      "cost": {
+        "source": "checkpoint-yle31ksc",
+        "startExclusive": 72000,
+        "endInclusive": 115199,
+        "delta": 751,
+        "clocks": {
+          "approach": 31009,
+          "transferring": 9562,
+          "done": 850,
+          "selecting": 181,
+          "clearing": 167,
+          "finishing_handcrafts": 1430
+        },
+        "approach": {
+          "coal": 17518,
+          "iron-plate": 5026,
+          "small-electric-pole": 1686,
+          "stone-furnace": 1154,
+          "copper-plate": 511,
+          "assembling-machine-1": 161,
+          "iron-gear-wheel": 587,
+          "stone": 411,
+          "inserter": 2938,
+          "pipe": 160,
+          "transport-belt": 731,
+          "electric-mining-drill": 126
+        },
+        "transfers": {
+          "coal": 2991,
+          "iron-plate": 4594,
+          "copper-plate": 1175,
+          "inserter": 159,
+          "transport-belt": 166,
+          "iron-gear-wheel": 273,
+          "electronic-circuit": 150,
+          "stone": 54
+        },
+        "otherTop": [
+          [
+            "finishing_handcrafts",
+            "transport-belt",
+            765
+          ],
+          [
+            "finishing_handcrafts",
+            "small-electric-pole",
+            665
+          ],
+          [
+            "selecting",
+            "stone-furnace",
+            36
+          ],
+          [
+            "selecting",
+            "transport-belt",
+            35
+          ],
+          [
+            "clearing",
+            "stone-furnace",
+            34
+          ],
+          [
+            "selecting",
+            "electric-mining-drill",
+            34
+          ],
+          [
+            "clearing",
+            "transport-belt",
+            34
+          ],
+          [
+            "clearing",
+            "electric-mining-drill",
+            32
+          ],
+          [
+            "selecting",
+            "small-electric-pole",
+            27
+          ],
+          [
+            "clearing",
+            "small-electric-pole",
+            27
+          ]
+        ],
+        "byMinute": {
+          "21": {
+            "approach": 2532,
+            "transferring": 913,
+            "done": 103,
+            "selecting": 26,
+            "clearing": 26
+          },
+          "22": {
+            "approach": 3190,
+            "transferring": 382,
+            "done": 20,
+            "selecting": 4,
+            "clearing": 4
+          },
+          "23": {
+            "approach": 2391,
+            "selecting": 39,
+            "clearing": 37,
+            "done": 106,
+            "transferring": 1027
+          },
+          "24": {
+            "transferring": 683,
+            "done": 89,
+            "approach": 2112,
+            "finishing_handcrafts": 665,
+            "selecting": 27,
+            "clearing": 24
+          },
+          "25": {
+            "transferring": 786,
+            "done": 73,
+            "approach": 2741
+          },
+          "26": {
+            "approach": 2375,
+            "selecting": 9,
+            "clearing": 4,
+            "done": 34,
+            "transferring": 413,
+            "finishing_handcrafts": 765
+          },
+          "27": {
+            "approach": 2662,
+            "transferring": 668,
+            "done": 122,
+            "selecting": 76,
+            "clearing": 72
+          },
+          "28": {
+            "transferring": 921,
+            "done": 42,
+            "approach": 2637
+          },
+          "29": {
+            "approach": 2186,
+            "transferring": 1335,
+            "done": 79
+          },
+          "30": {
+            "approach": 3182,
+            "done": 45,
+            "transferring": 373
+          },
+          "31": {
+            "approach": 2445,
+            "done": 62,
+            "transferring": 1093
+          },
+          "32": {
+            "approach": 2556,
+            "transferring": 968,
+            "done": 75
+          }
+        },
+        "longestApproach": [
+          {
+            "step": 1651,
+            "ticks": 1366,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 41
+              },
+              "item": "coal",
+              "count": 84
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 40.5
+            }
+          },
+          {
+            "step": 1925,
+            "ticks": 1172,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 41
+              },
+              "item": "coal",
+              "count": 60
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 40.5
+            }
+          },
+          {
+            "step": 1940,
+            "ticks": 1092,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": -64,
+                "y": -85
+              },
+              "item": "coal",
+              "count": 12
+            },
+            "stand": {
+              "x": -59.12890625,
+              "y": -80.08203125
+            }
+          },
+          {
+            "step": 1655,
+            "ticks": 999,
+            "command": "build",
+            "request": {
+              "name": "stone-furnace",
+              "anchor": {
+                "x": 46,
+                "y": -63
+              },
+              "direction": 0
+            },
+            "stand": {
+              "x": 50.5,
+              "y": -68.5
+            }
+          },
+          {
+            "step": 1953,
+            "ticks": 977,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 43,
+                "y": -90
+              },
+              "item": "iron-plate",
+              "count": 30
+            },
+            "stand": {
+              "x": 44.5,
+              "y": -81.5
+            }
+          },
+          {
+            "step": 2293,
+            "ticks": 971,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": 43,
+                "y": -90
+              },
+              "item": "coal",
+              "count": 3
+            },
+            "stand": {
+              "x": 44.5,
+              "y": -81.5
+            }
+          },
+          {
+            "step": 2251,
+            "ticks": 871,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 17,
+                "y": -52
+              },
+              "item": "inserter",
+              "count": 28
+            },
+            "stand": {
+              "x": 14.5,
+              "y": -50.5
+            }
+          },
+          {
+            "step": 2246,
+            "ticks": 839,
+            "command": "insert",
+            "request": {
+              "entity": {
+                "x": -26,
+                "y": 41
+              },
+              "item": "coal",
+              "count": 62
+            },
+            "stand": {
+              "x": -20.5,
+              "y": 40.5
+            }
+          },
+          {
+            "step": 2095,
+            "ticks": 746,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 37,
+                "y": -67
+              },
+              "item": "iron-plate",
+              "count": 55
+            },
+            "stand": {
+              "x": 33.5,
+              "y": -60.5
+            }
+          },
+          {
+            "step": 2115,
+            "ticks": 735,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": -64,
+                "y": -85
+              },
+              "item": "coal",
+              "count": 23
+            },
+            "stand": {
+              "x": -59.12890625,
+              "y": -80.08203125
+            }
+          }
+        ],
+        "longestTransfer": [
+          {
+            "step": 2384,
+            "ticks": 65,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 34,
+                "y": -87
+              },
+              "item": "iron-plate",
+              "count": 66
+            },
+            "stand": {
+              "x": 30.5,
+              "y": -81.5
+            }
+          },
+          {
+            "step": 2386,
+            "ticks": 65,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 24,
+                "y": -77
+              },
+              "item": "iron-plate",
+              "count": 66
+            },
+            "stand": {
+              "x": 30.5,
+              "y": -81.5
+            }
+          },
+          {
+            "step": 2087,
+            "ticks": 54,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 37,
+                "y": -79
+              },
+              "item": "iron-plate",
+              "count": 55
+            },
+            "stand": {
+              "x": 42.5,
+              "y": -74.5
+            }
+          },
+          {
+            "step": 2089,
+            "ticks": 54,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 37,
+                "y": -76
+              },
+              "item": "iron-plate",
+              "count": 55
+            },
+            "stand": {
+              "x": 42.5,
+              "y": -74.5
+            }
+          },
+          {
+            "step": 2091,
+            "ticks": 54,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 37,
+                "y": -73
+              },
+              "item": "iron-plate",
+              "count": 55
+            },
+            "stand": {
+              "x": 42.5,
+              "y": -74.5
+            }
+          },
+          {
+            "step": 2093,
+            "ticks": 54,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 37,
+                "y": -70
+              },
+              "item": "iron-plate",
+              "count": 55
+            },
+            "stand": {
+              "x": 42.5,
+              "y": -74.5
+            }
+          },
+          {
+            "step": 2095,
+            "ticks": 54,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 37,
+                "y": -67
+              },
+              "item": "iron-plate",
+              "count": 55
+            },
+            "stand": {
+              "x": 33.5,
+              "y": -60.5
+            }
+          },
+          {
+            "step": 2097,
+            "ticks": 54,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 37,
+                "y": -64
+              },
+              "item": "iron-plate",
+              "count": 55
+            },
+            "stand": {
+              "x": 33.5,
+              "y": -60.5
+            }
+          },
+          {
+            "step": 2099,
+            "ticks": 54,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 37,
+                "y": -61
+              },
+              "item": "iron-plate",
+              "count": 55
+            },
+            "stand": {
+              "x": 33.5,
+              "y": -60.5
+            }
+          },
+          {
+            "step": 2101,
+            "ticks": 54,
+            "command": "extract",
+            "request": {
+              "entity": {
+                "x": 37,
+                "y": -58
+              },
+              "item": "iron-plate",
+              "count": 55
+            },
+            "stand": {
+              "x": 33.5,
+              "y": -60.5
+            }
+          }
+        ]
+      }
+    },
+    "trial": {
+      "id": "checkpoint-yle31ksc",
+      "label": "zs124-fireline",
+      "state": "cut",
+      "wall": 18.295,
+      "reason": "transferring",
+      "last": 115200,
+      "paid": {
+        "9": 60,
+        "15": 60,
+        "21": 60
+      },
+      "total": 180,
+      "payments": [
+        [
+          64197,
+          9,
+          8
+        ],
+        [
+          64205,
+          15,
+          8
+        ],
+        [
+          64213,
+          21,
+          8
+        ],
+        [
+          64221,
+          9,
+          8
+        ],
+        [
+          64229,
+          15,
+          8
+        ],
+        [
+          64237,
+          21,
+          8
+        ],
+        [
+          64432,
+          9,
+          8
+        ],
+        [
+          64440,
+          15,
+          8
+        ],
+        [
+          64448,
+          21,
+          8
+        ],
+        [
+          65272,
+          9,
+          8
+        ],
+        [
+          65280,
+          15,
+          8
+        ],
+        [
+          65288,
+          21,
+          8
+        ],
+        [
+          66112,
+          9,
+          8
+        ],
+        [
+          66120,
+          15,
+          8
+        ],
+        [
+          66128,
+          21,
+          8
+        ],
+        [
+          71386,
+          9,
+          20
+        ],
+        [
+          71406,
+          15,
+          20
+        ],
+        [
+          71426,
+          21,
+          20
+        ]
+      ],
+      "byDeadline": true,
+      "sha256": "4ee5c401e2d7196f474464b9b39b85dc46619cfd67a52f4eed00ba0728e37e73",
+      "dry": [],
+      "samples": {
+        "54000": {
+          "iron": 3963,
+          "copper": 1188,
+          "circuits": 253,
+          "red": 74,
+          "installed": 37,
+          "mining": 37,
+          "mandatory": 295.0,
+          "workingFurnaces": 41,
+          "dryFurnaces": 0
+        },
+        "57600": {
+          "iron": 4554,
+          "copper": 1279,
+          "circuits": 369,
+          "red": 89,
+          "installed": 37,
+          "mining": 34,
+          "mandatory": 386.95,
+          "workingFurnaces": 24,
+          "dryFurnaces": 7
+        },
+        "61200": {
+          "iron": 4922,
+          "copper": 1374,
+          "circuits": 369,
+          "red": 101,
+          "installed": 37,
+          "mining": 26,
+          "mandatory": 566.95,
+          "workingFurnaces": 23,
+          "dryFurnaces": 8
+        },
+        "64800": {
+          "iron": 5145,
+          "copper": 1504,
+          "circuits": 555,
+          "red": 116,
+          "installed": 37,
+          "mining": 19,
+          "mandatory": 650.0,
+          "workingFurnaces": 20,
+          "dryFurnaces": 16
+        },
+        "68400": {
+          "iron": 5384,
+          "copper": 1710,
+          "circuits": 673,
+          "red": 140,
+          "installed": 47,
+          "mining": 23,
+          "mandatory": 772.05,
+          "workingFurnaces": 30,
+          "dryFurnaces": 16
+        },
+        "72000": {
+          "iron": 5571,
+          "copper": 2050,
+          "circuits": 776,
+          "red": 158,
+          "installed": 47,
+          "mining": 21,
+          "mandatory": 862.05,
+          "workingFurnaces": 30,
+          "dryFurnaces": 24
+        },
+        "75600": {
+          "iron": 6186,
+          "copper": 2450,
+          "circuits": 878,
+          "red": 176,
+          "installed": 57,
+          "mining": 45,
+          "mandatory": 952.05,
+          "workingFurnaces": 56,
+          "dryFurnaces": 0
+        },
+        "79200": {
+          "iron": 6910,
+          "copper": 2669,
+          "circuits": 981,
+          "red": 191,
+          "installed": 59,
+          "mining": 45,
+          "mandatory": null,
+          "workingFurnaces": 48,
+          "dryFurnaces": 10
+        },
+        "82800": {
+          "iron": 7786,
+          "copper": 2797,
+          "circuits": 1084,
+          "red": 194,
+          "installed": 71,
+          "mining": 43,
+          "mandatory": 1076.25,
+          "workingFurnaces": 53,
+          "dryFurnaces": 17
+        },
+        "86400": {
+          "iron": 8643,
+          "copper": 3075,
+          "circuits": 1188,
+          "red": 206,
+          "installed": 71,
+          "mining": 47,
+          "mandatory": 1256.25,
+          "workingFurnaces": 66,
+          "dryFurnaces": 7
+        },
+        "90000": {
+          "iron": 9566,
+          "copper": 3511,
+          "circuits": 1290,
+          "red": 234,
+          "installed": 71,
+          "mining": 50,
+          "mandatory": 1650.55,
+          "workingFurnaces": 77,
+          "dryFurnaces": 11
+        },
+        "93600": {
+          "iron": 10313,
+          "copper": 3857,
+          "circuits": 1393,
+          "red": 262,
+          "installed": 71,
+          "mining": 25,
+          "mandatory": 2070.55,
+          "workingFurnaces": 56,
+          "dryFurnaces": 19
+        },
+        "97200": {
+          "iron": 11168,
+          "copper": 4018,
+          "circuits": 1415,
+          "red": 274,
+          "installed": 81,
+          "mining": 39,
+          "mandatory": 2276.25,
+          "workingFurnaces": 69,
+          "dryFurnaces": 18
+        },
+        "100800": {
+          "iron": 12293,
+          "copper": 4090,
+          "circuits": 1415,
+          "red": 286,
+          "installed": 81,
+          "mining": 38,
+          "mandatory": 2456.25,
+          "workingFurnaces": 50,
+          "dryFurnaces": 27
+        },
+        "104400": {
+          "iron": 13212,
+          "copper": 4337,
+          "circuits": 1457,
+          "red": 289,
+          "installed": 81,
+          "mining": 58,
+          "mandatory": 2495.0,
+          "workingFurnaces": 82,
+          "dryFurnaces": 0
+        },
+        "108000": {
+          "iron": 14284,
+          "copper": 4658,
+          "circuits": 1550,
+          "red": 310,
+          "installed": 81,
+          "mining": 44,
+          "mandatory": 2740.917,
+          "workingFurnaces": 63,
+          "dryFurnaces": 0
+        },
+        "111600": {
+          "iron": 14925,
+          "copper": 4975,
+          "circuits": 1639,
+          "red": 338,
+          "installed": 81,
+          "mining": 31,
+          "mandatory": 3160.917,
+          "workingFurnaces": 44,
+          "dryFurnaces": 0
+        },
+        "115200": {
+          "iron": 15611,
+          "copper": 5320,
+          "circuits": 1728,
+          "red": 366,
+          "installed": 81,
+          "mining": 38,
+          "mandatory": 3580.917,
+          "workingFurnaces": 57,
+          "dryFurnaces": 0
+        }
+      }
+    },
+    "comparedWith": {
+      "checkpoint-jjfy1gkn": {
+        "firstOrderChange": 1166,
+        "firstDriverEventChange": 54610,
+        "researchDelta": [
+          [
+            15,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ],
+          [
+            17,
+            0.0
+          ],
+          [
+            18,
+            0.0
+          ],
+          [
+            19,
+            18.6
+          ],
+          [
+            20,
+            18.6
+          ],
+          [
+            21,
+            18.65
+          ],
+          [
+            23,
+            45.217
+          ],
+          [
+            24,
+            -69.867
+          ],
+          [
+            25,
+            24.433
+          ],
+          [
+            26,
+            144.433
+          ],
+          [
+            27,
+            50.206
+          ],
+          [
+            28,
+            -69.317
+          ],
+          [
+            29,
+            -330.567
+          ],
+          [
+            30,
+            -384.65
+          ],
+          [
+            31,
+            -302.616
+          ],
+          [
+            32,
+            -479.066
+          ]
+        ],
+        "firstMeasuredResearchChange": [
+          19,
+          18.6
+        ]
+      },
+      "checkpoint-gmecbo2y": {
+        "firstOrderChange": 1497,
+        "firstDriverEventChange": 71429,
+        "researchDelta": [
+          [
+            15,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ],
+          [
+            17,
+            0.0
+          ],
+          [
+            18,
+            0.0
+          ],
+          [
+            19,
+            0.0
+          ],
+          [
+            20,
+            0.0
+          ],
+          [
+            21,
+            42.05
+          ],
+          [
+            23,
+            -43.917
+          ],
+          [
+            24,
+            -43.917
+          ],
+          [
+            25,
+            188.854
+          ],
+          [
+            26,
+            531.214
+          ],
+          [
+            27,
+            560.154
+          ],
+          [
+            28,
+            329.388
+          ],
+          [
+            29,
+            -45.3
+          ],
+          [
+            30,
+            -219.383
+          ],
+          [
+            31,
+            -219.383
+          ],
+          [
+            32,
+            -219.383
+          ]
+        ],
+        "firstMeasuredResearchChange": [
+          21,
+          42.05
+        ]
+      },
+      "checkpoint-pccfyvor": {
+        "firstOrderChange": 1387,
+        "firstDriverEventChange": 63038,
+        "researchDelta": [
+          [
+            15,
+            0.0
+          ],
+          [
+            16,
+            0.0
+          ],
+          [
+            17,
+            0.0
+          ],
+          [
+            18,
+            0.0
+          ],
+          [
+            19,
+            0.0
+          ],
+          [
+            20,
+            0.0
+          ],
+          [
+            21,
+            0.0
+          ],
+          [
+            23,
+            -119.917
+          ],
+          [
+            24,
+            -119.917
+          ],
+          [
+            25,
+            94.383
+          ],
+          [
+            26,
+            334.383
+          ],
+          [
+            27,
+            531.25
+          ],
+          [
+            28,
+            357.25
+          ],
+          [
+            29,
+            42.4
+          ],
+          [
+            30,
+            -131.683
+          ],
+          [
+            31,
+            -35.616
+          ],
+          [
+            32,
+            -34.1
+          ]
+        ],
+        "firstMeasuredResearchChange": [
+          23,
+          -119.917
+        ]
+      }
+    },
+    "requiredWorkRates": [
+      [
+        19,
+        20,
+        90.0,
+        1.5
+      ],
+      [
+        24,
+        26,
+        814.3,
+        6.7858
+      ],
+      [
+        26,
+        28,
+        385.7,
+        3.2142
+      ],
+      [
+        28,
+        30,
+        284.667,
+        2.3722
+      ],
+      [
+        30,
+        32,
+        840.0,
+        7.0
+      ],
+      [
+        24,
+        32,
+        2324.667,
+        4.8431
+      ]
+    ]
+  }
+}

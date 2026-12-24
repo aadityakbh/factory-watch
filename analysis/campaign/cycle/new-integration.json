@@ -1,0 +1,210 @@
+{
+  "id": "checkpoint-yle31ksc",
+  "sha": "4ee5c401e2d7196f474464b9b39b85dc46619cfd67a52f4eed00ba0728e37e73",
+  "asOfMinute": 32,
+  "sample": {
+    "iron": 15611,
+    "copper": 5320,
+    "circuits": 1728,
+    "red": 366,
+    "installed": 81,
+    "mining": 38,
+    "mandatory": 3580.917,
+    "workingFurnaces": 57,
+    "dryFurnaces": 0
+  },
+  "deltas": {
+    "checkpoint-jjfy1gkn": {
+      "mandatory": -479.066,
+      "iron": -4239,
+      "copper": -1148,
+      "circuits": -350,
+      "red": -26
+    },
+    "checkpoint-gmecbo2y": {
+      "mandatory": -219.383,
+      "iron": -642,
+      "copper": -197,
+      "circuits": -56,
+      "red": -11
+    }
+  },
+  "currentClock": 115200,
+  "lastPaid": 2387,
+  "nextOrder": {
+    "entity": {
+      "x": 29,
+      "y": -77
+    },
+    "item": "iron-plate",
+    "count": 66
+  },
+  "state": "cut",
+  "reason": "transferring",
+  "automationOK": true,
+  "confirmed": {
+    "iron-gear-wheel": 400,
+    "inserter": 156
+  },
+  "paymentMismatches": [],
+  "uncertain": [],
+  "receiptCount": 14,
+  "stock": {
+    "iron-plate": 2762,
+    "copper-plate": 877,
+    "coal": 245,
+    "copper-cable": 53,
+    "iron-gear-wheel": 0,
+    "electronic-circuit": 6,
+    "inserter": 0
+  },
+  "lastSampledLabs": {
+    "working": 7
+  },
+  "earliest": [
+    21,
+    42.05
+  ],
+  "off": [],
+  "firstRed": [
+    71600,
+    1497,
+    "iron-gear-wheel",
+    19
+  ],
+  "throughput": {
+    "checkpoint-jjfy1gkn": {
+      "approach": 30764,
+      "transfers": 7954,
+      "byJob": [
+        [
+          16198,
+          "coal"
+        ],
+        [
+          6015,
+          "iron-plate"
+        ],
+        [
+          5138,
+          "copper-plate"
+        ],
+        [
+          1915,
+          "small-electric-pole"
+        ],
+        [
+          1735,
+          "inserter"
+        ],
+        [
+          1682,
+          "iron-gear-wheel"
+        ],
+        [
+          1114,
+          "electronic-circuit"
+        ],
+        [
+          736,
+          "transport-belt"
+        ]
+      ],
+      "timeWindow": [
+        72001,
+        115199
+      ],
+      "workAdded": 3216.533,
+      "meanLabEquivalents": 4.467
+    },
+    "checkpoint-gmecbo2y": {
+      "approach": 29714,
+      "transfers": 11001,
+      "byJob": [
+        [
+          19338,
+          "coal"
+        ],
+        [
+          10337,
+          "iron-plate"
+        ],
+        [
+          3086,
+          "inserter"
+        ],
+        [
+          2596,
+          "small-electric-pole"
+        ],
+        [
+          1871,
+          "copper-plate"
+        ],
+        [
+          1164,
+          "iron-gear-wheel"
+        ],
+        [
+          885,
+          "transport-belt"
+        ],
+        [
+          448,
+          "stone"
+        ]
+      ],
+      "timeWindow": [
+        72001,
+        115199
+      ],
+      "workAdded": 2938.25,
+      "meanLabEquivalents": 4.081
+    },
+    "checkpoint-yle31ksc": {
+      "approach": 31009,
+      "transfers": 9562,
+      "byJob": [
+        [
+          20509,
+          "coal"
+        ],
+        [
+          9620,
+          "iron-plate"
+        ],
+        [
+          3097,
+          "inserter"
+        ],
+        [
+          1686,
+          "small-electric-pole"
+        ],
+        [
+          1686,
+          "copper-plate"
+        ],
+        [
+          1154,
+          "stone-furnace"
+        ],
+        [
+          897,
+          "transport-belt"
+        ],
+        [
+          860,
+          "iron-gear-wheel"
+        ]
+      ],
+      "timeWindow": [
+        72001,
+        115199
+      ],
+      "workAdded": 2718.867,
+      "meanLabEquivalents": 3.776
+    }
+  },
+  "win": false
+}

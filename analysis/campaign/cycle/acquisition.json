@@ -1,0 +1,93 @@
+{
+  "digest": "7be3dfccb9d1c0ff8b4df455b6f1fe62633fc35bf90939e28609a53e67606fdd",
+  "receiptVariant": "f170af31b7d7e3aaebb7daaa7b91e50b2320eaa7b84d74de2a94cf135b220012",
+  "requiresNewOrders": true,
+  "conditionalHardware": {
+    "small-electric-pole": 11,
+    "stone-furnace": 16,
+    "coal": 173,
+    "stone": 4,
+    "iron-ore": 1,
+    "iron-plate": 132,
+    "copper-plate": 69,
+    "iron-gear-wheel": 5,
+    "electronic-circuit": 0,
+    "firearm-magazine": 10,
+    "copper-cable": 1,
+    "transport-belt": 64,
+    "electric-mining-drill": 8,
+    "inserter": 30,
+    "iron-chest": 6
+  },
+  "totalHandBefore": 43.5,
+  "increment": 28.5,
+  "earliestWithSameClock": 42537,
+  "remainingTicksTo12m": 663,
+  "noAdditionalPickupTravel": true,
+  "minimumTransferStandChordTilesIfReusingTwoIronStands": 39.018,
+  "copperContinuationChordTiles": 61.118,
+  "displaced": [
+    [
+      861,
+      {
+        "x": -10,
+        "y": -63
+      }
+    ],
+    [
+      864,
+      {
+        "x": -10,
+        "y": -66
+      }
+    ],
+    [
+      867,
+      {
+        "x": -10,
+        "y": -69
+      }
+    ],
+    [
+      870,
+      {
+        "x": -10,
+        "y": -72
+      }
+    ],
+    [
+      873,
+      {
+        "x": -10,
+        "y": -75
+      }
+    ],
+    [
+      876,
+      {
+        "x": -10,
+        "y": -78
+      }
+    ],
+    [
+      879,
+      {
+        "x": -10,
+        "y": -81
+      }
+    ]
+  ],
+  "unfundedCopperBy14m": 224,
+  "feedDeficit": {
+    "iron-gear-wheel": 10,
+    "copper-plate": 7
+  },
+  "firstFailedReuse": 773,
+  "replacementDrillCost": {
+    "iron-plate": 70,
+    "iron-gear-wheel": 35,
+    "electronic-circuit": 21
+  },
+  "comparison": "64 belts are purchased without a new donor trip. Only 5 gears remain for the 15 needed for red science. Production from the seven western copper drills and the next 224 plate receipts must be repriced. The two later stone drills also need a separate bill. No booking.",
+  "choice": "Retain the 943 alternative offline. It keeps both native banks and advances coal instead of sacrificing copper. Require the larger withdrawals and 64 belts before displacing any handcrafts. Neither proposal is ready for promotion."
+}

@@ -1,0 +1,405 @@
+{
+  "checkpoint-jjfy1gkn": {
+    "startExclusive": 35329,
+    "endInclusive": 50399,
+    "lastStep": 1039,
+    "lastQueueEntries": 8,
+    "total": {
+      "all": 15070,
+      "done": 348,
+      "modeledBusy": 8866,
+      "approach": 11203,
+      "walking": 10957,
+      "modeledConcurrent": 5614,
+      "tiles": 1618.4855509760623,
+      "short": 673,
+      "transferring": 2248,
+      "selecting": 77,
+      "clearing": 69,
+      "arrived": 2,
+      "mining": 450
+    },
+    "assemblerJobs": {
+      "all": 3971,
+      "approach": 1761,
+      "modeledBusy": 2770,
+      "walking": 1708,
+      "modeledConcurrent": 705,
+      "tiles": 252.04755970866944,
+      "short": 656,
+      "done": 51,
+      "transferring": 1503
+    },
+    "receipts": {
+      "copper-cable": 568,
+      "iron-gear-wheel": 220,
+      "electronic-circuit": 125
+    },
+    "paid": {
+      "copper-plate": 360,
+      "copper-cable": 567,
+      "iron-plate": 595,
+      "iron-gear-wheel": 39
+    },
+    "verifiedWithdrawals": [
+      [
+        719,
+        "copper-cable",
+        90
+      ],
+      [
+        721,
+        "copper-cable",
+        45
+      ],
+      [
+        730,
+        "iron-gear-wheel",
+        24
+      ],
+      [
+        757,
+        "iron-gear-wheel",
+        27
+      ],
+      [
+        758,
+        "iron-gear-wheel",
+        48
+      ],
+      [
+        761,
+        "electronic-circuit",
+        24
+      ],
+      [
+        762,
+        "electronic-circuit",
+        21
+      ],
+      [
+        765,
+        "copper-cable",
+        120
+      ],
+      [
+        766,
+        "copper-cable",
+        120
+      ],
+      [
+        852,
+        "electronic-circuit",
+        6
+      ],
+      [
+        923,
+        "iron-gear-wheel",
+        74
+      ],
+      [
+        924,
+        "iron-gear-wheel",
+        47
+      ],
+      [
+        925,
+        "electronic-circuit",
+        34
+      ],
+      [
+        926,
+        "electronic-circuit",
+        40
+      ],
+      [
+        948,
+        "copper-cable",
+        96
+      ],
+      [
+        949,
+        "copper-cable",
+        97
+      ]
+    ],
+    "craftOrders": {
+      "assembling-machine-1": 2,
+      "pipe": 4,
+      "boiler": 2,
+      "steam-engine": 4,
+      "small-electric-pole": 17,
+      "iron-gear-wheel": 30,
+      "electric-mining-drill": 37,
+      "iron-chest": 8,
+      "burner-inserter": 4,
+      "stone-furnace": 16
+    },
+    "expanded": {
+      "assembling-machine-1": 2,
+      "electronic-circuit": 6,
+      "copper-cable": 22,
+      "iron-gear-wheel": 56,
+      "pipe": 32,
+      "boiler": 2,
+      "steam-engine": 4,
+      "small-electric-pole": 17,
+      "electric-mining-drill": 37,
+      "iron-chest": 8,
+      "burner-inserter": 4,
+      "stone-furnace": 16
+    },
+    "uncertain": [],
+    "orderedSeconds": 117.5,
+    "queueMismatches": [],
+    "modeledCommitment": 9716,
+    "projectedRemaining": 851,
+    "expandedSeconds": 158.5,
+    "longestWalk": [
+      [
+        749,
+        1111,
+        {
+          "x": -21,
+          "y": 39
+        }
+      ],
+      [
+        899,
+        1070,
+        {
+          "name": "iron-chest",
+          "anchor": {
+            "x": -26,
+            "y": 37
+          },
+          "direction": 0
+        }
+      ],
+      [
+        907,
+        1022,
+        {
+          "entity": {
+            "x": 1,
+            "y": -62
+          },
+          "item": "copper-plate",
+          "count": "all"
+        }
+      ],
+      [
+        757,
+        838,
+        {
+          "entity": {
+            "x": 14,
+            "y": -53
+          },
+          "item": "iron-gear-wheel",
+          "count": 27
+        }
+      ]
+    ]
+  },
+  "checkpoint-o8ntfrar": {
+    "startExclusive": 35329,
+    "endInclusive": 50399,
+    "lastStep": 993,
+    "lastQueueEntries": 0,
+    "total": {
+      "all": 15070,
+      "done": 302,
+      "modeledBusy": 7327,
+      "approach": 9169,
+      "walking": 8977,
+      "modeledConcurrent": 3905,
+      "tiles": 1326.8454613233573,
+      "short": 655,
+      "transferring": 2050,
+      "selecting": 101,
+      "clearing": 92,
+      "arrived": 2,
+      "finishing_handcrafts": 1771,
+      "out_of_reach": 2,
+      "mining": 132,
+      "idle": 794
+    },
+    "assemblerJobs": {
+      "all": 5220,
+      "approach": 1468,
+      "modeledBusy": 3409,
+      "walking": 1427,
+      "modeledConcurrent": 406,
+      "tiles": 210.45390613043003,
+      "short": 655,
+      "done": 49,
+      "transferring": 1277,
+      "finishing_handcrafts": 1771
+    },
+    "receipts": {
+      "copper-cable": 375,
+      "iron-gear-wheel": 220,
+      "electronic-circuit": 71
+    },
+    "paid": {
+      "copper-plate": 186,
+      "copper-cable": 375,
+      "iron-plate": 531,
+      "iron-gear-wheel": 63
+    },
+    "verifiedWithdrawals": [
+      [
+        720,
+        "copper-cable",
+        90
+      ],
+      [
+        722,
+        "copper-cable",
+        45
+      ],
+      [
+        731,
+        "iron-gear-wheel",
+        24
+      ],
+      [
+        758,
+        "iron-gear-wheel",
+        27
+      ],
+      [
+        759,
+        "iron-gear-wheel",
+        48
+      ],
+      [
+        762,
+        "electronic-circuit",
+        24
+      ],
+      [
+        763,
+        "electronic-circuit",
+        21
+      ],
+      [
+        767,
+        "copper-cable",
+        120
+      ],
+      [
+        768,
+        "copper-cable",
+        120
+      ],
+      [
+        781,
+        "iron-gear-wheel",
+        47
+      ],
+      [
+        907,
+        "electronic-circuit",
+        13
+      ],
+      [
+        908,
+        "electronic-circuit",
+        13
+      ],
+      [
+        910,
+        "iron-gear-wheel",
+        27
+      ],
+      [
+        911,
+        "iron-gear-wheel",
+        47
+      ]
+    ],
+    "craftOrders": {
+      "assembling-machine-1": 2,
+      "transport-belt": 32,
+      "pipe": 1,
+      "boiler": 1,
+      "steam-engine": 2,
+      "small-electric-pole": 9,
+      "electric-mining-drill": 17,
+      "inserter": 20,
+      "iron-chest": 6,
+      "burner-inserter": 2,
+      "stone-furnace": 3
+    },
+    "expanded": {
+      "assembling-machine-1": 2,
+      "electronic-circuit": 6,
+      "copper-cable": 14,
+      "iron-gear-wheel": 58,
+      "transport-belt": 32,
+      "pipe": 15,
+      "boiler": 1,
+      "steam-engine": 2,
+      "small-electric-pole": 9,
+      "electric-mining-drill": 17,
+      "inserter": 20,
+      "iron-chest": 6,
+      "burner-inserter": 2,
+      "stone-furnace": 3
+    },
+    "uncertain": [],
+    "orderedSeconds": 73.0,
+    "queueMismatches": [],
+    "modeledCommitment": 7327,
+    "projectedRemaining": 0,
+    "expandedSeconds": 119.0,
+    "longestWalk": [
+      [
+        956,
+        1162,
+        {
+          "name": "iron-chest",
+          "anchor": {
+            "x": -26,
+            "y": 37
+          },
+          "direction": 0
+        }
+      ],
+      [
+        750,
+        1111,
+        {
+          "x": -21,
+          "y": 39
+        }
+      ],
+      [
+        964,
+        1020,
+        {
+          "entity": {
+            "x": -1,
+            "y": -64
+          },
+          "item": "coal",
+          "count": 2
+        }
+      ],
+      [
+        758,
+        838,
+        {
+          "entity": {
+            "x": 14,
+            "y": -53
+          },
+          "item": "iron-gear-wheel",
+          "count": 27
+        }
+      ]
+    ]
+  }
+}
