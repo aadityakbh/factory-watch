@@ -1,0 +1,272 @@
+{
+  "technology": [
+    "advanced-circuit",
+    "advanced-oil-processing",
+    "automation",
+    "automation-2",
+    "automation-science-pack",
+    "battery",
+    "chemical-science-pack",
+    "construction-robotics",
+    "electric-engine",
+    "electronics",
+    "engine",
+    "fluid-handling",
+    "logistic-science-pack",
+    "lubricant",
+    "oil-gathering",
+    "oil-processing",
+    "plastics",
+    "robotics",
+    "steam-power",
+    "steel-processing",
+    "sulfur-processing"
+  ],
+  "triggers": [
+    {
+      "type": "craft-item",
+      "target": "lab",
+      "count": 1
+    },
+    {
+      "type": "craft-item",
+      "target": "copper-plate",
+      "count": 10
+    },
+    {
+      "type": "mine-entity",
+      "target": "crude-oil",
+      "count": 1
+    },
+    {
+      "type": "craft-item",
+      "target": "iron-plate",
+      "count": 50
+    }
+  ],
+  "full": {
+    "packs": {
+      "automation-science-pack": 1550,
+      "logistic-science-pack": 1415,
+      "chemical-science-pack": 350
+    },
+    "labSeconds": 35825
+  },
+  "beforeBlue": {
+    "packs": {
+      "automation-science-pack": 1200,
+      "logistic-science-pack": 1065
+    },
+    "labSeconds": 25325
+  },
+  "blue": {
+    "packs": {
+      "automation-science-pack": 350,
+      "logistic-science-pack": 350,
+      "chemical-science-pack": 350
+    },
+    "labSeconds": 10500
+  },
+  "robotKit": {
+    "roboport": 1,
+    "passive-provider-chest": 1,
+    "construction-robot": 1,
+    "stone-furnace": 1
+  },
+  "packAndRobotCost": {
+    "ingredients": {
+      "coal": 571,
+      "copper-plate": 6545,
+      "heavy-oil": 20,
+      "iron-plate": 15558,
+      "petroleum-gas": 14120,
+      "stone": 5,
+      "water": 2800
+    },
+    "intermediate": {
+      "automation-science-pack": 1550,
+      "logistic-science-pack": 1415,
+      "chemical-science-pack": 350,
+      "roboport": 1,
+      "passive-provider-chest": 1,
+      "construction-robot": 1,
+      "stone-furnace": 1,
+      "flying-robot-frame": 1,
+      "electronic-circuit": 2567,
+      "inserter": 1415,
+      "transport-belt": 1415,
+      "engine-unit": 351,
+      "advanced-circuit": 571,
+      "sulfur": 180,
+      "steel-plate": 405,
+      "iron-gear-wheel": 4069,
+      "steel-chest": 1,
+      "electric-engine-unit": 1,
+      "battery": 2,
+      "iron-plate": 15558,
+      "plastic-bar": 1142,
+      "copper-cable": 9985,
+      "lubricant": 15,
+      "sulfuric-acid": 40,
+      "copper-plate": 6545,
+      "pipe": 702,
+      "water": 2800,
+      "stone": 5,
+      "petroleum-gas": 14120,
+      "coal": 571,
+      "heavy-oil": 20
+    },
+    "batches": {
+      "construction-robot": 1,
+      "logistic-science-pack": 1415,
+      "chemical-science-pack": 175,
+      "roboport": 1,
+      "passive-provider-chest": 1,
+      "flying-robot-frame": 1,
+      "inserter": 1415,
+      "advanced-circuit": 571,
+      "electric-engine-unit": 1,
+      "battery": 2,
+      "automation-science-pack": 1550,
+      "electronic-circuit": 2567,
+      "transport-belt": 708,
+      "engine-unit": 351,
+      "steel-chest": 1,
+      "sulfuric-acid": 1,
+      "stone-furnace": 1,
+      "sulfur": 90,
+      "steel-plate": 405,
+      "iron-gear-wheel": 4069,
+      "plastic-bar": 571,
+      "copper-cable": 4993,
+      "lubricant": 2,
+      "pipe": 702
+    }
+  },
+  "oil": {
+    "minimumCrude": 18000,
+    "basic": 64,
+    "advanced": 116,
+    "heavyCracks": 72,
+    "lightCracks": 246,
+    "gas": 14180
+  },
+  "conditionalCases": [
+    {
+      "blueAM2": 9,
+      "labs": 20,
+      "finish": 237570,
+      "margin": -3039,
+      "technologies": {
+        "advanced-oil-processing": 201570,
+        "lubricant": 208320,
+        "electric-engine": 215070,
+        "robotics": 224070,
+        "construction-robotics": 237570
+      }
+    },
+    {
+      "blueAM2": 10,
+      "labs": 19,
+      "finish": 235620,
+      "margin": -1089,
+      "technologies": {
+        "advanced-oil-processing": 199170,
+        "lubricant": 206370,
+        "electric-engine": 213120,
+        "robotics": 222120,
+        "construction-robotics": 235620
+      }
+    },
+    {
+      "blueAM2": 10,
+      "labs": 20,
+      "finish": 233370,
+      "margin": 1161,
+      "technologies": {
+        "advanced-oil-processing": 199170,
+        "lubricant": 206370,
+        "electric-engine": 213120,
+        "robotics": 222120,
+        "construction-robotics": 233370
+      }
+    },
+    {
+      "blueAM2": 11,
+      "labs": 20,
+      "finish": 232920,
+      "margin": 1611,
+      "technologies": {
+        "advanced-oil-processing": 199170,
+        "lubricant": 205920,
+        "electric-engine": 212670,
+        "robotics": 221670,
+        "construction-robotics": 232920
+      }
+    }
+  ],
+  "unchangedSixIdealLimit": 228,
+  "exampleEquipment": {
+    "lab": 20,
+    "assembling-machine-2": 41,
+    "oil-refinery": 2,
+    "chemical-plant": 6,
+    "pumpjack": 1
+  },
+  "additionalHardwareCost": {
+    "ingredients": {
+      "copper-plate": 752,
+      "iron-plate": 3125,
+      "stone": 40
+    },
+    "intermediate": {
+      "lab": 20,
+      "assembling-machine-2": 41,
+      "oil-refinery": 2,
+      "chemical-plant": 6,
+      "pumpjack": 1,
+      "steel-plate": 147,
+      "electronic-circuit": 501,
+      "iron-gear-wheel": 710,
+      "assembling-machine-1": 41,
+      "transport-belt": 80,
+      "stone-brick": 20,
+      "pipe": 60,
+      "iron-plate": 3125,
+      "copper-cable": 1503,
+      "stone": 40,
+      "copper-plate": 752
+    },
+    "batches": {
+      "assembling-machine-2": 41,
+      "lab": 20,
+      "oil-refinery": 2,
+      "chemical-plant": 6,
+      "pumpjack": 1,
+      "assembling-machine-1": 41,
+      "electronic-circuit": 501,
+      "transport-belt": 40,
+      "steel-plate": 147,
+      "iron-gear-wheel": 710,
+      "stone-brick": 20,
+      "pipe": 60,
+      "copper-cable": 752
+    }
+  },
+  "speed": {
+    "at40": 0.6129333333338535,
+    "packsChargedForFullUpgrade": 100,
+    "labSeconds": 3000,
+    "before52": {
+      "packs": {
+        "automation-science-pack": 775,
+        "logistic-science-pack": 775
+      },
+      "labSeconds": 18750
+    },
+    "plasticsOrder": 148754,
+    "workingAtBonus": 24.38485147999792,
+    "installedAt80": 31
+  },
+  "scope": "Offline cost and readiness screen. No production, infrastructure or launch credit."
+}

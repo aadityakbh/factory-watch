@@ -1,0 +1,2290 @@
+{
+  "seen": {
+    "plans": 2955,
+    "bytes": 3125492820,
+    "itemLogs": 484,
+    "beforeCap": 410,
+    "positive_battery": 139,
+    "positive_lubricant": 70,
+    "positive_electric_units": 66,
+    "positive_frames": 59,
+    "positive_purple_used": 7
+  },
+  "modes": {
+    "checkpoint practice": 2599,
+    "unscored training": 354,
+    "continuous practice": 2
+  },
+  "saves": [
+    [
+      "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      2955
+    ]
+  ],
+  "matches": {},
+  "errors": [],
+  "positive": [
+    {
+      "id": "checkpoint-ivuhl_dq",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-ripples",
+      "last": 356400,
+      "first": {
+        "battery": 262800
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-frt49zyn",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-east38",
+      "last": 291600,
+      "first": {
+        "battery": 252000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-1siaru7e",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-anvil",
+      "last": 334800,
+      "first": {
+        "battery": 252000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-lvc3_rv6",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-sixforward",
+      "last": 266400,
+      "first": {
+        "battery": 259200
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-wr9d5yra",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs177-railblue",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 352800,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-kk4uqeeb",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-robotconveyor",
+      "last": 309600,
+      "first": {
+        "battery": 255600,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 14
+      }
+    },
+    {
+      "id": "checkpoint-aejxfkeu",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-nearbank2924",
+      "last": 356400,
+      "first": {
+        "battery": 262800
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-hue2cmm1",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-framedrain",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-i2qlvnwh",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs91-motor-paid",
+      "last": 352800,
+      "first": {
+        "battery": 302400
+      },
+      "peak": {
+        "battery": 2
+      }
+    },
+    {
+      "id": "checkpoint-mr2ezosy",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-lube38",
+      "last": 324000,
+      "first": {
+        "battery": 252000,
+        "lubricant": 320400,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 500
+      }
+    },
+    {
+      "id": "checkpoint-foaoh8zo",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs91-acid150",
+      "last": 356400,
+      "first": {
+        "battery": 327600
+      },
+      "peak": {
+        "battery": 2
+      }
+    },
+    {
+      "id": "checkpoint-cq13enkf",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-copperdelivery",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-dw6b_6iu",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs91-parallel-pair",
+      "last": 316800,
+      "first": {
+        "battery": 302400
+      },
+      "peak": {
+        "battery": 2
+      }
+    },
+    {
+      "id": "checkpoint-4wvlt8yk",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-afterprocessor",
+      "last": 342000,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-4o3c4rbx",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-undertow",
+      "last": 331200,
+      "first": {
+        "battery": 262800
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-kbv2f_4c",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-sevenrelay38",
+      "last": 309600,
+      "first": {
+        "battery": 255600,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 14
+      }
+    },
+    {
+      "id": "checkpoint-j019k1i_",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "firstfeed-restore-calibration",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-0_tf5gp4",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-acidshare",
+      "last": 356400,
+      "first": {
+        "battery": 248400
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-ub3eb6o9",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-middle",
+      "last": 356400,
+      "first": {
+        "battery": 324000,
+        "lubricant": 356400,
+        "advancedOil": 342000
+      },
+      "peak": {
+        "battery": 2,
+        "lubricant": 70
+      }
+    },
+    {
+      "id": "checkpoint-7250jd72",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-splitload38",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 356400,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-8q9xvuv8",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-latepole38",
+      "last": 309600,
+      "first": {
+        "battery": 252000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-r6evdlxs",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-twolots",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 324000,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-whwj5bbn",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-millpond",
+      "last": 356400,
+      "first": {
+        "battery": 262800
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-verkutro",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-lube",
+      "last": 352800,
+      "first": {
+        "battery": 324000,
+        "advancedOil": 342000
+      },
+      "peak": {
+        "battery": 2
+      }
+    },
+    {
+      "id": "checkpoint-e9x3w45h",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-lightgas",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-656vemwx",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-surge",
+      "last": 331200,
+      "first": {
+        "battery": 259200
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-cqkw4igu",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-firstearly",
+      "last": 331200,
+      "first": {
+        "battery": 259200
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-14ufvrre",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-advanceframe38",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 352800,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-28fsrug5",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-firstfeed",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-00zkc7_d",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-return38",
+      "last": 309600,
+      "first": {
+        "battery": 252000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-oak6axbq",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-fed42",
+      "last": 356400,
+      "first": {
+        "battery": 248400
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-1gfi103p",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-twinbanks38",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 349200,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-9pelxc1b",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-plantfirst",
+      "last": 352800,
+      "first": {
+        "battery": 309600,
+        "lubricant": 345600,
+        "electric_units": 352800,
+        "advancedOil": 320400
+      },
+      "peak": {
+        "battery": 2,
+        "lubricant": 70,
+        "electric_units": 1
+      }
+    },
+    {
+      "id": "checkpoint-i10ti3va",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-spread38",
+      "last": 309600,
+      "first": {
+        "battery": 252000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-9ixal0x6",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-firstlate",
+      "last": 331200,
+      "first": {
+        "battery": 259200
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-3k9dc45j",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-centerpair",
+      "last": 360000,
+      "first": {
+        "purple_used": 360000
+      },
+      "peak": {
+        "purple_used": 2
+      }
+    },
+    {
+      "id": "checkpoint-ddhzu5eh",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-lube87",
+      "last": 320400,
+      "first": {
+        "lubricant": 316800,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "lubricant": 500
+      }
+    },
+    {
+      "id": "checkpoint-ttjwgzvr",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-earlywest",
+      "last": 313200,
+      "first": {
+        "battery": 262800
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-z1kbgqpa",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-window38",
+      "last": 309600,
+      "first": {
+        "battery": 252000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-h7xe41_1",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-longfeed",
+      "last": 356400,
+      "first": {
+        "battery": 259200,
+        "lubricant": 327600,
+        "electric_units": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2
+      }
+    },
+    {
+      "id": "checkpoint-58qrbbrd",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-robotics38",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 352800,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-c8k9c8b_",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-returnfeed",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 345600,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-y_go4f4r",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-firstsilicon",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-lvuje77t",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-sixrelay",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 349200,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-gib596dy",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-dynamo38",
+      "last": 338400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2
+      }
+    },
+    {
+      "id": "checkpoint-38ff2w0z",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-buffer38",
+      "last": 324000,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 500
+      }
+    },
+    {
+      "id": "checkpoint-nrqsf125",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "steel117-spend-start",
+      "last": 540000,
+      "first": {
+        "purple_used": 507600,
+        "advancedOil": 248400
+      },
+      "peak": {
+        "purple_used": 12
+      }
+    },
+    {
+      "id": "checkpoint-sfvfl6ff",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-splitway",
+      "last": 309600,
+      "first": {
+        "battery": 262800
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-gcky4jbq",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-restore",
+      "last": 360000,
+      "first": {
+        "purple_used": 360000
+      },
+      "peak": {
+        "purple_used": 2
+      }
+    },
+    {
+      "id": "checkpoint-xnnpypfx",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-circuitstock38",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 345600,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-vg0_dmn7",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-labpairs",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 324000,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-irdwdzpi",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-sentinels",
+      "last": 331200,
+      "first": {
+        "battery": 259200
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-pir9575u",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-refill",
+      "last": 352800,
+      "first": {
+        "battery": 324000,
+        "advancedOil": 342000
+      },
+      "peak": {
+        "battery": 2
+      }
+    },
+    {
+      "id": "checkpoint-0du5cnhd",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs91-parallel-staged",
+      "last": 316800,
+      "first": {
+        "battery": 302400
+      },
+      "peak": {
+        "battery": 2
+      }
+    },
+    {
+      "id": "checkpoint-n90nbu4a",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-westwave",
+      "last": 356400,
+      "first": {
+        "battery": 262800
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-s1q9apuz",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-eastreserve",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-ay0ws5a8",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-west80",
+      "last": 252000,
+      "first": {
+        "battery": 252000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-mxvjgapy",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-earlyframe38",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 352800,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-tezrf3fz",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-pairedlabs38",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 356400,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-pej3aj6x",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-fedvisit-start",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 338400,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-h3pwob3e",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-balance",
+      "last": 306000,
+      "first": {
+        "battery": 306000
+      },
+      "peak": {
+        "battery": 1
+      }
+    },
+    {
+      "id": "checkpoint-kvtv_m33",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-spool",
+      "last": 259200,
+      "first": {
+        "battery": 255600,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-9xj_k9ue",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-gaswindow",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-qe_veggw",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-openfeed",
+      "last": 334800,
+      "first": {
+        "battery": 309600,
+        "advancedOil": 320400
+      },
+      "peak": {
+        "battery": 2
+      }
+    },
+    {
+      "id": "checkpoint-d4wiywic",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "steel117-spend",
+      "last": 540000,
+      "first": {
+        "purple_used": 507600,
+        "advancedOil": 424800
+      },
+      "peak": {
+        "purple_used": 12
+      }
+    },
+    {
+      "id": "checkpoint-i5ujhmog",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-fivelabs",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-907agf7o",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-grove",
+      "last": 262800,
+      "first": {
+        "battery": 255600,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-buwtf9oc",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-fivemotors38",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 352800,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 10,
+        "lubricant": 630,
+        "electric_units": 5,
+        "frames": 5
+      }
+    },
+    {
+      "id": "checkpoint-kom5vh2_",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-firstvisit",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "frames": 334800,
+        "electric_units": 334800,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "frames": 7,
+        "electric_units": 7
+      }
+    },
+    {
+      "id": "checkpoint-su0la5ub",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-gearbuffer38",
+      "last": 309600,
+      "first": {
+        "battery": 255600,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 14
+      }
+    },
+    {
+      "id": "checkpoint-gxouh2m5",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-southstock",
+      "last": 360000,
+      "first": {
+        "purple_used": 360000
+      },
+      "peak": {
+        "purple_used": 2
+      }
+    },
+    {
+      "id": "checkpoint-dv2m0w4x",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-fourbanks",
+      "last": 259200,
+      "first": {
+        "battery": 255600,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-pbbnt4sw",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-servicelate",
+      "last": 309600,
+      "first": {
+        "battery": 259200
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-2z2p97yd",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-flight38",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 356400,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-8qp5_7yz",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs91-motor-matched",
+      "last": 356400,
+      "first": {
+        "battery": 302400,
+        "lubricant": 345600,
+        "electric_units": 356400,
+        "advancedOil": 320400
+      },
+      "peak": {
+        "battery": 2,
+        "lubricant": 70,
+        "electric_units": 1
+      }
+    },
+    {
+      "id": "checkpoint-w966v8lx",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-pairs",
+      "last": 270000,
+      "first": {
+        "battery": 259200
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-zolrcwbi",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-origin",
+      "last": 360000,
+      "first": {
+        "purple_used": 360000
+      },
+      "peak": {
+        "purple_used": 2
+      }
+    },
+    {
+      "id": "checkpoint-jjfy1gkn",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-nearbank",
+      "last": 356400,
+      "first": {
+        "battery": 262800
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-28a2v2p0",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-westcharge",
+      "last": 352800,
+      "first": {
+        "battery": 302400
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-xbfeptju",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-secondload38",
+      "last": 273600,
+      "first": {
+        "battery": 255600,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 14
+      }
+    },
+    {
+      "id": "checkpoint-aqd851pe",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-fivelabs-start",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-n0l2se9l",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-torrent",
+      "last": 334800,
+      "first": {
+        "battery": 262800
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-5wsf_h_t",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-stockfeed",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-nez3aa7e",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-crossguard",
+      "last": 309600,
+      "first": {
+        "battery": 252000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-g04e67xy",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-wings38",
+      "last": 291600,
+      "first": {
+        "battery": 252000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-ywc5uhkh",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-donors",
+      "last": 331200,
+      "first": {
+        "battery": 259200
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-__m66h3c",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-acidreserve",
+      "last": 288000,
+      "first": {
+        "battery": 255600,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 20
+      }
+    },
+    {
+      "id": "checkpoint-hij8_key",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-orchard",
+      "last": 331200,
+      "first": {
+        "battery": 259200
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-bbhe5djo",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-pairrelay",
+      "last": 309600,
+      "first": {
+        "battery": 252000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-xr62zz1y",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-fuelwindow",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 349200,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-uke2bt2w",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-plasticbuffer",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-2atsoqle",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-cellfirst",
+      "last": 295200,
+      "first": {
+        "battery": 248400
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-d249rva7",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-retain",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 352800,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-6zo328e5",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-enginebank",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-57w1n91v",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-banklate",
+      "last": 298800,
+      "first": {
+        "battery": 259200
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-s6ttn1rw",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-tenframes",
+      "last": 302400,
+      "first": {
+        "battery": 255600,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 20
+      }
+    },
+    {
+      "id": "checkpoint-76_ln6ry",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "steel117-stable",
+      "last": 540000,
+      "first": {
+        "purple_used": 507600,
+        "advancedOil": 424800
+      },
+      "peak": {
+        "purple_used": 12
+      }
+    },
+    {
+      "id": "checkpoint-0sd57fcw",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-twinframe",
+      "last": 356400,
+      "first": {
+        "battery": 309600,
+        "lubricant": 345600,
+        "frames": 356400,
+        "electric_units": 356400,
+        "advancedOil": 320400
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 70,
+        "frames": 1,
+        "electric_units": 2
+      }
+    },
+    {
+      "id": "checkpoint-qmjeflih",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-activecycle",
+      "last": 273600,
+      "first": {
+        "battery": 255600,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14
+      }
+    },
+    {
+      "id": "checkpoint-p58h2vgm",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-eastmotor",
+      "last": 334800,
+      "first": {
+        "lubricant": 316800,
+        "electric_units": 327600,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "lubricant": 590,
+        "electric_units": 2
+      }
+    },
+    {
+      "id": "checkpoint-anudw5xv",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-framerelay",
+      "last": 356400,
+      "first": {
+        "battery": 309600,
+        "lubricant": 345600,
+        "frames": 356400,
+        "electric_units": 356400,
+        "advancedOil": 320400
+      },
+      "peak": {
+        "battery": 2,
+        "lubricant": 70,
+        "frames": 1,
+        "electric_units": 1
+      }
+    },
+    {
+      "id": "checkpoint-8s3eua8n",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-stagegears38",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 356400,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-ufs4wxvj",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-bluefirst",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-y2ksr4hj",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-eastwalk-start",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-803xvtcz",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-activeshops",
+      "last": 273600,
+      "first": {
+        "battery": 255600,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14
+      }
+    },
+    {
+      "id": "checkpoint-vfc_wpyn",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-bluefirst-start",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-md74e83q",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-battery",
+      "last": 327600,
+      "first": {
+        "battery": 327600
+      },
+      "peak": {
+        "battery": 2
+      }
+    },
+    {
+      "id": "checkpoint-3nwcui8t",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-riser",
+      "last": 280800,
+      "first": {
+        "battery": 255600,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-id8zeqdk",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-labreserve38",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 352800,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-vobmpl5x",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-serviceearly",
+      "last": 309600,
+      "first": {
+        "battery": 259200
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-crbk6i4k",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-acidrelay38",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 349200,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-4g0z7tab",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-eastshield38",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 352800,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-awbe068e",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-plus24frame",
+      "last": 270000,
+      "first": {
+        "battery": 255600,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 14
+      }
+    },
+    {
+      "id": "checkpoint-g8ob3teu",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-firstvisit-start",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "frames": 334800,
+        "electric_units": 334800,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "frames": 7,
+        "electric_units": 7
+      }
+    },
+    {
+      "id": "checkpoint-jxxnfnke",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-battery-oil",
+      "last": 331200,
+      "first": {
+        "battery": 324000
+      },
+      "peak": {
+        "battery": 2
+      }
+    },
+    {
+      "id": "checkpoint-w8qwei_6",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-sluice",
+      "last": 356400,
+      "first": {
+        "battery": 262800
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-jd7m0o55",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs169-circuit12",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 356400,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-ihrcirtg",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-relay38",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 356400,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-a8fyb46j",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-earlycross",
+      "last": 266400,
+      "first": {
+        "battery": 259200
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-iczoizrp",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-eastmerge",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 356400,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-bkykbwpl",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs176-framewindow",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 352800,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-o23no822",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-oil38",
+      "last": 309600,
+      "first": {
+        "battery": 252000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-j_paw4l6",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-framecell",
+      "last": 356400,
+      "first": {
+        "battery": 309600,
+        "lubricant": 345600,
+        "electric_units": 352800,
+        "advancedOil": 320400
+      },
+      "peak": {
+        "battery": 2,
+        "lubricant": 70,
+        "electric_units": 1
+      }
+    },
+    {
+      "id": "checkpoint-x3a0vwsk",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-twocharges38",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 316800,
+        "electric_units": 331200,
+        "frames": 345600,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-9hr5_nxb",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-eastcopper38",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 356400,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-wpols7qr",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-queue38",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 356400,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 1
+      }
+    },
+    {
+      "id": "checkpoint-bmh_ggt3",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-acid150",
+      "last": 306000,
+      "first": {
+        "battery": 306000
+      },
+      "peak": {
+        "battery": 2
+      }
+    },
+    {
+      "id": "checkpoint-jyqubi3w",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-evenlots",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 327600,
+        "electric_units": 342000,
+        "frames": 356400,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 1
+      }
+    },
+    {
+      "id": "checkpoint-zhce8nv0",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-direct38",
+      "last": 259200,
+      "first": {
+        "battery": 252000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-ade1xib3",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs91-motor-violet",
+      "last": 352800,
+      "first": {
+        "battery": 302400
+      },
+      "peak": {
+        "battery": 2
+      }
+    },
+    {
+      "id": "checkpoint-j0rg8ejf",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-plasticfeed38",
+      "last": 313200,
+      "first": {
+        "battery": 255600,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 14
+      }
+    },
+    {
+      "id": "checkpoint-35wt73h8",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-tanks38",
+      "last": 309600,
+      "first": {
+        "battery": 255600,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-hexxue1j",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-cell38",
+      "last": 309600,
+      "first": {
+        "battery": 252000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-796l6tic",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-fired",
+      "last": 266400,
+      "first": {
+        "battery": 259200
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-tftsrb5x",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-sixfold",
+      "last": 342000,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2
+      }
+    },
+    {
+      "id": "checkpoint-296dapei",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs124-eastserve",
+      "last": 356400,
+      "first": {
+        "battery": 262800
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-t4_k8q55",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-bluewait",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-erco55bp",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-eastpairs",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-kge2m9yo",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-bastion",
+      "last": 255600,
+      "first": {
+        "battery": 255600,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4
+      }
+    },
+    {
+      "id": "checkpoint-qzte3o5g",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-fedvisit",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 338400,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-li03vmh0",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs177-reservoir",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 352800,
+        "advancedOil": 237600
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-pdocxqh8",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-wellguard",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 356400,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-5mcmxpmd",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-enginebank-start",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-sl9j5qqm",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-eastwalk",
+      "last": 356400,
+      "first": {
+        "battery": 255600,
+        "lubricant": 320400,
+        "electric_units": 334800,
+        "frames": 342000,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    },
+    {
+      "id": "checkpoint-hle5qzle",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-railfirst",
+      "last": 309600,
+      "first": {
+        "battery": 259200,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14
+      }
+    },
+    {
+      "id": "checkpoint-z6txuyoj",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-funded",
+      "last": 316800,
+      "first": {
+        "battery": 309600
+      },
+      "peak": {
+        "battery": 2
+      }
+    },
+    {
+      "id": "checkpoint-ctog4i04",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "zs90-cross38",
+      "last": 356400,
+      "first": {
+        "battery": 252000,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 356400,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 4,
+        "lubricant": 590,
+        "electric_units": 2,
+        "frames": 2
+      }
+    },
+    {
+      "id": "checkpoint-gfbc0bd_",
+      "save": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19",
+      "name": "watch-zs-eastcharge",
+      "last": 356400,
+      "first": {
+        "battery": 259200,
+        "lubricant": 324000,
+        "electric_units": 338400,
+        "frames": 345600,
+        "advancedOil": 234000
+      },
+      "peak": {
+        "battery": 14,
+        "lubricant": 660,
+        "electric_units": 7,
+        "frames": 7
+      }
+    }
+  ]
+}

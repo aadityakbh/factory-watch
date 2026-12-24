@@ -1,0 +1,54 @@
+{
+  "sha": "6e68f49a176f829394ce5219892a027c2ec6b276d17e449b08f51b67e9d25700",
+  "count": 3945,
+  "prefix": 2940,
+  "oldUnpaid": 8,
+  "advanceTech": [
+    [
+      2940,
+      "advanced-material-processing"
+    ],
+    [
+      2941,
+      "research-speed-1"
+    ]
+  ],
+  "labSteps": [
+    3302,
+    3303,
+    3338,
+    3339,
+    3345,
+    3346,
+    3747,
+    3748,
+    3749,
+    3750,
+    3751,
+    3752
+  ],
+  "newHandOrders": {
+    "stone-furnace": -1,
+    "small-electric-pole": 1,
+    "transport-belt": 2,
+    "iron-chest": 1,
+    "iron-gear-wheel": 6,
+    "inserter": 1
+  },
+  "newStructures": {
+    "transport-belt": 4,
+    "iron-chest": 1,
+    "inserter": 1
+  },
+  "paidInputChanges": {
+    "coal": 467,
+    "copper-plate": 77,
+    "iron-plate": 60,
+    "iron-gear-wheel": 14
+  },
+  "transferFloor": 7950,
+  "remaining": 28822,
+  "latest": 144000,
+  "relativeTo": "Nearbank through original 3945",
+  "limits": "Transfers and ingredient production require receipts. Movement modeled for the short driver only."
+}

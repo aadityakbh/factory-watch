@@ -1,0 +1,65 @@
+{
+  "nearbank": {
+    "id": "checkpoint-jjfy1gkn",
+    "sha": "17e391f622cb1ea7360e3b7df79eb77a0f3583eba6ef018b4de6465c66849671",
+    "decision": "5d9330a198790681683b90da66a474f78448fc6448c614b8cd086cbf010acd7b",
+    "end": 356400,
+    "state": "passed",
+    "wall": 78.351,
+    "start": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19"
+  },
+  "rollout": {
+    "id": "checkpoint-ho_29b5l",
+    "sha": "3145af5ef57e9ebad05355127bc685759047e2532033c3144ba6cd4e616b28ee",
+    "decision": "ed3c7b0f252d784e08f7de6673b3004f98c7d60aec3e9c955109a387a86c9092",
+    "end": 86400,
+    "state": "passed",
+    "wall": 13.713,
+    "start": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19"
+  },
+  "peak": {
+    "id": "checkpoint-p25sde88",
+    "sha": "9eaa0597c42b5da516d2d33fdf5605b8cec2c420207ba17d856050ca05ba5dfd",
+    "decision": "81351591c5a4a2edfc96a85d8c658101fd42669cf8cc0d8d63bc70109ae30240",
+    "end": 86400,
+    "state": "passed",
+    "wall": 11.147,
+    "start": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19"
+  },
+  "crossfeed": {
+    "id": "checkpoint-lxz87f7x",
+    "sha": "5cdd42522df6f6f91fd2466b949d075a33cd999afba8d275889bcea2d5839e4c",
+    "decision": "2685c7bcafa28ab9108cfc7601569f1c93b88e535e2408b0ca790cace190ae50",
+    "end": 86400,
+    "state": "passed",
+    "wall": 16.666,
+    "start": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19"
+  },
+  "continuation": {
+    "id": "checkpoint-pd_7xp8m",
+    "sha": "4ef9c853950517c5055a6f19035e0cf5b270363e861bad2e7e562906aebbb506",
+    "decision": "c158943758c708fe6737e3b5d1e13b445598c7562cea19b63b8edcac1d82e027",
+    "end": 115200,
+    "state": "cut",
+    "wall": 18.635,
+    "start": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19"
+  },
+  "downstream": {
+    "id": "checkpoint-g16ej9ip",
+    "sha": "6e68f49a176f829394ce5219892a027c2ec6b276d17e449b08f51b67e9d25700",
+    "decision": "e46f215265b66f31246322a3948e1e0a3e5631f02d3c201247832157528d3d37",
+    "end": 144000,
+    "state": "passed",
+    "wall": 56.45,
+    "start": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19"
+  },
+  "oil": {
+    "id": "checkpoint-g784u83g",
+    "sha": "eeb18b7bfa0bce982cf86dccdb1382cf0422abd852e774fd5e215540444f898b",
+    "decision": "bdff563d958b366222ad37a8d676d30c8444bcf1b4c7cb7ef22f513536bc885c",
+    "end": 190800,
+    "state": "passed",
+    "wall": 41.342,
+    "start": "e0226f6a26cfce41daeb373fc10d72c6f82eeee2a80e3c52dc226384a8e5cf19"
+  }
+}

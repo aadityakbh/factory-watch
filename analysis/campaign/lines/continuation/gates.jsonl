@@ -1,0 +1,13 @@
+{"tick":72000,"green":0,"greenUsed":0,"steelMade":0,"redUsed":155,"engine":false,"greenTech":false,"engineFraction":0}
+{"tick":75600,"green":0,"greenUsed":0,"steelMade":0,"redUsed":173,"engine":false,"greenTech":false,"engineFraction":0}
+{"tick":79200,"green":0,"greenUsed":0,"steelMade":0,"redUsed":191,"engine":false,"greenTech":false,"engineFraction":0}
+{"tick":82800,"green":20,"greenUsed":17,"steelMade":0,"redUsed":208,"engine":false,"greenTech":true,"engineFraction":0.14156666666668503040682480786927044391632080078125}
+{"tick":86400,"green":45,"greenUsed":37,"steelMade":16,"redUsed":228,"engine":false,"greenTech":true,"engineFraction":0.34156666666664730058755594654940068721771240234375}
+{"tick":90000,"green":70,"greenUsed":57,"steelMade":44,"redUsed":248,"engine":false,"greenTech":true,"engineFraction":0.541566666666039164823587270802818238735198974609375}
+{"tick":93600,"green":95,"greenUsed":77,"steelMade":72,"redUsed":268,"engine":false,"greenTech":true,"engineFraction":0.74156666666608028748441938660107553005218505859375}
+{"tick":97200,"green":120,"greenUsed":97,"steelMade":92,"redUsed":288,"engine":false,"greenTech":true,"engineFraction":0.94156666666675103982697692117653787136077880859375}
+{"tick":100800,"green":145,"greenUsed":117,"steelMade":108,"redUsed":308,"engine":true,"greenTech":true,"engineFraction":0}
+{"tick":104400,"green":170,"greenUsed":137,"steelMade":124,"redUsed":328,"engine":true,"greenTech":true,"engineFraction":0}
+{"tick":108000,"green":195,"greenUsed":157,"steelMade":152,"redUsed":348,"engine":true,"greenTech":true,"engineFraction":0}
+{"tick":111600,"green":227,"greenUsed":179,"steelMade":184,"redUsed":370,"engine":true,"greenTech":true,"engineFraction":0}
+{"tick":115200,"green":247,"greenUsed":206,"steelMade":200,"redUsed":396,"engine":true,"greenTech":true,"engineFraction":0}

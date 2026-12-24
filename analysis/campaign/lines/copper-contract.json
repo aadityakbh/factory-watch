@@ -1,0 +1,4125 @@
+{
+  "energy": {
+    "initialSites": 15,
+    "optimisticInitial": 25,
+    "paidIfExecuted": 227,
+    "minimumEquivalent": 401,
+    "stillToDeliver": 149,
+    "closingReserve": 46,
+    "minimumAdditionalDraws": 103
+  },
+  "tag": "Contingent design only",
+  "parent": "9eaa0597c42b5da516d2d33fdf5605b8cec2c420207ba17d856050ca05ba5dfd",
+  "orders": 152,
+  "moves": [
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 14,
+          "y": -48
+        },
+        "item": "electronic-circuit",
+        "count": 39
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "assembling-machine-1"
+      },
+      "observed_position": {
+        "x": 14.5,
+        "y": -50.5
+      },
+      "step": 1826
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 11,
+          "y": -48
+        },
+        "item": "electronic-circuit",
+        "count": 39
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "assembling-machine-1"
+      },
+      "observed_position": {
+        "x": 14.5,
+        "y": -50.5
+      },
+      "step": 1827
+    },
+    {
+      "action": "craft",
+      "request": {
+        "item": "small-electric-pole",
+        "count": 3
+      },
+      "observed": {},
+      "accepted": true,
+      "derived": true,
+      "wait_crafts": false,
+      "step": 1828
+    },
+    {
+      "action": "craft",
+      "request": {
+        "item": "electric-mining-drill",
+        "count": 1
+      },
+      "observed": {},
+      "accepted": true,
+      "derived": true,
+      "wait_crafts": false,
+      "step": 1829
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -6,
+          "y": -97
+        },
+        "item": "stone",
+        "count": 43
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "iron-chest"
+      },
+      "observed_position": {
+        "x": -3.5,
+        "y": -94.5
+      },
+      "step": 1830
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -2,
+          "y": -97
+        },
+        "item": "stone",
+        "count": 42
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "iron-chest"
+      },
+      "observed_position": {
+        "x": -3.5,
+        "y": -94.5
+      },
+      "step": 1831
+    },
+    {
+      "action": "craft",
+      "request": {
+        "item": "stone-furnace",
+        "count": 1
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {},
+      "step": 1832
+    },
+    {
+      "action": "craft",
+      "request": {
+        "item": "boiler",
+        "count": 1
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {},
+      "step": 1833
+    },
+    {
+      "action": "craft",
+      "request": {
+        "item": "steam-engine",
+        "count": 2
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {},
+      "step": 1834
+    },
+    {
+      "action": "craft",
+      "request": {
+        "item": "iron-chest",
+        "count": 1
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {},
+      "step": 1835
+    },
+    {
+      "action": "craft",
+      "request": {
+        "item": "burner-inserter",
+        "count": 1
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {},
+      "step": 1836
+    },
+    {
+      "action": "craft",
+      "request": {
+        "item": "pipe",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {},
+      "step": 1837
+    },
+    {
+      "action": "craft",
+      "request": {
+        "item": "stone-furnace",
+        "count": 16
+      },
+      "observed": {},
+      "accepted": true,
+      "derived": true,
+      "wait_crafts": false,
+      "step": 1838
+    },
+    {
+      "action": "craft",
+      "request": {
+        "item": "electric-mining-drill",
+        "count": 15
+      },
+      "observed": {},
+      "accepted": true,
+      "derived": true,
+      "wait_crafts": false,
+      "step": 1839
+    },
+    {
+      "step": 1840,
+      "job": 452,
+      "part": 0,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -64,
+          "y": -85
+        },
+        "item": "coal",
+        "count": 22
+      },
+      "accepted": true,
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "walk_ticks": 0,
+      "observed_position": {
+        "x": -59.12890625,
+        "y": -80.08203125
+      },
+      "source_step": 453,
+      "extended_step": 160,
+      "derived": true,
+      "quick_step": 161,
+      "single_step": 161,
+      "wave_step": 161,
+      "factory_step": 161,
+      "bank_step": 161,
+      "original_step": 161,
+      "proposed": true
+    },
+    {
+      "step": 1841,
+      "job": 453,
+      "part": 0,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -64,
+          "y": -83
+        },
+        "item": "coal",
+        "count": 22
+      },
+      "accepted": true,
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "walk_ticks": 0,
+      "observed_position": {
+        "x": -59.12890625,
+        "y": -80.08203125
+      },
+      "source_step": 454,
+      "extended_step": 161,
+      "derived": true,
+      "quick_step": 162,
+      "single_step": 162,
+      "wave_step": 162,
+      "factory_step": 162,
+      "bank_step": 162,
+      "original_step": 162,
+      "proposed": true
+    },
+    {
+      "step": 1842,
+      "job": 454,
+      "part": 0,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -64,
+          "y": -81
+        },
+        "item": "coal",
+        "count": 22
+      },
+      "accepted": true,
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "walk_ticks": 0,
+      "observed_position": {
+        "x": -59.12890625,
+        "y": -80.08203125
+      },
+      "source_step": 455,
+      "extended_step": 162,
+      "derived": true,
+      "quick_step": 163,
+      "single_step": 163,
+      "wave_step": 163,
+      "factory_step": 163,
+      "bank_step": 163,
+      "original_step": 163,
+      "proposed": true
+    },
+    {
+      "step": 1843,
+      "job": 455,
+      "part": 0,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -64,
+          "y": -79
+        },
+        "item": "coal",
+        "count": 22
+      },
+      "accepted": true,
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "walk_ticks": 0,
+      "observed_position": {
+        "x": -59.12890625,
+        "y": -80.08203125
+      },
+      "source_step": 456,
+      "extended_step": 163,
+      "derived": true,
+      "quick_step": 164,
+      "single_step": 164,
+      "wave_step": 164,
+      "factory_step": 164,
+      "bank_step": 164,
+      "original_step": 164,
+      "proposed": true
+    },
+    {
+      "step": 1844,
+      "job": 456,
+      "part": 0,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -64,
+          "y": -77
+        },
+        "item": "coal",
+        "count": 22
+      },
+      "accepted": true,
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "walk_ticks": 0,
+      "observed_position": {
+        "x": -59.12890625,
+        "y": -80.08203125
+      },
+      "source_step": 457,
+      "extended_step": 164,
+      "derived": true,
+      "quick_step": 165,
+      "single_step": 165,
+      "wave_step": 165,
+      "factory_step": 165,
+      "bank_step": 165,
+      "original_step": 165,
+      "proposed": true
+    },
+    {
+      "step": 1845,
+      "job": 457,
+      "part": 0,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -62,
+          "y": -85
+        },
+        "item": "coal",
+        "count": 22
+      },
+      "accepted": true,
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "walk_ticks": 0,
+      "observed_position": {
+        "x": -59.12890625,
+        "y": -80.08203125
+      },
+      "source_step": 458,
+      "extended_step": 165,
+      "derived": true,
+      "quick_step": 166,
+      "single_step": 166,
+      "wave_step": 166,
+      "factory_step": 166,
+      "bank_step": 166,
+      "original_step": 166,
+      "proposed": true
+    },
+    {
+      "step": 1846,
+      "job": 458,
+      "part": 0,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -62,
+          "y": -83
+        },
+        "item": "coal",
+        "count": 22
+      },
+      "accepted": true,
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "walk_ticks": 0,
+      "observed_position": {
+        "x": -59.12890625,
+        "y": -80.08203125
+      },
+      "source_step": 459,
+      "extended_step": 166,
+      "derived": true,
+      "quick_step": 167,
+      "single_step": 167,
+      "wave_step": 167,
+      "factory_step": 167,
+      "bank_step": 167,
+      "original_step": 167,
+      "proposed": true
+    },
+    {
+      "step": 1847,
+      "job": 459,
+      "part": 0,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -62,
+          "y": -81
+        },
+        "item": "coal",
+        "count": 22
+      },
+      "accepted": true,
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "walk_ticks": 0,
+      "observed_position": {
+        "x": -59.12890625,
+        "y": -80.08203125
+      },
+      "source_step": 460,
+      "extended_step": 167,
+      "derived": true,
+      "quick_step": 168,
+      "single_step": 168,
+      "wave_step": 168,
+      "factory_step": 168,
+      "bank_step": 168,
+      "original_step": 168,
+      "proposed": true
+    },
+    {
+      "step": 1848,
+      "job": 460,
+      "part": 0,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -62,
+          "y": -79
+        },
+        "item": "coal",
+        "count": 22
+      },
+      "accepted": true,
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "walk_ticks": 0,
+      "observed_position": {
+        "x": -59.12890625,
+        "y": -80.08203125
+      },
+      "source_step": 461,
+      "extended_step": 168,
+      "derived": true,
+      "quick_step": 169,
+      "single_step": 169,
+      "wave_step": 169,
+      "factory_step": 169,
+      "bank_step": 169,
+      "original_step": 169,
+      "proposed": true
+    },
+    {
+      "step": 1849,
+      "job": 461,
+      "part": 0,
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -62,
+          "y": -77
+        },
+        "item": "coal",
+        "count": 22
+      },
+      "accepted": true,
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "walk_ticks": 0,
+      "observed_position": {
+        "x": -59.12890625,
+        "y": -80.08203125
+      },
+      "source_step": 462,
+      "extended_step": 169,
+      "derived": true,
+      "quick_step": 170,
+      "single_step": 170,
+      "wave_step": 170,
+      "factory_step": 170,
+      "bank_step": 170,
+      "original_step": 170,
+      "proposed": true
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -72,
+          "y": -80
+        },
+        "item": "coal",
+        "count": 135
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "iron-chest"
+      },
+      "observed_position": {
+        "x": -67.9,
+        "y": -86.25
+      },
+      "step": 1850
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -72,
+          "y": -83
+        },
+        "item": "coal",
+        "count": 135
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "iron-chest"
+      },
+      "observed_position": {
+        "x": -67.9,
+        "y": -86.25
+      },
+      "step": 1851
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -26,
+          "y": 41
+        },
+        "item": "coal",
+        "count": 62
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "iron-chest"
+      },
+      "observed_position": {
+        "x": -20.5,
+        "y": 40.5
+      },
+      "step": 1852
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -26,
+          "y": 37
+        },
+        "item": "coal",
+        "count": 62
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "iron-chest"
+      },
+      "observed_position": {
+        "x": -20.5,
+        "y": 40.5
+      },
+      "step": 1853
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -26,
+          "y": 31
+        },
+        "item": "coal",
+        "count": 62
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "iron-chest"
+      },
+      "observed_position": {
+        "x": -20.5,
+        "y": 34.5
+      },
+      "step": 1854
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -26,
+          "y": 23
+        },
+        "item": "coal",
+        "count": 62
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "iron-chest"
+      },
+      "observed_position": {
+        "x": -20.5,
+        "y": 26.5
+      },
+      "step": 1855
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "pipe",
+        "anchor": {
+          "x": -24,
+          "y": 22
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "pipe",
+        "placed_with_item": "pipe",
+        "direction": 0,
+        "actual_center": {
+          "x": -23.5,
+          "y": 22.5
+        }
+      },
+      "observed_position": {
+        "x": -20.5,
+        "y": 19.5
+      },
+      "step": 1856
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "pipe",
+        "anchor": {
+          "x": -24,
+          "y": 21
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "pipe",
+        "placed_with_item": "pipe",
+        "direction": 0,
+        "actual_center": {
+          "x": -23.5,
+          "y": 21.5
+        }
+      },
+      "observed_position": {
+        "x": -20.5,
+        "y": 19.5
+      },
+      "step": 1857
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "pipe",
+        "anchor": {
+          "x": -24,
+          "y": 20
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "pipe",
+        "placed_with_item": "pipe",
+        "direction": 0,
+        "actual_center": {
+          "x": -23.5,
+          "y": 20.5
+        }
+      },
+      "observed_position": {
+        "x": -20.5,
+        "y": 19.5
+      },
+      "step": 1858
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "pipe",
+        "anchor": {
+          "x": -24,
+          "y": 19
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "pipe",
+        "placed_with_item": "pipe",
+        "direction": 0,
+        "actual_center": {
+          "x": -23.5,
+          "y": 19.5
+        }
+      },
+      "observed_position": {
+        "x": -20.5,
+        "y": 19.5
+      },
+      "step": 1859
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "boiler",
+        "anchor": {
+          "x": -24,
+          "y": 16
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "boiler",
+        "placed_with_item": "boiler",
+        "direction": 4,
+        "actual_center": {
+          "x": -23.0,
+          "y": 17.5
+        }
+      },
+      "observed_position": {
+        "x": -20.5,
+        "y": 19.5
+      },
+      "step": 1860
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "iron-chest",
+        "anchor": {
+          "x": -26,
+          "y": 16
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "iron-chest",
+        "placed_with_item": "iron-chest",
+        "direction": 0,
+        "actual_center": {
+          "x": -25.5,
+          "y": 16.5
+        }
+      },
+      "observed_position": {
+        "x": -20.5,
+        "y": 19.5
+      },
+      "step": 1861
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "burner-inserter",
+        "anchor": {
+          "x": -25,
+          "y": 16
+        },
+        "direction": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "burner-inserter",
+        "placed_with_item": "burner-inserter",
+        "direction": 12,
+        "actual_center": {
+          "x": -24.5,
+          "y": 16.5
+        }
+      },
+      "observed_position": {
+        "x": -20.5,
+        "y": 19.5
+      },
+      "step": 1862
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -25,
+          "y": 16
+        },
+        "item": "coal",
+        "count": 2
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "burner-inserter"
+      },
+      "observed_position": {
+        "x": -20.5,
+        "y": 19.5
+      },
+      "step": 1863
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -26,
+          "y": 16
+        },
+        "item": "coal",
+        "count": 62
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "iron-chest"
+      },
+      "observed_position": {
+        "x": -20.5,
+        "y": 19.5
+      },
+      "step": 1864
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "steam-engine",
+        "anchor": {
+          "x": -22,
+          "y": 16
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "steam-engine",
+        "placed_with_item": "steam-engine",
+        "direction": 4,
+        "actual_center": {
+          "x": -19.5,
+          "y": 17.5
+        }
+      },
+      "observed_position": {
+        "x": -20.5,
+        "y": 19.5
+      },
+      "step": 1865
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "steam-engine",
+        "anchor": {
+          "x": -17,
+          "y": 16
+        },
+        "direction": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "steam-engine",
+        "placed_with_item": "steam-engine",
+        "direction": 4,
+        "actual_center": {
+          "x": -14.5,
+          "y": 17.5
+        }
+      },
+      "observed_position": {
+        "x": -20.5,
+        "y": 19.5
+      },
+      "step": 1866
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -15,
+          "y": -80
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -16.5,
+        "y": -77
+      },
+      "step": 1867
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -15,
+          "y": -80
+        },
+        "item": "copper-plate",
+        "count": 25
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -16.5,
+        "y": -77
+      },
+      "step": 1868
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -15,
+          "y": -65
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -16.5,
+        "y": -68
+      },
+      "step": 1869
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -15,
+          "y": -65
+        },
+        "item": "copper-plate",
+        "count": 25
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -16.5,
+        "y": -68
+      },
+      "step": 1870
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -15,
+          "y": -68
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -16.5,
+        "y": -70.5
+      },
+      "step": 1871
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -15,
+          "y": -68
+        },
+        "item": "copper-plate",
+        "count": 25
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -16.5,
+        "y": -70.5
+      },
+      "step": 1872
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -15,
+          "y": -71
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -16.5,
+        "y": -70.5
+      },
+      "step": 1873
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -15,
+          "y": -71
+        },
+        "item": "copper-plate",
+        "count": 25
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -16.5,
+        "y": -70.5
+      },
+      "step": 1874
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": -20,
+          "y": -69
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "small-electric-pole",
+        "placed_with_item": "small-electric-pole",
+        "direction": 0,
+        "actual_center": {
+          "x": -19.5,
+          "y": -68.5
+        }
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -64.5
+      },
+      "step": 1875
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": -19,
+          "y": -63
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "small-electric-pole",
+        "placed_with_item": "small-electric-pole",
+        "direction": 0,
+        "actual_center": {
+          "x": -18.5,
+          "y": -62.5
+        }
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -64.5
+      },
+      "step": 1876
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": -14,
+          "y": -61
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "small-electric-pole",
+        "placed_with_item": "small-electric-pole",
+        "direction": 0,
+        "actual_center": {
+          "x": -13.5,
+          "y": -60.5
+        }
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -64.5
+      },
+      "step": 1877
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": -13,
+          "y": -63
+        },
+        "direction": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 12,
+        "actual_center": {
+          "x": -11.5,
+          "y": -61.5
+        }
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -64.5
+      },
+      "step": 1878
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": -15,
+          "y": -63
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": -14.0,
+          "y": -62.0
+        }
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -64.5
+      },
+      "step": 1879
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -15,
+          "y": -63
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -64.5
+      },
+      "step": 1880
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": -13,
+          "y": -60
+        },
+        "direction": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 12,
+        "actual_center": {
+          "x": -11.5,
+          "y": -58.5
+        }
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -64.5
+      },
+      "step": 1881
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": -15,
+          "y": -60
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": -14.0,
+          "y": -59.0
+        }
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -64.5
+      },
+      "step": 1882
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -15,
+          "y": -60
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -64.5
+      },
+      "step": 1883
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": -19,
+          "y": -72
+        },
+        "direction": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 12,
+        "actual_center": {
+          "x": -17.5,
+          "y": -70.5
+        }
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -66.5
+      },
+      "step": 1884
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": -21,
+          "y": -71
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": -20.0,
+          "y": -70.0
+        }
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -66.5
+      },
+      "step": 1885
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -21,
+          "y": -71
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -66.5
+      },
+      "step": 1886
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": -19,
+          "y": -69
+        },
+        "direction": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 12,
+        "actual_center": {
+          "x": -17.5,
+          "y": -67.5
+        }
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -66.5
+      },
+      "step": 1887
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": -21,
+          "y": -68
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": -20.0,
+          "y": -67.0
+        }
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -66.5
+      },
+      "step": 1888
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -21,
+          "y": -68
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -66.5
+      },
+      "step": 1889
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": -18,
+          "y": -66
+        },
+        "direction": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 12,
+        "actual_center": {
+          "x": -16.5,
+          "y": -64.5
+        }
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -66.5
+      },
+      "step": 1890
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": -20,
+          "y": -65
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": -19.0,
+          "y": -64.0
+        }
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -66.5
+      },
+      "step": 1891
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -20,
+          "y": -65
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -66.5
+      },
+      "step": 1892
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": -18,
+          "y": -63
+        },
+        "direction": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "electric-mining-drill",
+        "placed_with_item": "electric-mining-drill",
+        "direction": 12,
+        "actual_center": {
+          "x": -16.5,
+          "y": -61.5
+        }
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -66.5
+      },
+      "step": 1893
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": -20,
+          "y": -62
+        },
+        "direction": 0
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "name": "stone-furnace",
+        "placed_with_item": "stone-furnace",
+        "direction": 0,
+        "actual_center": {
+          "x": -19.0,
+          "y": -61.0
+        }
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -66.5
+      },
+      "step": 1894
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -20,
+          "y": -62
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -15.5,
+        "y": -66.5
+      },
+      "step": 1895
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -7,
+          "y": -81
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -4.5,
+        "y": -77
+      },
+      "step": 1896
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -7,
+          "y": -81
+        },
+        "item": "copper-plate",
+        "count": 30
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -4.5,
+        "y": -77
+      },
+      "step": 1897
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -7,
+          "y": -78
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -4.5,
+        "y": -77
+      },
+      "step": 1898
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -7,
+          "y": -78
+        },
+        "item": "copper-plate",
+        "count": 30
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -4.5,
+        "y": -77
+      },
+      "step": 1899
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -7,
+          "y": -75
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -4.5,
+        "y": -77
+      },
+      "step": 1900
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -7,
+          "y": -75
+        },
+        "item": "copper-plate",
+        "count": 30
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -4.5,
+        "y": -77
+      },
+      "step": 1901
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -7,
+          "y": -72
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -4.5,
+        "y": -77
+      },
+      "step": 1902
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -7,
+          "y": -72
+        },
+        "item": "copper-plate",
+        "count": 30
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -4.5,
+        "y": -77
+      },
+      "step": 1903
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -7,
+          "y": -69
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -4.5,
+        "y": -68
+      },
+      "step": 1904
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -7,
+          "y": -69
+        },
+        "item": "copper-plate",
+        "count": 30
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -4.5,
+        "y": -68
+      },
+      "step": 1905
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -7,
+          "y": -66
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -4.5,
+        "y": -68
+      },
+      "step": 1906
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -7,
+          "y": -66
+        },
+        "item": "copper-plate",
+        "count": 30
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -4.5,
+        "y": -68
+      },
+      "step": 1907
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -7,
+          "y": -63
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "observed_position": {
+        "x": -4.5,
+        "y": -68
+      },
+      "step": 1908
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": -7,
+          "y": -63
+        },
+        "item": "copper-plate",
+        "count": 30
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -4.5,
+        "y": -68
+      },
+      "step": 1909
+    },
+    {
+      "step": 1910,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -1,
+          "y": -62
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "accepted": true,
+      "proposed": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "original_step": 491
+    },
+    {
+      "step": 1911,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 1,
+          "y": -62
+        },
+        "item": "coal",
+        "count": 2
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "proposed": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "original_step": 492
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 1,
+          "y": -62
+        },
+        "item": "copper-plate",
+        "count": 10
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "step": 1912
+    },
+    {
+      "step": 1913,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -1,
+          "y": -64
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "accepted": true,
+      "proposed": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "original_step": 493
+    },
+    {
+      "step": 1914,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 1,
+          "y": -64
+        },
+        "item": "coal",
+        "count": 2
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "proposed": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "original_step": 494
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 1,
+          "y": -64
+        },
+        "item": "copper-plate",
+        "count": 10
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "step": 1915
+    },
+    {
+      "step": 1916,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -1,
+          "y": -66
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "accepted": true,
+      "proposed": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "original_step": 495
+    },
+    {
+      "step": 1917,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 1,
+          "y": -66
+        },
+        "item": "coal",
+        "count": 2
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "proposed": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "original_step": 496
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 1,
+          "y": -66
+        },
+        "item": "copper-plate",
+        "count": 10
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "step": 1918
+    },
+    {
+      "step": 1919,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -1,
+          "y": -68
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "accepted": true,
+      "proposed": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "original_step": 497
+    },
+    {
+      "step": 1920,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 1,
+          "y": -68
+        },
+        "item": "coal",
+        "count": 2
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "proposed": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "original_step": 498
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 1,
+          "y": -68
+        },
+        "item": "copper-plate",
+        "count": 10
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "step": 1921
+    },
+    {
+      "step": 1922,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -1,
+          "y": -70
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "accepted": true,
+      "proposed": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "original_step": 499
+    },
+    {
+      "step": 1923,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 1,
+          "y": -70
+        },
+        "item": "coal",
+        "count": 2
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "proposed": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "original_step": 500
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 1,
+          "y": -70
+        },
+        "item": "copper-plate",
+        "count": 10
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "step": 1924
+    },
+    {
+      "step": 1925,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -1,
+          "y": -72
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "accepted": true,
+      "proposed": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "original_step": 501
+    },
+    {
+      "step": 1926,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 1,
+          "y": -72
+        },
+        "item": "coal",
+        "count": 2
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "proposed": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "original_step": 502
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 1,
+          "y": -72
+        },
+        "item": "copper-plate",
+        "count": 10
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "step": 1927
+    },
+    {
+      "step": 1928,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -1,
+          "y": -74
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "accepted": true,
+      "proposed": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "original_step": 503
+    },
+    {
+      "step": 1929,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 1,
+          "y": -74
+        },
+        "item": "coal",
+        "count": 2
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "proposed": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "original_step": 504
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 1,
+          "y": -74
+        },
+        "item": "copper-plate",
+        "count": 10
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "step": 1930
+    },
+    {
+      "step": 1931,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -1,
+          "y": -76
+        },
+        "item": "coal",
+        "count": 3
+      },
+      "observed": {
+        "entity": "burner-mining-drill"
+      },
+      "accepted": true,
+      "proposed": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "original_step": 505
+    },
+    {
+      "step": 1932,
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 1,
+          "y": -76
+        },
+        "item": "coal",
+        "count": 2
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "proposed": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "original_step": 506
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 1,
+          "y": -76
+        },
+        "item": "copper-plate",
+        "count": 10
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 4.0546875,
+        "y": -69.109375
+      },
+      "step": 1933
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": -5,
+          "y": -80
+        },
+        "direction": 8
+      },
+      "observed": {
+        "actual_center": {
+          "x": -3.5,
+          "y": -78.5
+        },
+        "name": "electric-mining-drill",
+        "direction": 8,
+        "placed_with_item": "electric-mining-drill"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -1.5,
+        "y": -75.5
+      },
+      "step": 1934
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": -5,
+          "y": -77
+        },
+        "direction": 0
+      },
+      "observed": {
+        "actual_center": {
+          "x": -4.0,
+          "y": -76.0
+        },
+        "name": "stone-furnace",
+        "direction": 0,
+        "placed_with_item": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -1.5,
+        "y": -75.5
+      },
+      "step": 1935
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -5,
+          "y": -77
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -1.5,
+        "y": -75.5
+      },
+      "step": 1936
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": -5,
+          "y": -75
+        },
+        "direction": 8
+      },
+      "observed": {
+        "actual_center": {
+          "x": -3.5,
+          "y": -73.5
+        },
+        "name": "electric-mining-drill",
+        "direction": 8,
+        "placed_with_item": "electric-mining-drill"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -1.5,
+        "y": -75.5
+      },
+      "step": 1937
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": -5,
+          "y": -72
+        },
+        "direction": 0
+      },
+      "observed": {
+        "actual_center": {
+          "x": -4.0,
+          "y": -71.0
+        },
+        "name": "stone-furnace",
+        "direction": 0,
+        "placed_with_item": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -1.5,
+        "y": -75.5
+      },
+      "step": 1938
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -5,
+          "y": -72
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -1.5,
+        "y": -75.5
+      },
+      "step": 1939
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": -5,
+          "y": -70
+        },
+        "direction": 8
+      },
+      "observed": {
+        "actual_center": {
+          "x": -3.5,
+          "y": -68.5
+        },
+        "name": "electric-mining-drill",
+        "direction": 8,
+        "placed_with_item": "electric-mining-drill"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -1.5,
+        "y": -65.5
+      },
+      "step": 1940
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": -5,
+          "y": -67
+        },
+        "direction": 0
+      },
+      "observed": {
+        "actual_center": {
+          "x": -4.0,
+          "y": -66.0
+        },
+        "name": "stone-furnace",
+        "direction": 0,
+        "placed_with_item": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -1.5,
+        "y": -65.5
+      },
+      "step": 1941
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -5,
+          "y": -67
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -1.5,
+        "y": -65.5
+      },
+      "step": 1942
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": -5,
+          "y": -65
+        },
+        "direction": 8
+      },
+      "observed": {
+        "actual_center": {
+          "x": -3.5,
+          "y": -63.5
+        },
+        "name": "electric-mining-drill",
+        "direction": 8,
+        "placed_with_item": "electric-mining-drill"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -1.5,
+        "y": -65.5
+      },
+      "step": 1943
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": -5,
+          "y": -62
+        },
+        "direction": 0
+      },
+      "observed": {
+        "actual_center": {
+          "x": -4.0,
+          "y": -61.0
+        },
+        "name": "stone-furnace",
+        "direction": 0,
+        "placed_with_item": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -1.5,
+        "y": -65.5
+      },
+      "step": 1944
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": -5,
+          "y": -62
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": -1.5,
+        "y": -65.5
+      },
+      "step": 1945
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": 5,
+          "y": -58
+        },
+        "direction": 0
+      },
+      "observed": {
+        "actual_center": {
+          "x": 5.5,
+          "y": -57.5
+        },
+        "name": "small-electric-pole",
+        "direction": 0,
+        "placed_with_item": "small-electric-pole"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -59.5
+      },
+      "step": 1946
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": 6,
+          "y": -64
+        },
+        "direction": 0
+      },
+      "observed": {
+        "actual_center": {
+          "x": 6.5,
+          "y": -63.5
+        },
+        "name": "small-electric-pole",
+        "direction": 0,
+        "placed_with_item": "small-electric-pole"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -62.5
+      },
+      "step": 1947
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": 6,
+          "y": -70
+        },
+        "direction": 0
+      },
+      "observed": {
+        "actual_center": {
+          "x": 6.5,
+          "y": -69.5
+        },
+        "name": "small-electric-pole",
+        "direction": 0,
+        "placed_with_item": "small-electric-pole"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -69.5
+      },
+      "step": 1948
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "small-electric-pole",
+        "anchor": {
+          "x": 6,
+          "y": -76
+        },
+        "direction": 0
+      },
+      "observed": {
+        "actual_center": {
+          "x": 6.5,
+          "y": -75.5
+        },
+        "name": "small-electric-pole",
+        "direction": 0,
+        "placed_with_item": "small-electric-pole"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -73.5
+      },
+      "step": 1949
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 3,
+          "y": -79
+        },
+        "direction": 4
+      },
+      "observed": {
+        "actual_center": {
+          "x": 4.5,
+          "y": -77.5
+        },
+        "name": "electric-mining-drill",
+        "direction": 4,
+        "placed_with_item": "electric-mining-drill"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -74.5
+      },
+      "step": 1950
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 6,
+          "y": -78
+        },
+        "direction": 0
+      },
+      "observed": {
+        "actual_center": {
+          "x": 7.0,
+          "y": -77.0
+        },
+        "name": "stone-furnace",
+        "direction": 0,
+        "placed_with_item": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -74.5
+      },
+      "step": 1951
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 6,
+          "y": -78
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -74.5
+      },
+      "step": 1952
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 3,
+          "y": -76
+        },
+        "direction": 4
+      },
+      "observed": {
+        "actual_center": {
+          "x": 4.5,
+          "y": -74.5
+        },
+        "name": "electric-mining-drill",
+        "direction": 4,
+        "placed_with_item": "electric-mining-drill"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -74.5
+      },
+      "step": 1953
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 6,
+          "y": -75
+        },
+        "direction": 0
+      },
+      "observed": {
+        "actual_center": {
+          "x": 7.0,
+          "y": -74.0
+        },
+        "name": "stone-furnace",
+        "direction": 0,
+        "placed_with_item": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -74.5
+      },
+      "step": 1954
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 6,
+          "y": -75
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -74.5
+      },
+      "step": 1955
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 3,
+          "y": -73
+        },
+        "direction": 4
+      },
+      "observed": {
+        "actual_center": {
+          "x": 4.5,
+          "y": -71.5
+        },
+        "name": "electric-mining-drill",
+        "direction": 4,
+        "placed_with_item": "electric-mining-drill"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -74.5
+      },
+      "step": 1956
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 6,
+          "y": -72
+        },
+        "direction": 0
+      },
+      "observed": {
+        "actual_center": {
+          "x": 7.0,
+          "y": -71.0
+        },
+        "name": "stone-furnace",
+        "direction": 0,
+        "placed_with_item": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -74.5
+      },
+      "step": 1957
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 6,
+          "y": -72
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -74.5
+      },
+      "step": 1958
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 3,
+          "y": -70
+        },
+        "direction": 4
+      },
+      "observed": {
+        "actual_center": {
+          "x": 4.5,
+          "y": -68.5
+        },
+        "name": "electric-mining-drill",
+        "direction": 4,
+        "placed_with_item": "electric-mining-drill"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -65.5
+      },
+      "step": 1959
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 6,
+          "y": -69
+        },
+        "direction": 0
+      },
+      "observed": {
+        "actual_center": {
+          "x": 7.0,
+          "y": -68.0
+        },
+        "name": "stone-furnace",
+        "direction": 0,
+        "placed_with_item": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -65.5
+      },
+      "step": 1960
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 6,
+          "y": -69
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -65.5
+      },
+      "step": 1961
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 3,
+          "y": -67
+        },
+        "direction": 4
+      },
+      "observed": {
+        "actual_center": {
+          "x": 4.5,
+          "y": -65.5
+        },
+        "name": "electric-mining-drill",
+        "direction": 4,
+        "placed_with_item": "electric-mining-drill"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -65.5
+      },
+      "step": 1962
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 6,
+          "y": -66
+        },
+        "direction": 0
+      },
+      "observed": {
+        "actual_center": {
+          "x": 7.0,
+          "y": -65.0
+        },
+        "name": "stone-furnace",
+        "direction": 0,
+        "placed_with_item": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -65.5
+      },
+      "step": 1963
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 6,
+          "y": -66
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -65.5
+      },
+      "step": 1964
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "electric-mining-drill",
+        "anchor": {
+          "x": 3,
+          "y": -64
+        },
+        "direction": 4
+      },
+      "observed": {
+        "actual_center": {
+          "x": 4.5,
+          "y": -62.5
+        },
+        "name": "electric-mining-drill",
+        "direction": 4,
+        "placed_with_item": "electric-mining-drill"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -65.5
+      },
+      "step": 1965
+    },
+    {
+      "action": "build",
+      "request": {
+        "name": "stone-furnace",
+        "anchor": {
+          "x": 6,
+          "y": -63
+        },
+        "direction": 0
+      },
+      "observed": {
+        "actual_center": {
+          "x": 7.0,
+          "y": -62.0
+        },
+        "name": "stone-furnace",
+        "direction": 0,
+        "placed_with_item": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -65.5
+      },
+      "step": 1966
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 6,
+          "y": -63
+        },
+        "item": "coal",
+        "count": 4
+      },
+      "observed": {
+        "entity": "stone-furnace"
+      },
+      "accepted": true,
+      "derived": true,
+      "observed_position": {
+        "x": 8.5,
+        "y": -65.5
+      },
+      "step": 1967
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 14,
+          "y": -53
+        },
+        "item": "iron-gear-wheel",
+        "count": 27
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "assembling-machine-1"
+      },
+      "observed_position": {
+        "x": 14.5,
+        "y": -50.5
+      },
+      "step": 1968
+    },
+    {
+      "action": "extract",
+      "request": {
+        "entity": {
+          "x": 17,
+          "y": -48
+        },
+        "item": "iron-gear-wheel",
+        "count": 27
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "assembling-machine-1"
+      },
+      "observed_position": {
+        "x": 14.5,
+        "y": -50.5
+      },
+      "step": 1969
+    },
+    {
+      "action": "craft",
+      "request": {
+        "item": "inserter",
+        "count": 36
+      },
+      "observed": {},
+      "accepted": true,
+      "derived": true,
+      "wait_crafts": false,
+      "step": 1970
+    },
+    {
+      "action": "craft",
+      "request": {
+        "item": "transport-belt",
+        "count": 18
+      },
+      "observed": {},
+      "accepted": true,
+      "derived": true,
+      "wait_crafts": false,
+      "step": 1971
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 19,
+          "y": -63
+        },
+        "item": "inserter",
+        "count": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "assembling-machine-1"
+      },
+      "observed_position": {
+        "x": 21.5,
+        "y": -57.5
+      },
+      "step": 1972
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 19,
+          "y": -63
+        },
+        "item": "transport-belt",
+        "count": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "assembling-machine-1"
+      },
+      "observed_position": {
+        "x": 21.5,
+        "y": -57.5
+      },
+      "step": 1973
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 23,
+          "y": -63
+        },
+        "item": "inserter",
+        "count": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "assembling-machine-1"
+      },
+      "observed_position": {
+        "x": 21.5,
+        "y": -57.5
+      },
+      "step": 1974
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 23,
+          "y": -63
+        },
+        "item": "transport-belt",
+        "count": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "assembling-machine-1"
+      },
+      "observed_position": {
+        "x": 21.5,
+        "y": -57.5
+      },
+      "step": 1975
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 30,
+          "y": -57
+        },
+        "item": "inserter",
+        "count": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "assembling-machine-1"
+      },
+      "observed_position": {
+        "x": 26.5,
+        "y": -54.5
+      },
+      "step": 1976
+    },
+    {
+      "action": "insert",
+      "request": {
+        "entity": {
+          "x": 30,
+          "y": -57
+        },
+        "item": "transport-belt",
+        "count": 12
+      },
+      "accepted": true,
+      "derived": true,
+      "observed": {
+        "entity": "assembling-machine-1"
+      },
+      "observed_position": {
+        "x": 26.5,
+        "y": -54.5
+      },
+      "step": 1977
+    }
+  ],
+  "geometry": [
+    {
+      "drill": [
+        -13,
+        -63
+      ],
+      "furnace": [
+        -15,
+        -63
+      ],
+      "output": [
+        -14,
+        -62
+      ],
+      "possiblePoles": [
+        [
+          -14,
+          -61
+        ]
+      ],
+      "nativeCuHeldNearbank32": 56
+    },
+    {
+      "drill": [
+        -13,
+        -60
+      ],
+      "furnace": [
+        -15,
+        -60
+      ],
+      "output": [
+        -14,
+        -59
+      ],
+      "possiblePoles": [
+        [
+          -14,
+          -61
+        ]
+      ],
+      "nativeCuHeldNearbank32": 56
+    },
+    {
+      "drill": [
+        -19,
+        -72
+      ],
+      "furnace": [
+        -21,
+        -71
+      ],
+      "output": [
+        -20,
+        -71
+      ],
+      "possiblePoles": [
+        [
+          -20,
+          -69
+        ]
+      ],
+      "nativeCuHeldNearbank32": 65
+    },
+    {
+      "drill": [
+        -19,
+        -69
+      ],
+      "furnace": [
+        -21,
+        -68
+      ],
+      "output": [
+        -20,
+        -68
+      ],
+      "possiblePoles": [
+        [
+          -20,
+          -69
+        ]
+      ],
+      "nativeCuHeldNearbank32": 65
+    },
+    {
+      "drill": [
+        -18,
+        -66
+      ],
+      "furnace": [
+        -20,
+        -65
+      ],
+      "output": [
+        -19,
+        -65
+      ],
+      "possiblePoles": [
+        [
+          -19,
+          -63
+        ],
+        [
+          -14,
+          -66
+        ]
+      ],
+      "nativeCuHeldNearbank32": 65
+    },
+    {
+      "drill": [
+        -18,
+        -63
+      ],
+      "furnace": [
+        -20,
+        -62
+      ],
+      "output": [
+        -19,
+        -62
+      ],
+      "possiblePoles": [
+        [
+          -19,
+          -63
+        ],
+        [
+          -14,
+          -61
+        ]
+      ],
+      "nativeCuHeldNearbank32": 56
+    },
+    {
+      "drill": [
+        -5,
+        -80
+      ],
+      "furnace": [
+        -5,
+        -77
+      ],
+      "output": [
+        -4,
+        -77
+      ],
+      "possiblePoles": [
+        [
+          -7,
+          -79
+        ]
+      ],
+      "resourceTiles": 18
+    },
+    {
+      "drill": [
+        -5,
+        -75
+      ],
+      "furnace": [
+        -5,
+        -72
+      ],
+      "output": [
+        -4,
+        -72
+      ],
+      "possiblePoles": [
+        [
+          -7,
+          -73
+        ]
+      ],
+      "resourceTiles": 25
+    },
+    {
+      "drill": [
+        -5,
+        -70
+      ],
+      "furnace": [
+        -5,
+        -67
+      ],
+      "output": [
+        -4,
+        -67
+      ],
+      "possiblePoles": [
+        [
+          -7,
+          -67
+        ]
+      ],
+      "resourceTiles": 25
+    },
+    {
+      "drill": [
+        -5,
+        -65
+      ],
+      "furnace": [
+        -5,
+        -62
+      ],
+      "output": [
+        -4,
+        -62
+      ],
+      "possiblePoles": [
+        [
+          -7,
+          -67
+        ],
+        [
+          -7,
+          -61
+        ]
+      ],
+      "resourceTiles": 25
+    },
+    {
+      "drill": [
+        3,
+        -79
+      ],
+      "furnace": [
+        6,
+        -78
+      ],
+      "output": [
+        6,
+        -78
+      ],
+      "possiblePoles": [
+        [
+          6,
+          -76
+        ]
+      ],
+      "resourceTiles": 22
+    },
+    {
+      "drill": [
+        3,
+        -76
+      ],
+      "furnace": [
+        6,
+        -75
+      ],
+      "output": [
+        6,
+        -75
+      ],
+      "possiblePoles": [
+        [
+          6,
+          -76
+        ]
+      ],
+      "resourceTiles": 25
+    },
+    {
+      "drill": [
+        3,
+        -73
+      ],
+      "furnace": [
+        6,
+        -72
+      ],
+      "output": [
+        6,
+        -72
+      ],
+      "possiblePoles": [
+        [
+          6,
+          -70
+        ]
+      ],
+      "resourceTiles": 25
+    },
+    {
+      "drill": [
+        3,
+        -70
+      ],
+      "furnace": [
+        6,
+        -69
+      ],
+      "output": [
+        6,
+        -69
+      ],
+      "possiblePoles": [
+        [
+          6,
+          -70
+        ]
+      ],
+      "resourceTiles": 25
+    },
+    {
+      "drill": [
+        3,
+        -67
+      ],
+      "furnace": [
+        6,
+        -66
+      ],
+      "output": [
+        6,
+        -66
+      ],
+      "possiblePoles": [
+        [
+          6,
+          -64
+        ]
+      ],
+      "resourceTiles": 24
+    },
+    {
+      "drill": [
+        3,
+        -64
+      ],
+      "furnace": [
+        6,
+        -63
+      ],
+      "output": [
+        6,
+        -63
+      ],
+      "possiblePoles": [
+        [
+          6,
+          -64
+        ]
+      ],
+      "resourceTiles": 17
+    }
+  ],
+  "startingBagIfPaid": {
+    "transport-belt": 1,
+    "small-electric-pole": 1,
+    "wood": 11,
+    "coal": 5,
+    "iron-ore": 1,
+    "iron-plate": 811,
+    "copper-plate": 190,
+    "firearm-magazine": 10,
+    "electronic-circuit": 24
+  },
+  "resultIfPaid": {
+    "transport-belt": 1,
+    "wood": 8,
+    "coal": 46,
+    "iron-ore": 1,
+    "iron-plate": 356,
+    "copper-plate": 577,
+    "firearm-magazine": 10,
+    "electronic-circuit": 18
+  },
+  "handSeconds": 130.5,
+  "requirements": {
+    "circuits": 78,
+    "coal": 490,
+    "stone": 85,
+    "gears": 54,
+    "copper": 390
+  },
+  "forecast": [
+    {
+      "travel": 7.8,
+      "maxCopperAt24": 2667,
+      "deficitAfterPerfect": 932,
+      "newSitesAt85": {
+        "24": 11,
+        "25": 13,
+        "26": 15,
+        "27": 18
+      },
+      "finish": {
+        "circuitReceipts": 83122,
+        "westOrder": 83124,
+        "rock": 83584,
+        "steamOrder": 83622,
+        "coal": 84652,
+        "power": 86227,
+        "westService": 87194,
+        "westSix": 88230,
+        "middleService": 88658,
+        "oldCopper": 88849,
+        "centerFour": 89041,
+        "eastSix": 89450,
+        "newArmKit": 89636,
+        "labFeed": 91293
+      },
+      "totalTick": 91293,
+      "waits": [
+        [
+          1204,
+          "burner production model",
+          110
+        ],
+        [
+          1833,
+          "stone-furnace",
+          30
+        ],
+        [
+          1881,
+          "electric-mining-drill",
+          468
+        ],
+        [
+          1884,
+          "electric-mining-drill",
+          92
+        ],
+        [
+          1887,
+          "electric-mining-drill",
+          112
+        ],
+        [
+          1890,
+          "electric-mining-drill",
+          112
+        ],
+        [
+          1893,
+          "electric-mining-drill",
+          112
+        ],
+        [
+          1965,
+          "electric-mining-drill",
+          35
+        ],
+        [
+          1972,
+          "inserter",
+          283
+        ],
+        [
+          1973,
+          "transport-belt",
+          903
+        ],
+        [
+          1975,
+          "transport-belt",
+          159
+        ],
+        [
+          1977,
+          "transport-belt",
+          110
+        ]
+      ]
+    },
+    {
+      "travel": 8.8,
+      "maxCopperAt24": 2574,
+      "deficitAfterPerfect": 1025,
+      "newSitesAt85": {
+        "24": 12,
+        "25": 14,
+        "26": 16,
+        "27": 19
+      },
+      "finish": {
+        "circuitReceipts": 85668,
+        "westOrder": 85670,
+        "rock": 86177,
+        "steamOrder": 86214,
+        "coal": 87312,
+        "power": 89044,
+        "westService": 90118,
+        "westSix": 90823,
+        "middleService": 91275,
+        "oldCopper": 91475,
+        "centerFour": 91686,
+        "eastSix": 92096,
+        "newArmKit": 92298,
+        "labFeed": 93955
+      },
+      "totalTick": 93955,
+      "waits": [
+        [
+          1833,
+          "stone-furnace",
+          30
+        ],
+        [
+          1881,
+          "electric-mining-drill",
+          130
+        ],
+        [
+          1884,
+          "electric-mining-drill",
+          90
+        ],
+        [
+          1887,
+          "electric-mining-drill",
+          112
+        ],
+        [
+          1890,
+          "electric-mining-drill",
+          112
+        ],
+        [
+          1893,
+          "electric-mining-drill",
+          112
+        ],
+        [
+          1972,
+          "inserter",
+          273
+        ],
+        [
+          1973,
+          "transport-belt",
+          903
+        ],
+        [
+          1975,
+          "transport-belt",
+          159
+        ],
+        [
+          1977,
+          "transport-belt",
+          104
+        ]
+      ]
+    },
+    {
+      "travel": 10.5,
+      "maxCopperAt24": 2392,
+      "deficitAfterPerfect": 1207,
+      "newSitesAt85": {
+        "24": 13,
+        "25": 15,
+        "26": 18,
+        "27": 21
+      },
+      "finish": {
+        "circuitReceipts": 90181,
+        "westOrder": 90183,
+        "rock": 90771,
+        "steamOrder": 90808,
+        "coal": 92022,
+        "power": 94020,
+        "westService": 95278,
+        "westSix": 95440,
+        "middleService": 95932,
+        "oldCopper": 96148,
+        "centerFour": 96390,
+        "eastSix": 96860,
+        "newArmKit": 97090,
+        "labFeed": 98746
+      },
+      "totalTick": 98746,
+      "waits": [
+        [
+          1833,
+          "stone-furnace",
+          30
+        ],
+        [
+          1972,
+          "inserter",
+          256
+        ],
+        [
+          1973,
+          "transport-belt",
+          903
+        ],
+        [
+          1975,
+          "transport-belt",
+          159
+        ],
+        [
+          1977,
+          "transport-belt",
+          94
+        ]
+      ]
+    }
+  ],
+  "limit": "No executable game submitted. Prerequisite is verified Peak completion with the full modeled bag. All additional draws require measured sources, native placement and timing. Includes 36 further green pairs and an old copper service. No ore claim. Additional iron and red service are separate debts. Old survey checkpoint-v26suclv used only for same-map geometry, never for timing, output or inventory. The 85% cases assume existing copper furnaces average 85% for all eight minutes. Time and power constraints remain untested."
+}

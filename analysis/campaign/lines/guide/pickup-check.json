@@ -1,0 +1,1801 @@
+{
+  "status": "UNTESTED. Conditional on two exact 22-item receipts and a powered inserter. No credit for belt stock.",
+  "seed": 4226423258,
+  "plan": "97c5455931052bf52b417e4f38c62a0aa0dc2fb7c953b3c182af6b29adfc369e",
+  "save": "22f2086b5d601eaec14195372d45922cfb199f8db8c60c9b54a6d7b99ba98c94",
+  "sampleHistory": [
+    {
+      "tick": 498600,
+      "points": [
+        {
+          "x": 141.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 140.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "x": 143.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 142.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 145.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 144.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 147.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 146.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 149.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 148.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 151.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 150.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 152.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 500400,
+      "points": [
+        {
+          "x": 141.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 140.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "x": 143.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 142.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 145.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 144.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 147.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 146.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 149.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 148.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 151.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 150.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 152.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 502200,
+      "points": [
+        {
+          "x": 141.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 140.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "x": 143.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 142.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 145.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 144.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 147.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 146.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 149.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 148.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 151.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 150.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 152.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 504000,
+      "points": [
+        {
+          "x": 141.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 140.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "x": 143.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 142.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 145.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 144.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 147.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 146.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 149.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 148.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 151.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 150.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 152.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 505800,
+      "points": [
+        {
+          "x": 141.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 140.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "x": 143.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 142.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 145.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 144.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 147.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 146.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 149.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 148.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 151.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 150.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 152.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 507600,
+      "points": [
+        {
+          "x": 141.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 140.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "x": 143.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 142.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 145.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 144.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 147.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 146.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 149.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 148.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 151.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 150.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 152.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 509400,
+      "points": [
+        {
+          "x": 141.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 140.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "x": 143.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 142.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 145.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 144.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 147.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 146.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 149.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 148.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 151.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 150.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 152.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 511200,
+      "points": [
+        {
+          "x": 141.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 140.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "x": 143.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 142.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 145.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 144.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 147.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 146.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 149.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 148.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 151.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 150.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "x": 152.5,
+          "y": -17.5,
+          "n": "transport-belt",
+          "one": {},
+          "two": [
+            {
+              "name": "advanced-circuit",
+              "quality": "normal",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "actor": "9ddf8ef9d2ea7410aac66824a45ba9d7cf2dbc5bf94f445f68afcff071385aa3",
+  "after": {
+    "tick": 511736,
+    "step": 11173,
+    "action": "extract",
+    "event": "done",
+    "position": {
+      "y": -51.4140625,
+      "x": 40.390625
+    },
+    "red_used": 2871,
+    "green_used": 2579,
+    "electric": true,
+    "drills": 172,
+    "inventory": {
+      "transport-belt": 4,
+      "underground-belt": 51,
+      "splitter": 1,
+      "inserter": 52,
+      "long-handed-inserter": 1,
+      "small-electric-pole": 1,
+      "pipe-to-ground": 1,
+      "pump": 7,
+      "car": 1,
+      "construction-robot": 2,
+      "stone-brick": 1,
+      "steam-engine": 1,
+      "pumpjack": 2,
+      "stone-furnace": 48,
+      "productivity-module": 1,
+      "wood": 8,
+      "coal": 36,
+      "stone": 60,
+      "iron-ore": 70,
+      "copper-ore": 326,
+      "raw-fish": 5,
+      "iron-plate": 696,
+      "copper-plate": 62,
+      "steel-plate": 753,
+      "plastic-bar": 2,
+      "sulfur": 402,
+      "explosives": 2,
+      "iron-gear-wheel": 340,
+      "copper-cable": 1,
+      "electronic-circuit": 6,
+      "advanced-circuit": 2,
+      "chemical-science-pack": 2,
+      "firearm-magazine": 4
+    },
+    "queue": 0,
+    "iron": 134333,
+    "copper": 40316,
+    "moved": 300,
+    "source_step": 11173,
+    "coal": 44125,
+    "ore": 139557,
+    "burners": 43,
+    "red": 3056,
+    "automation": true,
+    "raw_tick": 512487
+  },
+  "handTicks": 390,
+  "remaining": 27513,
+  "priceIfPaid": [
+    {
+      "step": 11174,
+      "item": "iron-chest",
+      "action": "craft",
+      "stock": {
+        "transport-belt": 4,
+        "underground-belt": 51,
+        "splitter": 1,
+        "inserter": 52,
+        "long-handed-inserter": 1,
+        "small-electric-pole": 1,
+        "pipe-to-ground": 1,
+        "pump": 7,
+        "car": 1,
+        "construction-robot": 2,
+        "stone-brick": 1,
+        "steam-engine": 1,
+        "pumpjack": 2,
+        "stone-furnace": 48,
+        "productivity-module": 1,
+        "wood": 8,
+        "coal": 36,
+        "stone": 60,
+        "iron-ore": 70,
+        "copper-ore": 326,
+        "raw-fish": 5,
+        "iron-plate": 688,
+        "copper-plate": 62,
+        "steel-plate": 753,
+        "plastic-bar": 2,
+        "sulfur": 402,
+        "explosives": 2,
+        "iron-gear-wheel": 340,
+        "copper-cable": 1,
+        "electronic-circuit": 6,
+        "advanced-circuit": 2,
+        "chemical-science-pack": 2,
+        "firearm-magazine": 4,
+        "iron-chest": 1
+      }
+    },
+    {
+      "step": 11175,
+      "item": "iron-chest",
+      "action": "build",
+      "stock": {
+        "transport-belt": 4,
+        "underground-belt": 51,
+        "splitter": 1,
+        "inserter": 52,
+        "long-handed-inserter": 1,
+        "small-electric-pole": 1,
+        "pipe-to-ground": 1,
+        "pump": 7,
+        "car": 1,
+        "construction-robot": 2,
+        "stone-brick": 1,
+        "steam-engine": 1,
+        "pumpjack": 2,
+        "stone-furnace": 48,
+        "productivity-module": 1,
+        "wood": 8,
+        "coal": 36,
+        "stone": 60,
+        "iron-ore": 70,
+        "copper-ore": 326,
+        "raw-fish": 5,
+        "iron-plate": 688,
+        "copper-plate": 62,
+        "steel-plate": 753,
+        "plastic-bar": 2,
+        "sulfur": 402,
+        "explosives": 2,
+        "iron-gear-wheel": 340,
+        "copper-cable": 1,
+        "electronic-circuit": 6,
+        "advanced-circuit": 2,
+        "chemical-science-pack": 2,
+        "firearm-magazine": 4,
+        "iron-chest": 0
+      }
+    },
+    {
+      "step": 11176,
+      "item": "inserter",
+      "action": "build",
+      "stock": {
+        "transport-belt": 4,
+        "underground-belt": 51,
+        "splitter": 1,
+        "inserter": 51,
+        "long-handed-inserter": 1,
+        "small-electric-pole": 1,
+        "pipe-to-ground": 1,
+        "pump": 7,
+        "car": 1,
+        "construction-robot": 2,
+        "stone-brick": 1,
+        "steam-engine": 1,
+        "pumpjack": 2,
+        "stone-furnace": 48,
+        "productivity-module": 1,
+        "wood": 8,
+        "coal": 36,
+        "stone": 60,
+        "iron-ore": 70,
+        "copper-ore": 326,
+        "raw-fish": 5,
+        "iron-plate": 688,
+        "copper-plate": 62,
+        "steel-plate": 753,
+        "plastic-bar": 2,
+        "sulfur": 402,
+        "explosives": 2,
+        "iron-gear-wheel": 340,
+        "copper-cable": 1,
+        "electronic-circuit": 6,
+        "advanced-circuit": 2,
+        "chemical-science-pack": 2,
+        "firearm-magazine": 4,
+        "iron-chest": 0
+      }
+    },
+    {
+      "step": 11177,
+      "item": "advanced-circuit",
+      "action": "extract",
+      "stock": {
+        "transport-belt": 4,
+        "underground-belt": 51,
+        "splitter": 1,
+        "inserter": 51,
+        "long-handed-inserter": 1,
+        "small-electric-pole": 1,
+        "pipe-to-ground": 1,
+        "pump": 7,
+        "car": 1,
+        "construction-robot": 2,
+        "stone-brick": 1,
+        "steam-engine": 1,
+        "pumpjack": 2,
+        "stone-furnace": 48,
+        "productivity-module": 1,
+        "wood": 8,
+        "coal": 36,
+        "stone": 60,
+        "iron-ore": 70,
+        "copper-ore": 326,
+        "raw-fish": 5,
+        "iron-plate": 688,
+        "copper-plate": 62,
+        "steel-plate": 753,
+        "plastic-bar": 2,
+        "sulfur": 402,
+        "explosives": 2,
+        "iron-gear-wheel": 340,
+        "copper-cable": 1,
+        "electronic-circuit": 6,
+        "advanced-circuit": 24,
+        "chemical-science-pack": 2,
+        "firearm-magazine": 4,
+        "iron-chest": 0
+      }
+    },
+    {
+      "step": 11178,
+      "item": "advanced-circuit",
+      "action": "extract",
+      "stock": {
+        "transport-belt": 4,
+        "underground-belt": 51,
+        "splitter": 1,
+        "inserter": 51,
+        "long-handed-inserter": 1,
+        "small-electric-pole": 1,
+        "pipe-to-ground": 1,
+        "pump": 7,
+        "car": 1,
+        "construction-robot": 2,
+        "stone-brick": 1,
+        "steam-engine": 1,
+        "pumpjack": 2,
+        "stone-furnace": 48,
+        "productivity-module": 1,
+        "wood": 8,
+        "coal": 36,
+        "stone": 60,
+        "iron-ore": 70,
+        "copper-ore": 326,
+        "raw-fish": 5,
+        "iron-plate": 688,
+        "copper-plate": 62,
+        "steel-plate": 753,
+        "plastic-bar": 2,
+        "sulfur": 402,
+        "explosives": 2,
+        "iron-gear-wheel": 340,
+        "copper-cable": 1,
+        "electronic-circuit": 6,
+        "advanced-circuit": 46,
+        "chemical-science-pack": 2,
+        "firearm-magazine": 4,
+        "iron-chest": 0
+      }
+    },
+    {
+      "step": 11179,
+      "item": "steel-chest",
+      "action": "craft",
+      "stock": {
+        "transport-belt": 4,
+        "underground-belt": 51,
+        "splitter": 1,
+        "inserter": 51,
+        "long-handed-inserter": 1,
+        "small-electric-pole": 1,
+        "pipe-to-ground": 1,
+        "pump": 7,
+        "car": 1,
+        "construction-robot": 2,
+        "stone-brick": 1,
+        "steam-engine": 1,
+        "pumpjack": 2,
+        "stone-furnace": 48,
+        "productivity-module": 1,
+        "wood": 8,
+        "coal": 36,
+        "stone": 60,
+        "iron-ore": 70,
+        "copper-ore": 326,
+        "raw-fish": 5,
+        "iron-plate": 688,
+        "copper-plate": 62,
+        "steel-plate": 745,
+        "plastic-bar": 2,
+        "sulfur": 402,
+        "explosives": 2,
+        "iron-gear-wheel": 340,
+        "copper-cable": 1,
+        "electronic-circuit": 6,
+        "advanced-circuit": 46,
+        "chemical-science-pack": 2,
+        "firearm-magazine": 4,
+        "iron-chest": 0,
+        "steel-chest": 1
+      }
+    },
+    {
+      "step": 11180,
+      "item": "passive-provider-chest",
+      "action": "craft",
+      "stock": {
+        "transport-belt": 4,
+        "underground-belt": 51,
+        "splitter": 1,
+        "inserter": 51,
+        "long-handed-inserter": 1,
+        "small-electric-pole": 1,
+        "pipe-to-ground": 1,
+        "pump": 7,
+        "car": 1,
+        "construction-robot": 2,
+        "stone-brick": 1,
+        "steam-engine": 1,
+        "pumpjack": 2,
+        "stone-furnace": 48,
+        "productivity-module": 1,
+        "wood": 8,
+        "coal": 36,
+        "stone": 60,
+        "iron-ore": 70,
+        "copper-ore": 326,
+        "raw-fish": 5,
+        "iron-plate": 688,
+        "copper-plate": 62,
+        "steel-plate": 745,
+        "plastic-bar": 2,
+        "sulfur": 402,
+        "explosives": 2,
+        "iron-gear-wheel": 340,
+        "copper-cable": 1,
+        "electronic-circuit": 3,
+        "advanced-circuit": 45,
+        "chemical-science-pack": 2,
+        "firearm-magazine": 4,
+        "iron-chest": 0,
+        "steel-chest": 0,
+        "passive-provider-chest": 1
+      }
+    },
+    {
+      "step": 11181,
+      "item": "roboport",
+      "action": "craft",
+      "stock": {
+        "transport-belt": 4,
+        "underground-belt": 51,
+        "splitter": 1,
+        "inserter": 51,
+        "long-handed-inserter": 1,
+        "small-electric-pole": 1,
+        "pipe-to-ground": 1,
+        "pump": 7,
+        "car": 1,
+        "construction-robot": 2,
+        "stone-brick": 1,
+        "steam-engine": 1,
+        "pumpjack": 2,
+        "stone-furnace": 48,
+        "productivity-module": 1,
+        "wood": 8,
+        "coal": 36,
+        "stone": 60,
+        "iron-ore": 70,
+        "copper-ore": 326,
+        "raw-fish": 5,
+        "iron-plate": 688,
+        "copper-plate": 62,
+        "steel-plate": 700,
+        "plastic-bar": 2,
+        "sulfur": 402,
+        "explosives": 2,
+        "iron-gear-wheel": 295,
+        "copper-cable": 1,
+        "electronic-circuit": 3,
+        "advanced-circuit": 0,
+        "chemical-science-pack": 2,
+        "firearm-magazine": 4,
+        "iron-chest": 0,
+        "steel-chest": 0,
+        "passive-provider-chest": 1,
+        "roboport": 1
+      }
+    }
+  ],
+  "sha": "d2ac80744e8621addaa9f41616b45b729dbb43bbc8b269dcd23712edcc218ec8",
+  "staging": "Renumber after path. Wait for roboport craft to complete on first build. Require two signed +22 receipts, 46 pre-spend advanced circuits and a powered port. Do not resume the original suffix."
+}

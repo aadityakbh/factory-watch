@@ -1,0 +1,11 @@
+{
+  "version": "2.1.28",
+  "file": "base/prototypes/technology.lua",
+  "sha": "0fe834c532069856f9ed227dc1cb952ac3227592fd5c98a78210daa0e5137d2c",
+  "technology": "research-speed-1",
+  "bonus": 0.2,
+  "count": 100,
+  "seconds": 30,
+  "red": 1,
+  "green": 1
+}

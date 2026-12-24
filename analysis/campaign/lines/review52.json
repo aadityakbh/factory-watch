@@ -1,0 +1,153 @@
+{
+  "sha": "eeb18b7bfa0bce982cf86dccdb1382cf0422abd852e774fd5e215540444f898b",
+  "orders": 5159,
+  "description": "Slide 25 s25.09. Preserve Crossfeed40 including paid four-pumpjack kit. Start plastics before sulfur and move coal and plastic setup earlier. Advance 18 of 95 science arms with matching belts and gear payments, replenish the central and southeast labs and the shared smelting belt, retain two refineries and all 13 new labs. Compare Nearbank at 52m. A 53m guard covers final coal service.",
+  "prediction": "Match 3945 paid receipts, require actual oil and plastic by 52m. Verify the plastics queue separately from fluid telemetry and four bars withdrawn. Compare required 22939.069, 1054 green, 7065 petroleum gas, 11 working labs at 52m, time of first oil, boilers, paid stock, first short, remaining queue. No award on requests or promotion.",
+  "carry": {
+    "hardware": {
+      "pumpjack": 4,
+      "pipe-to-ground": 20,
+      "pipe": 26
+    },
+    "paidAt": 140928,
+    "entries": 6,
+    "completedPipeToGround": 4,
+    "expectedEnd": 147925
+  },
+  "limits": "Forecast only. Same seed from protected opening. All suffix receipts conditional. First 18 arms may wait on craft. Final 282 coal may straddle 52m. No post-52 receipts credited at sample. No promotion on delivery or speed.",
+  "movement": {
+    "sha256": "eeb18b7bfa0bce982cf86dccdb1382cf0422abd852e774fd5e215540444f898b",
+    "offset": 3945,
+    "clock": 143392,
+    "driverChecked": false,
+    "controller": "ba7b39f1e89fa053a9ef3216464b34ec2ca003e4295b729843e36d4279bd8a80",
+    "launchStep": null,
+    "scope": "necessary travel only, no win credit",
+    "moves": {
+      "transfers": 945,
+      "stands": 945,
+      "unknownStands": 0,
+      "distanceFloorTiles": 2921,
+      "minimumTicks": 12565,
+      "remainingTicksToBeat": 283326,
+      "remainingTicksToCap": 396608,
+      "rulesOutRecord": false,
+      "rulesOut150": false,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 377
+        },
+        {
+          "before": "coal",
+          "after": "iron-plate",
+          "tiles": 339
+        },
+        {
+          "before": "coal",
+          "after": "iron-gear-wheel",
+          "tiles": 283
+        },
+        {
+          "before": "copper-plate",
+          "after": "transport-belt",
+          "tiles": 150
+        },
+        {
+          "before": "copper-plate",
+          "after": "iron-gear-wheel",
+          "tiles": 146
+        },
+        {
+          "before": "stone-brick",
+          "after": "firearm-magazine",
+          "tiles": 135
+        },
+        {
+          "before": "firearm-magazine",
+          "after": "stone",
+          "tiles": 131
+        },
+        {
+          "before": "iron-plate",
+          "after": "iron-plate",
+          "tiles": 127
+        }
+      ]
+    },
+    "withoutSevenRecipes": {
+      "transfers": 823,
+      "stands": 823,
+      "unknownStands": 0,
+      "distanceFloorTiles": 2741,
+      "minimumTicks": 11731,
+      "remainingTicksToBeat": 283326,
+      "remainingTicksToCap": 396608,
+      "rulesOutRecord": false,
+      "rulesOut150": false,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "iron-plate",
+          "tiles": 604
+        },
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 377
+        },
+        {
+          "before": "copper-plate",
+          "after": "transport-belt",
+          "tiles": 172
+        },
+        {
+          "before": "copper-plate",
+          "after": "iron-plate",
+          "tiles": 151
+        },
+        {
+          "before": "stone-brick",
+          "after": "firearm-magazine",
+          "tiles": 135
+        },
+        {
+          "before": "copper-plate",
+          "after": "copper-plate",
+          "tiles": 132
+        },
+        {
+          "before": "firearm-magazine",
+          "after": "stone",
+          "tiles": 131
+        },
+        {
+          "before": "iron-plate",
+          "after": "iron-plate",
+          "tiles": 127
+        }
+      ]
+    },
+    "coalOnly": {
+      "transfers": 333,
+      "stands": 333,
+      "unknownStands": 0,
+      "distanceFloorTiles": 1543,
+      "minimumTicks": 6482,
+      "remainingTicksToBeat": 283326,
+      "remainingTicksToCap": 396608,
+      "rulesOutRecord": false,
+      "rulesOut150": false,
+      "largestTransitions": [
+        {
+          "before": "coal",
+          "after": "coal",
+          "tiles": 1543
+        }
+      ]
+    }
+  },
+  "compare": 187200,
+  "deadline": 190800
+}

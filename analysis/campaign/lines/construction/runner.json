@@ -1,0 +1,30 @@
+{
+  "mode": "unscored-robot-calibration",
+  "scored": false,
+  "seed": 4226423258,
+  "version": "2.1.28",
+  "preset": "default",
+  "endTick": 540000,
+  "limit": 539248,
+  "throughStep": 11173,
+  "prefixSHA256": "1ce5f04f4aab894b4b81582a00ecf48b688d3a01bb188943c9637e639b9d584e",
+  "basePlan": "97c5455931052bf52b417e4f38c62a0aa0dc2fb7c953b3c182af6b29adfc369e",
+  "orders": 11204,
+  "hashes": {
+    "config.ini": "ad2a0876de9aa5db7a06f550465429f7ecad529869b85a3f23cf60a66f04c306",
+    "mods/mod-list.json": "484dbd7dbd0dd9f2914bd3f289b98aba3acc9f0a0305098268a8093a9e6ec695",
+    "mods/one-engineer_1.0.0/control.lua": "d1661f87467e9c6e3758a4c1f031463dd3b29006d99bb74add2ace4b1fc37977",
+    "mods/one-engineer_1.0.0/curriculum.lua": "9ddf8ef9d2ea7410aac66824a45ba9d7cf2dbc5bf94f445f68afcff071385aa3",
+    "mods/one-engineer_1.0.0/info.json": "9bc2fe9428bd937d6bdd31aa6168197032e34a8d1d8813da1ce090f6ed77737a",
+    "mods/one-engineer_1.0.0/robot_adapter.lua": "b50dc5743ebfe8dc0dfc946acc4a662a690f9b98e66208e9907a154e5ae4f529",
+    "mods/one-engineer_1.0.0/route.lua": "7c284abaa1e39859146e289445307decf4568183a4fde4ee24cdaeedc90464a1",
+    "mods/one-engineer_1.0.0/stationary.lua": "28844d78d282ec3d976984f09ac3797bd1ed1381265e5dd23f111dbb3e3a83a2",
+    "plan.jsonl": "8093b8db5b1e501ff1e729a3e819951ac8512bd7f5baf7020e73eae8eaaa8478",
+    "start.zip": "22f2086b5d601eaec14195372d45922cfb199f8db8c60c9b54a6d7b99ba98c94"
+  },
+  "stockDriver": "88e7eb5483916eed239c7bc7d673a63c6cbfe5a273a25f51d013b96f90350ba3",
+  "originalDriver": "e21952b394ea5b15999af9c6ad6cc178fbe4c7e314bb1bec4c93db74ce65a732",
+  "adapterSHA256": "0cea3bb3d4ef7a513544b7549e89d283bd6228bc834d3e4e3d5929a1e1bc99d0",
+  "runnerSHA256": "05641576fb602d0cd4b8163f46bc3a313470fabaec5176f76ff9b07656163519",
+  "pin": "58aa29a9118feba3f4230cfb8b8cf9fd6164d2bd70763809b836b550f61570c2"
+}

@@ -1,0 +1,111 @@
+{
+  "sha": "4ef9c853950517c5055a6f19035e0cf5b270363e861bad2e7e562906aebbb506",
+  "orders": 2940,
+  "paidPrefix": 2092,
+  "raw": 86025,
+  "available": 29175,
+  "remainingQueue": 5541,
+  "transferMovement": 7788,
+  "orderedBaseTicks": 14760,
+  "throughLastCraftIfContinuous": 20301,
+  "forecasts": {
+    "candidate": {
+      "minimum": {
+        "coal": 117,
+        "iron-plate": 290,
+        "copper-plate": 61,
+        "electronic-circuit": 11
+      },
+      "hand": 246.0,
+      "stock": {
+        "transport-belt": 90,
+        "small-electric-pole": 36,
+        "electric-mining-drill": 34,
+        "stone-furnace": 20,
+        "wood": 11,
+        "coal": 599,
+        "stone": 1,
+        "iron-ore": 1,
+        "iron-plate": 2266,
+        "copper-plate": 1030,
+        "electronic-circuit": 194,
+        "firearm-magazine": 10,
+        "inserter": 25,
+        "steel-plate": 120,
+        "copper-cable": 400,
+        "iron-gear-wheel": 69,
+        "lab": 6
+      },
+      "peak": [
+        2297,
+        2277,
+        74
+      ]
+    },
+    "downside": {
+      "minimum": {
+        "coal": 19,
+        "iron-plate": 86,
+        "copper-plate": 36,
+        "electronic-circuit": 11
+      },
+      "hand": 246.0,
+      "stock": {
+        "transport-belt": 90,
+        "small-electric-pole": 36,
+        "electric-mining-drill": 34,
+        "stone-furnace": 20,
+        "wood": 11,
+        "coal": 501,
+        "stone": 1,
+        "iron-ore": 1,
+        "iron-plate": 2062,
+        "copper-plate": 1005,
+        "electronic-circuit": 194,
+        "firearm-magazine": 10,
+        "inserter": 25,
+        "steel-plate": 120,
+        "copper-cable": 400,
+        "iron-gear-wheel": 69,
+        "lab": 6
+      },
+      "peak": [
+        2297,
+        2277,
+        71
+      ]
+    }
+  },
+  "additionalBuildings": {
+    "transport-belt": 4,
+    "iron-chest": 1,
+    "inserter": 1
+  },
+  "additionalInputs": {
+    "coal": 267,
+    "iron-plate": 28,
+    "iron-gear-wheel": 14,
+    "copper-plate": 77,
+    "inserter": 35,
+    "transport-belt": 35
+  },
+  "observedGreenInput": 130,
+  "sourceDraws": [
+    [
+      2104,
+      2069,
+      "all"
+    ],
+    [
+      2514,
+      2494,
+      "all"
+    ],
+    [
+      2921,
+      2912,
+      183
+    ]
+  ],
+  "limits": "Conditional prior source production. Protect clocks and transfers with native checks. Inventory in queue cannot fund builds before completion."
+}

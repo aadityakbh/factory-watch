@@ -1,0 +1,17 @@
+{"event":"prefix","stock":{"advanced-circuit":2,"steel-plate":753,"iron-gear-wheel":340,"construction-robot":2,"stone-furnace":48,"electronic-circuit":6},"position":{"y":-51.4140625,"x":40.390625},"connected":true,"researched":true,"tick":512487,"step":11173,"scored":false,"schema":"robot-v1"}
+{"event":"open","position":{"y":19.390625,"x":90.6328125},"player":1,"tick":517730,"step":11198,"scored":false,"schema":"robot-v1"}
+{"event":"wait","reason":"selecting","tick":517730,"step":11198,"scored":false,"schema":"robot-v1"}
+{"event":"manual","tick":517731,"item":"roboport","count":1,"unit":10350,"pos":{"y":22,"x":94},"step":11198,"scored":false,"schema":"robot-v1"}
+{"event":"wait","reason":"selecting","energy":10082500,"transmitting":true,"network":1,"cells":1,"providers":1,"bots":0,"tick":517732,"step":11199,"scored":false,"schema":"robot-v1"}
+{"event":"manual","tick":517733,"item":"passive-provider-chest","count":1,"unit":10351,"pos":{"y":20.5,"x":91.5},"step":11199,"scored":false,"schema":"robot-v1"}
+{"event":"wait","reason":"network_or_robot_count","energy":10247500,"transmitting":true,"network":1,"cells":1,"providers":2,"bots":0,"tick":517734,"step":11200,"scored":false,"schema":"robot-v1"}
+{"event":"wait","reason":"network_or_robot_count","energy":15692500,"transmitting":true,"network":1,"cells":1,"providers":2,"bots":0,"tick":517800,"step":11200,"scored":false,"schema":"robot-v1"}
+{"event":"wait","reason":"network_or_robot_count","energy":65192500,"transmitting":true,"network":1,"cells":1,"providers":2,"bots":0,"tick":518400,"step":11200,"scored":false,"schema":"robot-v1"}
+{"event":"wait","reason":"network_or_robot_count","energy":100000000,"transmitting":true,"network":1,"cells":1,"providers":2,"bots":0,"tick":519000,"step":11200,"scored":false,"schema":"robot-v1"}
+{"event":"wait","reason":"network_or_robot_count","energy":100000000,"transmitting":true,"network":1,"cells":1,"providers":2,"bots":0,"tick":519600,"step":11200,"scored":false,"schema":"robot-v1"}
+{"event":"wait","reason":"network_or_robot_count","energy":100000000,"transmitting":true,"network":1,"cells":1,"providers":2,"bots":0,"tick":520200,"step":11200,"scored":false,"schema":"robot-v1"}
+{"event":"wait","reason":"network_or_robot_count","energy":100000000,"transmitting":true,"network":1,"cells":1,"providers":2,"bots":0,"tick":520800,"step":11200,"scored":false,"schema":"robot-v1"}
+{"event":"wait","reason":"network_or_robot_count","energy":100000000,"transmitting":true,"network":1,"cells":1,"providers":2,"bots":0,"tick":521400,"step":11200,"scored":false,"schema":"robot-v1"}
+{"event":"wait","reason":"network_or_robot_count","energy":100000000,"transmitting":true,"network":1,"cells":1,"providers":2,"bots":0,"tick":522000,"step":11200,"scored":false,"schema":"robot-v1"}
+{"event":"wait","reason":"network_or_robot_count","energy":100000000,"transmitting":true,"network":1,"cells":1,"providers":2,"bots":0,"tick":522600,"step":11200,"scored":false,"schema":"robot-v1"}
+{"event":"terminal","ok":false,"step":11200,"reason":"network_or_robot_count","receipts":2,"tick":523134,"scored":false,"schema":"robot-v1"}

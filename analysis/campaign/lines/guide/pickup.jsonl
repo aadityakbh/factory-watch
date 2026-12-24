@@ -1,0 +1,8 @@
+{"step":11174,"action":"craft","accepted":true,"request":{"item":"iron-chest","count":1},"observed":{"recipe":"iron-chest","queued":1},"wait_crafts":true}
+{"step":11175,"action":"build","accepted":true,"request":{"name":"iron-chest","anchor":{"x":152,"y":-16},"direction":0},"observed":{"actual_center":{"x":152.5,"y":-15.5},"name":"iron-chest","direction":0,"placed_with_item":"iron-chest"},"observed_position":{"x":152.5,"y":-20.5},"wait_crafts":true}
+{"step":11176,"action":"build","accepted":true,"request":{"name":"inserter","anchor":{"x":152,"y":-17},"direction":0},"observed":{"actual_center":{"x":152.5,"y":-16.5},"name":"inserter","direction":0,"placed_with_item":"inserter"},"observed_position":{"x":152.5,"y":-20.5},"wait_crafts":true}
+{"step":11177,"action":"extract","accepted":true,"request":{"entity":{"x":152,"y":-16},"item":"advanced-circuit","count":22},"observed":{"entity":"iron-chest"}}
+{"step":11178,"action":"extract","accepted":true,"request":{"entity":{"x":152,"y":-16},"item":"advanced-circuit","count":22},"observed":{"entity":"iron-chest"}}
+{"step":11179,"action":"craft","accepted":true,"request":{"item":"steel-chest","count":1},"observed":{"recipe":"steel-chest","queued":1},"wait_crafts":true}
+{"step":11180,"action":"craft","accepted":true,"request":{"item":"passive-provider-chest","count":1},"observed":{"recipe":"passive-provider-chest","queued":1},"wait_crafts":true}
+{"step":11181,"action":"craft","accepted":true,"request":{"item":"roboport","count":1},"observed":{"recipe":"roboport","queued":1},"wait_crafts":true}
