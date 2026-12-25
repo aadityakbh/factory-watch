@@ -1,0 +1,19 @@
+{
+  "fresh": "checkpoint-j4tqd8k7",
+  "resume": "checkpoint-b2o5kzr4",
+  "prefix": "checkpoint-y81dji6s",
+  "plan": "086864900e5c714f52905029687318cb713f91614dae0d3dd2c63583ca1e038f",
+  "done": 8640,
+  "minutes": 46,
+  "credit": false,
+  "decisions": {
+    "total": 377249,
+    "prefix": 166978,
+    "sha256": "aba00d20aea1e903d17831ae9494181a3badbb51330cd97a1c110871e568f00b"
+  },
+  "events": {
+    "total": 9108,
+    "prefix": 4912,
+    "sha256": "7b4c06f3eea8493b9eef1ff722504ea8803feea01596b3f116c55f38c7c5926a"
+  }
+}

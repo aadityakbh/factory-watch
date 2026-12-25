@@ -1,0 +1,32 @@
+{
+  "id": "checkpoint-b2o5kzr4",
+  "checkpoint": "checkpoint-y81dji6s",
+  "start": 1798223258.017888,
+  "seconds": 29.049,
+  "state": "passed",
+  "reason": "",
+  "minute": 105,
+  "step": 8639,
+  "last_tick": 374905,
+  "measured": {
+    "tick": 378000,
+    "step": 8640,
+    "iron": 64685,
+    "copper": 18871,
+    "red": 2598,
+    "coal": 36047,
+    "drills": 125,
+    "fuel": 30,
+    "installed": 92,
+    "mining": 16,
+    "powered": 92,
+    "gears": 9883,
+    "wire": 26976,
+    "circuits": 7154,
+    "steel": true,
+    "research": "effect-transmission",
+    "progress": 0.13727111111113668,
+    "steam": 14
+  },
+  "decision": "968d2606955e3562088797320bd616742377f0be830de14765efc79aeb1b1a81"
+}
