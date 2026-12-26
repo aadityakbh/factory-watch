@@ -101,4 +101,4 @@ Watch predicted two consecutive unlocks in advance, within one 30-second cycle. 
 
 For the next paired practice comparison, keep the same map, starting state, seven machines and eight labs. Change only the order of Processing unit and Production science pack. Record the time to first processor, first purple use, both tier-three completions, any lab stoppage, and actual launch or failure. Keep setup time and failed starts. A headless test can check the mechanics. Only a fresh full attempt can establish a faster launch.
 
-[Clock samples](Practice%20deadlines.csv) · [Oil and launch analysis](From%20oil%20to%20a%20rocket.md) · [Refinery budget](Refinery%20budget.md) · [Portable calculations](Phase%20checks.zip)
+[Clock samples](Practice%20deadlines.csv) · [Oil and launch analysis](From%20oil%20to%20a%20rocket.md) · [Refinery budget](Refinery%20budget.md) · [Portable calculations](../work/phases/README.md)

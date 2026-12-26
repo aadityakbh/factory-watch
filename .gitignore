@@ -15,3 +15,9 @@ runs/replays/zaspar/archives/
 # Generated desktop viewer assets
 runtime/watch/desktop/pace.next.js
 runtime/watch/desktop/pace.next.css
+
+# Private experiment dependencies and original game files
+/runtime/game/runner/
+/game/runner/
+*.rcon
+player-data.json

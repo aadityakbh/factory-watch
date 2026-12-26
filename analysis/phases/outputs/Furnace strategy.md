@@ -63,4 +63,4 @@ The next candidate is to put six spare gears and six copper in each red assemble
 
 Attempt 99079cac made 66 iron by 1:58.98 and 354 by 3:59.63, against JeHor’s 61 and 361 at the exact two- and four-minute boundaries. Watch reported a player exit with code 1 at 4:27.82 game time, 8:30.74 elapsed, 444 iron and no red science. This is a failed practice attempt. It cannot establish the effect on research or on launch time.
 
-[Iron production by interval](Iron%20growth.csv) · [The five phases](Five%20checkpoints.md) · [Arithmetic and plan checks](Phase%20checks.zip)
+[Iron production by interval](Iron%20growth.csv) · [The five phases](Five%20checkpoints.md) · [Arithmetic and plan checks](../work/phases/README.md)

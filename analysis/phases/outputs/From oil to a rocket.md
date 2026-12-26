@@ -75,4 +75,4 @@ This is a constraint given the observed production and prior spending, assuming 
 
 **Test an earlier reserve for low-density structures.** They compete with yellow science for the same supply. Protect enough materials to finish the remaining yellow research, using actual lab progress, accessible packs and committed batches. Direct the rest to the silo. Keep copper mining and delivery working through that transition. Adding fuel capacity alone could not have covered Zaspar’s missing structures.
 
-[Practice evidence](Practice%20oil%20and%20science.csv) · [Oil production](Oil%20production.csv) · [Research counters](Research%20counters.csv) · [Rocket inputs](Rocket%20inputs.csv) · [Five checkpoints](Five%20checkpoints.md) · [Reproducible checks](Phase%20checks.zip)
+[Practice evidence](Practice%20oil%20and%20science.csv) · [Oil production](Oil%20production.csv) · [Research counters](Research%20counters.csv) · [Rocket inputs](Rocket%20inputs.csv) · [Five checkpoints](Five%20checkpoints.md) · [Reproducible checks](../work/phases/README.md)

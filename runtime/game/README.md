@@ -1,5 +1,7 @@
 # Practice lifecycle
 
+These instructions describe the local experiment setup. The public checkout excludes the modified game runner. For recorded runs, use the [offline instructions](../../docs/running.md).
+
 Use [the top-level launcher](../README.md) from the directory containing `lab.py`. A successful launch prints a run ID and a directory. Each lane uses one agent, stock starting items, standard reach, one character and normal game speed. The setup check requires the registered starting ZIP, game version, control mod and zero prior production. The game loads before the first job. Wall timing starts before game startup.
 
 | Lane | World | Assignment |

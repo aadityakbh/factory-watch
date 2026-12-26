@@ -1,12 +1,14 @@
 # Factorio practice runner and recorded evidence
 
+The public checkout supports replay preparation, analysis and recorded playback. Live play, verification of a live adapter run and `--prepared` require the private, version-matched `game/runner` directory. The [offline checks](#check-the-code-offline) report which tests require additional files.
+
 Run the commands below from the directory containing `lab.py`. From the integrated checkout, first run `cd runtime`.
 
 | Goal | What runs | What you need |
 | --- | --- | --- |
 | Inspect the evidence or watch a recorded opening | Python checks and a local viewer | Python 3.10+ with its standard library |
-| Generate practice inputs | Decoder, planner and starting-save converter | Python and the original [human replay ZIP](records/README.md). Node.js also verifies adapter compatibility when available. |
-| Start a new live attempt | One agent and one game on a known map | A prepared replay, macOS, a licensed Factorio 2.1.28 client, Node.js and a signed-in Codex CLI |
+| Generate practice inputs | Decoder, planner and starting-save converter | Python and the original [human replay ZIP](records/README.md). The private runner enables additional Node.js checks. |
+| Start a new live attempt with the private runner | One agent and one game on a known map | A prepared replay, macOS, a licensed Factorio 2.1.28 client, Node.js and a signed-in Codex CLI |
 
 The launch below came from an accelerated scripted run. The optional live adapter starts a different controller. Neither the viewer nor the live launcher replays the checkpoint selection experiment.
 
@@ -83,7 +85,7 @@ python3 lab.py jehor "/path/to/JeHor.zip"
 
 The practice launcher checks the exact bytes of the newly compressed starting save. If a different compression library produces a digest mismatch, see the [preparation notes](practice/README.md#check-your-conversion) for the tested Python and zlib versions. Keep your original ZIP unchanged.
 
-The command checks the archive digest, extracts the original initial world, creates a fresh practice save, decodes replay inputs into CSV, and compiles the request plan in `generated/`. With Node.js installed it also verifies the adapter release and map binding. The ZIPs, generated plans and live game directories are ignored by Git. See [practice save preparation](practice/README.md) and [decoding details](records/README.md).
+The command checks the archive digest, extracts the original initial world, creates a fresh practice save, decodes replay inputs into CSV, and compiles the request plan in `generated/`. With the private runner and Node.js installed it also verifies the adapter release and map binding. The ZIPs, generated plans and live game directories are ignored by Git. See [practice save preparation](practice/README.md) and [decoding details](records/README.md).
 
 | Human reference | Version | Inputs | Meaning of the evidence |
 |---|---|---:|---|
@@ -94,7 +96,7 @@ The command checks the archive digest, extracts the original initial world, crea
 
 ## Run a practice agent on macOS
 
-The live adapter currently requires macOS, a licensed graphical Factorio 2.1.28 installation, Python 3.10+, Node.js with native fetch (tested on 25.9.0), and a signed-in Codex CLI supporting `exec --json`. The checked build is included. The runner expects the standard Mac Steam location. Override `FACTORIO_BIN` and `FACTORIO_DATA` for another installation. The agent uses your Codex quota and the game consumes CPU and memory. Start one run first.
+The live adapter currently requires macOS, a licensed graphical Factorio 2.1.28 installation, Python 3.10+, Node.js with native fetch (tested on 25.9.0), and a signed-in Codex CLI supporting `exec --json`. The checked build is excluded from this public checkout. The runner expects the standard Mac Steam location. Override `FACTORIO_BIN` and `FACTORIO_DATA` for another installation. The agent uses your Codex quota and the game consumes CPU and memory. Start one run first.
 
 ```sh
 export PRACTICE_CLI="$(command -v codex)"
@@ -140,7 +142,7 @@ Local logs cannot independently prove sole agent control or detect changes betwe
 
 `python3 -B check.py` verifies the release manifest and compact evidence, then runs the viewer, planning, decoder, agent and evidence test suites. The viewer tests briefly bind an ephemeral loopback port. The optional live manager is never started.
 
-For the full input checks, set both paths to your local originals and run the following from this directory. The final command also checks the reference and challenger configurations with Node.js. These commands write the generated plans and starting saves locally. They do not launch a game or consume model quota.
+For the full input checks with the private runner installed, set both paths to your local originals and run the following from this directory. The final command also checks the reference and challenger configurations with Node.js. These commands write the generated plans and starting saves locally. They do not launch a game or consume model quota.
 
 ```sh
 export JEHOR_ZIP="/path/to/JeHor.zip"

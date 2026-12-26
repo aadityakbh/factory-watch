@@ -17,7 +17,7 @@ The search seed determines tie breaking. It is separate from the identity of the
 
 The Mac runner defaults to a Steam installation. Set `FACTORIO_BIN` to the executable and `FACTORIO_DATA` to the data directory if needed. Set `PRACTICE_CLI` to the Codex executable. Leave `PRACTICE_MODEL` unset to use the CLI default or supply a model available to your account. The viewer uses loopback port 8765. The game manager uses separate local ports. Keep lane credentials, original saves and generated attempts out of Git.
 
-If conversion rejects a replay, compare its ZIP hash to [the expected source and compression details](../runtime/practice/README.md). Once both maps are prepared, `python3 -B runtime/check.py --prepared` verifies the extra adapter configurations without starting a game.
+If conversion rejects a replay, compare its ZIP hash to [the expected source and compression details](../runtime/practice/README.md). With the private runner installed and both maps prepared, `python3 -B runtime/check.py --prepared` verifies the extra adapter configurations without starting a game.
 
 ## Changing an experiment
 

@@ -5,3 +5,5 @@ runs/replays/** -text
 runtime/game/runner/** -text
 *.zip binary
 runs/replays/zaspar/**/*.csv whitespace=cr-at-eol
+analysis/phases/outputs/*.csv -text whitespace=cr-at-eol
+analysis/preflight/** -text

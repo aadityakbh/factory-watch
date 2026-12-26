@@ -44,6 +44,9 @@ factory-watch/
 │   └── replays/
 │       ├── zaspar/                Launch, endings, openings and production logs
 │       └── packets/               Independent experiments and replay checkers
+├── analysis/phases/               Five milestones, sample histories and opening audits
+├── analysis/preflight/            Pickup delays, inventory and research clocks
+├── analysis/campaign/             Six follow-up studies with offline verifiers
 ├── analysis/swarm/
 │   ├── README.md                  Findings and methodology
 │   ├── index.html                 Self-contained interactive report

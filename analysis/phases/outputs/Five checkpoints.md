@@ -145,4 +145,4 @@ JeHor had already extracted about 11,056 crude oil by 34 minutes. That total har
 
 **Check blue packs at the lab.** JeHor’s first blue pack was made in the 51:48–52:00 interval and first used in 54:24–54:36. Zaspar’s corresponding windows were 58:12–58:24 and 1:01:36–1:01:48. That leaves at least 144 and 192 seconds respectively between production and use. Another technology may have been completing. Inspect the research queue and the delivery route before declaring either gap waste.
 
-[Full phase evidence](Five%20phases.csv) · [Parts and lab counters](Lab%20stock.csv) · [Opening comparisons](Opening%20findings.md) · [Late-game opportunities](Where%20the%20records%20lost%20time.md) · [Recheck the calculations](Phase%20checks.zip)
+[Full phase evidence](Five%20phases.csv) · [Parts and lab counters](Lab%20stock.csv) · [Opening comparisons](Opening%20findings.md) · [Late-game opportunities](Where%20the%20records%20lost%20time.md) · [Recheck the calculations](../work/phases/README.md)

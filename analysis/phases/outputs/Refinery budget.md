@@ -45,4 +45,4 @@ Three advanced refineries with one heavy and two light cracking plants are a sma
 
 JeHor's recorded flows include a mixture of basic and advanced refining with a large light oil reserve. Zaspar's include light oil cracking. The arithmetic above is a third, conditional plan that should be tested against the available water, actual stock and active consumers. It does not establish that either runner lost time by choosing a different split.
 
-[Record comparisons](From%20oil%20to%20a%20rocket.md) · [Next launch strategy](Next%20launch%20strategy.md) · [Portable calculations](Phase%20checks.zip)
+[Record comparisons](From%20oil%20to%20a%20rocket.md) · [Next launch strategy](Next%20launch%20strategy.md) · [Portable calculations](../work/phases/README.md)

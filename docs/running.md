@@ -2,6 +2,16 @@
 
 Start in the folder with `replay.py`. On Windows the offline commands can use `py -3` in place of `python3`. Use Python 3.10 or newer. No Python dependencies are required.
 
+## Verify the public checkout
+
+```sh
+python3 -B verify.py
+```
+
+This runs the search, swarm report checks, practice and checkpoint tests, launch evidence, the five-phase study, inventory checks and all six follow-up studies. Allow about 200 MB of temporary space for decompressed evidence. The viewer tests briefly bind a loopback port. Node.js enables the desktop card tests. Tests needing the private player client, original saves or other external fixtures report skips. The suite starts no game and makes no model calls.
+
+For optional rebuilds, see the [C++17 capacity and opening experiments](../runs/replays/packets/README.md) and [Lua 5.2 construction tests](../analysis/campaign/transport/robot-v1/README.md). The [phase study](../analysis/phases/README.md), [preflight](../analysis/preflight/README.md) and [campaign](../analysis/campaign/README.md) also have individual checks.
+
 ## Reproduce the search
 
 ```sh
@@ -45,6 +55,8 @@ python3 -B runtime/checkpoints/verify.py
 The [two restart tests](../runtime/checkpoints/README.md) cover 7,319 and 6,479 decisions after loading the saves. The command compares recorded bytes and never starts the game. [Follow the code](mechanics.md) for how a checkpoint is made and restored.
 
 ## Start one new game on macOS
+
+> This section documents the original setup. Live play and `--prepared` require the private, version-matched `runtime/game/runner` directory. The public checkout can prepare replay inputs offline and view recorded runs.
 
 Use a licensed base Factorio 2.1.28 installation, Node.js, a signed-in Codex CLI and one unmodified [source replay ZIP](../runtime/records/README.md). Keep that ZIP outside the checkout. Check [settings](settings.md) before starting. The following command prepares the practice world without launching the game.
 
