@@ -18,7 +18,7 @@ Reobserve before making a repair. Use a new positive visit number each time.
 from collections import Counter
 from math import dist
 
-from factorio import inventory_counts
+from route import inventory_counts
 import route
 from sustain import (
     AM,

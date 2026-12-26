@@ -8,7 +8,7 @@ labs, steel in the output, and actual research progress on later visits.
 from collections import Counter
 from math import ceil, dist, isfinite
 import route
-from factorio import inventory_counts
+from route import inventory_counts
 
 AM = "assembling-machine-1"
 ARM = "inserter"

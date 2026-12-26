@@ -5,7 +5,7 @@ import time
 from collections import Counter
 from pathlib import Path
 import route
-from factorio import inventory_counts
+from route import inventory_counts
 
 IRON = "iron-plate"
 COPPER = "copper-plate"

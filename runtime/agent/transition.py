@@ -7,7 +7,7 @@ from pathlib import Path
 
 import route
 import allocation
-from factorio import inventory_counts
+from route import inventory_counts
 from execute import await_stock, entities, visible_stock
 
 FE, CU, GEAR = "iron-plate", "copper-plate", "iron-gear-wheel"

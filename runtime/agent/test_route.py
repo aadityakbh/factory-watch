@@ -3,15 +3,13 @@
 import json
 import os
 import shutil
-import sys
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
-import route
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "game/runner"))
-import factorio
+import route
+from runner_tests import requires_runner
 
 BASE = Path(__file__).resolve().parents[1]
 
@@ -106,6 +104,7 @@ class Check(unittest.TestCase):
         shutil.copy(plan, "route.jsonl")
         shutil.copy(supplement, "opening.jsonl")
 
+    @requires_runner
     @patch("route.time.sleep")
     def test_zaspar(self, _):
         self.load("zaspar")
@@ -130,6 +129,7 @@ class Check(unittest.TestCase):
             all(p.get("count", 1) not in (10000, 100000) for a, p in client.sent)
         )
 
+    @requires_runner
     def test_jehor(self):
         self.load("jehor")
         c = Fake()
@@ -148,7 +148,10 @@ class Check(unittest.TestCase):
         self.assertEqual([], fake.sent)
         self.assertTrue(route.nonphysical_builds().isdisjoint({1429, 2116}))
 
+    @requires_runner
     def test_transfer(self):
+        import factorio
+
         self.assertFalse(
             factorio.action_job_ok(
                 dict(
@@ -159,6 +162,7 @@ class Check(unittest.TestCase):
             )
         )
 
+    @requires_runner
     def test_partial(self):
         self.assertFalse(
             route.confirmed(

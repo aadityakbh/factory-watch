@@ -1,12 +1,10 @@
 """Inert player-client simulation for the optional green and steel helper."""
 
-import sys
 import unittest
 from collections import Counter
-from pathlib import Path
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "game/runner"))
+from runner_tests import requires_runner
 import sustain as s
 
 ORIGIN = (-19, 23)
@@ -158,6 +156,7 @@ class Test(unittest.TestCase):
                 c, origin, labs, steel, KEEP, visit=visit, execute=execute, poles=[pole]
             )
 
+    @requires_runner
     def test_dry(self):
         c = Fake()
         r = self.run_one(c, execute=False)
@@ -167,6 +166,7 @@ class Test(unittest.TestCase):
         self.assertEqual(r["plans"][0]["build"][-1]["direction"], 12)
         self.assertEqual(r["plans"][2]["feed"], {"coal": 2, s.IRON: 20})
 
+    @requires_runner
     def test_north(self):
         labs = [(-10.5, -19.5)]
         pole = (-12.5, -19.5)
@@ -176,6 +176,7 @@ class Test(unittest.TestCase):
         arm = r["plans"][0]["build"][-1]
         self.assertEqual((s._xy(arm["anchor"]), arm["direction"]), ((-11, -22), 0))
 
+    @requires_runner
     def test_load_and_revisit(self):
         c = Fake()
         r = self.run_one(c)
@@ -191,6 +192,7 @@ class Test(unittest.TestCase):
         self.assertEqual(r["observed"][0]["lab_green"], 3)
         self.assertEqual(len(c.calls), n)
 
+    @requires_runner
     def test_each_unlock(self):
         for tech in [s.GREEN, "steel-processing"]:
             c = Fake()
@@ -200,6 +202,7 @@ class Test(unittest.TestCase):
             self.assertEqual(len(r["plans"]), 1 if tech == s.GREEN else 2)
             self.assertIn("locked " + tech, [why for _, why in r["skipped"]])
 
+    @requires_runner
     def test_reserve(self):
         c = Fake()
         c.stock[s.IRON] -= 1
@@ -209,6 +212,7 @@ class Test(unittest.TestCase):
         self.assertEqual(len(r["skipped"]), 3)
         self.assertEqual(c.calls, [])
 
+    @requires_runner
     def test_blocked(self):
         c = Fake()
         c.blocked = {ORIGIN, (-19, 26), STEEL[0]}
@@ -216,6 +220,7 @@ class Test(unittest.TestCase):
         self.assertEqual(len(r["skipped"]), 3)
         self.assertFalse(c.calls)
 
+    @requires_runner
     def test_bad_results(self):
         for why, ncalls in [
             ("truncated", 0),
@@ -230,6 +235,7 @@ class Test(unittest.TestCase):
             self.assertTrue(r["error"])
             self.assertEqual(len(c.calls), ncalls)
 
+    @requires_runner
     def test_other_recipe(self):
         c = Fake()
         c.create(s._entity(s.FIRE, (1, 1)))
@@ -244,6 +250,7 @@ class Test(unittest.TestCase):
             self.run_one(c, steel=[ORIGIN])
         self.assertFalse(c.calls)
 
+    @requires_runner
     def test_missing_power_does_not_block_steel(self):
         c = Fake()
         del c.world[-12, 24]
@@ -252,6 +259,7 @@ class Test(unittest.TestCase):
         self.assertEqual(len(r["skipped"]), 2)
         self.assertEqual(r["plans"][0]["feed"], {s.IRON: 20, "coal": 2})
 
+    @requires_runner
     def test_stock_changed_after_placement(self):
         c = Fake()
         c.wrong = "stock"
@@ -259,6 +267,7 @@ class Test(unittest.TestCase):
         self.assertEqual(r["error"], "recheck stock before loading")
         self.assertEqual([call[1] for call in c.calls], ["build"])
 
+    @requires_runner
     def test_existing_partial_input(self):
         c = Fake()
         self.run_one(c, labs=[])
@@ -273,6 +282,7 @@ class Test(unittest.TestCase):
         self.assertEqual(r["observed"][0]["stored"], 1)
         self.assertEqual(c.stock[s.IRON], 40)
 
+    @requires_runner
     def test_wrong_drop_target(self):
         c = Fake()
         self.run_one(c, labs=LABS[:1], steel=[])

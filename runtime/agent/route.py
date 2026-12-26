@@ -121,6 +121,13 @@ def log(data):
         f.write(json.dumps({"time": time.time(), **data}, separators=(",", ":")) + "\n")
 
 
+def inventory_counts(observation):
+    """Load the player client only for operations that need live inventory data."""
+    from factorio import inventory_counts as count_items
+
+    return count_items(observation)
+
+
 def confirmed(job, payload):
     from factorio import action_job_ok
 

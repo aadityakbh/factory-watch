@@ -23,19 +23,29 @@ def main():
     args = parser.parse_args()
     if sys.version_info < (3, 10):
         parser.error("Python 3.10 or later is required.")
+    runner = ROOT / "game/runner"
     if args.prepared:
+        if not runner.exists():
+            parser.error("--prepared requires the private game/runner directory.")
         if not shutil.which("node"):
             parser.error("--prepared requires Node.js.")
         for record in ("jehor", "zaspar"):
             if not (ROOT / "initial-practice" / f"{record}-practice.zip").is_file():
                 parser.error(f"Prepare {record} with lab.py first. See README.md.")
 
-    # The embedded release fixture includes the checked build and its source.
-    from evidence.finish import contract
+    from evidence.finish import GAME, RELEASE, check_file, contract
 
-    for record in ("jehor", "zaspar"):
-        contract(record)
-    print("Both map definitions and 40 release files passed verification.", flush=True)
+    if runner.exists():
+        for record in ("jehor", "zaspar"):
+            contract(record)
+        print("Both map definitions and 40 release files passed verification.", flush=True)
+    else:
+        check_file(GAME / "release.json", RELEASE)
+        print(
+            "Release manifest verified. Skipping map, runner and client-dependent "
+            "checks because the private game/runner directory is absent.",
+            flush=True,
+        )
     python = (sys.executable, "-B")
     for path in (
         "checkpoints/verify.py",
@@ -53,6 +63,7 @@ def main():
         "watch/desktop",
         "training",
         "records",
+        "practice",
         "agent",
         "evidence",
         "checkpoints",

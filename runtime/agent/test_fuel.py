@@ -1,13 +1,10 @@
 """Offline tests. Never submit a real action."""
 
-import sys
 import unittest
-from pathlib import Path
 from unittest.mock import patch
 
 import fuel
-
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "game/runner"))
+from runner_tests import requires_runner
 
 PAIR = ((0, 2), (2, 2), "iron-ore")
 OTHER = ((0, 4), (2, 4), "iron-ore")
@@ -73,6 +70,7 @@ class Fake:
         return dict(ok=True, truncated=self.truncated, data=dict(results=rows))
 
 
+@requires_runner
 class Refuel(unittest.TestCase):
     def test_dry_run(self):
         c = Fake()

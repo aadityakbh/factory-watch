@@ -1,10 +1,9 @@
 import json
-import sys
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "game/runner"))
+from runner_tests import requires_runner
 import execute as ex
 
 BASE = Path(__file__).resolve().parents[1]
@@ -147,6 +146,7 @@ class Program(unittest.TestCase):
         }
         self.assertEqual(totals, {42: 16, 44: 15})
 
+    @requires_runner
     def test_copper_approach_from_trapped_position(self):
         self.c.position = {"x": -28.23046875, "y": 38.01171875}
         self.c.stock = {ex.DRILL: 5}
@@ -162,6 +162,7 @@ class Program(unittest.TestCase):
         self.assertEqual([a for _, a, _ in self.c.orders], ["move", "build"])
         self.assertEqual(self.c.orders[0][2], {"targets": [dict(x=-31, y=36)]})
 
+    @requires_runner
     def test_no_copper_build_if_move_misses(self):
         self.c.position = {"x": -28.23046875, "y": 38.01171875}
         self.c.stock = {ex.DRILL: 5}
@@ -170,6 +171,7 @@ class Program(unittest.TestCase):
         self.assertIn("position", why)
         self.assertEqual([a for _, a, _ in self.c.orders], ["move"])
 
+    @requires_runner
     def test_all_funded(self):
         self.c.stock = {ex.IRON: 2000, ex.COPPER: 2000, "stone": 500}
         for row in self.rows:
@@ -193,6 +195,7 @@ class Program(unittest.TestCase):
         self.assertEqual(why["missing"], {ex.DRILL: 3})
         self.assertEqual(self.c.orders, [])
 
+    @requires_runner
     def test_never_drain_loop(self):
         self.c.coal = 2
         ex.run(self.c, [self.at[336]])
@@ -201,6 +204,7 @@ class Program(unittest.TestCase):
         ex.run(self.c, [self.at[336]])
         self.assertEqual(self.c.orders[0][2]["count"], 7)
 
+    @requires_runner
     def test_no_repeat_after_partial(self):
         with patch.object(
             ex.route,
@@ -231,11 +235,13 @@ class Program(unittest.TestCase):
                     self.assertGreaterEqual(stock, 0)
                 self.assertEqual(need, 0)
 
+    @requires_runner
     def test_queue_splits(self):
         self.c.stock = {ex.IRON: 9}
         self.assertIsNone(ex.craft(self.c, self.at[38], []))
         self.assertEqual([p["count"] for _, a, p in self.c.orders], [1, 1])
 
+    @requires_runner
     def test_zaspar(self):
         rows = list(
             map(
@@ -281,6 +287,7 @@ class Program(unittest.TestCase):
                     if k in range(235, 243) or k in range(312, 322):
                         self.assertEqual(count, r["payload"]["count"])
 
+    @requires_runner
     def test_first_red_on_receipt(self):
         for first in range(4, 11):
             self.c.orders.clear()
@@ -298,6 +305,7 @@ class Program(unittest.TestCase):
                 [first, 10 - first] if first < 10 else [10],
             )
 
+    @requires_runner
     def test_stop_after_partial_feed(self):
         self.c.stock = {"automation-science-pack": 4}
         with patch.object(
@@ -313,6 +321,7 @@ class Program(unittest.TestCase):
             self.assertEqual(ex.first_red(self.c, self.at[520])["check_job"], "one")
             self.assertEqual(act.call_count, 1)
 
+    @requires_runner
     def test_no_hidden_build(self):
         row = next(
             x

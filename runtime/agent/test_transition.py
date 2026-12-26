@@ -2,13 +2,12 @@
 
 import json
 import os
-import sys
 import unittest
 from collections import Counter
 from pathlib import Path
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "game/runner"))
+from runner_tests import requires_runner
 import transition as t
 
 BASE = Path(__file__).resolve().parents[1]
@@ -180,6 +179,7 @@ class TransitionTests(unittest.TestCase):
             mock.start()
             self.addCleanup(mock.stop)
 
+    @requires_runner
     def test_funded_path(self):
         i, out = self.p.run()
         self.assertEqual(i, 10829, out)
@@ -219,6 +219,7 @@ class TransitionTests(unittest.TestCase):
             [4, 4, 2],
         )
 
+    @requires_runner
     def test_partial_stops(self):
         self.c.bad = "insert"
         i, out = self.p.run()

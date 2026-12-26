@@ -2,14 +2,13 @@
 
 import json
 import os
-import sys
 import unittest
 from collections import Counter
 from itertools import product
 from pathlib import Path
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "game/runner"))
+from runner_tests import requires_runner
 from test_sustain import Fake
 import science_row as sr
 import sustain as s
@@ -79,6 +78,7 @@ class ScienceRow(unittest.TestCase):
             self.c, (0, 0), 2, POLE, keep or {}, visit=1, twin=twin, execute=execute
         )
 
+    @requires_runner
     def test_dry_run(self):
         r = self.start(execute=False)
         self.assertFalse(r["error"])
@@ -122,16 +122,19 @@ class ScienceRow(unittest.TestCase):
                             x <= ax + sign * dx < x + 3 and y <= ay + sign * dy < y + 3
                         )
 
+    @requires_runner
     def test_stock_refusal(self):
         out = self.start(keep={s.AM: 22})
         self.assertEqual(out["missing"], {s.AM: 4})
         self.assertFalse(self.c.calls)
 
+    @requires_runner
     def test_partial(self):
         self.c.wrong = "build"
         self.assertTrue(self.start()["error"])
         self.assertEqual(len(self.c.calls), 1)
 
+    @requires_runner
     def test_locked_or_blocked(self):
         self.c.done = ["automation"]
         self.assertTrue(self.start()["error"])
@@ -140,6 +143,7 @@ class ScienceRow(unittest.TestCase):
         self.assertTrue(self.start()["error"])
         self.assertFalse(self.c.calls)
 
+    @requires_runner
     def test_fill_one_short_column(self):
         self.assertIsNone(self.start()["error"])
         self.c.world[(0, 0)]["inventories"][0]["items"] = [
@@ -151,6 +155,7 @@ class ScienceRow(unittest.TestCase):
         self.assertEqual(self.c.stock[s.BELT], 210)
         self.assertFalse(sr.supply(self.c, (0, 0), 2, {}, visit=3, cycles=6)["orders"])
 
+    @requires_runner
     def test_partial_delivery(self):
         self.start()
         self.c.wrong = "partial"
@@ -158,6 +163,7 @@ class ScienceRow(unittest.TestCase):
         self.assertTrue(out["error"])
         self.assertEqual(len(out["receipts"]), 1)
 
+    @requires_runner
     def test_twin_all_colors(self):
         self.assertIsNone(self.start(twin=True)["error"])
         self.assertEqual(self.c.stock[s.LAB], 12)
@@ -180,6 +186,7 @@ class ScienceRow(unittest.TestCase):
                 self.assertEqual({i["name"] for i in items}, set(sr.MANUAL))
                 self.assertTrue(all(i["count"] >= 1 for i in items))
 
+    @requires_runner
     def test_unpowered_or_misrouted(self):
         self.start()
         arm = self.c.world[(1, 7)]

@@ -70,7 +70,13 @@ def main():
     )
     a = p.parse_args()
     mode = ["--challenge"] if a.challenge else []
+    runner = ROOT / "game/runner"
+    if a.play and not runner.exists():
+        p.error("--play requires the private game/runner directory.")
     assemble(a.record, a.source.resolve())
+    if not runner.exists():
+        print("Prepared offline. The adapter check requires the private game/runner directory.")
+        return
     if not shutil.which("node"):
         if a.play:
             raise SystemExit("Install Node.js to launch.")
