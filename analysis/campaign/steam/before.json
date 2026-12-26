@@ -1,0 +1,51 @@
+{
+  "seed": 4226423258,
+  "source": "22f2086b5d601eaec14195372d45922cfb199f8db8c60c9b54a6d7b99ba98c94",
+  "mode": "test",
+  "target": 390000,
+  "scope": "Slide 20 physical steam expansion",
+  "stage": "4b572e1e8146f60b2c50c4cd24d45b5e147a0539a1a9c19a0062c17491e06a7a",
+  "prefix": "7e72778b90fbd5268339ba6ccf348b82d02573e3ed9df6d4db9ddc791fb8d35f",
+  "prior": "58c23599c09810c258151be1d286db5b7099276c20a7608b6be39c4375044832",
+  "orders": 5950,
+  "last": 5949,
+  "sha": "f6a42b5abbdcd734f83699b208c125d9bfaa01b6a185f218fc34405657aefbb3",
+  "modules": {
+    "flow18.lua": "9ebb8be91fc66ad93e97973eda0963b496e2e559ca1f12ed4b5a22904f0cd02a",
+    "flow18.py": "31781ae8cabfd1edee33c8abaf537fcb25da48e4e870b06ea16691353e30c069",
+    "priority1809.py": "469da795813114e287e27e5618120a6a95898d25846c5b5d2fd7cdaa167ce2bd",
+    "priority18.py": "68b1a52217e2ffda571b36d1dd41b12b3bf3ffc1ceec22f5fd15e0f2bd99f488",
+    "priority18.lua": "c51c99601e2ade0c8e0a92eb0ed2734c819722b1ac1bdbd23af29611ee6c29e2",
+    "iron09.py": "d4cf27a527cb8c0087e37b9b67d70bfd33b64a5eca7e639fdf5af83b9a965460",
+    "check1711.py": "be986687a8bb9870ae8e076120e48d3dd2b34cd7439a6443d6b635df6af3f505",
+    "stone18.py": "8d9679e3fe99d6b9f0b436dff2f362bc60959dcae2f45f971c9bfd588d11daf0",
+    "stone_test.py": "c78cdbadf368e3beb92d8caf445dc71718490b291b034586512dc47c85b587bd",
+    "stone18-price.json": "28b2ac26a3416ebb66410d2f1401df51c255ca5840bdb960bf2348622c791b10",
+    "stone18-append.jsonl": "d1c62ca6475edec5ac88e0d308ce6c06033ec471c8597662c6c20c723aee4cd6",
+    "stone_verify.py": "944796fad2f2ab4a8f5fb9a19b04186facf27206e8659891dd3d895353abbaf1",
+    "flow18_cursor.py": "0fbabc414e00efce0def30dedc48dd2afa9508cb5b8a343a7adc168996f9f420"
+  },
+  "mods": {
+    "mods/one-engineer_1.0.0/control.lua": "671d2ace487200f59a493b0a20145838f82db00b635bba7154edb3a9e58128b4",
+    "mods/one-engineer_1.0.0/curriculum.lua": "e10073a7cda269b247032b5df5d7319e3b47d29947f6180165df60541027d638",
+    "mods/one-engineer_1.0.0/info.json": "9bc2fe9428bd937d6bdd31aa6168197032e34a8d1d8813da1ce090f6ed77737a",
+    "mods/one-engineer_1.0.0/route.lua": "13577cccb67da96696edfbbc1c2280ca5be7874f6dd64b67dd738380483368c4",
+    "mods/mod-list.json": "89f27e04f778eb40c39617fc546dc517e1b99d4c1a74cb7ba0d09e36f747f697"
+  },
+  "credit": false,
+  "parent": "912f58db8328152d429a7f0a12d14caad140039ef71c956075e8faffeda7fb2c",
+  "panelSource": "2845cb621aa7617f5b0c6f2d00c6fbdb8e776e38fa80c0c028b242c2311d4ea8",
+  "periodic04": {
+    "adapt04.py": "72eefa5f8e0ba76f70da3900c4ed7ed800e4e476006287ec3f6ccaac4dbb2eca",
+    "audit04.py": "7baa795d4e4ef6d0e173a9e73a2c64ff3e69dc84327519693b5234c1942d968a",
+    "batch04.py": "a8a236d0b6101ac01921ae4240c824756d11e3f953695296ad2eab1d1576ff9e",
+    "check04.py": "bf7df278a13e185c902bc32422c4d851f3f4997e5b5ecfd5a3b6b4be3b796f9f",
+    "panel04.lua": "2ea85a013f6eb3f6da770e5a581465494fcd72e88a091130611d4f6fdf2634cf",
+    "queue04.lua": "7e0ffca04534fe11b4694684034c58948abf94be8067134f637fbc1c386fba3e"
+  },
+  "sensor": "880ba2836df18d9e3493a0c7a57cd377bb5048d6ae1d7755b065ad79025b7aa4",
+  "bill": "6a52b9345e8ef910b73fba9c40156af94488dd3e7c358d615148258044d3f7c6",
+  "grenadeReader": "6d32f7ef3d3c26d178aa562c37fc5b401a39afd8fd60b93d39085eddf1b5173f",
+  "steamReader": "118db72791dcea6038ea181f735cc261ff7d3649f43171885903d9efd056578e",
+  "configOriginal": "72962efe1216a2186badb9cc8dd17b76674d0bf0c363067b859dc33dc9e1f6ab"
+}
